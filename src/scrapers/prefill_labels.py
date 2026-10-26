@@ -6,13 +6,16 @@ Implements Step 3 of the Data Workflow in docs/data_spec.md:
 - Initializes coords="null" and status="unreviewed"
 - Expands scraped_colors into unreviewed color seed objects:
   {"source_name": "<color>", "priority": "unknown", "rgb": "unknown"}
-- Preserves multi-region annotations and verified/reviewed features on re-runs
+- Preserves multi-region annotations and verified/reviewed features on re-runs,
+  while allowing unreviewed `unknown` placeholders to be upgraded when a known
+  value becomes available.
 """
 
 from __future__ import annotations
 
 import csv
 import json
+from collections import defaultdict
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Iterable
@@ -134,20 +137,37 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
     return label_rows
 
 
+def _is_unreviewed_unknown_only(rows: list[dict[str, str]]) -> bool:
+    """
+    Return True if and only if all existing rows for a (photo_id, feature) pair
+    are unreviewed placeholders with label="unknown" and coords="null".
+    """
+    if not rows:
+        return False
+    for r in rows:
+        status = (r.get("status") or "unreviewed").strip()
+        coords = (r.get("coords") or "null").strip()
+        label = (r.get("label") or "unknown").strip()
+        if status != "unreviewed" or coords != "null" or label != "unknown":
+            return False
+    return True
+
+
 def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -> Path:
     """
     Save prefilled LabelRows to a CSV file.
 
-    Rules to protect manual annotations and multi-region rows:
-    1. All existing rows in the CSV (including multiple regions with different
-       `coords` for the same photo_id + feature, and any reviewed/verified rows)
-       are preserved intact without collapsing.
-    2. If a `(photo_id, feature)` pair already exists in the file (e.g. a human
-       verified `hood=absent` or drew two `sleeve_length=short` regions), prefill
-       does NOT insert a conflicting or duplicate unreviewed row for that
-       `(photo_id, feature)`.
-    3. New prefilled rows are only added for `(photo_id, feature)` pairs that do
-       not yet exist in the file.
+    Rules to protect manual annotations, multi-region rows, and allow upgrading
+    unreviewed unknowns:
+    1. All existing rows with multiple regions (`coords`) or reviewed statuses
+       (`verified`, `ai_checked`, `needs_review`, `rejected`) are preserved intact.
+    2. If an existing `(photo_id, feature)` pair is still purely an unreviewed
+       placeholder (`label="unknown"`, `coords="null"`, `status="unreviewed"`)
+       AND the new prefill provides a known value (`label != "unknown"`), the
+       placeholder is upgraded in-place with the new unreviewed row(s).
+    3. If an existing `(photo_id, feature)` pair already has a reviewed status or
+       a non-unknown label, prefill does NOT add conflicting rows.
+    4. Any brand-new `(photo_id, feature)` pair not yet in the file is appended.
     """
     outpath = Path(output_path)
     if not outpath.is_absolute():
@@ -164,37 +184,50 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
         except Exception:
             existing_rows = []
 
-    # Track which (photo_id, feature) pairs already exist in the saved table
-    existing_photo_features: set[tuple[str, str]] = {
-        (r.get("photo_id", ""), r.get("feature", ""))
-        for r in existing_rows
-        if r.get("photo_id") and r.get("feature")
-    }
-
-    # Also deduplicate incoming new rows by full tuple (photo_id, feature, label, coords)
-    # so multiple distinct color seeds or regions within the same new batch are kept,
-    # while exact duplicates in the same batch are avoided.
-    merged: list[dict[str, str]] = list(existing_rows)
-    seen_new_exact: set[tuple[str, str, str, str]] = {
-        (
-            r.get("photo_id", ""),
-            r.get("feature", ""),
-            r.get("label", ""),
-            r.get("coords", "null"),
-        )
-        for r in existing_rows
-    }
-
+    # Group incoming new rows by (photo_id, feature), deduplicating exact tuples
+    incoming_by_pf: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
+    seen_incoming_exact: set[tuple[str, str, str, str]] = set()
     for row in label_rows:
-        pf_key = (row.photo_id, row.feature)
-        if pf_key in existing_photo_features:
-            # Do not re-open or add conflicting unreviewed rows for an already-present feature
-            continue
-
         exact_key = (row.photo_id, row.feature, row.label, row.coords)
-        if exact_key not in seen_new_exact:
-            seen_new_exact.add(exact_key)
-            merged.append(asdict(row))
+        if exact_key not in seen_incoming_exact:
+            seen_incoming_exact.add(exact_key)
+            incoming_by_pf[(row.photo_id, row.feature)].append(asdict(row))
+
+    # Group existing rows by (photo_id, feature) to inspect their state
+    existing_by_pf: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
+    for r in existing_rows:
+        pf = (r.get("photo_id", ""), r.get("feature", ""))
+        if pf[0] and pf[1]:
+            existing_by_pf[pf].append(r)
+
+    # Determine which existing (photo_id, feature) placeholders should be upgraded
+    upgraded_pfs: set[tuple[str, str]] = set()
+    for pf, old_group in existing_by_pf.items():
+        if _is_unreviewed_unknown_only(old_group) and pf in incoming_by_pf:
+            new_group = incoming_by_pf[pf]
+            # Upgrade if at least one incoming row has a known (non-unknown) label
+            if any((nr.get("label") or "unknown").strip() != "unknown" for nr in new_group):
+                upgraded_pfs.add(pf)
+
+    # Build merged list preserving order:
+    # - Keep existing rows unless their (photo_id, feature) is being upgraded
+    # - Where upgraded, replace in-place at the first occurrence
+    merged: list[dict[str, str]] = []
+    inserted_upgrades: set[tuple[str, str]] = set()
+
+    for r in existing_rows:
+        pf = (r.get("photo_id", ""), r.get("feature", ""))
+        if pf in upgraded_pfs:
+            if pf not in inserted_upgrades:
+                merged.extend(incoming_by_pf[pf])
+                inserted_upgrades.add(pf)
+            continue
+        merged.append(r)
+
+    # Append brand-new (photo_id, feature) groups that did not exist in the file
+    for pf, new_group in incoming_by_pf.items():
+        if pf not in existing_by_pf:
+            merged.extend(new_group)
 
     with open(outpath, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=LABEL_COLUMNS)

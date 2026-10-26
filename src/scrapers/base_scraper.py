@@ -379,10 +379,28 @@ class BaseScraper(ABC):
             except Exception as e:
                 logger.warning("Could not read existing CSV %s: %s", outpath, e)
 
-        # Merge: update if photo_id exists, otherwise append
+        # Merge: update if photo_id exists, preserving existing valid image_path
+        # (e.g. when re-run with --no-images) and non-unknown fields
         record_map = {row["photo_id"]: row for row in existing_records}
         for rec in self._records:
-            record_map[rec.photo_id] = asdict(rec)
+            new_row = asdict(rec)
+            old_row = record_map.get(rec.photo_id)
+            if old_row:
+                # Preserve existing valid image_path if the new run did not download an image
+                old_img_path = old_row.get("image_path", "unknown")
+                if (not new_row.get("image_path") or new_row["image_path"] == "unknown") and old_img_path and old_img_path != "unknown":
+                    new_row["image_path"] = old_img_path
+
+                # Also preserve any other previously known scraped attribute if the new value is "unknown"
+                for col in SCRAPE_COLUMNS:
+                    if col == "image_path":
+                        continue
+                    old_val = old_row.get(col, "unknown")
+                    new_val = new_row.get(col, "unknown")
+                    if (not new_val or new_val == "unknown") and old_val and old_val != "unknown":
+                        new_row[col] = old_val
+
+            record_map[rec.photo_id] = new_row
 
         all_merged = list(record_map.values())
 

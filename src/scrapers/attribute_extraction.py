@@ -13,16 +13,34 @@ from typing import Optional
 
 # ─── Negation helpers ────────────────────────────────────────────────────────
 
-def has_negation_before(text: str, match_start: int, window: int = 25) -> bool:
-    """Check if a matched feature is preceded by a negative phrase within a window."""
-    preceding = text[max(0, match_start - window):match_start].lower()
-    neg_pattern = r"\b(no|non|without|excluding|lacks?|never)\b|\bfree\s+of\b"
-    return bool(re.search(neg_pattern, preceding))
+# Matches a negation that directly modifies the target phrase right after it
+# (allows optional determiner/adjective like "without a", "no drawstring",
+# but NEVER crosses punctuation, conjunctions, or unrelated nouns like "No pockets. Hooded").
+_DIRECT_NEGATION_RE = re.compile(
+    r"(?:^|[\s,.;:!?/()-])"
+    r"(?:no|non|without|excluding|lacks?|never|free\s+of)"
+    r"[\s-]+"
+    r"(?:a\s+|an\s+|any\s+|the\s+)?"
+    r"(?:drawstring\s+|lined\s+|adjustable\s+|visible\s+)?"
+    r"$",
+    re.IGNORECASE,
+)
+
+
+def has_negation_before(text: str, match_start: int, window: int = 35) -> bool:
+    """
+    Check if a matched feature at `match_start` is directly negated in the same
+    clause/phrase (e.g. "without hood", "no hood", "without a drawstring hood").
+    Does NOT bleed across punctuation or unrelated nouns (e.g. "No pockets. Hooded").
+    """
+    preceding = text[max(0, match_start - window):match_start]
+    return bool(_DIRECT_NEGATION_RE.search(preceding))
 
 
 # ─── Garment type mapping ────────────────────────────────────────────────────
 # Checked strictly in precedence order with word boundaries.
-# 'tshirt' and 'sweatshirt' MUST be checked before 'shirt'.
+# Underscores/slashes in category labels (e.g. "men_tshirts", "men_shirts")
+# are normalized to spaces before matching so \b boundaries always work.
 
 _TYPE_PATTERNS: list[tuple[str, str]] = [
     # sweatshirt / hoodie
@@ -41,8 +59,13 @@ _TYPE_PATTERNS: list[tuple[str, str]] = [
 
 
 def normalize_garment_type(raw: str) -> str:
-    """Map a product name / category to one of the six target types."""
-    text = raw.lower().strip()
+    """
+    Map a product name and/or category label (including underscored labels like
+    `men_shirts` or `men_tshirts`) to one of the six target garment types.
+    """
+    # Replace underscores and slashes with spaces so category names like
+    # "men_shirts" or "men_tshirts" satisfy word boundary (\b) checks.
+    text = re.sub(r"[_/]+", " ", raw.lower()).strip()
     for pattern, target in _TYPE_PATTERNS:
         if re.search(pattern, text):
             return target
@@ -66,16 +89,16 @@ def extract_neckline(text: str) -> str:
     """Extract neckline from description text."""
     lower = text.lower()
     for pattern, target in _NECKLINE_PATTERNS:
-        match = re.search(pattern, lower)
-        if match and not has_negation_before(lower, match.start()):
-            return target
+        for match in re.finditer(pattern, lower):
+            if not has_negation_before(lower, match.start()):
+                return target
     return "unknown"
 
 
 # ─── Collar ──────────────────────────────────────────────────────────────────
 
 _COLLAR_PATTERNS: list[tuple[str, str]] = [
-    (r"\b(collarless|no\s+collar|without\s+collar)\b", "collarless"),
+    (r"\b(collarless|no\s+collar|without\s+a?\s*collar)\b", "collarless"),
     (r"\b(button-?down\s+collar|spread\s+collar|classic\s+collar|regular\s+collar|shirt\s+collar)\b", "shirt_collar"),
     (r"\b(polo\s+collar)\b", "polo_collar"),
     (r"\b(stand-?up\s+collar|stand\s+collar|band\s+collar|mandarin(\s+collar)?)\b", "stand_collar"),
@@ -89,8 +112,7 @@ _COLLAR_PATTERNS: list[tuple[str, str]] = [
 def extract_collar(text: str) -> str:
     lower = text.lower()
     for pattern, target in _COLLAR_PATTERNS:
-        match = re.search(pattern, lower)
-        if match:
+        for match in re.finditer(pattern, lower):
             if target == "collarless":
                 return "collarless"
             if not has_negation_before(lower, match.start()):
@@ -112,8 +134,7 @@ _SLEEVE_PATTERNS: list[tuple[str, str]] = [
 def extract_sleeve(text: str) -> str:
     lower = text.lower()
     for pattern, target in _SLEEVE_PATTERNS:
-        match = re.search(pattern, lower)
-        if match:
+        for match in re.finditer(pattern, lower):
             if target == "sleeveless":
                 return "sleeveless"
             if not has_negation_before(lower, match.start()):
@@ -123,7 +144,6 @@ def extract_sleeve(text: str) -> str:
 
 # ─── Pattern ─────────────────────────────────────────────────────────────────
 
-# Distinguish fabric patterns from instructions like "check size guide", "check out", "plain text"
 _PATTERN_PATTERNS: list[tuple[str, str]] = [
     (r"\b(stripes?|striped|pinstripe)\b", "striped"),
     # Only match 'check/checked' when it relates to pattern, not verbs ("check size guide", "check the")
@@ -137,9 +157,9 @@ _PATTERN_PATTERNS: list[tuple[str, str]] = [
 def extract_pattern(text: str) -> str:
     lower = text.lower()
     for pattern, target in _PATTERN_PATTERNS:
-        match = re.search(pattern, lower)
-        if match and not has_negation_before(lower, match.start()):
-            return target
+        for match in re.finditer(pattern, lower):
+            if not has_negation_before(lower, match.start()):
+                return target
     return "unknown"
 
 
@@ -160,9 +180,11 @@ def extract_decorations(text: str) -> str:
     found = []
     for label, patterns in _DECORATION_KEYWORDS.items():
         for pat in patterns:
-            match = re.search(pat, lower)
-            if match and not has_negation_before(lower, match.start()):
-                found.append(label)
+            for match in re.finditer(pat, lower):
+                if not has_negation_before(lower, match.start()):
+                    found.append(label)
+                    break
+            if label in found:
                 break
     if not found:
         return "unknown"
@@ -174,39 +196,74 @@ def extract_decorations(text: str) -> str:
 def extract_hood(text: str) -> str:
     """
     Extract hood presence/absence.
-    Handles negations: "without hood", "hoodless", "no hood" -> absent.
+    Handles direct negations ("without hood", "hoodless", "no hood" -> absent)
+    without letting unrelated negations ("No pockets. Hooded sweatshirt") interfere.
     """
     lower = text.lower()
-    # Explicit absence
-    if re.search(r"\b(without\s+a?\s*hood|no\s+hood|hoodless|non-?hooded)\b", lower):
+
+    # 1. Explicit absence phrases
+    if re.search(
+        r"\b(without\s+(?:a\s+|an\s+|any\s+)?(?:drawstring\s+|lined\s+)?hood|no\s+(?:drawstring\s+)?hood|hoodless|non-?hooded)\b",
+        lower,
+    ):
         return "absent"
 
-    # Presence
-    match = re.search(r"\b(hood|hoodie|hooded)\b", lower)
-    if match:
+    # 2. Check all occurrences of hood/hoodie/hooded
+    found_negative = False
+    for match in re.finditer(r"\b(hood|hoodie|hooded)\b", lower):
         if has_negation_before(lower, match.start()):
-            return "absent"
-        return "present"
+            found_negative = True
+        else:
+            return "present"
+
+    if found_negative:
+        return "absent"
 
     return "unknown"
 
 
 # ─── Fit ─────────────────────────────────────────────────────────────────────
 
-_FIT_PATTERNS: list[tuple[str, str]] = [
-    (r"\b(slim\s+fit|skinny\s+fit|slim|skinny|fitted|tailored)\b", "slim"),
-    (r"\b(regular\s+fit|regular|standard\s+fit|classic\s+fit)\b", "regular"),
-    (r"\b(relaxed\s+fit|loose\s+fit|relaxed|comfort\s+fit)\b", "relaxed"),
-    (r"\b(oversized?|boxy\s+fit|extra\s+oversized?)\b", "oversized"),
+# Pass 1: Explicit "<type> fit" phrases (highest priority so "Regular length. Oversized fit." -> "oversized")
+_EXPLICIT_FIT_PATTERNS: list[tuple[str, str]] = [
+    (r"\b(extra\s+oversized\s+fit|oversized?\s+fit|boxy\s+fit)\b", "oversized"),
+    (r"\b(relaxed\s+fit|loose\s+fit|comfort\s+fit)\b", "relaxed"),
+    (r"\b(slim\s+fit|skinny\s+fit|tailored\s+fit|fitted\s+cut)\b", "slim"),
+    (r"\b(regular\s+fit|standard\s+fit|classic\s+fit)\b", "regular"),
+]
+
+# Non-fit nouns that often follow words like "regular" or "slim" (e.g. "regular length", "regular waist")
+_NON_FIT_NOUN_SUFFIX = r"(?!\s+(?:length|waist|rise|collar|neck|neckline|sleeves?|hem|shoulders?|price|size|sizes|leg\s+length))"
+
+# Pass 2: Standalone fit adjectives (only when not qualifying length/waist/collar/etc.)
+_STANDALONE_FIT_PATTERNS: list[tuple[str, str]] = [
+    (r"\b(extra\s+oversized?|oversized?|boxy)\b" + _NON_FIT_NOUN_SUFFIX, "oversized"),
+    (r"\b(relaxed|loose)\b" + _NON_FIT_NOUN_SUFFIX, "relaxed"),
+    (r"\b(slim|skinny|fitted|tailored)\b" + _NON_FIT_NOUN_SUFFIX, "slim"),
+    (r"\b(regular)\b" + _NON_FIT_NOUN_SUFFIX, "regular"),
 ]
 
 
 def extract_fit(text: str) -> str:
+    """
+    Extract garment fit.
+    Prioritizes explicit `<type> fit` phrases over standalone adjectives, and ignores
+    length/waist/collar modifiers like "Regular length" or "Regular waist".
+    """
     lower = text.lower()
-    for pattern, target in _FIT_PATTERNS:
-        match = re.search(pattern, lower)
-        if match and not has_negation_before(lower, match.start()):
-            return target
+
+    # Pass 1: Explicit "... fit" phrases
+    for pattern, target in _EXPLICIT_FIT_PATTERNS:
+        for match in re.finditer(pattern, lower):
+            if not has_negation_before(lower, match.start()):
+                return target
+
+    # Pass 2: Standalone fit adjectives (not followed by length/waist/collar/etc.)
+    for pattern, target in _STANDALONE_FIT_PATTERNS:
+        for match in re.finditer(pattern, lower):
+            if not has_negation_before(lower, match.start()):
+                return target
+
     return "unknown"
 
 
@@ -228,9 +285,9 @@ _FABRIC_PATTERNS: list[tuple[str, str]] = [
 def extract_fabric(text: str) -> str:
     lower = text.lower()
     for pattern, target in _FABRIC_PATTERNS:
-        match = re.search(pattern, lower)
-        if match and not has_negation_before(lower, match.start()):
-            return target
+        for match in re.finditer(pattern, lower):
+            if not has_negation_before(lower, match.start()):
+                return target
     return "unknown"
 
 
