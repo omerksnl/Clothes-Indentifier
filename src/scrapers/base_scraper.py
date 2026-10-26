@@ -362,11 +362,15 @@ class BaseScraper(ABC):
 
         existing_records: list[dict[str, str]] = []
 
-        # Read existing records if the file already exists
+        # Read existing records if the file already exists.
+        # If reading fails (e.g. encoding error or corrupted CSV), abort immediately
+        # rather than overwriting the existing file with empty state.
         if outpath.exists() and outpath.stat().st_size > 0:
             try:
                 with open(outpath, "r", newline="", encoding="utf-8") as f:
                     reader = csv.DictReader(f)
+                    if not reader.fieldnames or "photo_id" not in reader.fieldnames:
+                        raise ValueError(f"Existing CSV {outpath} is missing required 'photo_id' header")
                     for row in reader:
                         pid = row.get("photo_id", "")
                         if pid:
@@ -377,7 +381,12 @@ class BaseScraper(ABC):
                     outpath,
                 )
             except Exception as e:
-                logger.warning("Could not read existing CSV %s: %s", outpath, e)
+                logger.error(
+                    "Aborting save_csv: failed to read existing CSV %s (%s). File left untouched.",
+                    outpath,
+                    e,
+                )
+                raise
 
         # Merge: update if photo_id exists, preserving existing valid image_path
         # (e.g. when re-run with --no-images) and non-unknown fields

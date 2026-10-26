@@ -179,10 +179,17 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
         try:
             with open(outpath, "r", newline="", encoding="utf-8") as f:
                 reader = csv.DictReader(f)
+                if not reader.fieldnames or not {"photo_id", "feature", "label"}.issubset(set(reader.fieldnames)):
+                    raise ValueError(
+                        f"Existing label CSV {outpath} has invalid headers: {reader.fieldnames}"
+                    )
                 for row in reader:
                     existing_rows.append(row)
-        except Exception:
-            existing_rows = []
+        except Exception as e:
+            # Never swallow read errors and overwrite an existing label file!
+            raise RuntimeError(
+                f"Aborting save_prefilled_labels: failed to read existing CSV {outpath} ({e}). File left untouched."
+            ) from e
 
     # Group incoming new rows by (photo_id, feature), deduplicating exact tuples
     incoming_by_pf: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
