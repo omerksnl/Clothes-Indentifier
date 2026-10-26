@@ -350,6 +350,19 @@ class BaseScraper(ABC):
         fname = filename or f"scrape_{self.SOURCE_NAME}.csv"
         outpath = self.output_dir / fname
 
+        self._merge_and_write_csv(outpath)
+
+        # Also merge into the canonical tracked file `data/raw/scraped_products.csv`
+        # (whitelisted in .gitignore) when using the default filename
+        if filename is None:
+            canonical_path = self.output_dir / "scraped_products.csv"
+            if canonical_path.resolve() != outpath.resolve():
+                self._merge_and_write_csv(canonical_path)
+
+        return outpath
+
+    def _merge_and_write_csv(self, outpath: Path) -> Path:
+        """Merge `self._records` into `outpath` safely without losing existing data."""
         existing_records: list[dict[str, str]] = []
 
         # Read existing records if the file already exists.

@@ -1,1 +1,482 @@
 photo_id,feature,label,coords,status
+hm_1351028007_64648a2139,garment_type,trousers,null,unreviewed
+hm_1351028007_64648a2139,neckline_shape,unknown,null,unreviewed
+hm_1351028007_64648a2139,collar_shape,unknown,null,unreviewed
+hm_1351028007_64648a2139,sleeve_length,unknown,null,unreviewed
+hm_1351028007_64648a2139,pattern,solid,null,unreviewed
+hm_1351028007_64648a2139,decoration,unknown,null,unreviewed
+hm_1351028007_64648a2139,hood,unknown,null,unreviewed
+hm_1351028007_64648a2139,fit,relaxed,null,unreviewed
+hm_1351028007_64648a2139,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_64648a2139,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_64648a2139,image_view,unknown,null,unreviewed
+hm_1351028007_64648a2139,presentation,unknown,null,unreviewed
+hm_1351028007_64648a2139,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1351028007_884ecfa2cd,garment_type,trousers,null,unreviewed
+hm_1351028007_884ecfa2cd,neckline_shape,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,collar_shape,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,sleeve_length,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,pattern,solid,null,unreviewed
+hm_1351028007_884ecfa2cd,decoration,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,hood,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,fit,relaxed,null,unreviewed
+hm_1351028007_884ecfa2cd,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_884ecfa2cd,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_884ecfa2cd,image_view,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,presentation,unknown,null,unreviewed
+hm_1351028007_884ecfa2cd,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1351028007_5d42b5bb37,garment_type,trousers,null,unreviewed
+hm_1351028007_5d42b5bb37,neckline_shape,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,collar_shape,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,sleeve_length,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,pattern,solid,null,unreviewed
+hm_1351028007_5d42b5bb37,decoration,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,hood,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,fit,relaxed,null,unreviewed
+hm_1351028007_5d42b5bb37,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_5d42b5bb37,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_5d42b5bb37,image_view,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,presentation,unknown,null,unreviewed
+hm_1351028007_5d42b5bb37,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1351028007_ae0218a719,garment_type,trousers,null,unreviewed
+hm_1351028007_ae0218a719,neckline_shape,unknown,null,unreviewed
+hm_1351028007_ae0218a719,collar_shape,unknown,null,unreviewed
+hm_1351028007_ae0218a719,sleeve_length,unknown,null,unreviewed
+hm_1351028007_ae0218a719,pattern,solid,null,unreviewed
+hm_1351028007_ae0218a719,decoration,unknown,null,unreviewed
+hm_1351028007_ae0218a719,hood,unknown,null,unreviewed
+hm_1351028007_ae0218a719,fit,relaxed,null,unreviewed
+hm_1351028007_ae0218a719,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_ae0218a719,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_ae0218a719,image_view,unknown,null,unreviewed
+hm_1351028007_ae0218a719,presentation,unknown,null,unreviewed
+hm_1351028007_ae0218a719,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1351028007_deefe0949c,garment_type,trousers,null,unreviewed
+hm_1351028007_deefe0949c,neckline_shape,unknown,null,unreviewed
+hm_1351028007_deefe0949c,collar_shape,unknown,null,unreviewed
+hm_1351028007_deefe0949c,sleeve_length,unknown,null,unreviewed
+hm_1351028007_deefe0949c,pattern,solid,null,unreviewed
+hm_1351028007_deefe0949c,decoration,unknown,null,unreviewed
+hm_1351028007_deefe0949c,hood,unknown,null,unreviewed
+hm_1351028007_deefe0949c,fit,relaxed,null,unreviewed
+hm_1351028007_deefe0949c,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_deefe0949c,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_deefe0949c,image_view,unknown,null,unreviewed
+hm_1351028007_deefe0949c,presentation,unknown,null,unreviewed
+hm_1351028007_deefe0949c,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1351028007_bb6f2b0883,garment_type,trousers,null,unreviewed
+hm_1351028007_bb6f2b0883,neckline_shape,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,collar_shape,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,sleeve_length,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,pattern,solid,null,unreviewed
+hm_1351028007_bb6f2b0883,decoration,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,hood,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,fit,relaxed,null,unreviewed
+hm_1351028007_bb6f2b0883,fabric_appearance,knitted,null,unreviewed
+hm_1351028007_bb6f2b0883,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
+hm_1351028007_bb6f2b0883,image_view,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,presentation,unknown,null,unreviewed
+hm_1351028007_bb6f2b0883,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_e394344a84,garment_type,sweatpants,null,unreviewed
+hm_1374243001_e394344a84,neckline_shape,unknown,null,unreviewed
+hm_1374243001_e394344a84,collar_shape,unknown,null,unreviewed
+hm_1374243001_e394344a84,sleeve_length,unknown,null,unreviewed
+hm_1374243001_e394344a84,pattern,solid,null,unreviewed
+hm_1374243001_e394344a84,decoration,unknown,null,unreviewed
+hm_1374243001_e394344a84,hood,unknown,null,unreviewed
+hm_1374243001_e394344a84,fit,relaxed,null,unreviewed
+hm_1374243001_e394344a84,fabric_appearance,unknown,null,unreviewed
+hm_1374243001_e394344a84,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_e394344a84,image_view,unknown,null,unreviewed
+hm_1374243001_e394344a84,presentation,unknown,null,unreviewed
+hm_1374243001_e394344a84,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_ecbe749be7,garment_type,sweatpants,null,unreviewed
+hm_1374243001_ecbe749be7,neckline_shape,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,collar_shape,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,sleeve_length,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,pattern,solid,null,unreviewed
+hm_1374243001_ecbe749be7,decoration,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,hood,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,fit,relaxed,null,unreviewed
+hm_1374243001_ecbe749be7,fabric_appearance,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_ecbe749be7,image_view,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,presentation,unknown,null,unreviewed
+hm_1374243001_ecbe749be7,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_e3335679c8,garment_type,sweatpants,null,unreviewed
+hm_1374243001_e3335679c8,neckline_shape,unknown,null,unreviewed
+hm_1374243001_e3335679c8,collar_shape,unknown,null,unreviewed
+hm_1374243001_e3335679c8,sleeve_length,unknown,null,unreviewed
+hm_1374243001_e3335679c8,pattern,solid,null,unreviewed
+hm_1374243001_e3335679c8,decoration,unknown,null,unreviewed
+hm_1374243001_e3335679c8,hood,unknown,null,unreviewed
+hm_1374243001_e3335679c8,fit,relaxed,null,unreviewed
+hm_1374243001_e3335679c8,fabric_appearance,smooth,null,unreviewed
+hm_1374243001_e3335679c8,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_e3335679c8,image_view,unknown,null,unreviewed
+hm_1374243001_e3335679c8,presentation,unknown,null,unreviewed
+hm_1374243001_e3335679c8,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_7840d0b3d7,garment_type,sweatpants,null,unreviewed
+hm_1374243001_7840d0b3d7,neckline_shape,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,collar_shape,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,sleeve_length,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,pattern,solid,null,unreviewed
+hm_1374243001_7840d0b3d7,decoration,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,hood,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,fit,relaxed,null,unreviewed
+hm_1374243001_7840d0b3d7,fabric_appearance,fleece_fuzzy,null,unreviewed
+hm_1374243001_7840d0b3d7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_7840d0b3d7,image_view,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,presentation,unknown,null,unreviewed
+hm_1374243001_7840d0b3d7,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_6bd9c704fa,garment_type,sweatpants,null,unreviewed
+hm_1374243001_6bd9c704fa,neckline_shape,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,collar_shape,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,sleeve_length,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,pattern,solid,null,unreviewed
+hm_1374243001_6bd9c704fa,decoration,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,hood,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,fit,relaxed,null,unreviewed
+hm_1374243001_6bd9c704fa,fabric_appearance,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_6bd9c704fa,image_view,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,presentation,unknown,null,unreviewed
+hm_1374243001_6bd9c704fa,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_36d5fc8e0f,garment_type,sweatpants,null,unreviewed
+hm_1374243001_36d5fc8e0f,neckline_shape,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,collar_shape,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,sleeve_length,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,pattern,solid,null,unreviewed
+hm_1374243001_36d5fc8e0f,decoration,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,hood,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,fit,relaxed,null,unreviewed
+hm_1374243001_36d5fc8e0f,fabric_appearance,smooth,null,unreviewed
+hm_1374243001_36d5fc8e0f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_36d5fc8e0f,image_view,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,presentation,unknown,null,unreviewed
+hm_1374243001_36d5fc8e0f,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374243001_92bce32c8a,garment_type,sweatpants,null,unreviewed
+hm_1374243001_92bce32c8a,neckline_shape,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,collar_shape,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,sleeve_length,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,pattern,solid,null,unreviewed
+hm_1374243001_92bce32c8a,decoration,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,hood,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,fit,relaxed,null,unreviewed
+hm_1374243001_92bce32c8a,fabric_appearance,knitted,null,unreviewed
+hm_1374243001_92bce32c8a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
+hm_1374243001_92bce32c8a,image_view,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,presentation,unknown,null,unreviewed
+hm_1374243001_92bce32c8a,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_551d92265c,garment_type,sweater,null,unreviewed
+hm_1341531002_551d92265c,neckline_shape,unknown,null,unreviewed
+hm_1341531002_551d92265c,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_551d92265c,sleeve_length,long,null,unreviewed
+hm_1341531002_551d92265c,pattern,checked,null,unreviewed
+hm_1341531002_551d92265c,decoration,unknown,null,unreviewed
+hm_1341531002_551d92265c,hood,unknown,null,unreviewed
+hm_1341531002_551d92265c,fit,regular,null,unreviewed
+hm_1341531002_551d92265c,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_551d92265c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_551d92265c,image_view,unknown,null,unreviewed
+hm_1341531002_551d92265c,presentation,unknown,null,unreviewed
+hm_1341531002_551d92265c,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_faabb6ae6c,garment_type,sweater,null,unreviewed
+hm_1341531002_faabb6ae6c,neckline_shape,unknown,null,unreviewed
+hm_1341531002_faabb6ae6c,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_faabb6ae6c,sleeve_length,long,null,unreviewed
+hm_1341531002_faabb6ae6c,pattern,checked,null,unreviewed
+hm_1341531002_faabb6ae6c,decoration,unknown,null,unreviewed
+hm_1341531002_faabb6ae6c,hood,unknown,null,unreviewed
+hm_1341531002_faabb6ae6c,fit,regular,null,unreviewed
+hm_1341531002_faabb6ae6c,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_faabb6ae6c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_faabb6ae6c,image_view,unknown,null,unreviewed
+hm_1341531002_faabb6ae6c,presentation,unknown,null,unreviewed
+hm_1341531002_faabb6ae6c,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_99ccc4c2d4,garment_type,sweater,null,unreviewed
+hm_1341531002_99ccc4c2d4,neckline_shape,unknown,null,unreviewed
+hm_1341531002_99ccc4c2d4,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_99ccc4c2d4,sleeve_length,long,null,unreviewed
+hm_1341531002_99ccc4c2d4,pattern,checked,null,unreviewed
+hm_1341531002_99ccc4c2d4,decoration,unknown,null,unreviewed
+hm_1341531002_99ccc4c2d4,hood,unknown,null,unreviewed
+hm_1341531002_99ccc4c2d4,fit,regular,null,unreviewed
+hm_1341531002_99ccc4c2d4,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_99ccc4c2d4,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_99ccc4c2d4,image_view,unknown,null,unreviewed
+hm_1341531002_99ccc4c2d4,presentation,unknown,null,unreviewed
+hm_1341531002_99ccc4c2d4,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_96070312a1,garment_type,sweater,null,unreviewed
+hm_1341531002_96070312a1,neckline_shape,unknown,null,unreviewed
+hm_1341531002_96070312a1,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_96070312a1,sleeve_length,long,null,unreviewed
+hm_1341531002_96070312a1,pattern,solid,null,unreviewed
+hm_1341531002_96070312a1,decoration,unknown,null,unreviewed
+hm_1341531002_96070312a1,hood,unknown,null,unreviewed
+hm_1341531002_96070312a1,fit,regular,null,unreviewed
+hm_1341531002_96070312a1,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_96070312a1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_96070312a1,image_view,unknown,null,unreviewed
+hm_1341531002_96070312a1,presentation,unknown,null,unreviewed
+hm_1341531002_96070312a1,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_b9d649813b,garment_type,sweater,null,unreviewed
+hm_1341531002_b9d649813b,neckline_shape,unknown,null,unreviewed
+hm_1341531002_b9d649813b,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_b9d649813b,sleeve_length,long,null,unreviewed
+hm_1341531002_b9d649813b,pattern,solid,null,unreviewed
+hm_1341531002_b9d649813b,decoration,unknown,null,unreviewed
+hm_1341531002_b9d649813b,hood,unknown,null,unreviewed
+hm_1341531002_b9d649813b,fit,regular,null,unreviewed
+hm_1341531002_b9d649813b,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_b9d649813b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_b9d649813b,image_view,unknown,null,unreviewed
+hm_1341531002_b9d649813b,presentation,unknown,null,unreviewed
+hm_1341531002_b9d649813b,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1341531002_b747fe5340,garment_type,sweater,null,unreviewed
+hm_1341531002_b747fe5340,neckline_shape,unknown,null,unreviewed
+hm_1341531002_b747fe5340,collar_shape,stand_collar,null,unreviewed
+hm_1341531002_b747fe5340,sleeve_length,long,null,unreviewed
+hm_1341531002_b747fe5340,pattern,solid,null,unreviewed
+hm_1341531002_b747fe5340,decoration,unknown,null,unreviewed
+hm_1341531002_b747fe5340,hood,unknown,null,unreviewed
+hm_1341531002_b747fe5340,fit,regular,null,unreviewed
+hm_1341531002_b747fe5340,fabric_appearance,knitted,null,unreviewed
+hm_1341531002_b747fe5340,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
+hm_1341531002_b747fe5340,image_view,unknown,null,unreviewed
+hm_1341531002_b747fe5340,presentation,unknown,null,unreviewed
+hm_1341531002_b747fe5340,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_0579541001_1410061921,garment_type,sweater,null,unreviewed
+hm_0579541001_1410061921,neckline_shape,unknown,null,unreviewed
+hm_0579541001_1410061921,collar_shape,unknown,null,unreviewed
+hm_0579541001_1410061921,sleeve_length,long,null,unreviewed
+hm_0579541001_1410061921,pattern,solid,null,unreviewed
+hm_0579541001_1410061921,decoration,unknown,null,unreviewed
+hm_0579541001_1410061921,hood,unknown,null,unreviewed
+hm_0579541001_1410061921,fit,regular,null,unreviewed
+hm_0579541001_1410061921,fabric_appearance,knitted,null,unreviewed
+hm_0579541001_1410061921,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
+hm_0579541001_1410061921,image_view,unknown,null,unreviewed
+hm_0579541001_1410061921,presentation,unknown,null,unreviewed
+hm_0579541001_1410061921,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_0579541001_5b65154abe,garment_type,sweater,null,unreviewed
+hm_0579541001_5b65154abe,neckline_shape,round_crew,null,unreviewed
+hm_0579541001_5b65154abe,collar_shape,unknown,null,unreviewed
+hm_0579541001_5b65154abe,sleeve_length,long,null,unreviewed
+hm_0579541001_5b65154abe,pattern,solid,null,unreviewed
+hm_0579541001_5b65154abe,decoration,unknown,null,unreviewed
+hm_0579541001_5b65154abe,hood,unknown,null,unreviewed
+hm_0579541001_5b65154abe,fit,regular,null,unreviewed
+hm_0579541001_5b65154abe,fabric_appearance,knitted,null,unreviewed
+hm_0579541001_5b65154abe,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
+hm_0579541001_5b65154abe,image_view,unknown,null,unreviewed
+hm_0579541001_5b65154abe,presentation,unknown,null,unreviewed
+hm_0579541001_5b65154abe,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_0579541001_ca041acce0,garment_type,sweater,null,unreviewed
+hm_0579541001_ca041acce0,neckline_shape,unknown,null,unreviewed
+hm_0579541001_ca041acce0,collar_shape,unknown,null,unreviewed
+hm_0579541001_ca041acce0,sleeve_length,long,null,unreviewed
+hm_0579541001_ca041acce0,pattern,solid,null,unreviewed
+hm_0579541001_ca041acce0,decoration,unknown,null,unreviewed
+hm_0579541001_ca041acce0,hood,unknown,null,unreviewed
+hm_0579541001_ca041acce0,fit,regular,null,unreviewed
+hm_0579541001_ca041acce0,fabric_appearance,knitted,null,unreviewed
+hm_0579541001_ca041acce0,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
+hm_0579541001_ca041acce0,image_view,unknown,null,unreviewed
+hm_0579541001_ca041acce0,presentation,unknown,null,unreviewed
+hm_0579541001_ca041acce0,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_0579541001_c9b2cfa119,garment_type,sweater,null,unreviewed
+hm_0579541001_c9b2cfa119,neckline_shape,round_crew,null,unreviewed
+hm_0579541001_c9b2cfa119,collar_shape,unknown,null,unreviewed
+hm_0579541001_c9b2cfa119,sleeve_length,long,null,unreviewed
+hm_0579541001_c9b2cfa119,pattern,solid,null,unreviewed
+hm_0579541001_c9b2cfa119,decoration,unknown,null,unreviewed
+hm_0579541001_c9b2cfa119,hood,unknown,null,unreviewed
+hm_0579541001_c9b2cfa119,fit,regular,null,unreviewed
+hm_0579541001_c9b2cfa119,fabric_appearance,knitted,null,unreviewed
+hm_0579541001_c9b2cfa119,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
+hm_0579541001_c9b2cfa119,image_view,unknown,null,unreviewed
+hm_0579541001_c9b2cfa119,presentation,unknown,null,unreviewed
+hm_0579541001_c9b2cfa119,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_0579541001_3268f5f672,garment_type,sweater,null,unreviewed
+hm_0579541001_3268f5f672,neckline_shape,unknown,null,unreviewed
+hm_0579541001_3268f5f672,collar_shape,unknown,null,unreviewed
+hm_0579541001_3268f5f672,sleeve_length,long,null,unreviewed
+hm_0579541001_3268f5f672,pattern,solid,null,unreviewed
+hm_0579541001_3268f5f672,decoration,unknown,null,unreviewed
+hm_0579541001_3268f5f672,hood,unknown,null,unreviewed
+hm_0579541001_3268f5f672,fit,regular,null,unreviewed
+hm_0579541001_3268f5f672,fabric_appearance,knitted,null,unreviewed
+hm_0579541001_3268f5f672,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
+hm_0579541001_3268f5f672,image_view,unknown,null,unreviewed
+hm_0579541001_3268f5f672,presentation,unknown,null,unreviewed
+hm_0579541001_3268f5f672,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_cb3c93838e,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_cb3c93838e,neckline_shape,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,collar_shape,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,sleeve_length,long,null,unreviewed
+hm_1304459014_cb3c93838e,pattern,solid,null,unreviewed
+hm_1304459014_cb3c93838e,decoration,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,hood,present,null,unreviewed
+hm_1304459014_cb3c93838e,fit,relaxed,null,unreviewed
+hm_1304459014_cb3c93838e,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_cb3c93838e,image_view,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,presentation,unknown,null,unreviewed
+hm_1304459014_cb3c93838e,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_2ac17b7c47,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_2ac17b7c47,neckline_shape,unknown,null,unreviewed
+hm_1304459014_2ac17b7c47,collar_shape,unknown,null,unreviewed
+hm_1304459014_2ac17b7c47,sleeve_length,long,null,unreviewed
+hm_1304459014_2ac17b7c47,pattern,solid,null,unreviewed
+hm_1304459014_2ac17b7c47,decoration,unknown,null,unreviewed
+hm_1304459014_2ac17b7c47,hood,present,null,unreviewed
+hm_1304459014_2ac17b7c47,fit,relaxed,null,unreviewed
+hm_1304459014_2ac17b7c47,fabric_appearance,ribbed,null,unreviewed
+hm_1304459014_2ac17b7c47,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_2ac17b7c47,image_view,unknown,null,unreviewed
+hm_1304459014_2ac17b7c47,presentation,unknown,null,unreviewed
+hm_1304459014_2ac17b7c47,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_e92e0d7db1,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_e92e0d7db1,neckline_shape,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,collar_shape,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,sleeve_length,long,null,unreviewed
+hm_1304459014_e92e0d7db1,pattern,solid,null,unreviewed
+hm_1304459014_e92e0d7db1,decoration,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,hood,present,null,unreviewed
+hm_1304459014_e92e0d7db1,fit,relaxed,null,unreviewed
+hm_1304459014_e92e0d7db1,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_e92e0d7db1,image_view,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,presentation,unknown,null,unreviewed
+hm_1304459014_e92e0d7db1,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_e1aafe7c0d,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_e1aafe7c0d,neckline_shape,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,collar_shape,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,sleeve_length,long,null,unreviewed
+hm_1304459014_e1aafe7c0d,pattern,solid,null,unreviewed
+hm_1304459014_e1aafe7c0d,decoration,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,hood,present,null,unreviewed
+hm_1304459014_e1aafe7c0d,fit,relaxed,null,unreviewed
+hm_1304459014_e1aafe7c0d,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_e1aafe7c0d,image_view,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,presentation,unknown,null,unreviewed
+hm_1304459014_e1aafe7c0d,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_657ebb2434,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_657ebb2434,neckline_shape,unknown,null,unreviewed
+hm_1304459014_657ebb2434,collar_shape,unknown,null,unreviewed
+hm_1304459014_657ebb2434,sleeve_length,long,null,unreviewed
+hm_1304459014_657ebb2434,pattern,solid,null,unreviewed
+hm_1304459014_657ebb2434,decoration,unknown,null,unreviewed
+hm_1304459014_657ebb2434,hood,present,null,unreviewed
+hm_1304459014_657ebb2434,fit,relaxed,null,unreviewed
+hm_1304459014_657ebb2434,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_657ebb2434,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_657ebb2434,image_view,unknown,null,unreviewed
+hm_1304459014_657ebb2434,presentation,unknown,null,unreviewed
+hm_1304459014_657ebb2434,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_b2c6fa146b,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_b2c6fa146b,neckline_shape,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,collar_shape,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,sleeve_length,long,null,unreviewed
+hm_1304459014_b2c6fa146b,pattern,solid,null,unreviewed
+hm_1304459014_b2c6fa146b,decoration,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,hood,present,null,unreviewed
+hm_1304459014_b2c6fa146b,fit,relaxed,null,unreviewed
+hm_1304459014_b2c6fa146b,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_b2c6fa146b,image_view,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,presentation,unknown,null,unreviewed
+hm_1304459014_b2c6fa146b,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1304459014_d0971fecab,garment_type,sweatshirt,null,unreviewed
+hm_1304459014_d0971fecab,neckline_shape,unknown,null,unreviewed
+hm_1304459014_d0971fecab,collar_shape,unknown,null,unreviewed
+hm_1304459014_d0971fecab,sleeve_length,long,null,unreviewed
+hm_1304459014_d0971fecab,pattern,solid,null,unreviewed
+hm_1304459014_d0971fecab,decoration,unknown,null,unreviewed
+hm_1304459014_d0971fecab,hood,present,null,unreviewed
+hm_1304459014_d0971fecab,fit,relaxed,null,unreviewed
+hm_1304459014_d0971fecab,fabric_appearance,unknown,null,unreviewed
+hm_1304459014_d0971fecab,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1304459014_d0971fecab,image_view,unknown,null,unreviewed
+hm_1304459014_d0971fecab,presentation,unknown,null,unreviewed
+hm_1304459014_d0971fecab,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_d8f68e7645,garment_type,tshirt,null,unreviewed
+hm_1374241003_d8f68e7645,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_d8f68e7645,collar_shape,unknown,null,unreviewed
+hm_1374241003_d8f68e7645,sleeve_length,long,null,unreviewed
+hm_1374241003_d8f68e7645,pattern,solid,null,unreviewed
+hm_1374241003_d8f68e7645,decoration,unknown,null,unreviewed
+hm_1374241003_d8f68e7645,hood,unknown,null,unreviewed
+hm_1374241003_d8f68e7645,fit,relaxed,null,unreviewed
+hm_1374241003_d8f68e7645,fabric_appearance,knitted,null,unreviewed
+hm_1374241003_d8f68e7645,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_d8f68e7645,image_view,unknown,null,unreviewed
+hm_1374241003_d8f68e7645,presentation,unknown,null,unreviewed
+hm_1374241003_d8f68e7645,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_e5a075434b,garment_type,tshirt,null,unreviewed
+hm_1374241003_e5a075434b,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_e5a075434b,collar_shape,unknown,null,unreviewed
+hm_1374241003_e5a075434b,sleeve_length,long,null,unreviewed
+hm_1374241003_e5a075434b,pattern,solid,null,unreviewed
+hm_1374241003_e5a075434b,decoration,unknown,null,unreviewed
+hm_1374241003_e5a075434b,hood,unknown,null,unreviewed
+hm_1374241003_e5a075434b,fit,relaxed,null,unreviewed
+hm_1374241003_e5a075434b,fabric_appearance,knitted,null,unreviewed
+hm_1374241003_e5a075434b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_e5a075434b,image_view,unknown,null,unreviewed
+hm_1374241003_e5a075434b,presentation,unknown,null,unreviewed
+hm_1374241003_e5a075434b,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_8d91fb3263,garment_type,tshirt,null,unreviewed
+hm_1374241003_8d91fb3263,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_8d91fb3263,collar_shape,unknown,null,unreviewed
+hm_1374241003_8d91fb3263,sleeve_length,long,null,unreviewed
+hm_1374241003_8d91fb3263,pattern,solid,null,unreviewed
+hm_1374241003_8d91fb3263,decoration,unknown,null,unreviewed
+hm_1374241003_8d91fb3263,hood,unknown,null,unreviewed
+hm_1374241003_8d91fb3263,fit,relaxed,null,unreviewed
+hm_1374241003_8d91fb3263,fabric_appearance,knitted,null,unreviewed
+hm_1374241003_8d91fb3263,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_8d91fb3263,image_view,unknown,null,unreviewed
+hm_1374241003_8d91fb3263,presentation,unknown,null,unreviewed
+hm_1374241003_8d91fb3263,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_779aecbb02,garment_type,tshirt,null,unreviewed
+hm_1374241003_779aecbb02,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_779aecbb02,collar_shape,unknown,null,unreviewed
+hm_1374241003_779aecbb02,sleeve_length,long,null,unreviewed
+hm_1374241003_779aecbb02,pattern,solid,null,unreviewed
+hm_1374241003_779aecbb02,decoration,unknown,null,unreviewed
+hm_1374241003_779aecbb02,hood,unknown,null,unreviewed
+hm_1374241003_779aecbb02,fit,relaxed,null,unreviewed
+hm_1374241003_779aecbb02,fabric_appearance,smooth,null,unreviewed
+hm_1374241003_779aecbb02,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_779aecbb02,image_view,unknown,null,unreviewed
+hm_1374241003_779aecbb02,presentation,unknown,null,unreviewed
+hm_1374241003_779aecbb02,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_794cd42db1,garment_type,tshirt,null,unreviewed
+hm_1374241003_794cd42db1,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_794cd42db1,collar_shape,unknown,null,unreviewed
+hm_1374241003_794cd42db1,sleeve_length,long,null,unreviewed
+hm_1374241003_794cd42db1,pattern,solid,null,unreviewed
+hm_1374241003_794cd42db1,decoration,unknown,null,unreviewed
+hm_1374241003_794cd42db1,hood,unknown,null,unreviewed
+hm_1374241003_794cd42db1,fit,relaxed,null,unreviewed
+hm_1374241003_794cd42db1,fabric_appearance,knitted,null,unreviewed
+hm_1374241003_794cd42db1,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_794cd42db1,image_view,unknown,null,unreviewed
+hm_1374241003_794cd42db1,presentation,unknown,null,unreviewed
+hm_1374241003_794cd42db1,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_b974f2672e,garment_type,tshirt,null,unreviewed
+hm_1374241003_b974f2672e,neckline_shape,round_crew,null,unreviewed
+hm_1374241003_b974f2672e,collar_shape,unknown,null,unreviewed
+hm_1374241003_b974f2672e,sleeve_length,long,null,unreviewed
+hm_1374241003_b974f2672e,pattern,solid,null,unreviewed
+hm_1374241003_b974f2672e,decoration,unknown,null,unreviewed
+hm_1374241003_b974f2672e,hood,unknown,null,unreviewed
+hm_1374241003_b974f2672e,fit,relaxed,null,unreviewed
+hm_1374241003_b974f2672e,fabric_appearance,knitted,null,unreviewed
+hm_1374241003_b974f2672e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
+hm_1374241003_b974f2672e,image_view,unknown,null,unreviewed
+hm_1374241003_b974f2672e,presentation,unknown,null,unreviewed
+hm_1374241003_b974f2672e,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed

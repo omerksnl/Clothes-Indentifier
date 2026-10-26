@@ -97,8 +97,10 @@ def main() -> None:
             label_rows = prefill_labels_from_records(records)
             out_file = PROJECT_ROOT / "data" / "annotations" / f"labels_prefilled_{src_name}.csv"
             saved_path = save_prefilled_labels(label_rows, out_file)
+            canonical_labels = PROJECT_ROOT / "data" / "annotations" / "labels.csv"
+            save_prefilled_labels(label_rows, canonical_labels)
             logging.info(
-                "Saved prefilled label rows → %s", saved_path
+                "Saved prefilled label rows → %s (and %s)", saved_path, canonical_labels
             )
 
 
