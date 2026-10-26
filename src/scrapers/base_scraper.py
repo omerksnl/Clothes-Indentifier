@@ -11,16 +11,15 @@ All site-specific scrapers inherit from BaseScraper and implement:
 from __future__ import annotations
 
 import csv
-import hashlib
-import json
 import logging
 import os
 import random
 import time
 from abc import ABC, abstractmethod
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any, Optional
+from urllib.parse import urlparse
 
 from curl_cffi import requests as cffi_requests
 from dotenv import load_dotenv
@@ -35,6 +34,9 @@ from tqdm import tqdm
 load_dotenv()
 
 logger = logging.getLogger(__name__)
+
+# Default limit of products to scrape per retailer
+DEFAULT_MAX_PRODUCTS = 500
 
 # ─── Data classes ────────────────────────────────────────────────────────────
 
@@ -100,9 +102,18 @@ class BaseScraper(ABC):
             else None,
         )
         self.session.headers.update({
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
             "Accept-Encoding": "gzip, deflate, br",
+            "Sec-Ch-Ua": '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
+            "Sec-Ch-Ua-Mobile": "?0",
+            "Sec-Ch-Ua-Platform": '"Windows"',
+            "Sec-Fetch-Dest": "document",
+            "Sec-Fetch-Mode": "navigate",
+            "Sec-Fetch-Site": "none",
+            "Sec-Fetch-User": "?1",
+            "Upgrade-Insecure-Requests": "1",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
         })
 
         self._records: list[ProductRecord] = []
@@ -115,7 +126,9 @@ class BaseScraper(ABC):
         ...
 
     @abstractmethod
-    def parse_product_list(self, category: str, url: str) -> list[dict[str, Any]]:
+    def parse_product_list(
+        self, category: str, url: str, limit_per_category: int | None = None
+    ) -> list[dict[str, Any]]:
         """
         Given a category page URL, return a list of product stubs:
             [{"product_id": ..., "product_url": ..., ...}, ...]
@@ -143,7 +156,7 @@ class BaseScraper(ABC):
         self._rate_limit()
         resp = self.session.get(url, timeout=30, **kwargs)
         if resp.status_code == 403:
-            logger.warning("403 Forbidden — possible bot detection: %s", url)
+            logger.warning("403 Forbidden — possible bot protection trigger: %s", url)
             raise ConnectionError(f"403 from {url}")
         if resp.status_code == 429:
             wait = int(resp.headers.get("Retry-After", 60))
@@ -169,20 +182,24 @@ class BaseScraper(ABC):
         Download an image and return the relative file path.
         Organizes images into subdirectories by source.
         """
-        # Determine file extension from URL
+        if not image_url or image_url == "unknown":
+            return "unknown"
+
+        # Determine extension cleanly from parsed URL path
+        parsed = urlparse(image_url)
+        path_lower = parsed.path.lower()
         ext = ".jpg"
-        for candidate in (".jpg", ".jpeg", ".png", ".webp"):
-            if candidate in image_url.lower():
+        for candidate in (".jpg", ".jpeg", ".png", ".webp", ".avif"):
+            if path_lower.endswith(candidate):
                 ext = candidate
                 break
 
-        # Subdirectory: data/raw/images/<source>/<product_id_prefix>/
         subdir = self.image_dir / self.SOURCE_NAME
         subdir.mkdir(parents=True, exist_ok=True)
         filename = f"{photo_id}{ext}"
         filepath = subdir / filename
 
-        if filepath.exists():
+        if filepath.exists() and filepath.stat().st_size > 0:
             logger.debug("Image already exists: %s", filepath)
             return str(filepath)
 
@@ -192,7 +209,7 @@ class BaseScraper(ABC):
             logger.debug("Saved %s (%d bytes)", filepath, len(resp.content))
             return str(filepath)
         except Exception as e:
-            logger.error("Failed to download %s: %s", image_url, e)
+            logger.error("Failed to download image %s: %s", image_url, e)
             return "unknown"
 
     # ── ID generation ────────────────────────────────────────────────────
@@ -209,11 +226,11 @@ class BaseScraper(ABC):
 
     # ── CSV output ───────────────────────────────────────────────────────
 
-    def save_csv(self, filename: str | None = None):
+    def save_csv(self, filename: str | None = None) -> Optional[Path]:
         """Write all collected records to a CSV file."""
         if not self._records:
             logger.warning("No records to save.")
-            return
+            return None
 
         self.output_dir.mkdir(parents=True, exist_ok=True)
         fname = filename or f"scrape_{self.SOURCE_NAME}.csv"
@@ -230,37 +247,66 @@ class BaseScraper(ABC):
 
     # ── Main run loop ────────────────────────────────────────────────────
 
-    def run(self, *, download_images: bool = True, max_products: int | None = None):
+    def run(
+        self,
+        *,
+        download_images: bool = True,
+        max_products: int | None = DEFAULT_MAX_PRODUCTS,
+    ) -> list[ProductRecord]:
         """
-        Full pipeline: list categories → list products → parse each → download images → save CSV.
+        Full pipeline:
+        1. List categories
+        2. Distribute max_products quota evenly across categories
+        3. Parse each product and download images
+        4. Save to CSV
         """
-        logger.info("Starting %s scraper …", self.SOURCE_NAME)
+        logger.info(
+            "Starting %s scraper (max_products limit: %s) …",
+            self.SOURCE_NAME,
+            max_products,
+        )
 
-        # 1. Get category URLs
         categories = self.get_category_urls()
-        logger.info("Found %d categories to scrape", len(categories))
+        logger.info("Found %d category endpoints to scrape", len(categories))
+        if not categories:
+            logger.warning("No categories found.")
+            return []
 
-        # 2. Collect product stubs from each category
+        # Determine balanced quota per category so all 6 clothing types are represented
+        per_cat_limit = None
+        if max_products is not None and max_products > 0:
+            per_cat_limit = max(10, int(max_products * 1.5 // len(categories)) + 1)
+
         all_stubs: list[dict[str, Any]] = []
         seen_ids: set[str] = set()
 
         for cat_name, cat_url in categories:
             logger.info("  Category: %s → %s", cat_name, cat_url)
             try:
-                stubs = self.parse_product_list(cat_name, cat_url)
+                stubs = self.parse_product_list(
+                    cat_name, cat_url, limit_per_category=per_cat_limit
+                )
+                added = 0
                 for stub in stubs:
                     pid = stub.get("product_id", "")
-                    if pid not in seen_ids:
+                    if pid and pid not in seen_ids:
                         seen_ids.add(pid)
                         all_stubs.append(stub)
+                        added += 1
+                logger.info("    Collected %d new products from %s", added, cat_name)
             except Exception as e:
                 logger.error("  Failed to list products for %s: %s", cat_name, e)
 
-        logger.info("Collected %d unique product stubs", len(all_stubs))
+        logger.info("Total unique product stubs found: %d", len(all_stubs))
 
-        if max_products:
+        # Enforce exact overall limit (500 by default)
+        if max_products is not None and len(all_stubs) > max_products:
+            logger.info(
+                "Limiting total product stubs from %d to %d",
+                len(all_stubs),
+                max_products,
+            )
             all_stubs = all_stubs[:max_products]
-            logger.info("Limiting to first %d products", max_products)
 
         # 3. Parse each product and collect records
         for stub in tqdm(all_stubs, desc=f"Scraping {self.SOURCE_NAME}"):
@@ -276,7 +322,8 @@ class BaseScraper(ABC):
         # 4. Save
         outpath = self.save_csv()
         logger.info(
-            "Done. %d products → %d photo records. Output: %s",
+            "Finished %s: %d products → %d photo records. CSV: %s",
+            self.SOURCE_NAME,
             len(all_stubs),
             len(self._records),
             outpath,

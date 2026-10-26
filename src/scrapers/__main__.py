@@ -2,8 +2,13 @@
 Command-line entry point for running CS423 clothing scrapers.
 
 Usage examples:
-    python -m src.scrapers --source hm --max-products 25
+    # Run H&M with default 500 product limit
+    python -m src.scrapers --source hm
+
+    # Run Zara metadata only (no image downloads) with 500 product limit
     python -m src.scrapers --source zara --no-images
+
+    # Run all scrapers (500 products each) and generate Label Studio annotation CSVs
     python -m src.scrapers --source all --prefill-labels
 """
 
@@ -13,6 +18,7 @@ import argparse
 import logging
 from pathlib import Path
 
+from .base_scraper import DEFAULT_MAX_PRODUCTS
 from .prefill_labels import prefill_labels_from_records, save_prefilled_labels
 from .scraper_bershka import BershkaScraper
 from .scraper_hm import HMScraper
@@ -38,8 +44,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--max-products",
         type=int,
-        default=None,
-        help="Maximum number of products to scrape per source",
+        default=DEFAULT_MAX_PRODUCTS,
+        help=f"Maximum number of products to scrape per source (default: {DEFAULT_MAX_PRODUCTS})",
     )
     parser.add_argument(
         "--no-images",
@@ -61,7 +67,7 @@ def parse_args() -> argparse.Namespace:
         "--log-level",
         default="INFO",
         choices=["DEBUG", "INFO", "WARNING", "ERROR"],
-        help="Logging verbosity",
+        help="Logging verbosity (default: INFO)",
     )
     return parser.parse_args()
 
@@ -79,7 +85,6 @@ def main() -> None:
         else [args.source]
     )
 
-    all_records = []
     for src_name in sources:
         scraper_cls = SCRAPER_REGISTRY[src_name]
         scraper = scraper_cls(proxy_url=args.proxy)
@@ -87,7 +92,6 @@ def main() -> None:
             download_images=not args.no_images,
             max_products=args.max_products,
         )
-        all_records.extend(records)
 
         if args.prefill_labels and records:
             label_rows = prefill_labels_from_records(records)
