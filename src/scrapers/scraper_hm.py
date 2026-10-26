@@ -1,9 +1,8 @@
 """
-H&M scraper — uses __NEXT_DATA__ JSON and JSON-LD embedded in product pages.
+H&M scraper — uses __NEXT_DATA__ JSON (`productPageProps.aemData.productArticleDetails`
+and legacy `product` schemas) plus JSON-LD / HTML embedded in product pages.
 
-H&M has the richest structured attributes of all three target retailers:
-neckline, collar, sleeve length, pattern, and fit are often explicit
-tags rather than free text.
+H&M provides rich structured attributes and descriptions in English via `en_us`.
 """
 
 from __future__ import annotations
@@ -41,10 +40,11 @@ class HMScraper(BaseScraper):
     Strategy:
     1. Category listing pages are fetched from H&M product listing URLs.
     2. Product data is extracted from the __NEXT_DATA__ JSON blob embedded
-       in each product page's HTML.
-    3. Structured attributes (neckline, sleeve, pattern, etc.) are extracted
-       from H&M's "Description & fit" section which uses explicit tags.
-    4. Images are fetched from the lp2.hm.com CDN with high resolution.
+       in each product page's HTML (`productPageProps.aemData.productArticleDetails`
+       or `product`).
+    3. Structured attributes (neckline, sleeve, pattern, fit, composition) are
+       extracted from H&M's structured fields and detailed descriptions.
+    4. Images are fetched from H&M's CDN (`image.hm.com` / `lp2.hm.com`).
     """
 
     SOURCE_NAME = "hm"
@@ -52,34 +52,34 @@ class HMScraper(BaseScraper):
 
     CATEGORY_MAP = {
         "tshirt": [
-            {"url": "/en_{country}/men/t-shirts-tanks.html", "label": "men_tshirts"},
-            {"url": "/en_{country}/women/tops/t-shirts.html", "label": "women_tshirts"},
+            {"url": "/en_{country}/men/products/t-shirts-tank-tops.html", "label": "men_tshirts"},
+            {"url": "/en_{country}/women/products/tops/t-shirts.html", "label": "women_tshirts"},
         ],
         "shirt": [
-            {"url": "/en_{country}/men/shirts.html", "label": "men_shirts"},
-            {"url": "/en_{country}/women/shirts-blouses.html", "label": "women_shirts"},
+            {"url": "/en_{country}/men/products/shirts.html", "label": "men_shirts"},
+            {"url": "/en_{country}/women/products/shirts-blouses.html", "label": "women_shirts"},
         ],
         "trousers": [
-            {"url": "/en_{country}/men/trousers.html", "label": "men_trousers"},
-            {"url": "/en_{country}/women/trousers.html", "label": "women_trousers"},
+            {"url": "/en_{country}/men/products/pants.html", "label": "men_trousers"},
+            {"url": "/en_{country}/women/products/pants.html", "label": "women_trousers"},
         ],
         "sweatpants": [
-            {"url": "/en_{country}/men/joggers-sweatpants.html", "label": "men_joggers"},
-            {"url": "/en_{country}/women/joggers-sweatpants.html", "label": "women_joggers"},
+            {"url": "/en_{country}/men/products/pants/joggers.html", "label": "men_joggers"},
+            {"url": "/en_{country}/women/products/pants/joggers-sweatpants.html", "label": "women_joggers"},
         ],
         "sweater": [
-            {"url": "/en_{country}/men/jumpers-cardigans.html", "label": "men_sweaters"},
-            {"url": "/en_{country}/women/knitwear.html", "label": "women_sweaters"},
+            {"url": "/en_{country}/men/products/cardigans-sweaters.html", "label": "men_sweaters"},
+            {"url": "/en_{country}/women/products/cardigans-sweaters.html", "label": "women_sweaters"},
         ],
         "sweatshirt": [
-            {"url": "/en_{country}/men/hoodies-sweatshirts.html", "label": "men_sweatshirts"},
-            {"url": "/en_{country}/women/hoodies-sweatshirts.html", "label": "women_sweatshirts"},
+            {"url": "/en_{country}/men/products/hoodies-sweatshirts.html", "label": "men_sweatshirts"},
+            {"url": "/en_{country}/women/products/hoodies-sweatshirts.html", "label": "women_sweatshirts"},
         ],
     }
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
-        self.country = os.getenv("HM_COUNTRY", "tr")
+        self.country = os.getenv("HM_COUNTRY", "us")
         self.session.headers.update({
             "Referer": f"https://www2.hm.com/en_{self.country}/index.html",
         })
@@ -183,7 +183,6 @@ class HMScraper(BaseScraper):
                         break
 
             if not page_products:
-                # No new products found on this page, end pagination
                 break
 
             products.extend(page_products)
@@ -209,6 +208,16 @@ class HMScraper(BaseScraper):
             or plp_data.get("results", [])
         )
 
+        # Also check modern H&M plpProps.productListingSectionProps.productListingData.hits
+        if not items:
+            plp_props = props.get("plpProps", {})
+            if isinstance(plp_props, dict):
+                section = plp_props.get("productListingSectionProps", {})
+                if isinstance(section, dict):
+                    pl_data = section.get("productListingData", {})
+                    if isinstance(pl_data, dict):
+                        items = pl_data.get("hits", [])
+
         for item in items:
             if not isinstance(item, dict):
                 continue
@@ -217,14 +226,14 @@ class HMScraper(BaseScraper):
                 or item.get("code", "")
                 or item.get("id", "")
             )
-            link = item.get("link", item.get("url", ""))
+            link = item.get("link", item.get("url", item.get("pdpUrl", "")))
             if link and not link.startswith("http"):
                 link = self.BASE_URL + link
 
             if pid:
                 products.append({
                     "product_id": pid,
-                    "product_url": link or f"{self.BASE_URL}/productpage.{pid}.html",
+                    "product_url": link or f"{self.BASE_URL}/en_{self.country}/productpage.{pid}.html",
                     "category": category,
                     "raw_data": item,
                 })
@@ -280,11 +289,22 @@ class HMScraper(BaseScraper):
         product_url: str,
         category: str,
     ) -> list[ProductRecord]:
-        """Extract records from __NEXT_DATA__ JSON."""
-        records = []
+        """Extract records from __NEXT_DATA__ JSON (supports both modern aemData and legacy schemas)."""
         props = next_data.get("props", {}).get("pageProps", {})
-        product = props.get("product", props.get("productData", {}))
 
+        # Check modern H&M schema: pageProps.productPageProps.aemData.productArticleDetails
+        pdp_props = props.get("productPageProps", {})
+        if isinstance(pdp_props, dict):
+            aem_data = pdp_props.get("aemData", {})
+            if isinstance(aem_data, dict):
+                article_details = aem_data.get("productArticleDetails", {})
+                if isinstance(article_details, dict) and article_details.get("variations"):
+                    return self._parse_from_aem_details(
+                        article_details, product_id, raw_pid, product_url, category
+                    )
+
+        # Legacy schema: pageProps.product or pageProps.productData
+        product = props.get("product", props.get("productData", {}))
         if not isinstance(product, dict) or not product:
             return []
 
@@ -293,9 +313,8 @@ class HMScraper(BaseScraper):
         full_text = f"{name} {description}"
 
         attrs = self._extract_hm_attributes(product)
-        garment_type = normalize_garment_type(f"{category} {name}")
+        garment_type = normalize_garment_type(f"{name} {category}")
 
-        # Material composition
         comp_text = ""
         materials = product.get("materials", product.get("materialDetails", []))
         if isinstance(materials, list):
@@ -307,17 +326,16 @@ class HMScraper(BaseScraper):
         comp_text += " " + str(product.get("composition", ""))
         composition = extract_composition(comp_text) if comp_text.strip() else "unknown"
 
-        # Variants loop
         article_variants = product.get("articlesList", product.get("variants", []))
         if not isinstance(article_variants, list) or not article_variants:
             article_variants = [product]
 
+        records = []
         seen_variant_urls: set[str] = set()
         for variant in article_variants:
             if not isinstance(variant, dict):
                 continue
 
-            # CRITICAL FIX (Bug 1): Only use the exact color for this specific variant!
             variant_color = variant.get("color", variant.get("colorName", ""))
             variant_id = str(variant.get("articleCode", variant.get("code", variant_color or "")))
             variant_colors_json = (
@@ -338,7 +356,7 @@ class HMScraper(BaseScraper):
             for img in images:
                 img_url = ""
                 if isinstance(img, dict):
-                    img_url = img.get("url", img.get("src", img.get("image", "")))
+                    img_url = img.get("baseUrl", img.get("url", img.get("src", img.get("image", ""))))
                 elif isinstance(img, str):
                     img_url = img
 
@@ -375,6 +393,116 @@ class HMScraper(BaseScraper):
                     scraped_hood=attrs.get("hood", extract_hood(full_text)),
                     scraped_fit=attrs.get("fit", extract_fit(full_text)),
                     scraped_fabric=attrs.get("fabric", extract_fabric(full_text)),
+                    material_composition=composition,
+                ))
+
+        return records
+
+    def _parse_from_aem_details(
+        self,
+        article_details: dict[str, Any],
+        product_id: str,
+        raw_pid: str,
+        product_url: str,
+        category: str,
+    ) -> list[ProductRecord]:
+        """Extract records from modern H&M `productArticleDetails` JSON."""
+        records: list[ProductRecord] = []
+        base_name = str(article_details.get("productName", article_details.get("baseProductName", "")))
+        variations = article_details.get("variations", {})
+        if not isinstance(variations, dict) or not variations:
+            return []
+
+        # If the specific articleCode (`raw_pid`) is in variations, process that variant
+        # (or all variants if raw_pid is a base product code)
+        target_variants: list[tuple[str, dict[str, Any]]] = []
+        if raw_pid in variations and isinstance(variations[raw_pid], dict):
+            target_variants.append((raw_pid, variations[raw_pid]))
+        else:
+            for v_code, v_data in variations.items():
+                if isinstance(v_data, dict):
+                    target_variants.append((str(v_code), v_data))
+
+        seen_variant_urls: set[str] = set()
+
+        for v_code, variant in target_variants:
+            color_name = variant.get("name", variant.get("colorName", ""))
+            variant_colors_json = (
+                normalize_colors([str(color_name)])
+                if color_name
+                else "unknown"
+            )
+
+            desc = str(variant.get("description", ""))
+            detailed = variant.get("detailedDescriptions", [])
+            if isinstance(detailed, list):
+                desc += " " + " ".join(str(d) for d in detailed)
+
+            prod_attrs = variant.get("productAttributes", {})
+            attr_str = json.dumps(prod_attrs) if isinstance(prod_attrs, (dict, list)) else str(prod_attrs)
+            full_text = f"{base_name} {desc} {attr_str}"
+
+            garment_type = normalize_garment_type(f"{base_name} {category}")
+            is_bottom = garment_type in ("trousers", "sweatpants")
+
+            # Composition from variant.compositions or variant.composition
+            comp_list = variant.get("compositions", [])
+            comp_text = " ".join(str(c) for c in comp_list) if isinstance(comp_list, list) else str(comp_list)
+            comp_text += " " + str(variant.get("composition", ""))
+            composition = extract_composition(comp_text) if comp_text.strip() else "unknown"
+
+            # Extract attributes solely from the product's own text (NOT image altText,
+            # which describes other garments worn by the model in the outfit)
+            neckline = "unknown" if is_bottom else extract_neckline(full_text)
+            collar = "unknown" if is_bottom else extract_collar(full_text)
+            sleeve = "unknown" if is_bottom else extract_sleeve(full_text)
+            hood = "unknown" if is_bottom else extract_hood(full_text)
+            pattern = extract_pattern(full_text)
+            decoration = extract_decorations(full_text)
+            fit = extract_fit(full_text)
+            fabric = extract_fabric(full_text)
+
+            images = variant.get("images", [])
+            if not isinstance(images, list):
+                continue
+
+            for img in images:
+                if not isinstance(img, dict):
+                    continue
+                img_url = img.get("baseUrl") or img.get("image") or img.get("url") or ""
+                if not img_url or not isinstance(img_url, str):
+                    continue
+
+                if img_url.startswith("//"):
+                    img_url = "https:" + img_url
+                elif not img_url.startswith("http"):
+                    img_url = "https://image.hm.com" + img_url
+
+                img_url = self._ensure_high_res(img_url)
+
+                identity_key = f"{v_code}:{self.canonicalize_image_key(img_url)}"
+                if identity_key in seen_variant_urls:
+                    continue
+                seen_variant_urls.add(identity_key)
+
+                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, identity_key)
+
+                records.append(ProductRecord(
+                    photo_id=photo_id,
+                    product_id=product_id,
+                    source=self.SOURCE_NAME,
+                    product_url=product_url,
+                    image_url=img_url,
+                    scraped_type=garment_type,
+                    scraped_colors=variant_colors_json,
+                    scraped_neckline=neckline,
+                    scraped_collar=collar,
+                    scraped_sleeve=sleeve,
+                    scraped_pattern=pattern,
+                    scraped_decoration=decoration,
+                    scraped_hood=hood,
+                    scraped_fit=fit,
+                    scraped_fabric=fabric,
                     material_composition=composition,
                 ))
 
@@ -474,12 +602,12 @@ class HMScraper(BaseScraper):
                     images.append(img_item["url"])
 
         if not images:
-            for img in soup.select("img[src*='lp2.hm.com'], img[data-src*='lp2.hm.com']"):
+            for img in soup.select("img[src*='hm.com'], img[data-src*='hm.com']"):
                 src = img.get("data-src") or img.get("src", "")
                 if src:
                     images.append(src)
 
-        garment_type = normalize_garment_type(f"{category} {name}")
+        garment_type = normalize_garment_type(f"{name} {category}")
 
         comp_text = ""
         for el in soup.select(".product-detail-info, .composition, [class*='material']"):

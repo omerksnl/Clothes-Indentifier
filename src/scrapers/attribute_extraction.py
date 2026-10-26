@@ -18,7 +18,7 @@ from typing import Optional
 # but NEVER crosses punctuation, conjunctions, or unrelated nouns like "No pockets. Hooded").
 _DIRECT_NEGATION_RE = re.compile(
     r"(?:^|[\s,.;:!?/()-])"
-    r"(?:no|non|without|excluding|lacks?|never|free\s+of)"
+    r"(?:no|not|non|without|excluding|lacks?|never|free\s+of)"
     r"[\s-]+"
     r"(?:a\s+|an\s+|any\s+|the\s+)?"
     r"(?:drawstring\s+|lined\s+|adjustable\s+|visible\s+)?"
@@ -226,10 +226,10 @@ def extract_hood(text: str) -> str:
 
 # Pass 1: Explicit "<type> fit" phrases (highest priority so "Regular length. Oversized fit." -> "oversized")
 _EXPLICIT_FIT_PATTERNS: list[tuple[str, str]] = [
-    (r"\b(extra\s+oversized\s+fit|oversized?\s+fit|boxy\s+fit)\b", "oversized"),
-    (r"\b(relaxed\s+fit|loose\s+fit|comfort\s+fit)\b", "relaxed"),
-    (r"\b(slim\s+fit|skinny\s+fit|tailored\s+fit|fitted\s+cut)\b", "slim"),
-    (r"\b(regular\s+fit|standard\s+fit|classic\s+fit)\b", "regular"),
+    (r"\b(extra[\s-]+oversized[\s-]+fit|oversized?[\s-]+fit|boxy[\s-]+fit)\b", "oversized"),
+    (r"\b(relaxed[\s-]+fit|loose[\s-]+fit|comfort[\s-]+fit)\b", "relaxed"),
+    (r"\b(slim[\s-]+fit|skinny[\s-]+fit|tailored[\s-]+fit|fitted[\s-]+cut)\b", "slim"),
+    (r"\b(regular[\s-]+fit|standard[\s-]+fit|classic[\s-]+fit)\b", "regular"),
 ]
 
 # Non-fit nouns that often follow words like "regular" or "slim" (e.g. "regular length", "regular waist")
@@ -293,28 +293,46 @@ def extract_fabric(text: str) -> str:
 
 # ─── Material composition ───────────────────────────────────────────────────
 
-_FIBER_PATTERN = re.compile(
-    r"(\d{1,3})\s*%\s*(cotton|polyester|polyamide|nylon|elastane|spandex"
+_FIBER_NAMES = (
+    r"cotton|polyester|polyamide|nylon|elastane|spandex"
     r"|viscose|rayon|linen|wool|silk|acrylic|modal|lyocell|tencel"
-    r"|recycled\s+\w+|organic\s+\w+)",
+    r"|recycled\s+\w+|organic\s+\w+"
+)
+
+_FIBER_PERCENT_FIRST = re.compile(
+    rf"(\d{{1,3}})\s*%\s*({_FIBER_NAMES})",
+    re.IGNORECASE,
+)
+
+_FIBER_NAME_FIRST = re.compile(
+    rf"({_FIBER_NAMES})\s+(\d{{1,3}})\s*%",
     re.IGNORECASE,
 )
 
 
 def extract_composition(text: str) -> str:
     """
-    Parse material composition from text like "95% Cotton, 5% Elastane".
+    Parse material composition from text like "95% Cotton, 5% Elastane"
+    or "Cotton 100%, Polyester 35%".
     Returns a JSON list: [{"fiber": "cotton", "percent": 95}, ...]
     """
-    matches = _FIBER_PATTERN.findall(text)
-    if not matches:
-        return "unknown"
     composition = []
-    for percent_str, fiber in matches:
-        composition.append({
-            "fiber": fiber.lower().strip(),
-            "percent": int(percent_str),
-        })
+    seen = set()
+
+    for percent_str, fiber in _FIBER_PERCENT_FIRST.findall(text):
+        key = (fiber.lower().strip(), int(percent_str))
+        if key not in seen:
+            seen.add(key)
+            composition.append({"fiber": key[0], "percent": key[1]})
+
+    for fiber, percent_str in _FIBER_NAME_FIRST.findall(text):
+        key = (fiber.lower().strip(), int(percent_str))
+        if key not in seen:
+            seen.add(key)
+            composition.append({"fiber": key[0], "percent": key[1]})
+
+    if not composition:
+        return "unknown"
     return json.dumps(composition)
 
 
