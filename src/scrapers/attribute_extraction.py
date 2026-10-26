@@ -75,13 +75,13 @@ def normalize_garment_type(raw: str) -> str:
 # ─── Neckline ────────────────────────────────────────────────────────────────
 
 _NECKLINE_PATTERNS: list[tuple[str, str]] = [
-    (r"\b(round\s+neck|crew\s*neck)\b", "round_crew"),
-    (r"\b(v[\s-]+neck|vneck)\b", "v"),
-    (r"\b(scoop(\s+neck)?|u[\s-]+neck|uneck)\b", "scoop_u"),
-    (r"\b(square\s+neck)\b", "square"),
-    (r"\b(boat\s+neck|bateau)\b", "boat"),
-    (r"\b(high[\s-]+neck|mock[\s-]+neck|funnel[\s-]+neck|turtleneck|turtle\s+neck)\b", "high_neck"),
-    (r"\b(halter(\s+neck)?|cowl(\s+neck)?|henley)\b", "other"),
+    (r"\b(round(?:,?\s+ribbed)?[\s-]+neck(?:line)?|crew\s*neck(?:line)?)\b", "round_crew"),
+    (r"\b(v[\s-]+neck(?:line)?|vneck(?:line)?)\b", "v"),
+    (r"\b(scoop(?:\s+neck(?:line)?)?|u[\s-]+neck(?:line)?|uneck(?:line)?)\b", "scoop_u"),
+    (r"\b(square[\s-]+neck(?:line)?)\b", "square"),
+    (r"\b(boat[\s-]+neck(?:line)?|bateau)\b", "boat"),
+    (r"\b(high[\s-]+neck(?:line)?|mock[\s-]+neck(?:line)?|funnel[\s-]+neck(?:line)?|turtleneck|turtle\s+neck(?:line)?)\b", "high_neck"),
+    (r"\b(halter(?:\s+neck(?:line)?)?|cowl(?:\s+neck(?:line)?)?|henley|sweetheart(?:\s+neck(?:line)?)?)\b", "other"),
 ]
 
 
@@ -99,13 +99,13 @@ def extract_neckline(text: str) -> str:
 
 _COLLAR_PATTERNS: list[tuple[str, str]] = [
     (r"\b(collarless|no\s+collar|without\s+a?\s*collar)\b", "collarless"),
-    (r"\b(button-?down\s+collar|spread\s+collar|classic\s+collar|regular\s+collar|shirt\s+collar)\b", "shirt_collar"),
-    (r"\b(polo\s+collar)\b", "polo_collar"),
-    (r"\b(stand-?up\s+collar|stand\s+collar|band\s+collar|mandarin(\s+collar)?)\b", "stand_collar"),
+    (r"\b(button-?down\s+collar|spread\s+collar|classic\s+collar|regular\s+collar|shirt\s+collar|turn-?down\s+collar|pointed\s+collar|resort\s+collar|camp\s+collar|open\s+collar)\b", "shirt_collar"),
+    (r"\b(polo\s+collar|ribbed\s+collar)\b", "polo_collar"),
+    (r"\b(stand-?up\s+collar|stand\s+collar|band\s+collar|mandarin(\s+collar)?|grandad\s+collar)\b", "stand_collar"),
     (r"\b(turtleneck|turtle\s+neck|roll\s*neck)\b", "turtleneck"),
     (r"\b(mock\s*neck)\b", "mock_neck"),
     (r"\b(shawl\s+collar)\b", "shawl_collar"),
-    (r"\b(lapel|notch\s+lapel)\b", "other"),
+    (r"\b(lapel|notch\s+lapel|revere\s+collar)\b", "other"),
 ]
 
 
@@ -271,14 +271,14 @@ def extract_fit(text: str) -> str:
 
 _FABRIC_PATTERNS: list[tuple[str, str]] = [
     (r"\b(denim|jeans?)\b", "denim"),
-    (r"\b(knitted|knit|rib-?knit)\b", "knitted"),
+    (r"\b(knitted|knit|rib-?knit|waffle-?knit|cable-?knit|fine-?knit|jacquard-?knit|pointelle-?knit)\b", "knitted"),
     (r"\b(ribbed|rib)\b", "ribbed"),
-    (r"\b(fleece|fuzzy|sherpa|teddy)\b", "fleece_fuzzy"),
+    (r"\b(fleece|fuzzy|sherpa|teddy|sweatshirt\s+fabric|sweat\s+fabric|french\s+terry|brushed\s+inside)\b", "fleece_fuzzy"),
     (r"\b(corduroy|cord)\b", "corduroy"),
     (r"\b(velvet|velour)\b", "velvet_like"),
-    (r"\b(faux\s+leather|leather)\b", "leather_like"),
+    (r"\b(faux\s+leather|leather|coated)\b", "leather_like"),
     (r"\b(shiny|satin|silk)\b", "shiny_satin_like"),
-    (r"\b(smooth|woven|poplin|twill|canvas|jersey)\b", "smooth"),
+    (r"\b(smooth|woven|poplin|twill|canvas|jersey|oxford|chambray|flannel|chino|seersucker|scuba\s+fabric|interlock|piqu[eé]|cotton\s+weave|airy\s+weave|crisp\s+weave)\b", "smooth"),
 ]
 
 

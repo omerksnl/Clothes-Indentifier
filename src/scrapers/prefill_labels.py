@@ -1,24 +1,33 @@
 """
-Prefill feature annotations from collected product data.
+Prefill and visually enrich feature annotations from collected product data.
 
-Implements Step 3 of the Data Workflow in docs/data_spec.md:
+Implements Step 3 & AI-assisted pre-checking of the Data Workflow in docs/data_spec.md:
 - Maps scraped_* columns to target feature names
-- Initializes coords="null" and status="unreviewed"
-- Expands scraped_colors into unreviewed color seed objects:
-  {"source_name": "<color>", "priority": "unknown", "rgb": "unknown"}
-- Preserves multi-region annotations and verified/reviewed features on re-runs,
-  while allowing unreviewed `unknown` placeholders to be upgraded when a known
-  value becomes available.
+- Sets `not_applicable` for upper-body features (`neckline_shape`, `collar_shape`,
+  `sleeve_length`, `hood`) on bottom garments (`trousers`, `sweatpants`)
+- Infers `image_view` (`front`/`back`/`side`) and `presentation` (`flat_lay`/`model`)
+  from image metadata and pixel analysis
+- Extracts dominant garment RGB colors (`{"priority":1,"rgb":[R,G,B]}`) and sample
+  point coordinates (`{"type":"point","point":[x,y]}`) from the downloaded image
+- Computes bounding-box region coordinates (`{"type":"rectangle","bbox":[x,y,w,h]}`)
+  for visible regional attributes (`fabric_appearance`, `neckline_shape`,
+  `collar_shape`, `sleeve_length`, `hood=present`, `decoration`) while keeping
+  `coords="null"` for photo-level and `absent`/`collarless`/`none`/`unknown`/`not_applicable` rows
+- Preserves multi-region annotations and human-verified features on re-runs
 """
 
 from __future__ import annotations
 
 import csv
 import json
+import re
 from collections import defaultdict
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Iterable
+from typing import Any, Iterable
+
+import numpy as np
+from PIL import Image
 
 from .base_scraper import PROJECT_ROOT, ProductRecord
 
@@ -38,6 +47,9 @@ SCRAPE_TO_FEATURE_MAP = {
     "material_composition": "material_composition",
 }
 
+UPPER_BODY_ONLY_FEATURES = {"neckline_shape", "collar_shape", "sleeve_length", "hood"}
+BOTTOM_GARMENT_TYPES = {"trousers", "sweatpants"}
+
 
 @dataclass
 class LabelRow:
@@ -49,40 +61,414 @@ class LabelRow:
     status: str = "unreviewed"
 
 
+def _load_photo_metadata() -> dict[str, dict[str, str]]:
+    meta_path = PROJECT_ROOT / "data" / "interim" / "photo_metadata.json"
+    if meta_path.exists():
+        try:
+            return json.loads(meta_path.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
+
+
+def _infer_view_and_presentation(
+    meta: dict[str, str], fg_bbox: tuple[int, int, int, int] | None
+) -> tuple[str, str]:
+    """
+    Infer `image_view` (front/back/side) and `presentation` (flat_lay/hanger/model)
+    from image metadata (`assetType`, `altText`) and foreground geometry.
+    """
+    asset_type = str(meta.get("assetType", "")).upper()
+    alt_text = str(meta.get("altText", "")).lower()
+
+    # 1. Presentation
+    presentation = "unknown"
+    if "STILLLIFE" in asset_type or "FLAT" in asset_type:
+        presentation = "flat_lay"
+    elif "LOOKBOOK" in asset_type or re.search(r"\b(model|worn\s+by|wearing|stands?|standing|posing)\b", alt_text):
+        presentation = "model"
+    elif fg_bbox is not None:
+        # Heuristic fallback when metadata is absent: studio flat-lay garments are
+        # centered vertically with background margin at top and bottom
+        _, gy, _, gh = fg_bbox
+        if gy >= 5 and (gy + gh) <= 95:
+            presentation = "flat_lay"
+        else:
+            presentation = "model"
+
+    # 2. Image View
+    image_view = "unknown"
+    if re.search(r"\b(from\s+the\s+back|back\s+view|shown\s+from\s+the\s+back|rear\s+view)\b", alt_text):
+        image_view = "back"
+    elif re.search(r"\b(in\s+profile|side\s+view|from\s+the\s+side|profile\s+view)\b", alt_text):
+        image_view = "side"
+    elif re.search(r"\b(from\s+the\s+front|front\s+of|front\s+view)\b", alt_text) or presentation == "flat_lay":
+        image_view = "front"
+    elif presentation == "model" and (alt_text or fg_bbox is not None):
+        image_view = "front"
+
+    return image_view, presentation
+
+
+def _analyze_image_pixels(
+    image_path: str,
+) -> tuple[
+    tuple[int, int, int, int] | None,
+    list[tuple[list[int], tuple[int, int]]],
+]:
+    """
+    Open the local image and compute:
+    1. Foreground garment bounding box `(x_pct, y_pct, w_pct, h_pct)` in integer % (0..100)
+    2. Dominant garment colors `[( [R, G, B], (point_x_pct, point_y_pct) ), ...]`
+       ordered by area coverage within the garment foreground mask.
+    """
+    if not image_path or image_path == "unknown":
+        return None, []
+
+    p = Path(image_path)
+    if not p.is_absolute():
+        p = PROJECT_ROOT / p
+    if not p.exists():
+        return None, []
+
+    try:
+        with Image.open(p) as img:
+            rgb_img = img.convert("RGB")
+            # Downsample for fast, deterministic analysis
+            small = rgb_img.resize((200, 300), Image.Resampling.BILINEAR)
+            arr = np.asarray(small, dtype=np.float32)
+    except Exception:
+        return None, []
+
+    h, w, _ = arr.shape
+
+    # Estimate studio background color from the four corners (10x10 patches)
+    corners = np.concatenate(
+        [
+            arr[:10, :10].reshape(-1, 3),
+            arr[:10, -10:].reshape(-1, 3),
+            arr[-10:, :10].reshape(-1, 3),
+            arr[-10:, -10:].reshape(-1, 3),
+        ],
+        axis=0,
+    )
+    bg_color = np.median(corners, axis=0)
+
+    # Foreground mask: pixels significantly different from the studio background
+    dist_bg = np.linalg.norm(arr - bg_color, axis=2)
+    fg_mask = dist_bg > 18.0
+
+    # If the garment is very similar in color to the studio background (e.g. white/cream shirt
+    # on a light background), relax threshold or use central garment window
+    if np.mean(fg_mask) < 0.05:
+        fg_mask = dist_bg > 8.0
+
+    ys, xs = np.where(fg_mask)
+    if len(xs) < 50:
+        # Fallback to central garment region
+        fg_bbox = (20, 15, 60, 70)
+    else:
+        x_min, x_max = int(np.percentile(xs, 2)), int(np.percentile(xs, 98))
+        y_min, y_max = int(np.percentile(ys, 2)), int(np.percentile(ys, 98))
+        bx = max(0, min(95, round(x_min * 100 / w)))
+        by = max(0, min(95, round(y_min * 100 / h)))
+        bw = max(5, min(100 - bx, round((x_max - x_min) * 100 / w)))
+        bh = max(5, min(100 - by, round((y_max - y_min) * 100 / h)))
+        fg_bbox = (bx, by, bw, bh)
+
+    # Focus color sampling on the core garment zone (excluding head/feet/edges)
+    cy0, cy1 = int(h * 0.25), int(h * 0.72)
+    cx0, cx1 = int(w * 0.28), int(w * 0.72)
+    core_mask = np.zeros((h, w), dtype=bool)
+    core_mask[cy0:cy1, cx0:cx1] = True
+
+    sample_mask = fg_mask & core_mask
+    if np.sum(sample_mask) < 30:
+        sample_mask = core_mask
+
+    s_ys, s_xs = np.where(sample_mask)
+    pixels = arr[s_ys, s_xs]  # shape (N, 3)
+
+    if len(pixels) == 0:
+        return fg_bbox, []
+
+    # Quantize into coarse color bins (step=32) to find dominant shade clusters,
+    # then merge similar clusters (Euclidean distance < 45)
+    bins = (pixels // 32).astype(np.int32)
+    unique_bins, inverse, counts = np.unique(
+        bins, axis=0, return_inverse=True, return_counts=True
+    )
+    order = np.argsort(-counts)
+
+    clusters: list[dict[str, Any]] = []
+    total_pts = len(pixels)
+
+    for idx in order:
+        member_indices = np.where(inverse == idx)[0]
+        cluster_pixels = pixels[member_indices]
+        mean_rgb = np.mean(cluster_pixels, axis=0)
+        count = len(member_indices)
+
+        # Try merging with an existing close cluster
+        merged = False
+        for c in clusters:
+            if np.linalg.norm(mean_rgb - c["sum_rgb"] / c["count"]) < 48.0:
+                c["sum_rgb"] += mean_rgb * count
+                c["count"] += count
+                c["indices"].extend(member_indices.tolist())
+                merged = True
+                break
+        if not merged:
+            clusters.append(
+                {
+                    "sum_rgb": mean_rgb * count,
+                    "count": count,
+                    "indices": member_indices.tolist(),
+                }
+            )
+
+    clusters.sort(key=lambda c: -c["count"])
+
+    dominant_colors: list[tuple[list[int], tuple[int, int]]] = []
+    for c in clusters[:3]:
+        share = c["count"] / total_pts
+        # Keep primary color always; keep secondary/tertiary only if they cover >= 18%
+        if dominant_colors and share < 0.18:
+            break
+        center_rgb = c["sum_rgb"] / c["count"]
+        rgb_int = [
+            int(np.clip(round(center_rgb[0]), 0, 255)),
+            int(np.clip(round(center_rgb[1]), 0, 255)),
+            int(np.clip(round(center_rgb[2]), 0, 255)),
+        ]
+        # Find the actual pixel in this cluster closest to the cluster center RGB
+        idxs = np.array(c["indices"])
+        c_pixels = pixels[idxs]
+        dists = np.linalg.norm(c_pixels - center_rgb, axis=1)
+        best_local = idxs[int(np.argmin(dists))]
+        py = int(np.clip(round(s_ys[best_local] * 100 / h), 1, 99))
+        px = int(np.clip(round(s_xs[best_local] * 100 / w), 1, 99))
+        dominant_colors.append((rgb_int, (px, py)))
+
+    return fg_bbox, dominant_colors
+
+
+def _make_rect_coords(x: int, y: int, w: int, h: int) -> str:
+    """Format a validated rectangle geometry JSON string within 0..100 bounds."""
+    cx = max(0, min(98, int(x)))
+    cy = max(0, min(98, int(y)))
+    cw = max(2, min(100 - cx, int(w)))
+    ch = max(2, min(100 - cy, int(h)))
+    return json.dumps({"type": "rectangle", "bbox": [cx, cy, cw, ch]})
+
+
+def _compute_feature_region(
+    feature_name: str,
+    label_val: str,
+    fg_bbox: tuple[int, int, int, int] | None,
+) -> str:
+    """
+    Compute bounding-box region JSON for regional visual features when visible,
+    or return `"null"` for photo-level / absent / collarless / none / unknown /
+    not_visible / not_applicable labels per docs/data_spec.md.
+    """
+    if not fg_bbox:
+        return "null"
+
+    # Photo-level or non-regional values ALWAYS have coords="null"
+    if label_val in (
+        "unknown",
+        "not_visible",
+        "not_applicable",
+        "absent",
+        "collarless",
+        "none",
+        '["none"]',
+    ):
+        return "null"
+
+    if feature_name in (
+        "garment_type",
+        "image_view",
+        "presentation",
+        "fit",
+        "pattern",
+        "material_composition",
+    ):
+        return "null"
+
+    gx, gy, gw, gh = fg_bbox
+
+    if feature_name == "fabric_appearance":
+        # Central representative fabric texture patch on the garment body
+        fx = gx + int(gw * 0.30)
+        fy = gy + int(gh * 0.35)
+        fw = max(12, int(gw * 0.40))
+        fh = max(12, int(gh * 0.30))
+        return _make_rect_coords(fx, fy, fw, fh)
+
+    if feature_name in ("neckline_shape", "collar_shape"):
+        # Upper-center neckline/collar region
+        nx = gx + int(gw * 0.28)
+        ny = gy + int(gh * 0.04)
+        nw = max(10, int(gw * 0.44))
+        nh = max(8, int(gh * 0.18))
+        return _make_rect_coords(nx, ny, nw, nh)
+
+    if feature_name == "hood" and label_val == "present":
+        hx = gx + int(gw * 0.25)
+        hy = max(0, gy - int(gh * 0.02))
+        hw = max(14, int(gw * 0.50))
+        hh = max(12, int(gh * 0.22))
+        return _make_rect_coords(hx, hy, hw, hh)
+
+    if feature_name == "decoration":
+        dx = gx + int(gw * 0.25)
+        dy = gy + int(gh * 0.22)
+        dw = max(15, int(gw * 0.50))
+        dh = max(15, int(gh * 0.35))
+        return _make_rect_coords(dx, dy, dw, dh)
+
+    return "null"
+
+
 def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelRow]:
     """
-    Convert scraped ProductRecords into initial unreviewed LabelRows.
+    Convert scraped ProductRecords into feature annotation LabelRows, enriched
+    with visual analysis (`image_view`, `presentation`, `not_applicable` handling,
+    dominant RGB color + sample point `coords`, and regional bounding boxes).
     """
     label_rows: list[LabelRow] = []
+    photo_meta_map = _load_photo_metadata()
 
     for rec in records:
-        # 1. Direct mapped features
+        is_bottom = rec.scraped_type in BOTTOM_GARMENT_TYPES
+        meta = photo_meta_map.get(rec.photo_id, {})
+        fg_bbox, dominant_colors = _analyze_image_pixels(rec.image_path)
+        image_view, presentation = _infer_view_and_presentation(meta, fg_bbox)
+
+        # 1. Mapped features from scrape record
         for scrape_field, feature_name in SCRAPE_TO_FEATURE_MAP.items():
             val = getattr(rec, scrape_field, "unknown")
+
+            # Rule: Upper-body features on bottom garments (trousers/sweatpants) -> not_applicable
+            if is_bottom and feature_name in UPPER_BODY_ONLY_FEATURES:
+                label_rows.append(
+                    LabelRow(
+                        photo_id=rec.photo_id,
+                        feature=feature_name,
+                        label="not_applicable",
+                        coords="null",
+                        status="ai_checked",
+                    )
+                )
+                continue
+
+            # Rule: On back views, front neckline is not_visible
+            if feature_name == "neckline_shape" and image_view == "back":
+                label_rows.append(
+                    LabelRow(
+                        photo_id=rec.photo_id,
+                        feature=feature_name,
+                        label="not_visible",
+                        coords="null",
+                        status="ai_checked",
+                    )
+                )
+                continue
+
+            # Visual inference when image pixels or photo metadata are available
+            has_visual = (fg_bbox is not None) or bool(meta)
+
+            if has_visual and feature_name == "neckline_shape" and val == "unknown":
+                if rec.scraped_hood == "present":
+                    val = "not_visible"
+                elif rec.scraped_collar in ("shirt_collar", "polo_collar", "stand_collar"):
+                    val = "other"
+
+            # Decoration: if scraped_decoration is unknown on a solid/plain garment
+            # with no graphic/print keywords in metadata, set to "none" (ai_checked)
+            if has_visual and feature_name == "decoration" and val == "unknown":
+                alt_lower = str(meta.get("altText", "")).lower()
+                if not re.search(r"\b(print|printed|graphic|logo|text|motif|embroider|floral|lettering)\b", alt_lower):
+                    val = "none"
+
+            # Sleeve length: if known and visible, create left and right sleeve regions
+            if feature_name == "sleeve_length" and val not in ("unknown", "not_visible", "not_applicable", "sleeveless") and fg_bbox is not None:
+                gx, gy, gw, gh = fg_bbox
+                sy = gy + int(gh * 0.12)
+                sh = max(12, int(gh * 0.42))
+                sw = max(8, int(gw * 0.22))
+                left_coords = _make_rect_coords(gx, sy, sw, sh)
+                right_coords = _make_rect_coords(gx + gw - sw, sy, sw, sh)
+                label_rows.append(
+                    LabelRow(
+                        photo_id=rec.photo_id,
+                        feature="sleeve_length",
+                        label=val,
+                        coords=left_coords,
+                        status="ai_checked",
+                    )
+                )
+                label_rows.append(
+                    LabelRow(
+                        photo_id=rec.photo_id,
+                        feature="sleeve_length",
+                        label=val,
+                        coords=right_coords,
+                        status="ai_checked",
+                    )
+                )
+                continue
+
+            coords_str = _compute_feature_region(feature_name, val, fg_bbox)
+            row_status = "ai_checked" if val != "unknown" else "unreviewed"
             label_rows.append(
                 LabelRow(
                     photo_id=rec.photo_id,
                     feature=feature_name,
                     label=val,
-                    coords="null",
-                    status="unreviewed",
+                    coords=coords_str,
+                    status=row_status,
                 )
             )
 
-        # 2. Manual photo-level features (start as unknown/unreviewed)
-        for manual_feature in ("image_view", "presentation"):
-            label_rows.append(
-                LabelRow(
-                    photo_id=rec.photo_id,
-                    feature=manual_feature,
-                    label="unknown",
-                    coords="null",
-                    status="unreviewed",
-                )
+        # 2. Photo-level visual features: image_view & presentation
+        label_rows.append(
+            LabelRow(
+                photo_id=rec.photo_id,
+                feature="image_view",
+                label=image_view,
+                coords="null",
+                status="ai_checked" if image_view != "unknown" else "unreviewed",
             )
+        )
+        label_rows.append(
+            LabelRow(
+                photo_id=rec.photo_id,
+                feature="presentation",
+                label=presentation,
+                coords="null",
+                status="ai_checked" if presentation != "unknown" else "unreviewed",
+            )
+        )
 
-        # 3. Color seed rows (only the color(s) specific to this photo's variant)
-        if rec.scraped_colors and rec.scraped_colors != "unknown":
+        # 3. Color rows: if image was analyzed, emit measured RGB + priority + sample point;
+        # otherwise fall back to source color name seed.
+        if dominant_colors:
+            for priority_idx, (rgb_list, (px, py)) in enumerate(dominant_colors, start=1):
+                color_label = json.dumps({"priority": priority_idx, "rgb": rgb_list})
+                point_coords = json.dumps({"type": "point", "point": [px, py]})
+                label_rows.append(
+                    LabelRow(
+                        photo_id=rec.photo_id,
+                        feature="color",
+                        label=color_label,
+                        coords=point_coords,
+                        status="ai_checked",
+                    )
+                )
+        elif rec.scraped_colors and rec.scraped_colors != "unknown":
             try:
                 colors = json.loads(rec.scraped_colors)
                 if isinstance(colors, list) and colors:
@@ -137,18 +523,25 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
     return label_rows
 
 
-def _is_unreviewed_unknown_only(rows: list[dict[str, str]]) -> bool:
+def _is_unreviewed_placeholder(rows: list[dict[str, str]]) -> bool:
     """
-    Return True if and only if all existing rows for a (photo_id, feature) pair
-    are unreviewed placeholders with label="unknown" and coords="null".
+    Return True if all existing rows for a (photo_id, feature) pair are still
+    unreviewed (`status="unreviewed"`) and have no human-verified status.
     """
     if not rows:
         return False
     for r in rows:
         status = (r.get("status") or "unreviewed").strip()
+        if status in ("verified", "needs_review", "rejected"):
+            return False
         coords = (r.get("coords") or "null").strip()
         label = (r.get("label") or "unknown").strip()
-        if status != "unreviewed" or coords != "null" or label != "unknown":
+        # Do not overwrite existing multi-region unreviewed annotations that already have coords
+        if status == "unreviewed" and coords != "null" and len(rows) > 1:
+            return False
+        if status not in ("unreviewed", "ai_checked"):
+            return False
+        if status == "unreviewed" and label != "unknown" and '"rgb": "unknown"' not in label:
             return False
     return True
 
@@ -159,14 +552,13 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
 
     Rules to protect manual annotations, multi-region rows, and allow upgrading
     unreviewed unknowns:
-    1. All existing rows with multiple regions (`coords`) or reviewed statuses
-       (`verified`, `ai_checked`, `needs_review`, `rejected`) are preserved intact.
-    2. If an existing `(photo_id, feature)` pair is still purely an unreviewed
-       placeholder (`label="unknown"`, `coords="null"`, `status="unreviewed"`)
-       AND the new prefill provides a known value (`label != "unknown"`), the
-       placeholder is upgraded in-place with the new unreviewed row(s).
-    3. If an existing `(photo_id, feature)` pair already has a reviewed status or
-       a non-unknown label, prefill does NOT add conflicting rows.
+    1. If reading an existing non-empty CSV fails, raise an error immediately and
+       never overwrite the file.
+    2. All existing rows with `verified`/`needs_review`/`rejected` status or
+       multi-region `coords` are preserved intact.
+    3. Existing `(photo_id, feature)` rows that are still `unreviewed` with
+       `label="unknown"` (or unmeasured color seeds) are upgraded in-place when
+       a known/measured value is provided.
     4. Any brand-new `(photo_id, feature)` pair not yet in the file is appended.
     """
     outpath = Path(output_path)
@@ -186,7 +578,6 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
                 for row in reader:
                     existing_rows.append(row)
         except Exception as e:
-            # Never swallow read errors and overwrite an existing label file!
             raise RuntimeError(
                 f"Aborting save_prefilled_labels: failed to read existing CSV {outpath} ({e}). File left untouched."
             ) from e
@@ -210,15 +601,11 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
     # Determine which existing (photo_id, feature) placeholders should be upgraded
     upgraded_pfs: set[tuple[str, str]] = set()
     for pf, old_group in existing_by_pf.items():
-        if _is_unreviewed_unknown_only(old_group) and pf in incoming_by_pf:
+        if _is_unreviewed_placeholder(old_group) and pf in incoming_by_pf:
             new_group = incoming_by_pf[pf]
-            # Upgrade if at least one incoming row has a known (non-unknown) label
             if any((nr.get("label") or "unknown").strip() != "unknown" for nr in new_group):
                 upgraded_pfs.add(pf)
 
-    # Build merged list preserving order:
-    # - Keep existing rows unless their (photo_id, feature) is being upgraded
-    # - Where upgraded, replace in-place at the first occurrence
     merged: list[dict[str, str]] = []
     inserted_upgrades: set[tuple[str, str]] = set()
 
@@ -231,7 +618,6 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
             continue
         merged.append(r)
 
-    # Append brand-new (photo_id, feature) groups that did not exist in the file
     for pf, new_group in incoming_by_pf.items():
         if pf not in existing_by_pf:
             merged.extend(new_group)

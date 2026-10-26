@@ -111,18 +111,31 @@ class BaseScraper(ABC):
         self.language = os.getenv("LANGUAGE", "en")
 
         # Create a session that impersonates Chrome's TLS fingerprint
-        self.session = cffi_requests.Session(
+        self.session = self._create_session()
+
+        self._records: list[ProductRecord] = []
+
+    def _create_session(self) -> cffi_requests.Session:
+        """Create a fresh Chrome-impersonating HTTP session."""
+        session = cffi_requests.Session(
             impersonate="chrome",
             proxies={"https": self.proxy_url, "http": self.proxy_url}
             if self.proxy_url
             else None,
         )
-        self.session.headers.update({
+        session.headers.update({
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
         })
+        return session
 
-        self._records: list[ProductRecord] = []
+    def _reset_session(self) -> None:
+        """Rotate TLS session and cookies to recover from anti-bot rate limits."""
+        try:
+            self.session.close()
+        except Exception:
+            pass
+        self.session = self._create_session()
 
     # ── Abstract interface ───────────────────────────────────────────────
 
@@ -162,11 +175,13 @@ class BaseScraper(ABC):
         self._rate_limit()
         resp = self.session.get(url, timeout=30, **kwargs)
         if resp.status_code == 403:
-            logger.warning("403 Forbidden — possible bot protection trigger: %s", url)
+            logger.warning("403 Forbidden — rotating session and retrying: %s", url)
+            self._reset_session()
             raise ConnectionError(f"403 from {url}")
         if resp.status_code == 429:
             wait = int(resp.headers.get("Retry-After", 60))
             logger.warning("Rate-limited (429). Sleeping %ds …", wait)
+            self._reset_session()
             time.sleep(wait)
             raise ConnectionError(f"429 from {url}")
         resp.raise_for_status()

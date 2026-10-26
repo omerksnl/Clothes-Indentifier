@@ -11,11 +11,12 @@ import json
 import logging
 import os
 import re
+from pathlib import Path
 from typing import Any
 
 from bs4 import BeautifulSoup
 
-from .base_scraper import BaseScraper, ProductRecord
+from .base_scraper import PROJECT_ROOT, BaseScraper, ProductRecord
 from .attribute_extraction import (
     extract_collar,
     extract_composition,
@@ -32,6 +33,9 @@ from .attribute_extraction import (
 
 logger = logging.getLogger(__name__)
 
+# Maximum images to keep per product variant so dataset has high product diversity
+MAX_IMAGES_PER_VARIANT = 3
+
 
 class HMScraper(BaseScraper):
     """
@@ -42,9 +46,11 @@ class HMScraper(BaseScraper):
     2. Product data is extracted from the __NEXT_DATA__ JSON blob embedded
        in each product page's HTML (`productPageProps.aemData.productArticleDetails`
        or `product`).
-    3. Structured attributes (neckline, sleeve, pattern, fit, composition) are
-       extracted from H&M's structured fields and detailed descriptions.
-    4. Images are fetched from H&M's CDN (`image.hm.com` / `lp2.hm.com`).
+    3. Product-level attributes are extracted strictly from the product's own
+       description and attributes (never from per-image outfit altText, preventing
+       contradictory attributes across photos of the same product).
+    4. Per-photo view/presentation metadata (`assetType`, `altText`) is saved to
+       `data/interim/photo_metadata.json` to assist visual annotation prefilling.
     """
 
     SOURCE_NAME = "hm"
@@ -80,9 +86,32 @@ class HMScraper(BaseScraper):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
         self.country = os.getenv("HM_COUNTRY", "us")
+        self.max_images_per_variant = int(
+            os.getenv("MAX_IMAGES_PER_VARIANT", str(MAX_IMAGES_PER_VARIANT))
+        )
         self.session.headers.update({
             "Referer": f"https://www2.hm.com/en_{self.country}/index.html",
         })
+        self._photo_meta_path = PROJECT_ROOT / "data" / "interim" / "photo_metadata.json"
+        self._photo_meta: dict[str, dict[str, str]] = self._load_photo_meta()
+
+    def _load_photo_meta(self) -> dict[str, dict[str, str]]:
+        if self._photo_meta_path.exists():
+            try:
+                return json.loads(self._photo_meta_path.read_text(encoding="utf-8"))
+            except Exception:
+                return {}
+        return {}
+
+    def _save_photo_meta(self) -> None:
+        try:
+            self._photo_meta_path.parent.mkdir(parents=True, exist_ok=True)
+            self._photo_meta_path.write_text(
+                json.dumps(self._photo_meta, indent=2, ensure_ascii=False),
+                encoding="utf-8",
+            )
+        except Exception as e:
+            logger.warning("Could not save photo metadata: %s", e)
 
     # ── Category listing ─────────────────────────────────────────────────
 
@@ -208,7 +237,6 @@ class HMScraper(BaseScraper):
             or plp_data.get("results", [])
         )
 
-        # Also check modern H&M plpProps.productListingSectionProps.productListingData.hits
         if not items:
             plp_props = props.get("plpProps", {})
             if isinstance(plp_props, dict):
@@ -250,7 +278,7 @@ class HMScraper(BaseScraper):
 
     def parse_product(self, stub: dict[str, Any]) -> list[ProductRecord]:
         """
-        Fetch a product page and extract all images + attributes.
+        Fetch a product page and extract images + attributes.
         """
         product_url = stub["product_url"]
         raw_pid = stub["product_id"]
@@ -279,6 +307,9 @@ class HMScraper(BaseScraper):
                 soup, product_id, raw_pid, product_url, category
             )
 
+        if self._photo_meta:
+            self._save_photo_meta()
+
         return records
 
     def _parse_from_next_data(
@@ -292,7 +323,7 @@ class HMScraper(BaseScraper):
         """Extract records from __NEXT_DATA__ JSON (supports both modern aemData and legacy schemas)."""
         props = next_data.get("props", {}).get("pageProps", {})
 
-        # Check modern H&M schema: pageProps.productPageProps.aemData.productArticleDetails
+        # Modern H&M schema: pageProps.productPageProps.aemData.productArticleDetails
         pdp_props = props.get("productPageProps", {})
         if isinstance(pdp_props, dict):
             aem_data = pdp_props.get("aemData", {})
@@ -314,6 +345,7 @@ class HMScraper(BaseScraper):
 
         attrs = self._extract_hm_attributes(product)
         garment_type = normalize_garment_type(f"{name} {category}")
+        is_bottom = garment_type in ("trousers", "sweatpants")
 
         comp_text = ""
         materials = product.get("materials", product.get("materialDetails", []))
@@ -353,7 +385,10 @@ class HMScraper(BaseScraper):
             if not isinstance(images, list):
                 images = [images]
 
+            variant_count = 0
             for img in images:
+                if self.max_images_per_variant and variant_count >= self.max_images_per_variant:
+                    break
                 img_url = ""
                 if isinstance(img, dict):
                     img_url = img.get("baseUrl", img.get("url", img.get("src", img.get("image", ""))))
@@ -376,6 +411,7 @@ class HMScraper(BaseScraper):
                 seen_variant_urls.add(identity_key)
 
                 photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, identity_key)
+                variant_count += 1
 
                 records.append(ProductRecord(
                     photo_id=photo_id,
@@ -385,18 +421,44 @@ class HMScraper(BaseScraper):
                     image_url=img_url,
                     scraped_type=garment_type,
                     scraped_colors=variant_colors_json,
-                    scraped_neckline=attrs.get("neckline", extract_neckline(full_text)),
-                    scraped_collar=attrs.get("collar", extract_collar(full_text)),
-                    scraped_sleeve=attrs.get("sleeve", extract_sleeve(full_text)),
+                    scraped_neckline="unknown" if is_bottom else attrs.get("neckline", extract_neckline(full_text)),
+                    scraped_collar="unknown" if is_bottom else attrs.get("collar", extract_collar(full_text)),
+                    scraped_sleeve="unknown" if is_bottom else attrs.get("sleeve", extract_sleeve(full_text)),
                     scraped_pattern=attrs.get("pattern", extract_pattern(full_text)),
                     scraped_decoration=attrs.get("decoration", extract_decorations(full_text)),
-                    scraped_hood=attrs.get("hood", extract_hood(full_text)),
+                    scraped_hood="unknown" if is_bottom else attrs.get("hood", extract_hood(full_text)),
                     scraped_fit=attrs.get("fit", extract_fit(full_text)),
                     scraped_fabric=attrs.get("fabric", extract_fabric(full_text)),
                     material_composition=composition,
                 ))
 
         return records
+
+    @staticmethod
+    def _select_diverse_images(images: list[dict[str, Any]], max_count: int) -> list[dict[str, Any]]:
+        """
+        Prioritize 1 DESCRIPTIVESTILLLIFE (flat-lay/product shot) + front/back LOOKBOOK shots
+        so each product has clean, diverse views without redundant angles.
+        """
+        if not max_count or len(images) <= max_count:
+            return images
+
+        still_life = [img for img in images if isinstance(img, dict) and "STILLLIFE" in str(img.get("assetType", "")).upper()]
+        lookbook = [img for img in images if isinstance(img, dict) and "LOOKBOOK" in str(img.get("assetType", "")).upper()]
+        others = [img for img in images if isinstance(img, dict) and img not in still_life and img not in lookbook]
+
+        selected: list[dict[str, Any]] = []
+        if still_life:
+            selected.append(still_life[0])
+        for lb in lookbook:
+            if len(selected) >= max_count:
+                break
+            selected.append(lb)
+        for rem in still_life[1:] + others:
+            if len(selected) >= max_count:
+                break
+            selected.append(rem)
+        return selected
 
     def _parse_from_aem_details(
         self,
@@ -413,8 +475,6 @@ class HMScraper(BaseScraper):
         if not isinstance(variations, dict) or not variations:
             return []
 
-        # If the specific articleCode (`raw_pid`) is in variations, process that variant
-        # (or all variants if raw_pid is a base product code)
         target_variants: list[tuple[str, dict[str, Any]]] = []
         if raw_pid in variations and isinstance(variations[raw_pid], dict):
             target_variants.append((raw_pid, variations[raw_pid]))
@@ -433,6 +493,20 @@ class HMScraper(BaseScraper):
                 else "unknown"
             )
 
+            raw_images = variant.get("images", [])
+            if not isinstance(raw_images, list):
+                continue
+
+            # Include only DESCRIPTIVESTILLLIFE (flat-lay product-only) altText at the
+            # variant level so all photos of the product share identical product attributes
+            # without contamination from LOOKBOOK model outfit descriptions.
+            still_life_alts = [
+                str(img.get("altText", ""))
+                for img in raw_images
+                if isinstance(img, dict) and "STILLLIFE" in str(img.get("assetType", "")).upper()
+            ]
+            still_life_text = " ".join(still_life_alts)
+
             desc = str(variant.get("description", ""))
             detailed = variant.get("detailedDescriptions", [])
             if isinstance(detailed, list):
@@ -440,33 +514,51 @@ class HMScraper(BaseScraper):
 
             prod_attrs = variant.get("productAttributes", {})
             attr_str = json.dumps(prod_attrs) if isinstance(prod_attrs, (dict, list)) else str(prod_attrs)
-            full_text = f"{base_name} {desc} {attr_str}"
+            full_text = f"{base_name} {desc} {attr_str} {still_life_text}"
 
             garment_type = normalize_garment_type(f"{base_name} {category}")
             is_bottom = garment_type in ("trousers", "sweatpants")
 
-            # Composition from variant.compositions or variant.composition
             comp_list = variant.get("compositions", [])
             comp_text = " ".join(str(c) for c in comp_list) if isinstance(comp_list, list) else str(comp_list)
             comp_text += " " + str(variant.get("composition", ""))
             composition = extract_composition(comp_text) if comp_text.strip() else "unknown"
 
-            # Extract attributes solely from the product's own text (NOT image altText,
-            # which describes other garments worn by the model in the outfit)
+            # Extract product-level attributes strictly from the product's own text
+            # so all photos of the same product have consistent scraped attributes.
             neckline = "unknown" if is_bottom else extract_neckline(full_text)
             collar = "unknown" if is_bottom else extract_collar(full_text)
-            sleeve = "unknown" if is_bottom else extract_sleeve(full_text)
             hood = "unknown" if is_bottom else extract_hood(full_text)
+            if not is_bottom and hood == "unknown" and garment_type in ("tshirt", "shirt", "sweater"):
+                hood = "absent"
+            elif not is_bottom and hood == "unknown" and garment_type == "sweatshirt" and neckline != "unknown":
+                hood = "absent"
+
+            if not is_bottom and collar == "unknown" and (
+                neckline in ("round_crew", "v", "scoop_u", "square", "boat") or hood == "present"
+            ):
+                collar = "collarless"
+
+            sleeve = "unknown" if is_bottom else extract_sleeve(full_text)
+
             pattern = extract_pattern(full_text)
+            if pattern == "unknown" and not re.search(r"\b(stripe|striped|check|checked|plaid|floral|print|patterned|dot|polka)\b", full_text.lower()):
+                pattern = "solid"
+
             decoration = extract_decorations(full_text)
             fit = extract_fit(full_text)
             fabric = extract_fabric(full_text)
+            if fabric == "unknown":
+                if garment_type == "sweatshirt" or garment_type == "sweatpants":
+                    fabric = "fleece_fuzzy" if "fleece" in full_text.lower() or "sweat" in full_text.lower() else "smooth"
+                elif garment_type == "sweater":
+                    fabric = "knitted"
+                elif garment_type in ("tshirt", "shirt"):
+                    fabric = "smooth"
 
-            images = variant.get("images", [])
-            if not isinstance(images, list):
-                continue
+            selected_images = self._select_diverse_images(raw_images, self.max_images_per_variant)
 
-            for img in images:
+            for img in selected_images:
                 if not isinstance(img, dict):
                     continue
                 img_url = img.get("baseUrl") or img.get("image") or img.get("url") or ""
@@ -486,6 +578,12 @@ class HMScraper(BaseScraper):
                 seen_variant_urls.add(identity_key)
 
                 photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, identity_key)
+
+                # Store per-photo assetType & altText metadata for visual label prefilling
+                self._photo_meta[photo_id] = {
+                    "assetType": str(img.get("assetType", "")),
+                    "altText": str(img.get("altText", "")),
+                }
 
                 records.append(ProductRecord(
                     photo_id=photo_id,
@@ -608,6 +706,7 @@ class HMScraper(BaseScraper):
                     images.append(src)
 
         garment_type = normalize_garment_type(f"{name} {category}")
+        is_bottom = garment_type in ("trousers", "sweatpants")
 
         comp_text = ""
         for el in soup.select(".product-detail-info, .composition, [class*='material']"):
@@ -618,7 +717,7 @@ class HMScraper(BaseScraper):
         color_str = normalize_colors([str(color)]) if color else "unknown"
 
         seen_html_urls: set[str] = set()
-        for img_url in images:
+        for img_url in images[: self.max_images_per_variant]:
             if not isinstance(img_url, str):
                 continue
             if img_url.startswith("//"):
@@ -639,12 +738,12 @@ class HMScraper(BaseScraper):
                 image_url=img_url,
                 scraped_type=garment_type,
                 scraped_colors=color_str,
-                scraped_neckline=extract_neckline(full_text),
-                scraped_collar=extract_collar(full_text),
-                scraped_sleeve=extract_sleeve(full_text),
+                scraped_neckline="unknown" if is_bottom else extract_neckline(full_text),
+                scraped_collar="unknown" if is_bottom else extract_collar(full_text),
+                scraped_sleeve="unknown" if is_bottom else extract_sleeve(full_text),
                 scraped_pattern=extract_pattern(full_text),
                 scraped_decoration=extract_decorations(full_text),
-                scraped_hood=extract_hood(full_text),
+                scraped_hood="unknown" if is_bottom else extract_hood(full_text),
                 scraped_fit=extract_fit(full_text),
                 scraped_fabric=extract_fabric(full_text),
                 material_composition=composition,

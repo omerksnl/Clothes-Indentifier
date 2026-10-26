@@ -1,482 +1,977 @@
 photo_id,feature,label,coords,status
-hm_1351028007_64648a2139,garment_type,trousers,null,unreviewed
-hm_1351028007_64648a2139,neckline_shape,unknown,null,unreviewed
-hm_1351028007_64648a2139,collar_shape,unknown,null,unreviewed
-hm_1351028007_64648a2139,sleeve_length,unknown,null,unreviewed
-hm_1351028007_64648a2139,pattern,solid,null,unreviewed
-hm_1351028007_64648a2139,decoration,unknown,null,unreviewed
-hm_1351028007_64648a2139,hood,unknown,null,unreviewed
-hm_1351028007_64648a2139,fit,relaxed,null,unreviewed
-hm_1351028007_64648a2139,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_64648a2139,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_64648a2139,image_view,unknown,null,unreviewed
-hm_1351028007_64648a2139,presentation,unknown,null,unreviewed
-hm_1351028007_64648a2139,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1351028007_884ecfa2cd,garment_type,trousers,null,unreviewed
-hm_1351028007_884ecfa2cd,neckline_shape,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,collar_shape,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,sleeve_length,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,pattern,solid,null,unreviewed
-hm_1351028007_884ecfa2cd,decoration,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,hood,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,fit,relaxed,null,unreviewed
-hm_1351028007_884ecfa2cd,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_884ecfa2cd,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_884ecfa2cd,image_view,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,presentation,unknown,null,unreviewed
-hm_1351028007_884ecfa2cd,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1351028007_5d42b5bb37,garment_type,trousers,null,unreviewed
-hm_1351028007_5d42b5bb37,neckline_shape,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,collar_shape,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,sleeve_length,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,pattern,solid,null,unreviewed
-hm_1351028007_5d42b5bb37,decoration,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,hood,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,fit,relaxed,null,unreviewed
-hm_1351028007_5d42b5bb37,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_5d42b5bb37,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_5d42b5bb37,image_view,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,presentation,unknown,null,unreviewed
-hm_1351028007_5d42b5bb37,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1351028007_ae0218a719,garment_type,trousers,null,unreviewed
-hm_1351028007_ae0218a719,neckline_shape,unknown,null,unreviewed
-hm_1351028007_ae0218a719,collar_shape,unknown,null,unreviewed
-hm_1351028007_ae0218a719,sleeve_length,unknown,null,unreviewed
-hm_1351028007_ae0218a719,pattern,solid,null,unreviewed
-hm_1351028007_ae0218a719,decoration,unknown,null,unreviewed
-hm_1351028007_ae0218a719,hood,unknown,null,unreviewed
-hm_1351028007_ae0218a719,fit,relaxed,null,unreviewed
-hm_1351028007_ae0218a719,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_ae0218a719,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_ae0218a719,image_view,unknown,null,unreviewed
-hm_1351028007_ae0218a719,presentation,unknown,null,unreviewed
-hm_1351028007_ae0218a719,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1351028007_deefe0949c,garment_type,trousers,null,unreviewed
-hm_1351028007_deefe0949c,neckline_shape,unknown,null,unreviewed
-hm_1351028007_deefe0949c,collar_shape,unknown,null,unreviewed
-hm_1351028007_deefe0949c,sleeve_length,unknown,null,unreviewed
-hm_1351028007_deefe0949c,pattern,solid,null,unreviewed
-hm_1351028007_deefe0949c,decoration,unknown,null,unreviewed
-hm_1351028007_deefe0949c,hood,unknown,null,unreviewed
-hm_1351028007_deefe0949c,fit,relaxed,null,unreviewed
-hm_1351028007_deefe0949c,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_deefe0949c,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_deefe0949c,image_view,unknown,null,unreviewed
-hm_1351028007_deefe0949c,presentation,unknown,null,unreviewed
-hm_1351028007_deefe0949c,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1351028007_bb6f2b0883,garment_type,trousers,null,unreviewed
-hm_1351028007_bb6f2b0883,neckline_shape,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,collar_shape,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,sleeve_length,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,pattern,solid,null,unreviewed
-hm_1351028007_bb6f2b0883,decoration,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,hood,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,fit,relaxed,null,unreviewed
-hm_1351028007_bb6f2b0883,fabric_appearance,knitted,null,unreviewed
-hm_1351028007_bb6f2b0883,material_composition,"[{""fiber"": ""polyester"", ""percent"": 69}, {""fiber"": ""cotton"", ""percent"": 31}]",null,unreviewed
-hm_1351028007_bb6f2b0883,image_view,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,presentation,unknown,null,unreviewed
-hm_1351028007_bb6f2b0883,color,"{""source_name"": ""dark gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_e394344a84,garment_type,sweatpants,null,unreviewed
-hm_1374243001_e394344a84,neckline_shape,unknown,null,unreviewed
-hm_1374243001_e394344a84,collar_shape,unknown,null,unreviewed
-hm_1374243001_e394344a84,sleeve_length,unknown,null,unreviewed
-hm_1374243001_e394344a84,pattern,solid,null,unreviewed
-hm_1374243001_e394344a84,decoration,unknown,null,unreviewed
-hm_1374243001_e394344a84,hood,unknown,null,unreviewed
-hm_1374243001_e394344a84,fit,relaxed,null,unreviewed
-hm_1374243001_e394344a84,fabric_appearance,unknown,null,unreviewed
-hm_1374243001_e394344a84,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_e394344a84,image_view,unknown,null,unreviewed
-hm_1374243001_e394344a84,presentation,unknown,null,unreviewed
-hm_1374243001_e394344a84,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_ecbe749be7,garment_type,sweatpants,null,unreviewed
-hm_1374243001_ecbe749be7,neckline_shape,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,collar_shape,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,sleeve_length,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,pattern,solid,null,unreviewed
-hm_1374243001_ecbe749be7,decoration,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,hood,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,fit,relaxed,null,unreviewed
-hm_1374243001_ecbe749be7,fabric_appearance,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_ecbe749be7,image_view,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,presentation,unknown,null,unreviewed
-hm_1374243001_ecbe749be7,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_e3335679c8,garment_type,sweatpants,null,unreviewed
-hm_1374243001_e3335679c8,neckline_shape,unknown,null,unreviewed
-hm_1374243001_e3335679c8,collar_shape,unknown,null,unreviewed
-hm_1374243001_e3335679c8,sleeve_length,unknown,null,unreviewed
-hm_1374243001_e3335679c8,pattern,solid,null,unreviewed
-hm_1374243001_e3335679c8,decoration,unknown,null,unreviewed
-hm_1374243001_e3335679c8,hood,unknown,null,unreviewed
-hm_1374243001_e3335679c8,fit,relaxed,null,unreviewed
-hm_1374243001_e3335679c8,fabric_appearance,smooth,null,unreviewed
-hm_1374243001_e3335679c8,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_e3335679c8,image_view,unknown,null,unreviewed
-hm_1374243001_e3335679c8,presentation,unknown,null,unreviewed
-hm_1374243001_e3335679c8,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_7840d0b3d7,garment_type,sweatpants,null,unreviewed
-hm_1374243001_7840d0b3d7,neckline_shape,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,collar_shape,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,sleeve_length,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,pattern,solid,null,unreviewed
-hm_1374243001_7840d0b3d7,decoration,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,hood,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,fit,relaxed,null,unreviewed
-hm_1374243001_7840d0b3d7,fabric_appearance,fleece_fuzzy,null,unreviewed
-hm_1374243001_7840d0b3d7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_7840d0b3d7,image_view,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,presentation,unknown,null,unreviewed
-hm_1374243001_7840d0b3d7,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_6bd9c704fa,garment_type,sweatpants,null,unreviewed
-hm_1374243001_6bd9c704fa,neckline_shape,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,collar_shape,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,sleeve_length,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,pattern,solid,null,unreviewed
-hm_1374243001_6bd9c704fa,decoration,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,hood,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,fit,relaxed,null,unreviewed
-hm_1374243001_6bd9c704fa,fabric_appearance,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_6bd9c704fa,image_view,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,presentation,unknown,null,unreviewed
-hm_1374243001_6bd9c704fa,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_36d5fc8e0f,garment_type,sweatpants,null,unreviewed
-hm_1374243001_36d5fc8e0f,neckline_shape,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,collar_shape,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,sleeve_length,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,pattern,solid,null,unreviewed
-hm_1374243001_36d5fc8e0f,decoration,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,hood,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,fit,relaxed,null,unreviewed
-hm_1374243001_36d5fc8e0f,fabric_appearance,smooth,null,unreviewed
-hm_1374243001_36d5fc8e0f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_36d5fc8e0f,image_view,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,presentation,unknown,null,unreviewed
-hm_1374243001_36d5fc8e0f,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374243001_92bce32c8a,garment_type,sweatpants,null,unreviewed
-hm_1374243001_92bce32c8a,neckline_shape,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,collar_shape,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,sleeve_length,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,pattern,solid,null,unreviewed
-hm_1374243001_92bce32c8a,decoration,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,hood,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,fit,relaxed,null,unreviewed
-hm_1374243001_92bce32c8a,fabric_appearance,knitted,null,unreviewed
-hm_1374243001_92bce32c8a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,unreviewed
-hm_1374243001_92bce32c8a,image_view,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,presentation,unknown,null,unreviewed
-hm_1374243001_92bce32c8a,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_551d92265c,garment_type,sweater,null,unreviewed
-hm_1341531002_551d92265c,neckline_shape,unknown,null,unreviewed
-hm_1341531002_551d92265c,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_551d92265c,sleeve_length,long,null,unreviewed
-hm_1341531002_551d92265c,pattern,checked,null,unreviewed
-hm_1341531002_551d92265c,decoration,unknown,null,unreviewed
-hm_1341531002_551d92265c,hood,unknown,null,unreviewed
-hm_1341531002_551d92265c,fit,regular,null,unreviewed
-hm_1341531002_551d92265c,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_551d92265c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_551d92265c,image_view,unknown,null,unreviewed
-hm_1341531002_551d92265c,presentation,unknown,null,unreviewed
-hm_1341531002_551d92265c,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_faabb6ae6c,garment_type,sweater,null,unreviewed
-hm_1341531002_faabb6ae6c,neckline_shape,unknown,null,unreviewed
-hm_1341531002_faabb6ae6c,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_faabb6ae6c,sleeve_length,long,null,unreviewed
-hm_1341531002_faabb6ae6c,pattern,checked,null,unreviewed
-hm_1341531002_faabb6ae6c,decoration,unknown,null,unreviewed
-hm_1341531002_faabb6ae6c,hood,unknown,null,unreviewed
-hm_1341531002_faabb6ae6c,fit,regular,null,unreviewed
-hm_1341531002_faabb6ae6c,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_faabb6ae6c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_faabb6ae6c,image_view,unknown,null,unreviewed
-hm_1341531002_faabb6ae6c,presentation,unknown,null,unreviewed
-hm_1341531002_faabb6ae6c,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_99ccc4c2d4,garment_type,sweater,null,unreviewed
-hm_1341531002_99ccc4c2d4,neckline_shape,unknown,null,unreviewed
-hm_1341531002_99ccc4c2d4,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_99ccc4c2d4,sleeve_length,long,null,unreviewed
-hm_1341531002_99ccc4c2d4,pattern,checked,null,unreviewed
-hm_1341531002_99ccc4c2d4,decoration,unknown,null,unreviewed
-hm_1341531002_99ccc4c2d4,hood,unknown,null,unreviewed
-hm_1341531002_99ccc4c2d4,fit,regular,null,unreviewed
-hm_1341531002_99ccc4c2d4,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_99ccc4c2d4,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_99ccc4c2d4,image_view,unknown,null,unreviewed
-hm_1341531002_99ccc4c2d4,presentation,unknown,null,unreviewed
-hm_1341531002_99ccc4c2d4,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_96070312a1,garment_type,sweater,null,unreviewed
-hm_1341531002_96070312a1,neckline_shape,unknown,null,unreviewed
-hm_1341531002_96070312a1,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_96070312a1,sleeve_length,long,null,unreviewed
-hm_1341531002_96070312a1,pattern,solid,null,unreviewed
-hm_1341531002_96070312a1,decoration,unknown,null,unreviewed
-hm_1341531002_96070312a1,hood,unknown,null,unreviewed
-hm_1341531002_96070312a1,fit,regular,null,unreviewed
-hm_1341531002_96070312a1,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_96070312a1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_96070312a1,image_view,unknown,null,unreviewed
-hm_1341531002_96070312a1,presentation,unknown,null,unreviewed
-hm_1341531002_96070312a1,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_b9d649813b,garment_type,sweater,null,unreviewed
-hm_1341531002_b9d649813b,neckline_shape,unknown,null,unreviewed
-hm_1341531002_b9d649813b,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_b9d649813b,sleeve_length,long,null,unreviewed
-hm_1341531002_b9d649813b,pattern,solid,null,unreviewed
-hm_1341531002_b9d649813b,decoration,unknown,null,unreviewed
-hm_1341531002_b9d649813b,hood,unknown,null,unreviewed
-hm_1341531002_b9d649813b,fit,regular,null,unreviewed
-hm_1341531002_b9d649813b,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_b9d649813b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_b9d649813b,image_view,unknown,null,unreviewed
-hm_1341531002_b9d649813b,presentation,unknown,null,unreviewed
-hm_1341531002_b9d649813b,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1341531002_b747fe5340,garment_type,sweater,null,unreviewed
-hm_1341531002_b747fe5340,neckline_shape,unknown,null,unreviewed
-hm_1341531002_b747fe5340,collar_shape,stand_collar,null,unreviewed
-hm_1341531002_b747fe5340,sleeve_length,long,null,unreviewed
-hm_1341531002_b747fe5340,pattern,solid,null,unreviewed
-hm_1341531002_b747fe5340,decoration,unknown,null,unreviewed
-hm_1341531002_b747fe5340,hood,unknown,null,unreviewed
-hm_1341531002_b747fe5340,fit,regular,null,unreviewed
-hm_1341531002_b747fe5340,fabric_appearance,knitted,null,unreviewed
-hm_1341531002_b747fe5340,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,unreviewed
-hm_1341531002_b747fe5340,image_view,unknown,null,unreviewed
-hm_1341531002_b747fe5340,presentation,unknown,null,unreviewed
-hm_1341531002_b747fe5340,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_0579541001_1410061921,garment_type,sweater,null,unreviewed
-hm_0579541001_1410061921,neckline_shape,unknown,null,unreviewed
-hm_0579541001_1410061921,collar_shape,unknown,null,unreviewed
-hm_0579541001_1410061921,sleeve_length,long,null,unreviewed
-hm_0579541001_1410061921,pattern,solid,null,unreviewed
-hm_0579541001_1410061921,decoration,unknown,null,unreviewed
-hm_0579541001_1410061921,hood,unknown,null,unreviewed
-hm_0579541001_1410061921,fit,regular,null,unreviewed
-hm_0579541001_1410061921,fabric_appearance,knitted,null,unreviewed
-hm_0579541001_1410061921,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
-hm_0579541001_1410061921,image_view,unknown,null,unreviewed
-hm_0579541001_1410061921,presentation,unknown,null,unreviewed
-hm_0579541001_1410061921,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_0579541001_5b65154abe,garment_type,sweater,null,unreviewed
-hm_0579541001_5b65154abe,neckline_shape,round_crew,null,unreviewed
-hm_0579541001_5b65154abe,collar_shape,unknown,null,unreviewed
-hm_0579541001_5b65154abe,sleeve_length,long,null,unreviewed
-hm_0579541001_5b65154abe,pattern,solid,null,unreviewed
-hm_0579541001_5b65154abe,decoration,unknown,null,unreviewed
-hm_0579541001_5b65154abe,hood,unknown,null,unreviewed
-hm_0579541001_5b65154abe,fit,regular,null,unreviewed
-hm_0579541001_5b65154abe,fabric_appearance,knitted,null,unreviewed
-hm_0579541001_5b65154abe,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
-hm_0579541001_5b65154abe,image_view,unknown,null,unreviewed
-hm_0579541001_5b65154abe,presentation,unknown,null,unreviewed
-hm_0579541001_5b65154abe,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_0579541001_ca041acce0,garment_type,sweater,null,unreviewed
-hm_0579541001_ca041acce0,neckline_shape,unknown,null,unreviewed
-hm_0579541001_ca041acce0,collar_shape,unknown,null,unreviewed
-hm_0579541001_ca041acce0,sleeve_length,long,null,unreviewed
-hm_0579541001_ca041acce0,pattern,solid,null,unreviewed
-hm_0579541001_ca041acce0,decoration,unknown,null,unreviewed
-hm_0579541001_ca041acce0,hood,unknown,null,unreviewed
-hm_0579541001_ca041acce0,fit,regular,null,unreviewed
-hm_0579541001_ca041acce0,fabric_appearance,knitted,null,unreviewed
-hm_0579541001_ca041acce0,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
-hm_0579541001_ca041acce0,image_view,unknown,null,unreviewed
-hm_0579541001_ca041acce0,presentation,unknown,null,unreviewed
-hm_0579541001_ca041acce0,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_0579541001_c9b2cfa119,garment_type,sweater,null,unreviewed
-hm_0579541001_c9b2cfa119,neckline_shape,round_crew,null,unreviewed
-hm_0579541001_c9b2cfa119,collar_shape,unknown,null,unreviewed
-hm_0579541001_c9b2cfa119,sleeve_length,long,null,unreviewed
-hm_0579541001_c9b2cfa119,pattern,solid,null,unreviewed
-hm_0579541001_c9b2cfa119,decoration,unknown,null,unreviewed
-hm_0579541001_c9b2cfa119,hood,unknown,null,unreviewed
-hm_0579541001_c9b2cfa119,fit,regular,null,unreviewed
-hm_0579541001_c9b2cfa119,fabric_appearance,knitted,null,unreviewed
-hm_0579541001_c9b2cfa119,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
-hm_0579541001_c9b2cfa119,image_view,unknown,null,unreviewed
-hm_0579541001_c9b2cfa119,presentation,unknown,null,unreviewed
-hm_0579541001_c9b2cfa119,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_0579541001_3268f5f672,garment_type,sweater,null,unreviewed
-hm_0579541001_3268f5f672,neckline_shape,unknown,null,unreviewed
-hm_0579541001_3268f5f672,collar_shape,unknown,null,unreviewed
-hm_0579541001_3268f5f672,sleeve_length,long,null,unreviewed
-hm_0579541001_3268f5f672,pattern,solid,null,unreviewed
-hm_0579541001_3268f5f672,decoration,unknown,null,unreviewed
-hm_0579541001_3268f5f672,hood,unknown,null,unreviewed
-hm_0579541001_3268f5f672,fit,regular,null,unreviewed
-hm_0579541001_3268f5f672,fabric_appearance,knitted,null,unreviewed
-hm_0579541001_3268f5f672,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,unreviewed
-hm_0579541001_3268f5f672,image_view,unknown,null,unreviewed
-hm_0579541001_3268f5f672,presentation,unknown,null,unreviewed
-hm_0579541001_3268f5f672,color,"{""source_name"": ""black"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_cb3c93838e,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_cb3c93838e,neckline_shape,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,collar_shape,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,sleeve_length,long,null,unreviewed
-hm_1304459014_cb3c93838e,pattern,solid,null,unreviewed
-hm_1304459014_cb3c93838e,decoration,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,hood,present,null,unreviewed
-hm_1304459014_cb3c93838e,fit,relaxed,null,unreviewed
-hm_1304459014_cb3c93838e,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_cb3c93838e,image_view,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,presentation,unknown,null,unreviewed
-hm_1304459014_cb3c93838e,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_2ac17b7c47,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_2ac17b7c47,neckline_shape,unknown,null,unreviewed
-hm_1304459014_2ac17b7c47,collar_shape,unknown,null,unreviewed
-hm_1304459014_2ac17b7c47,sleeve_length,long,null,unreviewed
-hm_1304459014_2ac17b7c47,pattern,solid,null,unreviewed
-hm_1304459014_2ac17b7c47,decoration,unknown,null,unreviewed
-hm_1304459014_2ac17b7c47,hood,present,null,unreviewed
-hm_1304459014_2ac17b7c47,fit,relaxed,null,unreviewed
-hm_1304459014_2ac17b7c47,fabric_appearance,ribbed,null,unreviewed
-hm_1304459014_2ac17b7c47,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_2ac17b7c47,image_view,unknown,null,unreviewed
-hm_1304459014_2ac17b7c47,presentation,unknown,null,unreviewed
-hm_1304459014_2ac17b7c47,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_e92e0d7db1,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_e92e0d7db1,neckline_shape,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,collar_shape,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,sleeve_length,long,null,unreviewed
-hm_1304459014_e92e0d7db1,pattern,solid,null,unreviewed
-hm_1304459014_e92e0d7db1,decoration,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,hood,present,null,unreviewed
-hm_1304459014_e92e0d7db1,fit,relaxed,null,unreviewed
-hm_1304459014_e92e0d7db1,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_e92e0d7db1,image_view,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,presentation,unknown,null,unreviewed
-hm_1304459014_e92e0d7db1,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_e1aafe7c0d,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_e1aafe7c0d,neckline_shape,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,collar_shape,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,sleeve_length,long,null,unreviewed
-hm_1304459014_e1aafe7c0d,pattern,solid,null,unreviewed
-hm_1304459014_e1aafe7c0d,decoration,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,hood,present,null,unreviewed
-hm_1304459014_e1aafe7c0d,fit,relaxed,null,unreviewed
-hm_1304459014_e1aafe7c0d,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_e1aafe7c0d,image_view,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,presentation,unknown,null,unreviewed
-hm_1304459014_e1aafe7c0d,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_657ebb2434,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_657ebb2434,neckline_shape,unknown,null,unreviewed
-hm_1304459014_657ebb2434,collar_shape,unknown,null,unreviewed
-hm_1304459014_657ebb2434,sleeve_length,long,null,unreviewed
-hm_1304459014_657ebb2434,pattern,solid,null,unreviewed
-hm_1304459014_657ebb2434,decoration,unknown,null,unreviewed
-hm_1304459014_657ebb2434,hood,present,null,unreviewed
-hm_1304459014_657ebb2434,fit,relaxed,null,unreviewed
-hm_1304459014_657ebb2434,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_657ebb2434,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_657ebb2434,image_view,unknown,null,unreviewed
-hm_1304459014_657ebb2434,presentation,unknown,null,unreviewed
-hm_1304459014_657ebb2434,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_b2c6fa146b,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_b2c6fa146b,neckline_shape,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,collar_shape,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,sleeve_length,long,null,unreviewed
-hm_1304459014_b2c6fa146b,pattern,solid,null,unreviewed
-hm_1304459014_b2c6fa146b,decoration,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,hood,present,null,unreviewed
-hm_1304459014_b2c6fa146b,fit,relaxed,null,unreviewed
-hm_1304459014_b2c6fa146b,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_b2c6fa146b,image_view,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,presentation,unknown,null,unreviewed
-hm_1304459014_b2c6fa146b,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1304459014_d0971fecab,garment_type,sweatshirt,null,unreviewed
-hm_1304459014_d0971fecab,neckline_shape,unknown,null,unreviewed
-hm_1304459014_d0971fecab,collar_shape,unknown,null,unreviewed
-hm_1304459014_d0971fecab,sleeve_length,long,null,unreviewed
-hm_1304459014_d0971fecab,pattern,solid,null,unreviewed
-hm_1304459014_d0971fecab,decoration,unknown,null,unreviewed
-hm_1304459014_d0971fecab,hood,present,null,unreviewed
-hm_1304459014_d0971fecab,fit,relaxed,null,unreviewed
-hm_1304459014_d0971fecab,fabric_appearance,unknown,null,unreviewed
-hm_1304459014_d0971fecab,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1304459014_d0971fecab,image_view,unknown,null,unreviewed
-hm_1304459014_d0971fecab,presentation,unknown,null,unreviewed
-hm_1304459014_d0971fecab,color,"{""source_name"": ""gray melange"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_d8f68e7645,garment_type,tshirt,null,unreviewed
-hm_1374241003_d8f68e7645,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_d8f68e7645,collar_shape,unknown,null,unreviewed
-hm_1374241003_d8f68e7645,sleeve_length,long,null,unreviewed
-hm_1374241003_d8f68e7645,pattern,solid,null,unreviewed
-hm_1374241003_d8f68e7645,decoration,unknown,null,unreviewed
-hm_1374241003_d8f68e7645,hood,unknown,null,unreviewed
-hm_1374241003_d8f68e7645,fit,relaxed,null,unreviewed
-hm_1374241003_d8f68e7645,fabric_appearance,knitted,null,unreviewed
-hm_1374241003_d8f68e7645,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_d8f68e7645,image_view,unknown,null,unreviewed
-hm_1374241003_d8f68e7645,presentation,unknown,null,unreviewed
-hm_1374241003_d8f68e7645,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_e5a075434b,garment_type,tshirt,null,unreviewed
-hm_1374241003_e5a075434b,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_e5a075434b,collar_shape,unknown,null,unreviewed
-hm_1374241003_e5a075434b,sleeve_length,long,null,unreviewed
-hm_1374241003_e5a075434b,pattern,solid,null,unreviewed
-hm_1374241003_e5a075434b,decoration,unknown,null,unreviewed
-hm_1374241003_e5a075434b,hood,unknown,null,unreviewed
-hm_1374241003_e5a075434b,fit,relaxed,null,unreviewed
-hm_1374241003_e5a075434b,fabric_appearance,knitted,null,unreviewed
-hm_1374241003_e5a075434b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_e5a075434b,image_view,unknown,null,unreviewed
-hm_1374241003_e5a075434b,presentation,unknown,null,unreviewed
-hm_1374241003_e5a075434b,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_8d91fb3263,garment_type,tshirt,null,unreviewed
-hm_1374241003_8d91fb3263,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_8d91fb3263,collar_shape,unknown,null,unreviewed
-hm_1374241003_8d91fb3263,sleeve_length,long,null,unreviewed
-hm_1374241003_8d91fb3263,pattern,solid,null,unreviewed
-hm_1374241003_8d91fb3263,decoration,unknown,null,unreviewed
-hm_1374241003_8d91fb3263,hood,unknown,null,unreviewed
-hm_1374241003_8d91fb3263,fit,relaxed,null,unreviewed
-hm_1374241003_8d91fb3263,fabric_appearance,knitted,null,unreviewed
-hm_1374241003_8d91fb3263,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_8d91fb3263,image_view,unknown,null,unreviewed
-hm_1374241003_8d91fb3263,presentation,unknown,null,unreviewed
-hm_1374241003_8d91fb3263,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_779aecbb02,garment_type,tshirt,null,unreviewed
-hm_1374241003_779aecbb02,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_779aecbb02,collar_shape,unknown,null,unreviewed
-hm_1374241003_779aecbb02,sleeve_length,long,null,unreviewed
-hm_1374241003_779aecbb02,pattern,solid,null,unreviewed
-hm_1374241003_779aecbb02,decoration,unknown,null,unreviewed
-hm_1374241003_779aecbb02,hood,unknown,null,unreviewed
-hm_1374241003_779aecbb02,fit,relaxed,null,unreviewed
-hm_1374241003_779aecbb02,fabric_appearance,smooth,null,unreviewed
-hm_1374241003_779aecbb02,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_779aecbb02,image_view,unknown,null,unreviewed
-hm_1374241003_779aecbb02,presentation,unknown,null,unreviewed
-hm_1374241003_779aecbb02,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_794cd42db1,garment_type,tshirt,null,unreviewed
-hm_1374241003_794cd42db1,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_794cd42db1,collar_shape,unknown,null,unreviewed
-hm_1374241003_794cd42db1,sleeve_length,long,null,unreviewed
-hm_1374241003_794cd42db1,pattern,solid,null,unreviewed
-hm_1374241003_794cd42db1,decoration,unknown,null,unreviewed
-hm_1374241003_794cd42db1,hood,unknown,null,unreviewed
-hm_1374241003_794cd42db1,fit,relaxed,null,unreviewed
-hm_1374241003_794cd42db1,fabric_appearance,knitted,null,unreviewed
-hm_1374241003_794cd42db1,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_794cd42db1,image_view,unknown,null,unreviewed
-hm_1374241003_794cd42db1,presentation,unknown,null,unreviewed
-hm_1374241003_794cd42db1,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
-hm_1374241003_b974f2672e,garment_type,tshirt,null,unreviewed
-hm_1374241003_b974f2672e,neckline_shape,round_crew,null,unreviewed
-hm_1374241003_b974f2672e,collar_shape,unknown,null,unreviewed
-hm_1374241003_b974f2672e,sleeve_length,long,null,unreviewed
-hm_1374241003_b974f2672e,pattern,solid,null,unreviewed
-hm_1374241003_b974f2672e,decoration,unknown,null,unreviewed
-hm_1374241003_b974f2672e,hood,unknown,null,unreviewed
-hm_1374241003_b974f2672e,fit,relaxed,null,unreviewed
-hm_1374241003_b974f2672e,fabric_appearance,knitted,null,unreviewed
-hm_1374241003_b974f2672e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 81}, {""fiber"": ""rayon"", ""percent"": 13}, {""fiber"": ""spandex"", ""percent"": 6}]",null,unreviewed
-hm_1374241003_b974f2672e,image_view,unknown,null,unreviewed
-hm_1374241003_b974f2672e,presentation,unknown,null,unreviewed
-hm_1374241003_b974f2672e,color,"{""source_name"": ""cream"", ""priority"": ""unknown"", ""rgb"": ""unknown""}",null,unreviewed
+hm_1374241003_794cd42db1,garment_type,tshirt,null,ai_checked
+hm_1374241003_794cd42db1,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [27, 26, 30, 9]}",ai_checked
+hm_1374241003_794cd42db1,collar_shape,collarless,null,ai_checked
+hm_1374241003_794cd42db1,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [8, 30, 15, 21]}",ai_checked
+hm_1374241003_794cd42db1,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [63, 30, 15, 21]}",ai_checked
+hm_1374241003_794cd42db1,pattern,solid,null,ai_checked
+hm_1374241003_794cd42db1,decoration,none,null,ai_checked
+hm_1374241003_794cd42db1,hood,absent,null,ai_checked
+hm_1374241003_794cd42db1,fit,relaxed,null,ai_checked
+hm_1374241003_794cd42db1,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [29, 42, 28, 15]}",ai_checked
+hm_1374241003_794cd42db1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1374241003_794cd42db1,image_view,front,null,ai_checked
+hm_1374241003_794cd42db1,presentation,flat_lay,null,ai_checked
+hm_1374241003_794cd42db1,color,"{""priority"": 1, ""rgb"": [233, 234, 228]}","{""type"": ""point"", ""point"": [38, 25]}",ai_checked
+hm_1374241003_d8f68e7645,garment_type,tshirt,null,ai_checked
+hm_1374241003_d8f68e7645,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [33, 9, 27, 16]}",ai_checked
+hm_1374241003_d8f68e7645,collar_shape,collarless,null,ai_checked
+hm_1374241003_d8f68e7645,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [16, 17, 13, 38]}",ai_checked
+hm_1374241003_d8f68e7645,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [65, 17, 13, 38]}",ai_checked
+hm_1374241003_d8f68e7645,pattern,solid,null,ai_checked
+hm_1374241003_d8f68e7645,decoration,none,null,ai_checked
+hm_1374241003_d8f68e7645,hood,absent,null,ai_checked
+hm_1374241003_d8f68e7645,fit,relaxed,null,ai_checked
+hm_1374241003_d8f68e7645,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [34, 38, 24, 27]}",ai_checked
+hm_1374241003_d8f68e7645,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1374241003_d8f68e7645,image_view,front,null,ai_checked
+hm_1374241003_d8f68e7645,presentation,model,null,ai_checked
+hm_1374241003_d8f68e7645,color,"{""priority"": 1, ""rgb"": [211, 211, 205]}","{""type"": ""point"", ""point"": [34, 36]}",ai_checked
+hm_1374241003_e5a075434b,garment_type,tshirt,null,ai_checked
+hm_1374241003_e5a075434b,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [49, 12, 29, 14]}",ai_checked
+hm_1374241003_e5a075434b,collar_shape,collarless,null,ai_checked
+hm_1374241003_e5a075434b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [30, 18, 14, 34]}",ai_checked
+hm_1374241003_e5a075434b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [84, 18, 14, 34]}",ai_checked
+hm_1374241003_e5a075434b,pattern,solid,null,ai_checked
+hm_1374241003_e5a075434b,decoration,none,null,ai_checked
+hm_1374241003_e5a075434b,hood,absent,null,ai_checked
+hm_1374241003_e5a075434b,fit,relaxed,null,ai_checked
+hm_1374241003_e5a075434b,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [50, 37, 27, 24]}",ai_checked
+hm_1374241003_e5a075434b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1374241003_e5a075434b,image_view,front,null,ai_checked
+hm_1374241003_e5a075434b,presentation,model,null,ai_checked
+hm_1374241003_e5a075434b,color,"{""priority"": 1, ""rgb"": [34, 45, 57]}","{""type"": ""point"", ""point"": [52, 50]}",ai_checked
+hm_1374241003_e5a075434b,color,"{""priority"": 2, ""rgb"": [211, 211, 208]}","{""type"": ""point"", ""point"": [48, 37]}",ai_checked
+hm_0945531012_bcf8ccf015,garment_type,tshirt,null,ai_checked
+hm_0945531012_bcf8ccf015,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [32, 28, 30, 9]}",ai_checked
+hm_0945531012_bcf8ccf015,collar_shape,collarless,null,ai_checked
+hm_0945531012_bcf8ccf015,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [13, 32, 15, 21]}",ai_checked
+hm_0945531012_bcf8ccf015,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [68, 32, 15, 21]}",ai_checked
+hm_0945531012_bcf8ccf015,pattern,solid,null,ai_checked
+hm_0945531012_bcf8ccf015,decoration,none,null,ai_checked
+hm_0945531012_bcf8ccf015,hood,absent,null,ai_checked
+hm_0945531012_bcf8ccf015,fit,regular,null,ai_checked
+hm_0945531012_bcf8ccf015,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [34, 43, 28, 15]}",ai_checked
+hm_0945531012_bcf8ccf015,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0945531012_bcf8ccf015,image_view,front,null,ai_checked
+hm_0945531012_bcf8ccf015,presentation,flat_lay,null,ai_checked
+hm_0945531012_bcf8ccf015,color,"{""priority"": 1, ""rgb"": [17, 15, 19]}","{""type"": ""point"", ""point"": [64, 27]}",ai_checked
+hm_0945531012_0a0e61d031,garment_type,tshirt,null,ai_checked
+hm_0945531012_0a0e61d031,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [28, 5, 42, 17]}",ai_checked
+hm_0945531012_0a0e61d031,collar_shape,collarless,null,ai_checked
+hm_0945531012_0a0e61d031,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [2, 13, 21, 40]}",ai_checked
+hm_0945531012_0a0e61d031,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [77, 13, 21, 40]}",ai_checked
+hm_0945531012_0a0e61d031,pattern,solid,null,ai_checked
+hm_0945531012_0a0e61d031,decoration,none,null,ai_checked
+hm_0945531012_0a0e61d031,hood,absent,null,ai_checked
+hm_0945531012_0a0e61d031,fit,regular,null,ai_checked
+hm_0945531012_0a0e61d031,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_0945531012_0a0e61d031,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0945531012_0a0e61d031,image_view,front,null,ai_checked
+hm_0945531012_0a0e61d031,presentation,model,null,ai_checked
+hm_0945531012_0a0e61d031,color,"{""priority"": 1, ""rgb"": [19, 19, 21]}","{""type"": ""point"", ""point"": [72, 25]}",ai_checked
+hm_0685816001_80c6096647,garment_type,tshirt,null,ai_checked
+hm_0685816001_80c6096647,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [25, 24, 23, 10]}",ai_checked
+hm_0685816001_80c6096647,collar_shape,collarless,null,ai_checked
+hm_0685816001_80c6096647,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [10, 29, 11, 25]}",ai_checked
+hm_0685816001_80c6096647,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [53, 29, 11, 25]}",ai_checked
+hm_0685816001_80c6096647,pattern,solid,null,ai_checked
+hm_0685816001_80c6096647,decoration,none,null,ai_checked
+hm_0685816001_80c6096647,hood,absent,null,ai_checked
+hm_0685816001_80c6096647,fit,regular,null,ai_checked
+hm_0685816001_80c6096647,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [26, 43, 21, 18]}",ai_checked
+hm_0685816001_80c6096647,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0685816001_80c6096647,image_view,front,null,ai_checked
+hm_0685816001_80c6096647,presentation,flat_lay,null,ai_checked
+hm_0685816001_80c6096647,color,"{""priority"": 1, ""rgb"": [227, 228, 232]}","{""type"": ""point"", ""point"": [54, 25]}",ai_checked
+hm_0685816001_b3d8d14054,garment_type,tshirt,null,ai_checked
+hm_0685816001_b3d8d14054,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [44, 9, 31, 16]}",ai_checked
+hm_0685816001_b3d8d14054,collar_shape,collarless,null,ai_checked
+hm_0685816001_b3d8d14054,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [24, 16, 15, 38]}",ai_checked
+hm_0685816001_b3d8d14054,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [81, 16, 15, 38]}",ai_checked
+hm_0685816001_b3d8d14054,pattern,solid,null,ai_checked
+hm_0685816001_b3d8d14054,decoration,none,null,ai_checked
+hm_0685816001_b3d8d14054,hood,absent,null,ai_checked
+hm_0685816001_b3d8d14054,fit,regular,null,ai_checked
+hm_0685816001_b3d8d14054,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [45, 37, 28, 27]}",ai_checked
+hm_0685816001_b3d8d14054,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0685816001_b3d8d14054,image_view,front,null,ai_checked
+hm_0685816001_b3d8d14054,presentation,model,null,ai_checked
+hm_0685816001_b3d8d14054,color,"{""priority"": 1, ""rgb"": [36, 40, 50]}","{""type"": ""point"", ""point"": [31, 52]}",ai_checked
+hm_0685816001_3a7591d27e,garment_type,tshirt,null,ai_checked
+hm_0685816001_3a7591d27e,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [27, 7, 29, 16]}",ai_checked
+hm_0685816001_3a7591d27e,collar_shape,collarless,null,ai_checked
+hm_0685816001_3a7591d27e,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [8, 15, 14, 39]}",ai_checked
+hm_0685816001_3a7591d27e,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [62, 15, 14, 39]}",ai_checked
+hm_0685816001_3a7591d27e,pattern,solid,null,ai_checked
+hm_0685816001_3a7591d27e,decoration,none,null,ai_checked
+hm_0685816001_3a7591d27e,hood,absent,null,ai_checked
+hm_0685816001_3a7591d27e,fit,regular,null,ai_checked
+hm_0685816001_3a7591d27e,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [28, 36, 27, 28]}",ai_checked
+hm_0685816001_3a7591d27e,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0685816001_3a7591d27e,image_view,front,null,ai_checked
+hm_0685816001_3a7591d27e,presentation,model,null,ai_checked
+hm_0685816001_3a7591d27e,color,"{""priority"": 1, ""rgb"": [52, 37, 38]}","{""type"": ""point"", ""point"": [42, 41]}",ai_checked
+hm_0685816001_3a7591d27e,color,"{""priority"": 2, ""rgb"": [121, 82, 71]}","{""type"": ""point"", ""point"": [48, 43]}",ai_checked
+hm_0685816001_3a7591d27e,color,"{""priority"": 3, ""rgb"": [237, 213, 201]}","{""type"": ""point"", ""point"": [50, 44]}",ai_checked
+hm_1142908088_9b2531bb86,garment_type,tshirt,null,ai_checked
+hm_1142908088_9b2531bb86,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [32, 24, 29, 10]}",ai_checked
+hm_1142908088_9b2531bb86,collar_shape,collarless,null,ai_checked
+hm_1142908088_9b2531bb86,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [13, 28, 14, 23]}",ai_checked
+hm_1142908088_9b2531bb86,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [67, 28, 14, 23]}",ai_checked
+hm_1142908088_9b2531bb86,pattern,solid,null,ai_checked
+hm_1142908088_9b2531bb86,decoration,none,null,ai_checked
+hm_1142908088_9b2531bb86,hood,absent,null,ai_checked
+hm_1142908088_9b2531bb86,fit,slim,null,ai_checked
+hm_1142908088_9b2531bb86,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [33, 41, 27, 17]}",ai_checked
+hm_1142908088_9b2531bb86,material_composition,"[{""fiber"": ""cotton"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1142908088_9b2531bb86,image_view,front,null,ai_checked
+hm_1142908088_9b2531bb86,presentation,flat_lay,null,ai_checked
+hm_1142908088_9b2531bb86,color,"{""priority"": 1, ""rgb"": [54, 27, 34]}","{""type"": ""point"", ""point"": [58, 25]}",ai_checked
+hm_1142908088_d444b12ee1,garment_type,tshirt,null,ai_checked
+hm_1142908088_d444b12ee1,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [28, 10, 41, 16]}",ai_checked
+hm_1142908088_d444b12ee1,collar_shape,collarless,null,ai_checked
+hm_1142908088_d444b12ee1,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [2, 17, 20, 37]}",ai_checked
+hm_1142908088_d444b12ee1,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [76, 17, 20, 37]}",ai_checked
+hm_1142908088_d444b12ee1,pattern,solid,null,ai_checked
+hm_1142908088_d444b12ee1,decoration,none,null,ai_checked
+hm_1142908088_d444b12ee1,hood,absent,null,ai_checked
+hm_1142908088_d444b12ee1,fit,slim,null,ai_checked
+hm_1142908088_d444b12ee1,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 38, 37, 27]}",ai_checked
+hm_1142908088_d444b12ee1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1142908088_d444b12ee1,image_view,front,null,ai_checked
+hm_1142908088_d444b12ee1,presentation,model,null,ai_checked
+hm_1142908088_d444b12ee1,color,"{""priority"": 1, ""rgb"": [27, 18, 18]}","{""type"": ""point"", ""point"": [57, 42]}",ai_checked
+hm_1142908088_d444b12ee1,color,"{""priority"": 2, ""rgb"": [62, 47, 46]}","{""type"": ""point"", ""point"": [42, 37]}",ai_checked
+hm_1142908088_9bd3930291,garment_type,tshirt,null,ai_checked
+hm_1142908088_9bd3930291,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [35, 14, 31, 15]}",ai_checked
+hm_1142908088_9bd3930291,collar_shape,collarless,null,ai_checked
+hm_1142908088_9bd3930291,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [16, 21, 15, 36]}",ai_checked
+hm_1142908088_9bd3930291,sleeve_length,short,"{""type"": ""rectangle"", ""bbox"": [72, 21, 15, 36]}",ai_checked
+hm_1142908088_9bd3930291,pattern,solid,null,ai_checked
+hm_1142908088_9bd3930291,decoration,none,null,ai_checked
+hm_1142908088_9bd3930291,hood,absent,null,ai_checked
+hm_1142908088_9bd3930291,fit,slim,null,ai_checked
+hm_1142908088_9bd3930291,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [37, 41, 28, 26]}",ai_checked
+hm_1142908088_9bd3930291,material_composition,"[{""fiber"": ""cotton"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1142908088_9bd3930291,image_view,front,null,ai_checked
+hm_1142908088_9bd3930291,presentation,model,null,ai_checked
+hm_1142908088_9bd3930291,color,"{""priority"": 1, ""rgb"": [47, 31, 32]}","{""type"": ""point"", ""point"": [54, 28]}",ai_checked
+hm_1142908088_9bd3930291,color,"{""priority"": 2, ""rgb"": [192, 193, 196]}","{""type"": ""point"", ""point"": [38, 25]}",ai_checked
+hm_1242812003_6568ad4b32,garment_type,shirt,null,ai_checked
+hm_1242812003_6568ad4b32,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [29, 25, 33, 10]}",ai_checked
+hm_1242812003_6568ad4b32,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [29, 25, 33, 10]}",ai_checked
+hm_1242812003_6568ad4b32,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [8, 29, 16, 24]}",ai_checked
+hm_1242812003_6568ad4b32,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 29, 16, 24]}",ai_checked
+hm_1242812003_6568ad4b32,pattern,solid,null,ai_checked
+hm_1242812003_6568ad4b32,decoration,none,null,ai_checked
+hm_1242812003_6568ad4b32,hood,absent,null,ai_checked
+hm_1242812003_6568ad4b32,fit,slim,null,ai_checked
+hm_1242812003_6568ad4b32,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [31, 43, 30, 17]}",ai_checked
+hm_1242812003_6568ad4b32,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1242812003_6568ad4b32,image_view,front,null,ai_checked
+hm_1242812003_6568ad4b32,presentation,flat_lay,null,ai_checked
+hm_1242812003_6568ad4b32,color,"{""priority"": 1, ""rgb"": [26, 26, 28]}","{""type"": ""point"", ""point"": [58, 25]}",ai_checked
+hm_1242812003_c3f31eb384,garment_type,shirt,null,ai_checked
+hm_1242812003_c3f31eb384,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [33, 10, 27, 16]}",ai_checked
+hm_1242812003_c3f31eb384,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [33, 10, 27, 16]}",ai_checked
+hm_1242812003_c3f31eb384,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [16, 17, 13, 37]}",ai_checked
+hm_1242812003_c3f31eb384,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [65, 17, 13, 37]}",ai_checked
+hm_1242812003_c3f31eb384,pattern,solid,null,ai_checked
+hm_1242812003_c3f31eb384,decoration,none,null,ai_checked
+hm_1242812003_c3f31eb384,hood,absent,null,ai_checked
+hm_1242812003_c3f31eb384,fit,slim,null,ai_checked
+hm_1242812003_c3f31eb384,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [34, 38, 24, 27]}",ai_checked
+hm_1242812003_c3f31eb384,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1242812003_c3f31eb384,image_view,front,null,ai_checked
+hm_1242812003_c3f31eb384,presentation,model,null,ai_checked
+hm_1242812003_c3f31eb384,color,"{""priority"": 1, ""rgb"": [35, 34, 38]}","{""type"": ""point"", ""point"": [36, 25]}",ai_checked
+hm_1242812003_8f93d5a181,garment_type,shirt,null,ai_checked
+hm_1242812003_8f93d5a181,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [28, 5, 42, 17]}",ai_checked
+hm_1242812003_8f93d5a181,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [28, 5, 42, 17]}",ai_checked
+hm_1242812003_8f93d5a181,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [2, 13, 21, 40]}",ai_checked
+hm_1242812003_8f93d5a181,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [77, 13, 21, 40]}",ai_checked
+hm_1242812003_8f93d5a181,pattern,solid,null,ai_checked
+hm_1242812003_8f93d5a181,decoration,none,null,ai_checked
+hm_1242812003_8f93d5a181,hood,absent,null,ai_checked
+hm_1242812003_8f93d5a181,fit,slim,null,ai_checked
+hm_1242812003_8f93d5a181,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_1242812003_8f93d5a181,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1242812003_8f93d5a181,image_view,front,null,ai_checked
+hm_1242812003_8f93d5a181,presentation,model,null,ai_checked
+hm_1242812003_8f93d5a181,color,"{""priority"": 1, ""rgb"": [40, 34, 33]}","{""type"": ""point"", ""point"": [29, 25]}",ai_checked
+hm_0925212001_b58170f0bf,garment_type,shirt,null,ai_checked
+hm_0925212001_b58170f0bf,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [28, 21, 32, 11]}",ai_checked
+hm_0925212001_b58170f0bf,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [28, 21, 32, 11]}",ai_checked
+hm_0925212001_b58170f0bf,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [8, 26, 16, 26]}",ai_checked
+hm_0925212001_b58170f0bf,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [66, 26, 16, 26]}",ai_checked
+hm_0925212001_b58170f0bf,pattern,solid,null,ai_checked
+hm_0925212001_b58170f0bf,decoration,none,null,ai_checked
+hm_0925212001_b58170f0bf,hood,absent,null,ai_checked
+hm_0925212001_b58170f0bf,fit,relaxed,null,ai_checked
+hm_0925212001_b58170f0bf,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 41, 29, 19]}",ai_checked
+hm_0925212001_b58170f0bf,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0925212001_b58170f0bf,image_view,front,null,ai_checked
+hm_0925212001_b58170f0bf,presentation,flat_lay,null,ai_checked
+hm_0925212001_b58170f0bf,color,"{""priority"": 1, ""rgb"": [225, 230, 236]}","{""type"": ""point"", ""point"": [69, 28]}",ai_checked
+hm_0925212001_23663dc13d,garment_type,shirt,null,ai_checked
+hm_0925212001_23663dc13d,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [25, 6, 36, 17]}",ai_checked
+hm_0925212001_23663dc13d,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [25, 6, 36, 17]}",ai_checked
+hm_0925212001_23663dc13d,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [2, 14, 18, 39]}",ai_checked
+hm_0925212001_23663dc13d,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [68, 14, 18, 39]}",ai_checked
+hm_0925212001_23663dc13d,pattern,solid,null,ai_checked
+hm_0925212001_23663dc13d,decoration,none,null,ai_checked
+hm_0925212001_23663dc13d,hood,absent,null,ai_checked
+hm_0925212001_23663dc13d,fit,relaxed,null,ai_checked
+hm_0925212001_23663dc13d,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [27, 36, 33, 28]}",ai_checked
+hm_0925212001_23663dc13d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0925212001_23663dc13d,image_view,front,null,ai_checked
+hm_0925212001_23663dc13d,presentation,model,null,ai_checked
+hm_0925212001_23663dc13d,color,"{""priority"": 1, ""rgb"": [215, 214, 212]}","{""type"": ""point"", ""point"": [47, 25]}",ai_checked
+hm_0925212001_7ecadce198,garment_type,shirt,null,ai_checked
+hm_0925212001_7ecadce198,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [21, 6, 31, 17]}",ai_checked
+hm_0925212001_7ecadce198,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [21, 6, 31, 17]}",ai_checked
+hm_0925212001_7ecadce198,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [1, 14, 15, 40]}",ai_checked
+hm_0925212001_7ecadce198,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [58, 14, 15, 40]}",ai_checked
+hm_0925212001_7ecadce198,pattern,solid,null,ai_checked
+hm_0925212001_7ecadce198,decoration,none,null,ai_checked
+hm_0925212001_7ecadce198,hood,absent,null,ai_checked
+hm_0925212001_7ecadce198,fit,relaxed,null,ai_checked
+hm_0925212001_7ecadce198,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [22, 36, 28, 28]}",ai_checked
+hm_0925212001_7ecadce198,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_0925212001_7ecadce198,image_view,front,null,ai_checked
+hm_0925212001_7ecadce198,presentation,model,null,ai_checked
+hm_0925212001_7ecadce198,color,"{""priority"": 1, ""rgb"": [214, 216, 214]}","{""type"": ""point"", ""point"": [50, 29]}",ai_checked
+hm_1289456018_73dc36d3cf,garment_type,shirt,null,ai_checked
+hm_1289456018_73dc36d3cf,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [29, 25, 33, 10]}",ai_checked
+hm_1289456018_73dc36d3cf,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [29, 25, 33, 10]}",ai_checked
+hm_1289456018_73dc36d3cf,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [8, 29, 16, 24]}",ai_checked
+hm_1289456018_73dc36d3cf,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 29, 16, 24]}",ai_checked
+hm_1289456018_73dc36d3cf,pattern,solid,null,ai_checked
+hm_1289456018_73dc36d3cf,decoration,none,null,ai_checked
+hm_1289456018_73dc36d3cf,hood,absent,null,ai_checked
+hm_1289456018_73dc36d3cf,fit,regular,null,ai_checked
+hm_1289456018_73dc36d3cf,fabric_appearance,corduroy,"{""type"": ""rectangle"", ""bbox"": [31, 43, 30, 17]}",ai_checked
+hm_1289456018_73dc36d3cf,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1289456018_73dc36d3cf,image_view,front,null,ai_checked
+hm_1289456018_73dc36d3cf,presentation,flat_lay,null,ai_checked
+hm_1289456018_73dc36d3cf,color,"{""priority"": 1, ""rgb"": [133, 113, 86]}","{""type"": ""point"", ""point"": [38, 26]}",ai_checked
+hm_1289456018_73dc36d3cf,color,"{""priority"": 2, ""rgb"": [79, 64, 42]}","{""type"": ""point"", ""point"": [36, 42]}",ai_checked
+hm_1289456018_b5fe42ff22,garment_type,shirt,null,ai_checked
+hm_1289456018_b5fe42ff22,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [36, 9, 27, 16]}",ai_checked
+hm_1289456018_b5fe42ff22,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [36, 9, 27, 16]}",ai_checked
+hm_1289456018_b5fe42ff22,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [19, 16, 13, 37]}",ai_checked
+hm_1289456018_b5fe42ff22,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [68, 16, 13, 37]}",ai_checked
+hm_1289456018_b5fe42ff22,pattern,solid,null,ai_checked
+hm_1289456018_b5fe42ff22,decoration,none,null,ai_checked
+hm_1289456018_b5fe42ff22,hood,absent,null,ai_checked
+hm_1289456018_b5fe42ff22,fit,regular,null,ai_checked
+hm_1289456018_b5fe42ff22,fabric_appearance,corduroy,"{""type"": ""rectangle"", ""bbox"": [37, 37, 24, 27]}",ai_checked
+hm_1289456018_b5fe42ff22,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1289456018_b5fe42ff22,image_view,front,null,ai_checked
+hm_1289456018_b5fe42ff22,presentation,model,null,ai_checked
+hm_1289456018_b5fe42ff22,color,"{""priority"": 1, ""rgb"": [120, 101, 74]}","{""type"": ""point"", ""point"": [28, 34]}",ai_checked
+hm_1289456018_b5fe42ff22,color,"{""priority"": 2, ""rgb"": [77, 66, 48]}","{""type"": ""point"", ""point"": [37, 29]}",ai_checked
+hm_1289456018_a5b1d75a9e,garment_type,shirt,null,ai_checked
+hm_1289456018_a5b1d75a9e,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [30, 7, 40, 16]}",ai_checked
+hm_1289456018_a5b1d75a9e,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [30, 7, 40, 16]}",ai_checked
+hm_1289456018_a5b1d75a9e,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [4, 15, 20, 39]}",ai_checked
+hm_1289456018_a5b1d75a9e,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [77, 15, 20, 39]}",ai_checked
+hm_1289456018_a5b1d75a9e,pattern,solid,null,ai_checked
+hm_1289456018_a5b1d75a9e,decoration,none,null,ai_checked
+hm_1289456018_a5b1d75a9e,hood,absent,null,ai_checked
+hm_1289456018_a5b1d75a9e,fit,regular,null,ai_checked
+hm_1289456018_a5b1d75a9e,fabric_appearance,corduroy,"{""type"": ""rectangle"", ""bbox"": [31, 36, 37, 27]}",ai_checked
+hm_1289456018_a5b1d75a9e,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1289456018_a5b1d75a9e,image_view,front,null,ai_checked
+hm_1289456018_a5b1d75a9e,presentation,model,null,ai_checked
+hm_1289456018_a5b1d75a9e,color,"{""priority"": 1, ""rgb"": [98, 80, 59]}","{""type"": ""point"", ""point"": [54, 42]}",ai_checked
+hm_1362738003_db05716ba5,garment_type,shirt,null,ai_checked
+hm_1362738003_db05716ba5,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [30, 25, 33, 10]}",ai_checked
+hm_1362738003_db05716ba5,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [30, 25, 33, 10]}",ai_checked
+hm_1362738003_db05716ba5,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [9, 29, 16, 23]}",ai_checked
+hm_1362738003_db05716ba5,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 29, 16, 23]}",ai_checked
+hm_1362738003_db05716ba5,pattern,solid,null,ai_checked
+hm_1362738003_db05716ba5,decoration,none,null,ai_checked
+hm_1362738003_db05716ba5,hood,absent,null,ai_checked
+hm_1362738003_db05716ba5,fit,regular,null,ai_checked
+hm_1362738003_db05716ba5,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [31, 42, 30, 16]}",ai_checked
+hm_1362738003_db05716ba5,material_composition,"[{""fiber"": ""polyester"", ""percent"": 100}]",null,ai_checked
+hm_1362738003_db05716ba5,image_view,front,null,ai_checked
+hm_1362738003_db05716ba5,presentation,flat_lay,null,ai_checked
+hm_1362738003_db05716ba5,color,"{""priority"": 1, ""rgb"": [17, 17, 18]}","{""type"": ""point"", ""point"": [45, 25]}",ai_checked
+hm_1362738003_b2faacf7f6,garment_type,shirt,null,ai_checked
+hm_1362738003_b2faacf7f6,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [38, 10, 29, 16]}",ai_checked
+hm_1362738003_b2faacf7f6,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [38, 10, 29, 16]}",ai_checked
+hm_1362738003_b2faacf7f6,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [20, 17, 14, 37]}",ai_checked
+hm_1362738003_b2faacf7f6,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [73, 17, 14, 37]}",ai_checked
+hm_1362738003_b2faacf7f6,pattern,solid,null,ai_checked
+hm_1362738003_b2faacf7f6,decoration,none,null,ai_checked
+hm_1362738003_b2faacf7f6,hood,absent,null,ai_checked
+hm_1362738003_b2faacf7f6,fit,regular,null,ai_checked
+hm_1362738003_b2faacf7f6,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [40, 38, 26, 27]}",ai_checked
+hm_1362738003_b2faacf7f6,material_composition,"[{""fiber"": ""polyester"", ""percent"": 100}]",null,ai_checked
+hm_1362738003_b2faacf7f6,image_view,front,null,ai_checked
+hm_1362738003_b2faacf7f6,presentation,model,null,ai_checked
+hm_1362738003_b2faacf7f6,color,"{""priority"": 1, ""rgb"": [18, 25, 24]}","{""type"": ""point"", ""point"": [34, 29]}",ai_checked
+hm_1362738003_b2faacf7f6,color,"{""priority"": 2, ""rgb"": [201, 185, 148]}","{""type"": ""point"", ""point"": [44, 42]}",ai_checked
+hm_1362738003_e7fe807f47,garment_type,shirt,null,ai_checked
+hm_1362738003_e7fe807f47,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [50, 12, 29, 14]}",ai_checked
+hm_1362738003_e7fe807f47,collar_shape,shirt_collar,"{""type"": ""rectangle"", ""bbox"": [50, 12, 29, 14]}",ai_checked
+hm_1362738003_e7fe807f47,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [31, 18, 14, 34]}",ai_checked
+hm_1362738003_e7fe807f47,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [85, 18, 14, 34]}",ai_checked
+hm_1362738003_e7fe807f47,pattern,solid,null,ai_checked
+hm_1362738003_e7fe807f47,decoration,none,null,ai_checked
+hm_1362738003_e7fe807f47,hood,absent,null,ai_checked
+hm_1362738003_e7fe807f47,fit,regular,null,ai_checked
+hm_1362738003_e7fe807f47,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [51, 37, 27, 24]}",ai_checked
+hm_1362738003_e7fe807f47,material_composition,"[{""fiber"": ""polyester"", ""percent"": 100}]",null,ai_checked
+hm_1362738003_e7fe807f47,image_view,front,null,ai_checked
+hm_1362738003_e7fe807f47,presentation,model,null,ai_checked
+hm_1362738003_e7fe807f47,color,"{""priority"": 1, ""rgb"": [18, 27, 26]}","{""type"": ""point"", ""point"": [46, 25]}",ai_checked
+hm_1351577001_6919b8edef,garment_type,trousers,null,ai_checked
+hm_1351577001_6919b8edef,neckline_shape,not_applicable,null,ai_checked
+hm_1351577001_6919b8edef,collar_shape,not_applicable,null,ai_checked
+hm_1351577001_6919b8edef,sleeve_length,not_applicable,null,ai_checked
+hm_1351577001_6919b8edef,pattern,solid,null,ai_checked
+hm_1351577001_6919b8edef,decoration,none,null,ai_checked
+hm_1351577001_6919b8edef,hood,not_applicable,null,ai_checked
+hm_1351577001_6919b8edef,fit,relaxed,null,ai_checked
+hm_1351577001_6919b8edef,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [35, 38, 24, 23]}",ai_checked
+hm_1351577001_6919b8edef,material_composition,"[{""fiber"": ""polyester"", ""percent"": 78}, {""fiber"": ""rayon"", ""percent"": 18}, {""fiber"": ""spandex"", ""percent"": 4}]",null,ai_checked
+hm_1351577001_6919b8edef,image_view,front,null,ai_checked
+hm_1351577001_6919b8edef,presentation,flat_lay,null,ai_checked
+hm_1351577001_6919b8edef,color,"{""priority"": 1, ""rgb"": [20, 18, 20]}","{""type"": ""point"", ""point"": [32, 25]}",ai_checked
+hm_1351577001_497c3c3045,garment_type,trousers,null,ai_checked
+hm_1351577001_497c3c3045,neckline_shape,not_applicable,null,ai_checked
+hm_1351577001_497c3c3045,collar_shape,not_applicable,null,ai_checked
+hm_1351577001_497c3c3045,sleeve_length,not_applicable,null,ai_checked
+hm_1351577001_497c3c3045,pattern,solid,null,ai_checked
+hm_1351577001_497c3c3045,decoration,none,null,ai_checked
+hm_1351577001_497c3c3045,hood,not_applicable,null,ai_checked
+hm_1351577001_497c3c3045,fit,relaxed,null,ai_checked
+hm_1351577001_497c3c3045,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [51, 39, 26, 26]}",ai_checked
+hm_1351577001_497c3c3045,material_composition,"[{""fiber"": ""polyester"", ""percent"": 78}, {""fiber"": ""rayon"", ""percent"": 18}, {""fiber"": ""spandex"", ""percent"": 4}]",null,ai_checked
+hm_1351577001_497c3c3045,image_view,front,null,ai_checked
+hm_1351577001_497c3c3045,presentation,model,null,ai_checked
+hm_1351577001_497c3c3045,color,"{""priority"": 1, ""rgb"": [24, 34, 34]}","{""type"": ""point"", ""point"": [35, 25]}",ai_checked
+hm_1357144001_03ba771390,garment_type,trousers,null,ai_checked
+hm_1357144001_03ba771390,neckline_shape,not_applicable,null,ai_checked
+hm_1357144001_03ba771390,collar_shape,not_applicable,null,ai_checked
+hm_1357144001_03ba771390,sleeve_length,not_applicable,null,ai_checked
+hm_1357144001_03ba771390,pattern,solid,null,ai_checked
+hm_1357144001_03ba771390,decoration,none,null,ai_checked
+hm_1357144001_03ba771390,hood,not_applicable,null,ai_checked
+hm_1357144001_03ba771390,fit,relaxed,null,ai_checked
+hm_1357144001_03ba771390,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [36, 39, 24, 21]}",ai_checked
+hm_1357144001_03ba771390,material_composition,"[{""fiber"": ""polyester"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1357144001_03ba771390,image_view,front,null,ai_checked
+hm_1357144001_03ba771390,presentation,flat_lay,null,ai_checked
+hm_1357144001_03ba771390,color,"{""priority"": 1, ""rgb"": [21, 20, 23]}","{""type"": ""point"", ""point"": [55, 30]}",ai_checked
+hm_1357144001_e8676ee70a,garment_type,trousers,null,ai_checked
+hm_1357144001_e8676ee70a,neckline_shape,not_applicable,null,ai_checked
+hm_1357144001_e8676ee70a,collar_shape,not_applicable,null,ai_checked
+hm_1357144001_e8676ee70a,sleeve_length,not_applicable,null,ai_checked
+hm_1357144001_e8676ee70a,pattern,solid,null,ai_checked
+hm_1357144001_e8676ee70a,decoration,none,null,ai_checked
+hm_1357144001_e8676ee70a,hood,not_applicable,null,ai_checked
+hm_1357144001_e8676ee70a,fit,relaxed,null,ai_checked
+hm_1357144001_e8676ee70a,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [41, 38, 14, 25]}",ai_checked
+hm_1357144001_e8676ee70a,material_composition,"[{""fiber"": ""polyester"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1357144001_e8676ee70a,image_view,front,null,ai_checked
+hm_1357144001_e8676ee70a,presentation,model,null,ai_checked
+hm_1357144001_e8676ee70a,color,"{""priority"": 1, ""rgb"": [33, 36, 39]}","{""type"": ""point"", ""point"": [46, 36]}",ai_checked
+hm_1357144001_ac77453099,garment_type,trousers,null,ai_checked
+hm_1357144001_ac77453099,neckline_shape,not_applicable,null,ai_checked
+hm_1357144001_ac77453099,collar_shape,not_applicable,null,ai_checked
+hm_1357144001_ac77453099,sleeve_length,not_applicable,null,ai_checked
+hm_1357144001_ac77453099,pattern,solid,null,ai_checked
+hm_1357144001_ac77453099,decoration,none,null,ai_checked
+hm_1357144001_ac77453099,hood,not_applicable,null,ai_checked
+hm_1357144001_ac77453099,fit,relaxed,null,ai_checked
+hm_1357144001_ac77453099,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_1357144001_ac77453099,material_composition,"[{""fiber"": ""polyester"", ""percent"": 95}, {""fiber"": ""spandex"", ""percent"": 5}]",null,ai_checked
+hm_1357144001_ac77453099,image_view,front,null,ai_checked
+hm_1357144001_ac77453099,presentation,model,null,ai_checked
+hm_1357144001_ac77453099,color,"{""priority"": 1, ""rgb"": [21, 24, 28]}","{""type"": ""point"", ""point"": [36, 27]}",ai_checked
+hm_1351028001_cb8d133d88,garment_type,trousers,null,ai_checked
+hm_1351028001_cb8d133d88,neckline_shape,not_applicable,null,ai_checked
+hm_1351028001_cb8d133d88,collar_shape,not_applicable,null,ai_checked
+hm_1351028001_cb8d133d88,sleeve_length,not_applicable,null,ai_checked
+hm_1351028001_cb8d133d88,pattern,solid,null,ai_checked
+hm_1351028001_cb8d133d88,decoration,none,null,ai_checked
+hm_1351028001_cb8d133d88,hood,not_applicable,null,ai_checked
+hm_1351028001_cb8d133d88,fit,relaxed,null,ai_checked
+hm_1351028001_cb8d133d88,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [35, 38, 21, 23]}",ai_checked
+hm_1351028001_cb8d133d88,material_composition,"[{""fiber"": ""polyester"", ""percent"": 52}, {""fiber"": ""rayon"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 2}]",null,ai_checked
+hm_1351028001_cb8d133d88,image_view,front,null,ai_checked
+hm_1351028001_cb8d133d88,presentation,flat_lay,null,ai_checked
+hm_1351028001_cb8d133d88,color,"{""priority"": 1, ""rgb"": [40, 21, 20]}","{""type"": ""point"", ""point"": [43, 25]}",ai_checked
+hm_1351028001_7a48d6cf3e,garment_type,trousers,null,ai_checked
+hm_1351028001_7a48d6cf3e,neckline_shape,not_applicable,null,ai_checked
+hm_1351028001_7a48d6cf3e,collar_shape,not_applicable,null,ai_checked
+hm_1351028001_7a48d6cf3e,sleeve_length,not_applicable,null,ai_checked
+hm_1351028001_7a48d6cf3e,pattern,solid,null,ai_checked
+hm_1351028001_7a48d6cf3e,decoration,none,null,ai_checked
+hm_1351028001_7a48d6cf3e,hood,not_applicable,null,ai_checked
+hm_1351028001_7a48d6cf3e,fit,relaxed,null,ai_checked
+hm_1351028001_7a48d6cf3e,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [30, 34, 37, 29]}",ai_checked
+hm_1351028001_7a48d6cf3e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 52}, {""fiber"": ""rayon"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 2}]",null,ai_checked
+hm_1351028001_7a48d6cf3e,image_view,front,null,ai_checked
+hm_1351028001_7a48d6cf3e,presentation,model,null,ai_checked
+hm_1351028001_7a48d6cf3e,color,"{""priority"": 1, ""rgb"": [51, 33, 34]}","{""type"": ""point"", ""point"": [56, 31]}",ai_checked
+hm_1351028001_e48a137678,garment_type,trousers,null,ai_checked
+hm_1351028001_e48a137678,neckline_shape,not_applicable,null,ai_checked
+hm_1351028001_e48a137678,collar_shape,not_applicable,null,ai_checked
+hm_1351028001_e48a137678,sleeve_length,not_applicable,null,ai_checked
+hm_1351028001_e48a137678,pattern,solid,null,ai_checked
+hm_1351028001_e48a137678,decoration,none,null,ai_checked
+hm_1351028001_e48a137678,hood,not_applicable,null,ai_checked
+hm_1351028001_e48a137678,fit,relaxed,null,ai_checked
+hm_1351028001_e48a137678,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [30, 34, 37, 29]}",ai_checked
+hm_1351028001_e48a137678,material_composition,"[{""fiber"": ""polyester"", ""percent"": 52}, {""fiber"": ""rayon"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 2}]",null,ai_checked
+hm_1351028001_e48a137678,image_view,front,null,ai_checked
+hm_1351028001_e48a137678,presentation,model,null,ai_checked
+hm_1351028001_e48a137678,color,"{""priority"": 1, ""rgb"": [43, 28, 29]}","{""type"": ""point"", ""point"": [68, 25]}",ai_checked
+hm_1351028001_e48a137678,color,"{""priority"": 2, ""rgb"": [193, 201, 198]}","{""type"": ""point"", ""point"": [68, 42]}",ai_checked
+hm_1336389001_63bf03c95b,garment_type,trousers,null,ai_checked
+hm_1336389001_63bf03c95b,neckline_shape,not_applicable,null,ai_checked
+hm_1336389001_63bf03c95b,collar_shape,not_applicable,null,ai_checked
+hm_1336389001_63bf03c95b,sleeve_length,not_applicable,null,ai_checked
+hm_1336389001_63bf03c95b,pattern,solid,null,ai_checked
+hm_1336389001_63bf03c95b,decoration,none,null,ai_checked
+hm_1336389001_63bf03c95b,hood,not_applicable,null,ai_checked
+hm_1336389001_63bf03c95b,fit,regular,null,ai_checked
+hm_1336389001_63bf03c95b,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [37, 39, 21, 23]}",ai_checked
+hm_1336389001_63bf03c95b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 63}, {""fiber"": ""rayon"", ""percent"": 33}, {""fiber"": ""spandex"", ""percent"": 4}]",null,ai_checked
+hm_1336389001_63bf03c95b,image_view,front,null,ai_checked
+hm_1336389001_63bf03c95b,presentation,flat_lay,null,ai_checked
+hm_1336389001_63bf03c95b,color,"{""priority"": 1, ""rgb"": [18, 17, 19]}","{""type"": ""point"", ""point"": [58, 40]}",ai_checked
+hm_1336389001_073fae4340,garment_type,trousers,null,ai_checked
+hm_1336389001_073fae4340,neckline_shape,not_applicable,null,ai_checked
+hm_1336389001_073fae4340,collar_shape,not_applicable,null,ai_checked
+hm_1336389001_073fae4340,sleeve_length,not_applicable,null,ai_checked
+hm_1336389001_073fae4340,pattern,solid,null,ai_checked
+hm_1336389001_073fae4340,decoration,none,null,ai_checked
+hm_1336389001_073fae4340,hood,not_applicable,null,ai_checked
+hm_1336389001_073fae4340,fit,regular,null,ai_checked
+hm_1336389001_073fae4340,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_1336389001_073fae4340,material_composition,"[{""fiber"": ""polyester"", ""percent"": 63}, {""fiber"": ""rayon"", ""percent"": 33}, {""fiber"": ""spandex"", ""percent"": 4}]",null,ai_checked
+hm_1336389001_073fae4340,image_view,front,null,ai_checked
+hm_1336389001_073fae4340,presentation,model,null,ai_checked
+hm_1336389001_073fae4340,color,"{""priority"": 1, ""rgb"": [17, 19, 27]}","{""type"": ""point"", ""point"": [38, 46]}",ai_checked
+hm_1336389001_073fae4340,color,"{""priority"": 2, ""rgb"": [47, 64, 79]}","{""type"": ""point"", ""point"": [63, 26]}",ai_checked
+hm_1336389001_56dcbe2f8d,garment_type,trousers,null,ai_checked
+hm_1336389001_56dcbe2f8d,neckline_shape,not_applicable,null,ai_checked
+hm_1336389001_56dcbe2f8d,collar_shape,not_applicable,null,ai_checked
+hm_1336389001_56dcbe2f8d,sleeve_length,not_applicable,null,ai_checked
+hm_1336389001_56dcbe2f8d,pattern,solid,null,ai_checked
+hm_1336389001_56dcbe2f8d,decoration,none,null,ai_checked
+hm_1336389001_56dcbe2f8d,hood,not_applicable,null,ai_checked
+hm_1336389001_56dcbe2f8d,fit,regular,null,ai_checked
+hm_1336389001_56dcbe2f8d,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [35, 39, 34, 27]}",ai_checked
+hm_1336389001_56dcbe2f8d,material_composition,"[{""fiber"": ""polyester"", ""percent"": 63}, {""fiber"": ""rayon"", ""percent"": 33}, {""fiber"": ""spandex"", ""percent"": 4}]",null,ai_checked
+hm_1336389001_56dcbe2f8d,image_view,front,null,ai_checked
+hm_1336389001_56dcbe2f8d,presentation,model,null,ai_checked
+hm_1336389001_56dcbe2f8d,color,"{""priority"": 1, ""rgb"": [201, 210, 214]}","{""type"": ""point"", ""point"": [32, 26]}",ai_checked
+hm_1336389001_56dcbe2f8d,color,"{""priority"": 2, ""rgb"": [18, 16, 20]}","{""type"": ""point"", ""point"": [44, 57]}",ai_checked
+hm_1374243001_e394344a84,garment_type,sweatpants,null,ai_checked
+hm_1374243001_e394344a84,neckline_shape,not_applicable,null,ai_checked
+hm_1374243001_e394344a84,collar_shape,not_applicable,null,ai_checked
+hm_1374243001_e394344a84,sleeve_length,not_applicable,null,ai_checked
+hm_1374243001_e394344a84,pattern,solid,null,ai_checked
+hm_1374243001_e394344a84,decoration,none,null,ai_checked
+hm_1374243001_e394344a84,hood,not_applicable,null,ai_checked
+hm_1374243001_e394344a84,fit,relaxed,null,ai_checked
+hm_1374243001_e394344a84,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [51, 38, 26, 24]}",ai_checked
+hm_1374243001_e394344a84,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243001_e394344a84,image_view,front,null,ai_checked
+hm_1374243001_e394344a84,presentation,flat_lay,null,ai_checked
+hm_1374243001_e394344a84,color,"{""priority"": 1, ""rgb"": [26, 36, 37]}","{""type"": ""point"", ""point"": [42, 25]}",ai_checked
+hm_1374243001_ecbe749be7,garment_type,sweatpants,null,ai_checked
+hm_1374243001_ecbe749be7,neckline_shape,not_applicable,null,ai_checked
+hm_1374243001_ecbe749be7,collar_shape,not_applicable,null,ai_checked
+hm_1374243001_ecbe749be7,sleeve_length,not_applicable,null,ai_checked
+hm_1374243001_ecbe749be7,pattern,solid,null,ai_checked
+hm_1374243001_ecbe749be7,decoration,none,null,ai_checked
+hm_1374243001_ecbe749be7,hood,not_applicable,null,ai_checked
+hm_1374243001_ecbe749be7,fit,relaxed,null,ai_checked
+hm_1374243001_ecbe749be7,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [37, 33, 25, 28]}",ai_checked
+hm_1374243001_ecbe749be7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243001_ecbe749be7,image_view,front,null,ai_checked
+hm_1374243001_ecbe749be7,presentation,model,null,ai_checked
+hm_1374243001_ecbe749be7,color,"{""priority"": 1, ""rgb"": [23, 33, 34]}","{""type"": ""point"", ""point"": [66, 25]}",ai_checked
+hm_1374243001_e3335679c8,garment_type,sweatpants,null,ai_checked
+hm_1374243001_e3335679c8,neckline_shape,not_applicable,null,ai_checked
+hm_1374243001_e3335679c8,collar_shape,not_applicable,null,ai_checked
+hm_1374243001_e3335679c8,sleeve_length,not_applicable,null,ai_checked
+hm_1374243001_e3335679c8,pattern,solid,null,ai_checked
+hm_1374243001_e3335679c8,decoration,none,null,ai_checked
+hm_1374243001_e3335679c8,hood,not_applicable,null,ai_checked
+hm_1374243001_e3335679c8,fit,relaxed,null,ai_checked
+hm_1374243001_e3335679c8,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_1374243001_e3335679c8,material_composition,"[{""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243001_e3335679c8,image_view,front,null,ai_checked
+hm_1374243001_e3335679c8,presentation,model,null,ai_checked
+hm_1374243001_e3335679c8,color,"{""priority"": 1, ""rgb"": [19, 28, 29]}","{""type"": ""point"", ""point"": [30, 44]}",ai_checked
+hm_1374243002_13b40cd499,garment_type,sweatpants,null,ai_checked
+hm_1374243002_13b40cd499,neckline_shape,not_applicable,null,ai_checked
+hm_1374243002_13b40cd499,collar_shape,not_applicable,null,ai_checked
+hm_1374243002_13b40cd499,sleeve_length,not_applicable,null,ai_checked
+hm_1374243002_13b40cd499,pattern,solid,null,ai_checked
+hm_1374243002_13b40cd499,decoration,none,null,ai_checked
+hm_1374243002_13b40cd499,hood,not_applicable,null,ai_checked
+hm_1374243002_13b40cd499,fit,relaxed,null,ai_checked
+hm_1374243002_13b40cd499,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [36, 38, 21, 23]}",ai_checked
+hm_1374243002_13b40cd499,material_composition,"[{""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243002_13b40cd499,image_view,front,null,ai_checked
+hm_1374243002_13b40cd499,presentation,flat_lay,null,ai_checked
+hm_1374243002_13b40cd499,color,"{""priority"": 1, ""rgb"": [47, 48, 49]}","{""type"": ""point"", ""point"": [30, 49]}",ai_checked
+hm_1374243002_13b40cd499,color,"{""priority"": 2, ""rgb"": [74, 76, 80]}","{""type"": ""point"", ""point"": [57, 31]}",ai_checked
+hm_1374243002_c52dff2617,garment_type,sweatpants,null,ai_checked
+hm_1374243002_c52dff2617,neckline_shape,not_applicable,null,ai_checked
+hm_1374243002_c52dff2617,collar_shape,not_applicable,null,ai_checked
+hm_1374243002_c52dff2617,sleeve_length,not_applicable,null,ai_checked
+hm_1374243002_c52dff2617,pattern,solid,null,ai_checked
+hm_1374243002_c52dff2617,decoration,none,null,ai_checked
+hm_1374243002_c52dff2617,hood,not_applicable,null,ai_checked
+hm_1374243002_c52dff2617,fit,relaxed,null,ai_checked
+hm_1374243002_c52dff2617,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [50, 38, 27, 24]}",ai_checked
+hm_1374243002_c52dff2617,material_composition,"[{""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243002_c52dff2617,image_view,front,null,ai_checked
+hm_1374243002_c52dff2617,presentation,model,null,ai_checked
+hm_1374243002_c52dff2617,color,"{""priority"": 1, ""rgb"": [45, 52, 54]}","{""type"": ""point"", ""point"": [40, 26]}",ai_checked
+hm_1374243002_c3e5b8f638,garment_type,sweatpants,null,ai_checked
+hm_1374243002_c3e5b8f638,neckline_shape,not_applicable,null,ai_checked
+hm_1374243002_c3e5b8f638,collar_shape,not_applicable,null,ai_checked
+hm_1374243002_c3e5b8f638,sleeve_length,not_applicable,null,ai_checked
+hm_1374243002_c3e5b8f638,pattern,solid,null,ai_checked
+hm_1374243002_c3e5b8f638,decoration,none,null,ai_checked
+hm_1374243002_c3e5b8f638,hood,not_applicable,null,ai_checked
+hm_1374243002_c3e5b8f638,fit,relaxed,null,ai_checked
+hm_1374243002_c3e5b8f638,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [34, 37, 35, 27]}",ai_checked
+hm_1374243002_c3e5b8f638,material_composition,"[{""fiber"": ""modal"", ""percent"": 46}, {""fiber"": ""cotton"", ""percent"": 46}, {""fiber"": ""spandex"", ""percent"": 8}]",null,ai_checked
+hm_1374243002_c3e5b8f638,image_view,front,null,ai_checked
+hm_1374243002_c3e5b8f638,presentation,model,null,ai_checked
+hm_1374243002_c3e5b8f638,color,"{""priority"": 1, ""rgb"": [32, 37, 39]}","{""type"": ""point"", ""point"": [37, 41]}",ai_checked
+hm_1345991002_5443f8b43f,garment_type,sweatpants,null,ai_checked
+hm_1345991002_5443f8b43f,neckline_shape,not_applicable,null,ai_checked
+hm_1345991002_5443f8b43f,collar_shape,not_applicable,null,ai_checked
+hm_1345991002_5443f8b43f,sleeve_length,not_applicable,null,ai_checked
+hm_1345991002_5443f8b43f,pattern,solid,null,ai_checked
+hm_1345991002_5443f8b43f,decoration,none,null,ai_checked
+hm_1345991002_5443f8b43f,hood,not_applicable,null,ai_checked
+hm_1345991002_5443f8b43f,fit,relaxed,null,ai_checked
+hm_1345991002_5443f8b43f,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [35, 38, 23, 23]}",ai_checked
+hm_1345991002_5443f8b43f,material_composition,"[{""fiber"": ""polyester"", ""percent"": 75}, {""fiber"": ""rayon"", ""percent"": 18}, {""fiber"": ""spandex"", ""percent"": 7}]",null,ai_checked
+hm_1345991002_5443f8b43f,image_view,front,null,ai_checked
+hm_1345991002_5443f8b43f,presentation,flat_lay,null,ai_checked
+hm_1345991002_5443f8b43f,color,"{""priority"": 1, ""rgb"": [11, 11, 11]}","{""type"": ""point"", ""point"": [32, 25]}",ai_checked
+hm_1345991002_75b6cf6fe9,garment_type,sweatpants,null,ai_checked
+hm_1345991002_75b6cf6fe9,neckline_shape,not_applicable,null,ai_checked
+hm_1345991002_75b6cf6fe9,collar_shape,not_applicable,null,ai_checked
+hm_1345991002_75b6cf6fe9,sleeve_length,not_applicable,null,ai_checked
+hm_1345991002_75b6cf6fe9,pattern,solid,null,ai_checked
+hm_1345991002_75b6cf6fe9,decoration,none,null,ai_checked
+hm_1345991002_75b6cf6fe9,hood,not_applicable,null,ai_checked
+hm_1345991002_75b6cf6fe9,fit,relaxed,null,ai_checked
+hm_1345991002_75b6cf6fe9,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [53, 38, 25, 24]}",ai_checked
+hm_1345991002_75b6cf6fe9,material_composition,"[{""fiber"": ""polyester"", ""percent"": 75}, {""fiber"": ""rayon"", ""percent"": 18}, {""fiber"": ""spandex"", ""percent"": 7}]",null,ai_checked
+hm_1345991002_75b6cf6fe9,image_view,front,null,ai_checked
+hm_1345991002_75b6cf6fe9,presentation,model,null,ai_checked
+hm_1345991002_75b6cf6fe9,color,"{""priority"": 1, ""rgb"": [22, 27, 27]}","{""type"": ""point"", ""point"": [63, 53]}",ai_checked
+hm_1345991002_75b6cf6fe9,color,"{""priority"": 2, ""rgb"": [95, 87, 79]}","{""type"": ""point"", ""point"": [39, 27]}",ai_checked
+hm_1345991002_054ba83b03,garment_type,sweatpants,null,ai_checked
+hm_1345991002_054ba83b03,neckline_shape,not_applicable,null,ai_checked
+hm_1345991002_054ba83b03,collar_shape,not_applicable,null,ai_checked
+hm_1345991002_054ba83b03,sleeve_length,not_applicable,null,ai_checked
+hm_1345991002_054ba83b03,pattern,solid,null,ai_checked
+hm_1345991002_054ba83b03,decoration,none,null,ai_checked
+hm_1345991002_054ba83b03,hood,not_applicable,null,ai_checked
+hm_1345991002_054ba83b03,fit,relaxed,null,ai_checked
+hm_1345991002_054ba83b03,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [33, 35, 36, 28]}",ai_checked
+hm_1345991002_054ba83b03,material_composition,"[{""fiber"": ""polyester"", ""percent"": 75}, {""fiber"": ""rayon"", ""percent"": 18}, {""fiber"": ""spandex"", ""percent"": 7}]",null,ai_checked
+hm_1345991002_054ba83b03,image_view,front,null,ai_checked
+hm_1345991002_054ba83b03,presentation,model,null,ai_checked
+hm_1345991002_054ba83b03,color,"{""priority"": 1, ""rgb"": [14, 20, 20]}","{""type"": ""point"", ""point"": [55, 37]}",ai_checked
+hm_1345991002_054ba83b03,color,"{""priority"": 2, ""rgb"": [101, 90, 81]}","{""type"": ""point"", ""point"": [29, 36]}",ai_checked
+hm_1012056001_49c5234e4e,garment_type,sweatpants,null,ai_checked
+hm_1012056001_49c5234e4e,neckline_shape,not_applicable,null,ai_checked
+hm_1012056001_49c5234e4e,collar_shape,not_applicable,null,ai_checked
+hm_1012056001_49c5234e4e,sleeve_length,not_applicable,null,ai_checked
+hm_1012056001_49c5234e4e,pattern,solid,null,ai_checked
+hm_1012056001_49c5234e4e,decoration,none,null,ai_checked
+hm_1012056001_49c5234e4e,hood,not_applicable,null,ai_checked
+hm_1012056001_49c5234e4e,fit,relaxed,null,ai_checked
+hm_1012056001_49c5234e4e,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [37, 37, 20, 23]}",ai_checked
+hm_1012056001_49c5234e4e,material_composition,"[{""fiber"": ""cotton"", ""percent"": 80}, {""fiber"": ""polyester"", ""percent"": 20}]",null,ai_checked
+hm_1012056001_49c5234e4e,image_view,front,null,ai_checked
+hm_1012056001_49c5234e4e,presentation,flat_lay,null,ai_checked
+hm_1012056001_49c5234e4e,color,"{""priority"": 1, ""rgb"": [16, 14, 17]}","{""type"": ""point"", ""point"": [45, 26]}",ai_checked
+hm_1012056001_aa6962d19a,garment_type,sweatpants,null,ai_checked
+hm_1012056001_aa6962d19a,neckline_shape,not_applicable,null,ai_checked
+hm_1012056001_aa6962d19a,collar_shape,not_applicable,null,ai_checked
+hm_1012056001_aa6962d19a,sleeve_length,not_applicable,null,ai_checked
+hm_1012056001_aa6962d19a,pattern,solid,null,ai_checked
+hm_1012056001_aa6962d19a,decoration,none,null,ai_checked
+hm_1012056001_aa6962d19a,hood,not_applicable,null,ai_checked
+hm_1012056001_aa6962d19a,fit,relaxed,null,ai_checked
+hm_1012056001_aa6962d19a,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [43, 37, 14, 27]}",ai_checked
+hm_1012056001_aa6962d19a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 80}, {""fiber"": ""polyester"", ""percent"": 20}]",null,ai_checked
+hm_1012056001_aa6962d19a,image_view,front,null,ai_checked
+hm_1012056001_aa6962d19a,presentation,model,null,ai_checked
+hm_1012056001_aa6962d19a,color,"{""priority"": 1, ""rgb"": [29, 32, 38]}","{""type"": ""point"", ""point"": [58, 26]}",ai_checked
+hm_1012056001_0d9862def9,garment_type,sweatpants,null,ai_checked
+hm_1012056001_0d9862def9,neckline_shape,not_applicable,null,ai_checked
+hm_1012056001_0d9862def9,collar_shape,not_applicable,null,ai_checked
+hm_1012056001_0d9862def9,sleeve_length,not_applicable,null,ai_checked
+hm_1012056001_0d9862def9,pattern,solid,null,ai_checked
+hm_1012056001_0d9862def9,decoration,none,null,ai_checked
+hm_1012056001_0d9862def9,hood,not_applicable,null,ai_checked
+hm_1012056001_0d9862def9,fit,relaxed,null,ai_checked
+hm_1012056001_0d9862def9,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [49, 35, 28, 28]}",ai_checked
+hm_1012056001_0d9862def9,material_composition,"[{""fiber"": ""cotton"", ""percent"": 80}, {""fiber"": ""polyester"", ""percent"": 20}]",null,ai_checked
+hm_1012056001_0d9862def9,image_view,front,null,ai_checked
+hm_1012056001_0d9862def9,presentation,model,null,ai_checked
+hm_1012056001_0d9862def9,color,"{""priority"": 1, ""rgb"": [27, 30, 38]}","{""type"": ""point"", ""point"": [56, 25]}",ai_checked
+hm_1330301007_146e916512,garment_type,sweatpants,null,ai_checked
+hm_1330301007_146e916512,neckline_shape,not_applicable,null,ai_checked
+hm_1330301007_146e916512,collar_shape,not_applicable,null,ai_checked
+hm_1330301007_146e916512,sleeve_length,not_applicable,null,ai_checked
+hm_1330301007_146e916512,pattern,solid,null,ai_checked
+hm_1330301007_146e916512,decoration,none,null,ai_checked
+hm_1330301007_146e916512,hood,not_applicable,null,ai_checked
+hm_1330301007_146e916512,fit,relaxed,null,ai_checked
+hm_1330301007_146e916512,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [38, 39, 19, 23]}",ai_checked
+hm_1330301007_146e916512,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1330301007_146e916512,image_view,front,null,ai_checked
+hm_1330301007_146e916512,presentation,flat_lay,null,ai_checked
+hm_1330301007_146e916512,color,"{""priority"": 1, ""rgb"": [40, 21, 26]}","{""type"": ""point"", ""point"": [45, 26]}",ai_checked
+hm_1330301007_c1e9b65f2d,garment_type,sweatpants,null,ai_checked
+hm_1330301007_c1e9b65f2d,neckline_shape,not_applicable,null,ai_checked
+hm_1330301007_c1e9b65f2d,collar_shape,not_applicable,null,ai_checked
+hm_1330301007_c1e9b65f2d,sleeve_length,not_applicable,null,ai_checked
+hm_1330301007_c1e9b65f2d,pattern,solid,null,ai_checked
+hm_1330301007_c1e9b65f2d,decoration,none,null,ai_checked
+hm_1330301007_c1e9b65f2d,hood,not_applicable,null,ai_checked
+hm_1330301007_c1e9b65f2d,fit,relaxed,null,ai_checked
+hm_1330301007_c1e9b65f2d,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [35, 39, 16, 26]}",ai_checked
+hm_1330301007_c1e9b65f2d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1330301007_c1e9b65f2d,image_view,front,null,ai_checked
+hm_1330301007_c1e9b65f2d,presentation,model,null,ai_checked
+hm_1330301007_c1e9b65f2d,color,"{""priority"": 1, ""rgb"": [35, 29, 34]}","{""type"": ""point"", ""point"": [44, 29]}",ai_checked
+hm_1330301007_97c214713d,garment_type,sweatpants,null,ai_checked
+hm_1330301007_97c214713d,neckline_shape,not_applicable,null,ai_checked
+hm_1330301007_97c214713d,collar_shape,not_applicable,null,ai_checked
+hm_1330301007_97c214713d,sleeve_length,not_applicable,null,ai_checked
+hm_1330301007_97c214713d,pattern,solid,null,ai_checked
+hm_1330301007_97c214713d,decoration,none,null,ai_checked
+hm_1330301007_97c214713d,hood,not_applicable,null,ai_checked
+hm_1330301007_97c214713d,fit,relaxed,null,ai_checked
+hm_1330301007_97c214713d,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [37, 38, 25, 26]}",ai_checked
+hm_1330301007_97c214713d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,ai_checked
+hm_1330301007_97c214713d,image_view,front,null,ai_checked
+hm_1330301007_97c214713d,presentation,model,null,ai_checked
+hm_1330301007_97c214713d,color,"{""priority"": 1, ""rgb"": [192, 190, 196]}","{""type"": ""point"", ""point"": [57, 48]}",ai_checked
+hm_1330301007_97c214713d,color,"{""priority"": 2, ""rgb"": [15, 21, 24]}","{""type"": ""point"", ""point"": [34, 52]}",ai_checked
+hm_0579541001_3268f5f672,garment_type,sweater,null,ai_checked
+hm_0579541001_3268f5f672,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [32, 23, 31, 10]}",ai_checked
+hm_0579541001_3268f5f672,collar_shape,collarless,null,ai_checked
+hm_0579541001_3268f5f672,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [12, 28, 15, 24]}",ai_checked
+hm_0579541001_3268f5f672,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 28, 15, 24]}",ai_checked
+hm_0579541001_3268f5f672,pattern,solid,null,ai_checked
+hm_0579541001_3268f5f672,decoration,none,null,ai_checked
+hm_0579541001_3268f5f672,hood,absent,null,ai_checked
+hm_0579541001_3268f5f672,fit,regular,null,ai_checked
+hm_0579541001_3268f5f672,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [33, 41, 28, 17]}",ai_checked
+hm_0579541001_3268f5f672,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,ai_checked
+hm_0579541001_3268f5f672,image_view,front,null,ai_checked
+hm_0579541001_3268f5f672,presentation,flat_lay,null,ai_checked
+hm_0579541001_3268f5f672,color,"{""priority"": 1, ""rgb"": [11, 11, 11]}","{""type"": ""point"", ""point"": [30, 25]}",ai_checked
+hm_0579541001_1410061921,garment_type,sweater,null,ai_checked
+hm_0579541001_1410061921,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [28, 7, 38, 16]}",ai_checked
+hm_0579541001_1410061921,collar_shape,collarless,null,ai_checked
+hm_0579541001_1410061921,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [4, 15, 19, 39]}",ai_checked
+hm_0579541001_1410061921,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [73, 15, 19, 39]}",ai_checked
+hm_0579541001_1410061921,pattern,solid,null,ai_checked
+hm_0579541001_1410061921,decoration,none,null,ai_checked
+hm_0579541001_1410061921,hood,absent,null,ai_checked
+hm_0579541001_1410061921,fit,regular,null,ai_checked
+hm_0579541001_1410061921,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [30, 36, 35, 28]}",ai_checked
+hm_0579541001_1410061921,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,ai_checked
+hm_0579541001_1410061921,image_view,front,null,ai_checked
+hm_0579541001_1410061921,presentation,model,null,ai_checked
+hm_0579541001_1410061921,color,"{""priority"": 1, ""rgb"": [12, 11, 17]}","{""type"": ""point"", ""point"": [70, 34]}",ai_checked
+hm_0579541001_1410061921,color,"{""priority"": 2, ""rgb"": [57, 43, 40]}","{""type"": ""point"", ""point"": [55, 53]}",ai_checked
+hm_0579541001_5b65154abe,garment_type,sweater,null,ai_checked
+hm_0579541001_5b65154abe,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [43, 11, 14, 15]}",ai_checked
+hm_0579541001_5b65154abe,collar_shape,collarless,null,ai_checked
+hm_0579541001_5b65154abe,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [35, 18, 8, 35]}",ai_checked
+hm_0579541001_5b65154abe,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [59, 18, 8, 35]}",ai_checked
+hm_0579541001_5b65154abe,pattern,solid,null,ai_checked
+hm_0579541001_5b65154abe,decoration,none,null,ai_checked
+hm_0579541001_5b65154abe,hood,absent,null,ai_checked
+hm_0579541001_5b65154abe,fit,regular,null,ai_checked
+hm_0579541001_5b65154abe,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [44, 37, 12, 25]}",ai_checked
+hm_0579541001_5b65154abe,material_composition,"[{""fiber"": ""rayon"", ""percent"": 70}, {""fiber"": ""polyamide"", ""percent"": 30}]",null,ai_checked
+hm_0579541001_5b65154abe,image_view,front,null,ai_checked
+hm_0579541001_5b65154abe,presentation,model,null,ai_checked
+hm_0579541001_5b65154abe,color,"{""priority"": 1, ""rgb"": [222, 225, 231]}","{""type"": ""point"", ""point"": [52, 43]}",ai_checked
+hm_0579541001_5b65154abe,color,"{""priority"": 2, ""rgb"": [22, 21, 24]}","{""type"": ""point"", ""point"": [50, 25]}",ai_checked
+hm_1341531002_b9d649813b,garment_type,sweater,null,ai_checked
+hm_1341531002_b9d649813b,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [31, 24, 30, 10]}",ai_checked
+hm_1341531002_b9d649813b,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [31, 24, 30, 10]}",ai_checked
+hm_1341531002_b9d649813b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [12, 29, 15, 25]}",ai_checked
+hm_1341531002_b9d649813b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [67, 29, 15, 25]}",ai_checked
+hm_1341531002_b9d649813b,pattern,solid,null,ai_checked
+hm_1341531002_b9d649813b,decoration,none,null,ai_checked
+hm_1341531002_b9d649813b,hood,absent,null,ai_checked
+hm_1341531002_b9d649813b,fit,regular,null,ai_checked
+hm_1341531002_b9d649813b,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [33, 43, 28, 18]}",ai_checked
+hm_1341531002_b9d649813b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531002_b9d649813b,image_view,front,null,ai_checked
+hm_1341531002_b9d649813b,presentation,flat_lay,null,ai_checked
+hm_1341531002_b9d649813b,color,"{""priority"": 1, ""rgb"": [11, 11, 12]}","{""type"": ""point"", ""point"": [53, 26]}",ai_checked
+hm_1341531002_551d92265c,garment_type,sweater,null,ai_checked
+hm_1341531002_551d92265c,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [34, 10, 26, 16]}",ai_checked
+hm_1341531002_551d92265c,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [34, 10, 26, 16]}",ai_checked
+hm_1341531002_551d92265c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [18, 17, 13, 38]}",ai_checked
+hm_1341531002_551d92265c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [65, 17, 13, 38]}",ai_checked
+hm_1341531002_551d92265c,pattern,solid,null,ai_checked
+hm_1341531002_551d92265c,decoration,none,null,ai_checked
+hm_1341531002_551d92265c,hood,absent,null,ai_checked
+hm_1341531002_551d92265c,fit,regular,null,ai_checked
+hm_1341531002_551d92265c,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [36, 38, 24, 27]}",ai_checked
+hm_1341531002_551d92265c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531002_551d92265c,image_view,front,null,ai_checked
+hm_1341531002_551d92265c,presentation,model,null,ai_checked
+hm_1341531002_551d92265c,color,"{""priority"": 1, ""rgb"": [20, 25, 25]}","{""type"": ""point"", ""point"": [33, 29]}",ai_checked
+hm_1341531002_faabb6ae6c,garment_type,sweater,null,ai_checked
+hm_1341531002_faabb6ae6c,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [36, 9, 34, 16]}",ai_checked
+hm_1341531002_faabb6ae6c,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [36, 9, 34, 16]}",ai_checked
+hm_1341531002_faabb6ae6c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [14, 17, 17, 38]}",ai_checked
+hm_1341531002_faabb6ae6c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [76, 17, 17, 38]}",ai_checked
+hm_1341531002_faabb6ae6c,pattern,solid,null,ai_checked
+hm_1341531002_faabb6ae6c,decoration,none,null,ai_checked
+hm_1341531002_faabb6ae6c,hood,absent,null,ai_checked
+hm_1341531002_faabb6ae6c,fit,regular,null,ai_checked
+hm_1341531002_faabb6ae6c,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [37, 38, 31, 27]}",ai_checked
+hm_1341531002_faabb6ae6c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531002_faabb6ae6c,image_view,front,null,ai_checked
+hm_1341531002_faabb6ae6c,presentation,model,null,ai_checked
+hm_1341531002_faabb6ae6c,color,"{""priority"": 1, ""rgb"": [19, 24, 24]}","{""type"": ""point"", ""point"": [30, 35]}",ai_checked
+hm_1341531011_b2c155810f,garment_type,sweater,null,ai_checked
+hm_1341531011_b2c155810f,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [34, 23, 29, 10]}",ai_checked
+hm_1341531011_b2c155810f,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [34, 23, 29, 10]}",ai_checked
+hm_1341531011_b2c155810f,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [15, 27, 14, 24]}",ai_checked
+hm_1341531011_b2c155810f,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 27, 14, 24]}",ai_checked
+hm_1341531011_b2c155810f,pattern,solid,null,ai_checked
+hm_1341531011_b2c155810f,decoration,none,null,ai_checked
+hm_1341531011_b2c155810f,hood,absent,null,ai_checked
+hm_1341531011_b2c155810f,fit,regular,null,ai_checked
+hm_1341531011_b2c155810f,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [35, 41, 27, 17]}",ai_checked
+hm_1341531011_b2c155810f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531011_b2c155810f,image_view,front,null,ai_checked
+hm_1341531011_b2c155810f,presentation,flat_lay,null,ai_checked
+hm_1341531011_b2c155810f,color,"{""priority"": 1, ""rgb"": [50, 47, 41]}","{""type"": ""point"", ""point"": [61, 26]}",ai_checked
+hm_1341531011_7ec7b73876,garment_type,sweater,null,ai_checked
+hm_1341531011_7ec7b73876,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [38, 10, 26, 16]}",ai_checked
+hm_1341531011_7ec7b73876,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [38, 10, 26, 16]}",ai_checked
+hm_1341531011_7ec7b73876,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [22, 17, 13, 38]}",ai_checked
+hm_1341531011_7ec7b73876,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 17, 13, 38]}",ai_checked
+hm_1341531011_7ec7b73876,pattern,solid,null,ai_checked
+hm_1341531011_7ec7b73876,decoration,none,null,ai_checked
+hm_1341531011_7ec7b73876,hood,absent,null,ai_checked
+hm_1341531011_7ec7b73876,fit,regular,null,ai_checked
+hm_1341531011_7ec7b73876,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [40, 38, 24, 27]}",ai_checked
+hm_1341531011_7ec7b73876,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531011_7ec7b73876,image_view,front,null,ai_checked
+hm_1341531011_7ec7b73876,presentation,model,null,ai_checked
+hm_1341531011_7ec7b73876,color,"{""priority"": 1, ""rgb"": [38, 40, 36]}","{""type"": ""point"", ""point"": [36, 26]}",ai_checked
+hm_1341531011_5fbee5c928,garment_type,sweater,null,ai_checked
+hm_1341531011_5fbee5c928,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [50, 13, 29, 14]}",ai_checked
+hm_1341531011_5fbee5c928,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [50, 13, 29, 14]}",ai_checked
+hm_1341531011_5fbee5c928,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [32, 19, 14, 34]}",ai_checked
+hm_1341531011_5fbee5c928,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [84, 19, 14, 34]}",ai_checked
+hm_1341531011_5fbee5c928,pattern,solid,null,ai_checked
+hm_1341531011_5fbee5c928,decoration,none,null,ai_checked
+hm_1341531011_5fbee5c928,hood,absent,null,ai_checked
+hm_1341531011_5fbee5c928,fit,regular,null,ai_checked
+hm_1341531011_5fbee5c928,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [51, 38, 26, 24]}",ai_checked
+hm_1341531011_5fbee5c928,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531011_5fbee5c928,image_view,front,null,ai_checked
+hm_1341531011_5fbee5c928,presentation,model,null,ai_checked
+hm_1341531011_5fbee5c928,color,"{""priority"": 1, ""rgb"": [28, 35, 34]}","{""type"": ""point"", ""point"": [34, 50]}",ai_checked
+hm_1341531004_374307a9fd,garment_type,sweater,null,ai_checked
+hm_1341531004_374307a9fd,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [31, 21, 33, 11]}",ai_checked
+hm_1341531004_374307a9fd,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [31, 21, 33, 11]}",ai_checked
+hm_1341531004_374307a9fd,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [10, 26, 16, 26]}",ai_checked
+hm_1341531004_374307a9fd,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [70, 26, 16, 26]}",ai_checked
+hm_1341531004_374307a9fd,pattern,solid,null,ai_checked
+hm_1341531004_374307a9fd,decoration,none,null,ai_checked
+hm_1341531004_374307a9fd,hood,absent,null,ai_checked
+hm_1341531004_374307a9fd,fit,regular,null,ai_checked
+hm_1341531004_374307a9fd,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [32, 41, 30, 19]}",ai_checked
+hm_1341531004_374307a9fd,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531004_374307a9fd,image_view,front,null,ai_checked
+hm_1341531004_374307a9fd,presentation,flat_lay,null,ai_checked
+hm_1341531004_374307a9fd,color,"{""priority"": 1, ""rgb"": [16, 17, 22]}","{""type"": ""point"", ""point"": [64, 25]}",ai_checked
+hm_1341531004_86ab424b6c,garment_type,sweater,null,ai_checked
+hm_1341531004_86ab424b6c,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [36, 10, 26, 16]}",ai_checked
+hm_1341531004_86ab424b6c,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [36, 10, 26, 16]}",ai_checked
+hm_1341531004_86ab424b6c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [20, 17, 13, 38]}",ai_checked
+hm_1341531004_86ab424b6c,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [67, 17, 13, 38]}",ai_checked
+hm_1341531004_86ab424b6c,pattern,solid,null,ai_checked
+hm_1341531004_86ab424b6c,decoration,none,null,ai_checked
+hm_1341531004_86ab424b6c,hood,absent,null,ai_checked
+hm_1341531004_86ab424b6c,fit,regular,null,ai_checked
+hm_1341531004_86ab424b6c,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [38, 38, 24, 27]}",ai_checked
+hm_1341531004_86ab424b6c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531004_86ab424b6c,image_view,front,null,ai_checked
+hm_1341531004_86ab424b6c,presentation,model,null,ai_checked
+hm_1341531004_86ab424b6c,color,"{""priority"": 1, ""rgb"": [17, 23, 26]}","{""type"": ""point"", ""point"": [39, 28]}",ai_checked
+hm_1341531004_3d636f92d6,garment_type,sweater,null,ai_checked
+hm_1341531004_3d636f92d6,neckline_shape,other,"{""type"": ""rectangle"", ""bbox"": [42, 9, 15, 16]}",ai_checked
+hm_1341531004_3d636f92d6,collar_shape,stand_collar,"{""type"": ""rectangle"", ""bbox"": [42, 9, 15, 16]}",ai_checked
+hm_1341531004_3d636f92d6,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [32, 16, 8, 38]}",ai_checked
+hm_1341531004_3d636f92d6,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [60, 16, 8, 38]}",ai_checked
+hm_1341531004_3d636f92d6,pattern,solid,null,ai_checked
+hm_1341531004_3d636f92d6,decoration,none,null,ai_checked
+hm_1341531004_3d636f92d6,hood,absent,null,ai_checked
+hm_1341531004_3d636f92d6,fit,regular,null,ai_checked
+hm_1341531004_3d636f92d6,fabric_appearance,knitted,"{""type"": ""rectangle"", ""bbox"": [42, 37, 14, 27]}",ai_checked
+hm_1341531004_3d636f92d6,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,ai_checked
+hm_1341531004_3d636f92d6,image_view,front,null,ai_checked
+hm_1341531004_3d636f92d6,presentation,model,null,ai_checked
+hm_1341531004_3d636f92d6,color,"{""priority"": 1, ""rgb"": [19, 27, 30]}","{""type"": ""point"", ""point"": [70, 33]}",ai_checked
+hm_1341531004_3d636f92d6,color,"{""priority"": 2, ""rgb"": [47, 66, 83]}","{""type"": ""point"", ""point"": [38, 62]}",ai_checked
+hm_1304459014_b2c6fa146b,garment_type,sweatshirt,null,ai_checked
+hm_1304459014_b2c6fa146b,neckline_shape,not_visible,null,ai_checked
+hm_1304459014_b2c6fa146b,collar_shape,collarless,null,ai_checked
+hm_1304459014_b2c6fa146b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [9, 31, 16, 21]}",ai_checked
+hm_1304459014_b2c6fa146b,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [69, 31, 16, 21]}",ai_checked
+hm_1304459014_b2c6fa146b,pattern,solid,null,ai_checked
+hm_1304459014_b2c6fa146b,decoration,none,null,ai_checked
+hm_1304459014_b2c6fa146b,hood,present,"{""type"": ""rectangle"", ""bbox"": [28, 24, 38, 12]}",ai_checked
+hm_1304459014_b2c6fa146b,fit,relaxed,null,ai_checked
+hm_1304459014_b2c6fa146b,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [31, 42, 30, 15]}",ai_checked
+hm_1304459014_b2c6fa146b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,ai_checked
+hm_1304459014_b2c6fa146b,image_view,front,null,ai_checked
+hm_1304459014_b2c6fa146b,presentation,flat_lay,null,ai_checked
+hm_1304459014_b2c6fa146b,color,"{""priority"": 1, ""rgb"": [190, 194, 195]}","{""type"": ""point"", ""point"": [46, 27]}",ai_checked
+hm_1304459014_cb3c93838e,garment_type,sweatshirt,null,ai_checked
+hm_1304459014_cb3c93838e,neckline_shape,not_visible,null,ai_checked
+hm_1304459014_cb3c93838e,collar_shape,collarless,null,ai_checked
+hm_1304459014_cb3c93838e,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [19, 18, 13, 37]}",ai_checked
+hm_1304459014_cb3c93838e,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [68, 18, 13, 37]}",ai_checked
+hm_1304459014_cb3c93838e,pattern,solid,null,ai_checked
+hm_1304459014_cb3c93838e,decoration,none,null,ai_checked
+hm_1304459014_cb3c93838e,hood,present,"{""type"": ""rectangle"", ""bbox"": [34, 7, 31, 19]}",ai_checked
+hm_1304459014_cb3c93838e,fit,relaxed,null,ai_checked
+hm_1304459014_cb3c93838e,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [37, 39, 24, 27]}",ai_checked
+hm_1304459014_cb3c93838e,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,ai_checked
+hm_1304459014_cb3c93838e,image_view,front,null,ai_checked
+hm_1304459014_cb3c93838e,presentation,model,null,ai_checked
+hm_1304459014_cb3c93838e,color,"{""priority"": 1, ""rgb"": [149, 157, 158]}","{""type"": ""point"", ""point"": [66, 34]}",ai_checked
+hm_1304459014_2ac17b7c47,garment_type,sweatshirt,null,ai_checked
+hm_1304459014_2ac17b7c47,neckline_shape,not_visible,null,ai_checked
+hm_1304459014_2ac17b7c47,collar_shape,collarless,null,ai_checked
+hm_1304459014_2ac17b7c47,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [2, 13, 21, 40]}",ai_checked
+hm_1304459014_2ac17b7c47,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [77, 13, 21, 40]}",ai_checked
+hm_1304459014_2ac17b7c47,pattern,solid,null,ai_checked
+hm_1304459014_2ac17b7c47,decoration,none,null,ai_checked
+hm_1304459014_2ac17b7c47,hood,present,"{""type"": ""rectangle"", ""bbox"": [26, 1, 48, 21]}",ai_checked
+hm_1304459014_2ac17b7c47,fit,relaxed,null,ai_checked
+hm_1304459014_2ac17b7c47,fabric_appearance,smooth,"{""type"": ""rectangle"", ""bbox"": [30, 35, 38, 28]}",ai_checked
+hm_1304459014_2ac17b7c47,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""rayon"", ""percent"": 24}, {""fiber"": ""spandex"", ""percent"": 6}]",null,ai_checked
+hm_1304459014_2ac17b7c47,image_view,front,null,ai_checked
+hm_1304459014_2ac17b7c47,presentation,model,null,ai_checked
+hm_1304459014_2ac17b7c47,color,"{""priority"": 1, ""rgb"": [213, 171, 144]}","{""type"": ""point"", ""point"": [39, 43]}",ai_checked
+hm_1304459014_2ac17b7c47,color,"{""priority"": 2, ""rgb"": [147, 155, 154]}","{""type"": ""point"", ""point"": [28, 65]}",ai_checked
+hm_1314276011_83c5223dca,garment_type,sweatshirt,null,ai_checked
+hm_1314276011_83c5223dca,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [30, 27, 33, 9]}",ai_checked
+hm_1314276011_83c5223dca,collar_shape,collarless,null,ai_checked
+hm_1314276011_83c5223dca,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [9, 31, 16, 21]}",ai_checked
+hm_1314276011_83c5223dca,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [70, 31, 16, 21]}",ai_checked
+hm_1314276011_83c5223dca,pattern,solid,null,ai_checked
+hm_1314276011_83c5223dca,decoration,"[""text""]","{""type"": ""rectangle"", ""bbox"": [28, 36, 38, 17]}",ai_checked
+hm_1314276011_83c5223dca,hood,absent,null,ai_checked
+hm_1314276011_83c5223dca,fit,oversized,null,ai_checked
+hm_1314276011_83c5223dca,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [32, 42, 30, 15]}",ai_checked
+hm_1314276011_83c5223dca,material_composition,"[{""fiber"": ""cotton"", ""percent"": 62}, {""fiber"": ""polyester"", ""percent"": 38}]",null,ai_checked
+hm_1314276011_83c5223dca,image_view,front,null,ai_checked
+hm_1314276011_83c5223dca,presentation,flat_lay,null,ai_checked
+hm_1314276011_83c5223dca,color,"{""priority"": 1, ""rgb"": [44, 71, 62]}","{""type"": ""point"", ""point"": [30, 31]}",ai_checked
+hm_1314276011_e154c11d7a,garment_type,sweatshirt,null,ai_checked
+hm_1314276011_e154c11d7a,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [34, 6, 37, 17]}",ai_checked
+hm_1314276011_e154c11d7a,collar_shape,collarless,null,ai_checked
+hm_1314276011_e154c11d7a,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [10, 14, 18, 39]}",ai_checked
+hm_1314276011_e154c11d7a,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [78, 14, 18, 39]}",ai_checked
+hm_1314276011_e154c11d7a,pattern,solid,null,ai_checked
+hm_1314276011_e154c11d7a,decoration,"[""text""]","{""type"": ""rectangle"", ""bbox"": [31, 23, 43, 33]}",ai_checked
+hm_1314276011_e154c11d7a,hood,absent,null,ai_checked
+hm_1314276011_e154c11d7a,fit,oversized,null,ai_checked
+hm_1314276011_e154c11d7a,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [35, 36, 34, 28]}",ai_checked
+hm_1314276011_e154c11d7a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 62}, {""fiber"": ""polyester"", ""percent"": 38}]",null,ai_checked
+hm_1314276011_e154c11d7a,image_view,front,null,ai_checked
+hm_1314276011_e154c11d7a,presentation,model,null,ai_checked
+hm_1314276011_e154c11d7a,color,"{""priority"": 1, ""rgb"": [45, 68, 62]}","{""type"": ""point"", ""point"": [64, 33]}",ai_checked
+hm_1314276011_e154c11d7a,color,"{""priority"": 2, ""rgb"": [78, 112, 102]}","{""type"": ""point"", ""point"": [71, 37]}",ai_checked
+hm_1314276011_bb6288adcd,garment_type,sweatshirt,null,ai_checked
+hm_1314276011_bb6288adcd,neckline_shape,round_crew,"{""type"": ""rectangle"", ""bbox"": [37, 12, 18, 15]}",ai_checked
+hm_1314276011_bb6288adcd,collar_shape,collarless,null,ai_checked
+hm_1314276011_bb6288adcd,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [26, 19, 9, 35]}",ai_checked
+hm_1314276011_bb6288adcd,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [58, 19, 9, 35]}",ai_checked
+hm_1314276011_bb6288adcd,pattern,solid,null,ai_checked
+hm_1314276011_bb6288adcd,decoration,"[""text""]","{""type"": ""rectangle"", ""bbox"": [36, 27, 20, 29]}",ai_checked
+hm_1314276011_bb6288adcd,hood,absent,null,ai_checked
+hm_1314276011_bb6288adcd,fit,oversized,null,ai_checked
+hm_1314276011_bb6288adcd,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [38, 38, 16, 25]}",ai_checked
+hm_1314276011_bb6288adcd,material_composition,"[{""fiber"": ""cotton"", ""percent"": 62}, {""fiber"": ""polyester"", ""percent"": 38}]",null,ai_checked
+hm_1314276011_bb6288adcd,image_view,front,null,ai_checked
+hm_1314276011_bb6288adcd,presentation,model,null,ai_checked
+hm_1314276011_bb6288adcd,color,"{""priority"": 1, ""rgb"": [41, 66, 61]}","{""type"": ""point"", ""point"": [44, 30]}",ai_checked
+hm_1314276011_bb6288adcd,color,"{""priority"": 2, ""rgb"": [169, 192, 203]}","{""type"": ""point"", ""point"": [60, 57]}",ai_checked
+hm_1359326003_e7962d1eca,garment_type,sweatshirt,null,ai_checked
+hm_1359326003_e7962d1eca,neckline_shape,high_neck,"{""type"": ""rectangle"", ""bbox"": [37, 16, 21, 13]}",ai_checked
+hm_1359326003_e7962d1eca,collar_shape,mock_neck,"{""type"": ""rectangle"", ""bbox"": [37, 16, 21, 13]}",ai_checked
+hm_1359326003_e7962d1eca,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [24, 22, 10, 31]}",ai_checked
+hm_1359326003_e7962d1eca,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [62, 22, 10, 31]}",ai_checked
+hm_1359326003_e7962d1eca,pattern,solid,null,ai_checked
+hm_1359326003_e7962d1eca,decoration,none,null,ai_checked
+hm_1359326003_e7962d1eca,hood,absent,null,ai_checked
+hm_1359326003_e7962d1eca,fit,relaxed,null,ai_checked
+hm_1359326003_e7962d1eca,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [38, 39, 19, 22]}",ai_checked
+hm_1359326003_e7962d1eca,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1359326003_e7962d1eca,image_view,front,null,ai_checked
+hm_1359326003_e7962d1eca,presentation,flat_lay,null,ai_checked
+hm_1359326003_e7962d1eca,color,"{""priority"": 1, ""rgb"": [217, 220, 222]}","{""type"": ""point"", ""point"": [38, 26]}",ai_checked
+hm_1359326003_4f6051269d,garment_type,sweatshirt,null,ai_checked
+hm_1359326003_4f6051269d,neckline_shape,high_neck,"{""type"": ""rectangle"", ""bbox"": [30, 8, 40, 16]}",ai_checked
+hm_1359326003_4f6051269d,collar_shape,mock_neck,"{""type"": ""rectangle"", ""bbox"": [30, 8, 40, 16]}",ai_checked
+hm_1359326003_4f6051269d,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [5, 15, 20, 38]}",ai_checked
+hm_1359326003_4f6051269d,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [77, 15, 20, 38]}",ai_checked
+hm_1359326003_4f6051269d,pattern,solid,null,ai_checked
+hm_1359326003_4f6051269d,decoration,none,null,ai_checked
+hm_1359326003_4f6051269d,hood,absent,null,ai_checked
+hm_1359326003_4f6051269d,fit,relaxed,null,ai_checked
+hm_1359326003_4f6051269d,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [32, 36, 36, 27]}",ai_checked
+hm_1359326003_4f6051269d,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1359326003_4f6051269d,image_view,front,null,ai_checked
+hm_1359326003_4f6051269d,presentation,model,null,ai_checked
+hm_1359326003_4f6051269d,color,"{""priority"": 1, ""rgb"": [208, 211, 215]}","{""type"": ""point"", ""point"": [30, 29]}",ai_checked
+hm_1359326003_d33c72c4c0,garment_type,sweatshirt,null,ai_checked
+hm_1359326003_d33c72c4c0,neckline_shape,high_neck,"{""type"": ""rectangle"", ""bbox"": [49, 9, 29, 15]}",ai_checked
+hm_1359326003_d33c72c4c0,collar_shape,mock_neck,"{""type"": ""rectangle"", ""bbox"": [49, 9, 29, 15]}",ai_checked
+hm_1359326003_d33c72c4c0,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [30, 16, 14, 36]}",ai_checked
+hm_1359326003_d33c72c4c0,sleeve_length,long,"{""type"": ""rectangle"", ""bbox"": [84, 16, 14, 36]}",ai_checked
+hm_1359326003_d33c72c4c0,pattern,solid,null,ai_checked
+hm_1359326003_d33c72c4c0,decoration,none,null,ai_checked
+hm_1359326003_d33c72c4c0,hood,absent,null,ai_checked
+hm_1359326003_d33c72c4c0,fit,relaxed,null,ai_checked
+hm_1359326003_d33c72c4c0,fabric_appearance,fleece_fuzzy,"{""type"": ""rectangle"", ""bbox"": [50, 36, 27, 25]}",ai_checked
+hm_1359326003_d33c72c4c0,material_composition,"[{""fiber"": ""polyester"", ""percent"": 65}, {""fiber"": ""cotton"", ""percent"": 35}]",null,ai_checked
+hm_1359326003_d33c72c4c0,image_view,front,null,ai_checked
+hm_1359326003_d33c72c4c0,presentation,model,null,ai_checked
+hm_1359326003_d33c72c4c0,color,"{""priority"": 1, ""rgb"": [207, 211, 216]}","{""type"": ""point"", ""point"": [37, 33]}",ai_checked
+hm_1359326003_d33c72c4c0,color,"{""priority"": 2, ""rgb"": [110, 163, 229]}","{""type"": ""point"", ""point"": [40, 42]}",ai_checked
