@@ -41,14 +41,21 @@ Desktop.ini
 # Local datasets, source records, labels and manifests
 /data/raw/*
 !/data/raw/.gitkeep
+!/data/raw/scraped_products.csv
+!/data/raw/images/
+/data/raw/images/*
+!/data/raw/images/.gitkeep
 /data/interim/*
 !/data/interim/.gitkeep
 /data/annotations/*
 !/data/annotations/.gitkeep
+!/data/annotations/labels.csv
 /data/processed/*
 !/data/processed/.gitkeep
+!/data/processed/training_data.csv
 /data/manifests/*
 !/data/manifests/.gitkeep
+!/data/manifests/splits.csv
 
 # Downloaded models and training artifacts
 /models/*

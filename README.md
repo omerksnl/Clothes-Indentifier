@@ -78,10 +78,22 @@ project/
 
 The folders are placeholders. There are no runnable scripts, dependencies, or installation commands yet.
 
+### Data file locations
+
+| File or folder | Contents |
+| --- | --- |
+| `data/raw/scraped_products.csv` | Collected product attributes, one row per photo |
+| `data/raw/images/` | Downloaded photos; use `photo_id` in filenames |
+| `data/annotations/labels.csv` | Prefilled and reviewed feature/region labels |
+| `data/processed/training_data.csv` | Derived long-format training records, one feature/region per row |
+| `data/manifests/splits.csv` | Photo/product mapping to train, validation, or test |
+
+The CSV files initially contain headers only. Store `image_path` relative to the repository root, for example `data/raw/images/IMG01.jpg`. The four named CSVs are tracked; downloaded photos and other bulk data remain ignored. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating processed training data.
+
 ## Working conventions
 
 - Keep label names and project documentation in English.
-- Commit code, documentation, and small approved examples. Keep dataset images, bulk annotations, model weights, credentials, and temporary outputs out of Git.
+- Commit code, documentation, the four agreed CSV files, and small approved examples. Keep dataset images, other bulk exports, model weights, credentials, and temporary outputs out of Git.
 - Keep source data unchanged. Save reviewed labels separately and derive training files from them.
 - Use `unknown` for missing information, not as a substitute for `absent`, `none`, or `collarless`.
 - Respect source access conditions and image-use restrictions. Public accessibility alone does not establish redistribution rights.
