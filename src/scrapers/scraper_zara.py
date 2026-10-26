@@ -255,18 +255,19 @@ class InditexBaseScraper(BaseScraper):
             return records
 
         img_counter = 0
-        all_color_names = []
-        for color in colors_list:
-            if isinstance(color, dict):
-                c_name = color.get("name", color.get("label", ""))
-                if c_name:
-                    all_color_names.append(c_name)
 
         for color in colors_list:
             if not isinstance(color, dict):
                 continue
 
-            color_name = color.get("name", color.get("label", ""))
+            # CRITICAL FIX (Bug 1): Only use this color variant's name, do not mix colors across variants!
+            raw_color_name = color.get("name", color.get("label", ""))
+            variant_color_str = (
+                normalize_colors([str(raw_color_name)])
+                if raw_color_name
+                else "unknown"
+            )
+
             color_desc = color.get("description", "")
             color_text = f"{full_text} {color_desc}"
 
@@ -301,7 +302,7 @@ class InditexBaseScraper(BaseScraper):
                     product_url=product_url,
                     image_url=img_url,
                     scraped_type=garment_type,
-                    scraped_colors=normalize_colors([color_name] if color_name else all_color_names),
+                    scraped_colors=variant_color_str,
                     scraped_neckline=extract_neckline(color_text),
                     scraped_collar=extract_collar(color_text),
                     scraped_sleeve=extract_sleeve(color_text),

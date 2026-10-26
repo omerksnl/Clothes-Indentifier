@@ -1,6 +1,6 @@
 """
 Base scraper with shared logic for TLS-impersonated requests, retries,
-rate limiting, image downloading, and CSV output.
+rate limiting, image downloading with image validation, and CSV output (append/merge).
 
 All site-specific scrapers inherit from BaseScraper and implement:
     - get_category_urls()   → list of (category_name, url) to crawl
@@ -11,6 +11,7 @@ All site-specific scrapers inherit from BaseScraper and implement:
 from __future__ import annotations
 
 import csv
+import io
 import logging
 import os
 import random
@@ -23,6 +24,7 @@ from urllib.parse import urlparse
 
 from curl_cffi import requests as cffi_requests
 from dotenv import load_dotenv
+from PIL import Image, UnidentifiedImageError
 from tenacity import (
     retry,
     retry_if_exception_type,
@@ -175,12 +177,12 @@ class BaseScraper(ABC):
         delay = random.uniform(self.min_delay, self.max_delay)
         time.sleep(delay)
 
-    # ── Image downloading ────────────────────────────────────────────────
+    # ── Image downloading with strict verification ───────────────────────
 
     def download_image(self, image_url: str, photo_id: str) -> str:
         """
         Download an image and return the relative file path.
-        Organizes images into subdirectories by source.
+        Verifies that the downloaded content is an actual, uncorrupted image.
         """
         if not image_url or image_url == "unknown":
             return "unknown"
@@ -199,18 +201,51 @@ class BaseScraper(ABC):
         filename = f"{photo_id}{ext}"
         filepath = subdir / filename
 
+        # If already exists, verify its integrity
         if filepath.exists() and filepath.stat().st_size > 0:
-            logger.debug("Image already exists: %s", filepath)
-            return str(filepath)
+            if self._verify_image_file(filepath):
+                logger.debug("Valid image already exists: %s", filepath)
+                return str(filepath)
+            else:
+                logger.warning("Existing image file is corrupted or invalid, re-downloading: %s", filepath)
+                filepath.unlink(missing_ok=True)
 
         try:
             resp = self.fetch(image_url)
-            filepath.write_bytes(resp.content)
-            logger.debug("Saved %s (%d bytes)", filepath, len(resp.content))
+            content = resp.content
+
+            # Verify that the downloaded payload is indeed a valid image
+            try:
+                with Image.open(io.BytesIO(content)) as img:
+                    img.verify()
+            except (UnidentifiedImageError, OSError, ValueError) as err:
+                logger.error(
+                    "Downloaded data for %s is not a valid image (%s). Skipping.",
+                    image_url,
+                    err,
+                )
+                return "unknown"
+
+            # Write verified image to disk
+            filepath.write_bytes(content)
+            logger.debug("Saved verified image %s (%d bytes)", filepath, len(content))
             return str(filepath)
+
         except Exception as e:
             logger.error("Failed to download image %s: %s", image_url, e)
+            if filepath.exists():
+                filepath.unlink(missing_ok=True)
             return "unknown"
+
+    @staticmethod
+    def _verify_image_file(path: Path) -> bool:
+        """Check if an on-disk image file is valid and readable."""
+        try:
+            with Image.open(path) as img:
+                img.verify()
+            return True
+        except Exception:
+            return False
 
     # ── ID generation ────────────────────────────────────────────────────
 
@@ -224,25 +259,62 @@ class BaseScraper(ABC):
         """Namespace a retailer-specific ID to avoid collisions."""
         return f"{source}_{raw_id}"
 
-    # ── CSV output ───────────────────────────────────────────────────────
+    # ── CSV output (Append / Merge) ──────────────────────────────────────
 
     def save_csv(self, filename: str | None = None) -> Optional[Path]:
-        """Write all collected records to a CSV file."""
+        """
+        Save collected records to a CSV file.
+        Appends and updates records instead of overwriting the previous file.
+        """
         if not self._records:
-            logger.warning("No records to save.")
+            logger.warning("No new records to save.")
             return None
 
         self.output_dir.mkdir(parents=True, exist_ok=True)
         fname = filename or f"scrape_{self.SOURCE_NAME}.csv"
         outpath = self.output_dir / fname
 
+        existing_records: list[dict[str, str]] = []
+        existing_photo_ids: set[str] = set()
+
+        # Read existing records if the file already exists
+        if outpath.exists() and outpath.stat().st_size > 0:
+            try:
+                with open(outpath, "r", newline="", encoding="utf-8") as f:
+                    reader = csv.DictReader(f)
+                    for row in reader:
+                        pid = row.get("photo_id", "")
+                        if pid:
+                            existing_records.append(row)
+                            existing_photo_ids.add(pid)
+                logger.info(
+                    "Loaded %d existing records from %s for merge",
+                    len(existing_records),
+                    outpath,
+                )
+            except Exception as e:
+                logger.warning("Could not read existing CSV %s: %s", outpath, e)
+
+        # Merge: update if photo_id exists, otherwise append
+        record_map = {row["photo_id"]: row for row in existing_records}
+        for rec in self._records:
+            record_map[rec.photo_id] = asdict(rec)
+
+        all_merged = list(record_map.values())
+
+        # Write merged dataset
         with open(outpath, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=SCRAPE_COLUMNS)
             writer.writeheader()
-            for rec in self._records:
-                writer.writerow(asdict(rec))
+            for row in all_merged:
+                writer.writerow(row)
 
-        logger.info("Saved %d records → %s", len(self._records), outpath)
+        logger.info(
+            "Saved %d total records (added/updated %d) → %s",
+            len(all_merged),
+            len(self._records),
+            outpath,
+        )
         return outpath
 
     # ── Main run loop ────────────────────────────────────────────────────
@@ -257,8 +329,8 @@ class BaseScraper(ABC):
         Full pipeline:
         1. List categories
         2. Distribute max_products quota evenly across categories
-        3. Parse each product and download images
-        4. Save to CSV
+        3. Parse each product and download verified images
+        4. Append/merge to CSV
         """
         logger.info(
             "Starting %s scraper (max_products limit: %s) …",
@@ -319,10 +391,10 @@ class BaseScraper(ABC):
             except Exception as e:
                 logger.error("  Failed product %s: %s", stub.get("product_id", "?"), e)
 
-        # 4. Save
+        # 4. Save (append/merge)
         outpath = self.save_csv()
         logger.info(
-            "Finished %s: %d products → %d photo records. CSV: %s",
+            "Finished %s: %d products processed → %d photo records in current run. CSV: %s",
             self.SOURCE_NAME,
             len(all_stubs),
             len(self._records),

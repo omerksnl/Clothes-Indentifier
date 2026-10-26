@@ -101,9 +101,11 @@ class HMScraper(BaseScraper):
     ) -> list[dict[str, Any]]:
         """
         Parse H&M category pages to get product URLs.
-        Respects limit_per_category to avoid excessive crawling.
+        Handles pagination robustly without stopping prematurely when
+        totalNumberOfResults is missing or 0.
         """
         products = []
+        seen_pids = set()
         page = 0
         max_pages = 25
 
@@ -119,20 +121,35 @@ class HMScraper(BaseScraper):
                 break
 
             soup = BeautifulSoup(resp.text, "lxml")
+            page_products = []
 
             # Strategy 1: extract from __NEXT_DATA__
             next_data = self._extract_next_data(soup)
             if next_data:
-                page_products = self._products_from_next_data(next_data, category)
+                page_stubs = self._products_from_next_data(next_data, category)
+                for stub in page_stubs:
+                    pid = stub.get("product_id")
+                    if pid and pid not in seen_pids:
+                        seen_pids.add(pid)
+                        page_products.append(stub)
+
                 if page_products:
                     products.extend(page_products)
                     if limit_per_category and len(products) >= limit_per_category:
                         products = products[:limit_per_category]
                         break
+
                     props = next_data.get("props", {}).get("pageProps", {})
                     total = props.get("totalNumberOfResults", 0)
-                    if len(products) >= total:
+                    try:
+                        total_int = int(total)
+                    except (ValueError, TypeError):
+                        total_int = 0
+
+                    # Only stop by total if total is a known positive number
+                    if total_int > 0 and len(products) >= total_int:
                         break
+
                     page += 1
                     continue
 
@@ -144,7 +161,6 @@ class HMScraper(BaseScraper):
             if not product_links:
                 break
 
-            initial_count = len(products)
             for link in product_links:
                 href = link.get("href", "")
                 article_code = link.get("data-articlecode", "")
@@ -156,18 +172,21 @@ class HMScraper(BaseScraper):
                     href = self.BASE_URL + href
 
                 pid = article_code or self._extract_pid_from_url(href)
-                if pid:
-                    products.append({
+                if pid and pid not in seen_pids:
+                    seen_pids.add(pid)
+                    page_products.append({
                         "product_id": pid,
                         "product_url": href,
                         "category": category,
                     })
-                    if limit_per_category and len(products) >= limit_per_category:
+                    if limit_per_category and (len(products) + len(page_products)) >= limit_per_category:
                         break
 
-            # If no new links were found on this page, stop
-            if len(products) == initial_count or len(product_links) < 15:
+            if not page_products:
+                # No new products found on this page, end pagination
                 break
+
+            products.extend(page_products)
             page += 1
 
         if limit_per_category and len(products) > limit_per_category:
@@ -288,8 +307,7 @@ class HMScraper(BaseScraper):
         comp_text += " " + str(product.get("composition", ""))
         composition = extract_composition(comp_text) if comp_text.strip() else "unknown"
 
-        # Colors & images
-        color_names = []
+        # Variants loop
         article_variants = product.get("articlesList", product.get("variants", []))
         if not isinstance(article_variants, list) or not article_variants:
             article_variants = [product]
@@ -299,9 +317,13 @@ class HMScraper(BaseScraper):
             if not isinstance(variant, dict):
                 continue
 
-            color = variant.get("color", variant.get("colorName", ""))
-            if color:
-                color_names.append(color)
+            # CRITICAL FIX (Bug 1): Only use the exact color for this specific variant!
+            variant_color = variant.get("color", variant.get("colorName", ""))
+            variant_colors_json = (
+                normalize_colors([str(variant_color)])
+                if variant_color
+                else "unknown"
+            )
 
             images = variant.get("images", variant.get("galleryImages", []))
             if not images:
@@ -339,7 +361,7 @@ class HMScraper(BaseScraper):
                     product_url=product_url,
                     image_url=img_url,
                     scraped_type=garment_type,
-                    scraped_colors=normalize_colors([color] if color else color_names),
+                    scraped_colors=variant_colors_json,
                     scraped_neckline=attrs.get("neckline", extract_neckline(full_text)),
                     scraped_collar=attrs.get("collar", extract_collar(full_text)),
                     scraped_sleeve=attrs.get("sleeve", extract_sleeve(full_text)),
@@ -460,7 +482,7 @@ class HMScraper(BaseScraper):
         composition = extract_composition(comp_text) if comp_text.strip() else "unknown"
 
         color = ld_data.get("color", "")
-        color_list = [str(color)] if color else []
+        color_str = normalize_colors([str(color)]) if color else "unknown"
 
         for idx, img_url in enumerate(images):
             if not isinstance(img_url, str):
@@ -477,7 +499,7 @@ class HMScraper(BaseScraper):
                 product_url=product_url,
                 image_url=img_url,
                 scraped_type=garment_type,
-                scraped_colors=normalize_colors(color_list),
+                scraped_colors=color_str,
                 scraped_neckline=extract_neckline(full_text),
                 scraped_collar=extract_collar(full_text),
                 scraped_sleeve=extract_sleeve(full_text),
