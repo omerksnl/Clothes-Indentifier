@@ -312,13 +312,14 @@ class HMScraper(BaseScraper):
         if not isinstance(article_variants, list) or not article_variants:
             article_variants = [product]
 
-        img_counter = 0
+        seen_variant_urls: set[str] = set()
         for variant in article_variants:
             if not isinstance(variant, dict):
                 continue
 
             # CRITICAL FIX (Bug 1): Only use the exact color for this specific variant!
             variant_color = variant.get("color", variant.get("colorName", ""))
+            variant_id = str(variant.get("articleCode", variant.get("code", variant_color or "")))
             variant_colors_json = (
                 normalize_colors([str(variant_color)])
                 if variant_color
@@ -351,8 +352,12 @@ class HMScraper(BaseScraper):
 
                 img_url = self._ensure_high_res(img_url)
 
-                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, img_counter)
-                img_counter += 1
+                identity_key = f"{variant_id}:{self.canonicalize_image_key(img_url)}" if variant_id else img_url
+                if identity_key in seen_variant_urls:
+                    continue
+                seen_variant_urls.add(identity_key)
+
+                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, identity_key)
 
                 records.append(ProductRecord(
                     photo_id=photo_id,
@@ -484,14 +489,20 @@ class HMScraper(BaseScraper):
         color = ld_data.get("color", "")
         color_str = normalize_colors([str(color)]) if color else "unknown"
 
-        for idx, img_url in enumerate(images):
+        seen_html_urls: set[str] = set()
+        for img_url in images:
             if not isinstance(img_url, str):
                 continue
             if img_url.startswith("//"):
                 img_url = "https:" + img_url
             img_url = self._ensure_high_res(img_url)
 
-            photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, idx)
+            canonical_key = self.canonicalize_image_key(img_url)
+            if canonical_key in seen_html_urls:
+                continue
+            seen_html_urls.add(canonical_key)
+
+            photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, img_url)
             records.append(ProductRecord(
                 photo_id=photo_id,
                 product_id=product_id,

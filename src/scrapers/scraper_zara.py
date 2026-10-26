@@ -232,8 +232,12 @@ class InditexBaseScraper(BaseScraper):
 
         if not colors_list:
             images = self._find_images(data)
-            for idx, img_url in enumerate(images):
-                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, idx)
+            seen_urls: set[str] = set()
+            for img_url in images:
+                if img_url in seen_urls:
+                    continue
+                seen_urls.add(img_url)
+                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, img_url)
                 records.append(ProductRecord(
                     photo_id=photo_id,
                     product_id=product_id,
@@ -254,7 +258,7 @@ class InditexBaseScraper(BaseScraper):
                 ))
             return records
 
-        img_counter = 0
+        seen_variant_urls: set[str] = set()
 
         for color in colors_list:
             if not isinstance(color, dict):
@@ -262,6 +266,7 @@ class InditexBaseScraper(BaseScraper):
 
             # CRITICAL FIX (Bug 1): Only use this color variant's name, do not mix colors across variants!
             raw_color_name = color.get("name", color.get("label", ""))
+            variant_id = str(color.get("id", raw_color_name or ""))
             variant_color_str = (
                 normalize_colors([str(raw_color_name)])
                 if raw_color_name
@@ -288,12 +293,18 @@ class InditexBaseScraper(BaseScraper):
             images = self._extract_color_images(color)
 
             # Fallback if xmedia was empty: try general find_images
-            if not images and img_counter == 0:
+            if not images:
                 images = self._find_images(color)
 
             for img_url in images:
-                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, img_counter)
-                img_counter += 1
+                # Include variant_id + canonical URL if two variants ever share a placeholder URL,
+                # or use img_url directly so reordering variants never swaps IDs.
+                identity_key = f"{variant_id}:{self.canonicalize_image_key(img_url)}" if variant_id else img_url
+                if identity_key in seen_variant_urls:
+                    continue
+                seen_variant_urls.add(identity_key)
+
+                photo_id = self.make_photo_id(self.SOURCE_NAME, raw_pid, identity_key)
 
                 records.append(ProductRecord(
                     photo_id=photo_id,

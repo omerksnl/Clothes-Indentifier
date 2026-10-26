@@ -18,7 +18,7 @@ import argparse
 import logging
 from pathlib import Path
 
-from .base_scraper import DEFAULT_MAX_PRODUCTS
+from .base_scraper import DEFAULT_MAX_PRODUCTS, PROJECT_ROOT
 from .prefill_labels import prefill_labels_from_records, save_prefilled_labels
 from .scraper_bershka import BershkaScraper
 from .scraper_hm import HMScraper
@@ -95,10 +95,10 @@ def main() -> None:
 
         if args.prefill_labels and records:
             label_rows = prefill_labels_from_records(records)
-            out_file = Path("data/annotations") / f"labels_prefilled_{src_name}.csv"
-            save_prefilled_labels(label_rows, out_file)
+            out_file = PROJECT_ROOT / "data" / "annotations" / f"labels_prefilled_{src_name}.csv"
+            saved_path = save_prefilled_labels(label_rows, out_file)
             logging.info(
-                "Saved %d prefilled label rows → %s", len(label_rows), out_file
+                "Saved prefilled label rows → %s", saved_path
             )
 
 

@@ -6,7 +6,7 @@ Implements Step 3 of the Data Workflow in docs/data_spec.md:
 - Initializes coords="null" and status="unreviewed"
 - Expands scraped_colors into unreviewed color seed objects:
   {"source_name": "<color>", "priority": "unknown", "rgb": "unknown"}
-- Merges with existing annotations without overwriting previous runs
+- Preserves multi-region annotations and verified/reviewed features on re-runs
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Iterable
 
-from .base_scraper import ProductRecord
+from .base_scraper import PROJECT_ROOT, ProductRecord
 
 LABEL_COLUMNS = ["photo_id", "feature", "label", "coords", "status"]
 
@@ -137,9 +137,21 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
 def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -> Path:
     """
     Save prefilled LabelRows to a CSV file.
-    Merges with existing file rows instead of overwriting.
+
+    Rules to protect manual annotations and multi-region rows:
+    1. All existing rows in the CSV (including multiple regions with different
+       `coords` for the same photo_id + feature, and any reviewed/verified rows)
+       are preserved intact without collapsing.
+    2. If a `(photo_id, feature)` pair already exists in the file (e.g. a human
+       verified `hood=absent` or drew two `sleeve_length=short` regions), prefill
+       does NOT insert a conflicting or duplicate unreviewed row for that
+       `(photo_id, feature)`.
+    3. New prefilled rows are only added for `(photo_id, feature)` pairs that do
+       not yet exist in the file.
     """
     outpath = Path(output_path)
+    if not outpath.is_absolute():
+        outpath = PROJECT_ROOT / outpath
     outpath.parent.mkdir(parents=True, exist_ok=True)
 
     existing_rows: list[dict[str, str]] = []
@@ -152,19 +164,37 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
         except Exception:
             existing_rows = []
 
-    # Map existing rows by (photo_id, feature, label) to avoid duplicate rows
-    # while allowing multiple color rows per photo
-    row_map = {
-        (r.get("photo_id", ""), r.get("feature", ""), r.get("label", "")): r
+    # Track which (photo_id, feature) pairs already exist in the saved table
+    existing_photo_features: set[tuple[str, str]] = {
+        (r.get("photo_id", ""), r.get("feature", ""))
+        for r in existing_rows
+        if r.get("photo_id") and r.get("feature")
+    }
+
+    # Also deduplicate incoming new rows by full tuple (photo_id, feature, label, coords)
+    # so multiple distinct color seeds or regions within the same new batch are kept,
+    # while exact duplicates in the same batch are avoided.
+    merged: list[dict[str, str]] = list(existing_rows)
+    seen_new_exact: set[tuple[str, str, str, str]] = {
+        (
+            r.get("photo_id", ""),
+            r.get("feature", ""),
+            r.get("label", ""),
+            r.get("coords", "null"),
+        )
         for r in existing_rows
     }
 
     for row in label_rows:
-        key = (row.photo_id, row.feature, row.label)
-        if key not in row_map:
-            row_map[key] = asdict(row)
+        pf_key = (row.photo_id, row.feature)
+        if pf_key in existing_photo_features:
+            # Do not re-open or add conflicting unreviewed rows for an already-present feature
+            continue
 
-    merged = list(row_map.values())
+        exact_key = (row.photo_id, row.feature, row.label, row.coords)
+        if exact_key not in seen_new_exact:
+            seen_new_exact.add(exact_key)
+            merged.append(asdict(row))
 
     with open(outpath, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=LABEL_COLUMNS)

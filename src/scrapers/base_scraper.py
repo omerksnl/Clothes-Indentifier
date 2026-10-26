@@ -11,16 +11,19 @@ All site-specific scrapers inherit from BaseScraper and implement:
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import logging
+import math
 import os
 import random
+import re
 import time
 from abc import ABC, abstractmethod
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any, Optional
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, urlencode, urlparse
 
 from curl_cffi import requests as cffi_requests
 from dotenv import load_dotenv
@@ -33,7 +36,9 @@ from tenacity import (
 )
 from tqdm import tqdm
 
-load_dotenv()
+# Project root is two levels up from src/scrapers/base_scraper.py
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+load_dotenv(PROJECT_ROOT / ".env")
 
 logger = logging.getLogger(__name__)
 
@@ -72,6 +77,10 @@ SCRAPE_COLUMNS = [
     "material_composition",
 ]
 
+# Query parameters that only control dynamic resizing/caching, NOT image identity
+_TRANSIENT_QUERY_PARAMS = {"ts", "w", "width", "imwidth", "f", "format", "quality"}
+
+
 # ─── Base scraper ────────────────────────────────────────────────────────────
 
 class BaseScraper(ABC):
@@ -92,8 +101,13 @@ class BaseScraper(ABC):
         self.min_delay = float(os.getenv("MIN_DELAY", "2.0"))
         self.max_delay = float(os.getenv("MAX_DELAY", "5.0"))
         self.max_downloads = int(os.getenv("MAX_CONCURRENT_DOWNLOADS", "3"))
-        self.image_dir = Path(os.getenv("IMAGE_DIR", "data/raw/images"))
-        self.output_dir = Path(os.getenv("OUTPUT_DIR", "data/raw"))
+
+        raw_img_dir = Path(os.getenv("IMAGE_DIR", "data/raw/images"))
+        self.image_dir = raw_img_dir if raw_img_dir.is_absolute() else (PROJECT_ROOT / raw_img_dir)
+
+        raw_out_dir = Path(os.getenv("OUTPUT_DIR", "data/raw"))
+        self.output_dir = raw_out_dir if raw_out_dir.is_absolute() else (PROJECT_ROOT / raw_out_dir)
+
         self.language = os.getenv("LANGUAGE", "en")
 
         # Create a session that impersonates Chrome's TLS fingerprint
@@ -181,7 +195,7 @@ class BaseScraper(ABC):
 
     def download_image(self, image_url: str, photo_id: str) -> str:
         """
-        Download an image and return the relative file path.
+        Download an image and return the relative file path (from project root).
         Verifies that the downloaded content is an actual, uncorrupted image.
         """
         if not image_url or image_url == "unknown":
@@ -205,7 +219,7 @@ class BaseScraper(ABC):
         if filepath.exists() and filepath.stat().st_size > 0:
             if self._verify_image_file(filepath):
                 logger.debug("Valid image already exists: %s", filepath)
-                return str(filepath)
+                return self._format_output_path(filepath)
             else:
                 logger.warning("Existing image file is corrupted or invalid, re-downloading: %s", filepath)
                 filepath.unlink(missing_ok=True)
@@ -229,13 +243,21 @@ class BaseScraper(ABC):
             # Write verified image to disk
             filepath.write_bytes(content)
             logger.debug("Saved verified image %s (%d bytes)", filepath, len(content))
-            return str(filepath)
+            return self._format_output_path(filepath)
 
         except Exception as e:
             logger.error("Failed to download image %s: %s", image_url, e)
             if filepath.exists():
                 filepath.unlink(missing_ok=True)
             return "unknown"
+
+    @staticmethod
+    def _format_output_path(filepath: Path) -> str:
+        """Return portable relative path from PROJECT_ROOT if inside project root."""
+        try:
+            return filepath.resolve().relative_to(PROJECT_ROOT).as_posix()
+        except ValueError:
+            return filepath.as_posix()
 
     @staticmethod
     def _verify_image_file(path: Path) -> bool:
@@ -247,17 +269,81 @@ class BaseScraper(ABC):
         except Exception:
             return False
 
-    # ── ID generation ────────────────────────────────────────────────────
+    # ── ID generation (Stable Asset Identity) ────────────────────────────
 
     @staticmethod
-    def make_photo_id(source: str, product_id: str, image_index: int) -> str:
-        """Generate a deterministic photo_id."""
-        return f"{source}_{product_id}_img{image_index:02d}"
+    def canonicalize_image_key(image_key: str) -> str:
+        """
+        Normalize an image URL or asset identifier so that transient resize/cache
+        parameters (w=, imwidth=, ts=, f=) do not alter the identity, while
+        preserving path and asset-identifying query parameters (e.g. H&M set=source[...]).
+        """
+        raw = str(image_key).strip()
+        if not raw.startswith(("http://", "https://", "//")):
+            return raw
+
+        parsed = urlparse(raw if not raw.startswith("//") else f"https:{raw}")
+        kept_params = []
+        for k, v in parse_qsl(parsed.query, keep_blank_values=True):
+            if k.lower() in _TRANSIENT_QUERY_PARAMS:
+                continue
+            if k.lower() == "set":
+                # Strip quality[...] from H&M set parameter while keeping source[...]
+                v = re.sub(r"quality\[\d+\],?", "", v)
+            kept_params.append((k, v))
+
+        kept_params.sort()
+        canonical_query = urlencode(kept_params)
+        return f"{parsed.netloc.lower()}{parsed.path}?{canonical_query}" if canonical_query else f"{parsed.netloc.lower()}{parsed.path}"
+
+    @classmethod
+    def make_photo_id(cls, source: str, product_id: str, image_identity: str | int) -> str:
+        """
+        Generate a deterministic photo_id tied to the stable image/asset identity
+        rather than list position. Reordering variants or photos never changes a
+        photo's ID.
+        """
+        clean_pid = str(product_id)
+        prefix = f"{source}_"
+        if clean_pid.startswith(prefix):
+            clean_pid = clean_pid[len(prefix):]
+
+        canonical = cls.canonicalize_image_key(str(image_identity))
+        digest = hashlib.sha1(canonical.encode("utf-8")).hexdigest()[:10]
+        return f"{source}_{clean_pid}_{digest}"
 
     @staticmethod
     def make_product_id(source: str, raw_id: str) -> str:
         """Namespace a retailer-specific ID to avoid collisions."""
         return f"{source}_{raw_id}"
+
+    # ── Balanced category selection (Round-Robin) ────────────────────────
+
+    @staticmethod
+    def _select_balanced_stubs(
+        stubs_by_category: list[list[dict[str, Any]]],
+        max_products: int | None,
+    ) -> list[dict[str, Any]]:
+        """
+        Interleave product stubs across all categories in round-robin order
+        while deduplicating by product_id, ensuring every category is represented
+        even when capped at max_products.
+        """
+        selected: list[dict[str, Any]] = []
+        seen_ids: set[str] = set()
+
+        max_len = max((len(cat_list) for cat_list in stubs_by_category), default=0)
+        for idx in range(max_len):
+            for cat_list in stubs_by_category:
+                if idx < len(cat_list):
+                    stub = cat_list[idx]
+                    pid = stub.get("product_id", "")
+                    if pid and pid not in seen_ids:
+                        seen_ids.add(pid)
+                        selected.append(stub)
+                        if max_products is not None and len(selected) >= max_products:
+                            return selected
+        return selected
 
     # ── CSV output (Append / Merge) ──────────────────────────────────────
 
@@ -275,7 +361,6 @@ class BaseScraper(ABC):
         outpath = self.output_dir / fname
 
         existing_records: list[dict[str, str]] = []
-        existing_photo_ids: set[str] = set()
 
         # Read existing records if the file already exists
         if outpath.exists() and outpath.stat().st_size > 0:
@@ -286,7 +371,6 @@ class BaseScraper(ABC):
                         pid = row.get("photo_id", "")
                         if pid:
                             existing_records.append(row)
-                            existing_photo_ids.add(pid)
                 logger.info(
                     "Loaded %d existing records from %s for merge",
                     len(existing_records),
@@ -328,9 +412,10 @@ class BaseScraper(ABC):
         """
         Full pipeline:
         1. List categories
-        2. Distribute max_products quota evenly across categories
-        3. Parse each product and download verified images
-        4. Append/merge to CSV
+        2. Collect up to per-category quota from each category
+        3. Round-robin interleave across all categories up to max_products
+        4. Parse each product and download verified images
+        5. Append/merge to CSV
         """
         logger.info(
             "Starting %s scraper (max_products limit: %s) …",
@@ -344,13 +429,12 @@ class BaseScraper(ABC):
             logger.warning("No categories found.")
             return []
 
-        # Determine balanced quota per category so all 6 clothing types are represented
+        # Per-category collection ceiling (with small buffer for cross-category duplicates)
         per_cat_limit = None
         if max_products is not None and max_products > 0:
-            per_cat_limit = max(10, int(max_products * 1.5 // len(categories)) + 1)
+            per_cat_limit = max(1, math.ceil(max_products / len(categories)) + 5)
 
-        all_stubs: list[dict[str, Any]] = []
-        seen_ids: set[str] = set()
+        stubs_by_category: list[list[dict[str, Any]]] = []
 
         for cat_name, cat_url in categories:
             logger.info("  Category: %s → %s", cat_name, cat_url)
@@ -358,27 +442,18 @@ class BaseScraper(ABC):
                 stubs = self.parse_product_list(
                     cat_name, cat_url, limit_per_category=per_cat_limit
                 )
-                added = 0
-                for stub in stubs:
-                    pid = stub.get("product_id", "")
-                    if pid and pid not in seen_ids:
-                        seen_ids.add(pid)
-                        all_stubs.append(stub)
-                        added += 1
-                logger.info("    Collected %d new products from %s", added, cat_name)
+                stubs_by_category.append(stubs)
+                logger.info("    Collected %d products from %s", len(stubs), cat_name)
             except Exception as e:
                 logger.error("  Failed to list products for %s: %s", cat_name, e)
 
-        logger.info("Total unique product stubs found: %d", len(all_stubs))
-
-        # Enforce exact overall limit (500 by default)
-        if max_products is not None and len(all_stubs) > max_products:
-            logger.info(
-                "Limiting total product stubs from %d to %d",
-                len(all_stubs),
-                max_products,
-            )
-            all_stubs = all_stubs[:max_products]
+        # Round-robin selection across ALL categories so late categories are never dropped
+        all_stubs = self._select_balanced_stubs(stubs_by_category, max_products)
+        logger.info(
+            "Selected %d balanced unique products across %d categories",
+            len(all_stubs),
+            len(stubs_by_category),
+        )
 
         # 3. Parse each product and collect records
         for stub in tqdm(all_stubs, desc=f"Scraping {self.SOURCE_NAME}"):

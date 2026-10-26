@@ -53,11 +53,11 @@ def normalize_garment_type(raw: str) -> str:
 
 _NECKLINE_PATTERNS: list[tuple[str, str]] = [
     (r"\b(round\s+neck|crew\s*neck)\b", "round_crew"),
-    (r"\b(v-?neck)\b", "v"),
-    (r"\b(scoop(\s+neck)?|u-?neck)\b", "scoop_u"),
+    (r"\b(v[\s-]+neck|vneck)\b", "v"),
+    (r"\b(scoop(\s+neck)?|u[\s-]+neck|uneck)\b", "scoop_u"),
     (r"\b(square\s+neck)\b", "square"),
     (r"\b(boat\s+neck|bateau)\b", "boat"),
-    (r"\b(high\s+neck|mock\s+neck|funnel\s+neck|turtleneck|turtle\s+neck)\b", "high_neck"),
+    (r"\b(high[\s-]+neck|mock[\s-]+neck|funnel[\s-]+neck|turtleneck|turtle\s+neck)\b", "high_neck"),
     (r"\b(halter(\s+neck)?|cowl(\s+neck)?|henley)\b", "other"),
 ]
 
