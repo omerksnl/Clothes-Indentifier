@@ -4,6 +4,14 @@
 
 The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated server environment, mounts private Google Drive storage, creates the labeling project and imports only the member's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
 
+### Private repository access
+
+Opening a private notebook through Colab's GitHub integration does not authenticate `git clone` inside the runtime. The first cell reads a Colab Secret named `GITHUB_TOKEN` (enable notebook access), or asks for the token through a hidden prompt when GitHub requires authentication. The repository can remain private.
+
+For the repository owner, prefer a fine-grained token limited to this repository with **Contents: Read-only**. Each collaborator must have repository access as well. GitHub has limitations for fine-grained tokens on repositories owned by another personal account; a collaborator whose repository is unavailable in the fine-grained selector may need their own classic token with the `repo` scope. See [GitHub's token documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens). Do not share an account password or paste a token into the chat or notebook source.
+
+Authentication is passed only through the clone subprocess environment; the remote URL stays free of credentials and no token is written to Git configuration. Clone errors are captured, redacted and explained. An existing non-Git folder is preserved rather than deleted. A successful existing checkout is reused without asking for a token. If a previously saved Colab copy has the old first cell, reopen the notebook from GitHub to load the update.
+
 Choose a different `MEMBER` per person. Stable hashing of `product_id` assigns the current pilot as 93 / 84 / 89 photos. All colors and views of one article stay with the same person. Keep the same `MEMBER` and `BATCH` when resuming. Each person's saved task list is frozen at their first session; future collection batches should use a new BATCH and be coordinated before starting.
 
 ## Review a photo
