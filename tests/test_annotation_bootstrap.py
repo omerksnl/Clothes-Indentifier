@@ -48,5 +48,20 @@ class CheckoutTests(unittest.TestCase):
             if cell['cell_type']=='code':
                 ast.parse(''.join(cell['source']));self.assertEqual(cell['outputs'],[])
 
+    def test_ngrok_retries_do_not_rewrite_existing_auth_config(self):
+        notebook=json.loads((ROOT/'notebooks/Label_Studio_Colab.ipynb').read_text(encoding='utf-8'))
+        cell=next(''.join(c['source']) for c in notebook['cells'] if c['cell_type']=='code' and 'ngrok_config = ' in ''.join(c['source']))
+        from unittest.mock import MagicMock
+        ngrok=MagicMock();ngrok.set_auth_token.side_effect=RuntimeError('Authtoken already set in configuration file')
+        conf=SimpleNamespace(PyngrokConfig=lambda **kw:SimpleNamespace(**kw))
+        scope={'ngrok':ngrok,'conf':conf,'ngrok_token':' test-token '}
+        tree=ast.parse(cell)
+        nodes=[n for n in ast.walk(tree) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id in {'ngrok_config','tunnel'} for t in n.targets)]
+        for _ in range(2):
+            for node in nodes:exec(compile(ast.Module(body=[node],type_ignores=[]),'<tunnel-test>','exec'),scope)
+        ngrok.set_auth_token.assert_not_called()
+        self.assertEqual(ngrok.connect.call_count,2)
+        self.assertEqual(ngrok.connect.call_args.kwargs['pyngrok_config'].auth_token,'test-token')
+
 
 if __name__=='__main__':unittest.main()

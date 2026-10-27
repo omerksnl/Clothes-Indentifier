@@ -2,7 +2,7 @@
 
 [Open the notebook in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb).
 
-The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated server environment, mounts private Google Drive storage, creates the labeling project and imports only the member's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
+The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated server environment, mounts private Google Drive storage, creates the labeling project and imports only the member's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. The ngrok token is passed through an in-memory `PyngrokConfig`, avoiding config-file rewrites on repeated runs. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
 
 ### Private repository access
 
