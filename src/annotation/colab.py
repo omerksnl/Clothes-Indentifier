@@ -16,6 +16,7 @@ class Session:
         self.local=Path(tempfile.gettempdir())/f'clothes-labelstudio-{workspace_id}'
         self.state=self.local/'state';self.state.mkdir(parents=True,exist_ok=True)
         self.base=f'http://127.0.0.1:{port}';self.process=None;self.stop_event=threading.Event();self.last_backup=None;self.backup_error=None
+        self.session_password=None
         self.lock=threading.Lock()
         self.http=requests.Session();self.http.trust_env=False
         secret_file=self.workspace/'runtime_secrets.json'
@@ -45,13 +46,16 @@ class Session:
                 if not (self.state/name).resolve().is_relative_to(self.state.resolve()):raise ValueError('Unsafe backup path.')
             z.extractall(self.state)
 
-    def start(self,password,public_url=None):
-        try:return self._start(password,public_url)
+    def start(self,public_url=None):
+        if self.process and self.process.poll() is None:return self.project_id
+        self.session_password=secrets.token_urlsafe(18)
+        try:return self._start(self.session_password,public_url)
         except BaseException:
             self.stop_event.set()
             if self.process and self.process.poll() is None:
                 self.process.terminate();self.process.wait(timeout=30)
             if getattr(self,'log_handle',None):self.log_handle.close()
+            self.session_password=None
             raise
 
     def _start(self,password,public_url=None):
@@ -64,7 +68,8 @@ class Session:
           'LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED':'true','LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT':str(self.root),
           'LABEL_STUDIO_HOST':public_url or self.base,'CSRF_TRUSTED_ORIGINS':public_url or self.base,
           'COLLECT_ANALYTICS':'false','SENTRY_DSN':'','FRONTEND_SENTRY_DSN':''})
-        # Never place passwords or tokens in process arguments or notebook output.
+        # Child credentials use the environment, never command-line arguments.
+        # Only the generated temporary login password is shown by the notebook.
         self.log_handle=(self.local/'server.log').open('a',encoding='utf-8')
         print('Label Studio başlatılıyor; kayıtlı çalışma yükleniyor...',flush=True)
         self.process=subprocess.Popen([self.python,'-u','-m','src.annotation.server_entry','start','--no-browser','--port',str(self.port)],cwd=self.root,env=env,stdout=self.log_handle,stderr=subprocess.STDOUT)
