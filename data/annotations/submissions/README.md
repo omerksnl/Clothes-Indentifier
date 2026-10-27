@@ -24,3 +24,7 @@ python -m src.annotation.merge data/annotations/submissions/shared/20261027T1800
 Without `--apply`, this only validates and reports proposed changes. With it, source cells are updated in `data/raw/zara/scraped_products.csv` and the reviewed photos' feature rows replace their existing rows in `data/annotations/labels.csv`. Source corrections from `needs_review` or `rejected` products are held back. Changes made since the annotator's snapshot cause a conflict; nothing is written until it is resolved. A local backup is created before applying changes.
 
 See [the annotation guide](../../../docs/annotation.md) for details.
+
+## Example handoff
+
+[The first one-product export](shared/example_20261027T182751Z/) includes the actual three-file output and a short explanation. It is a workflow example and has not been applied to the main data tables.

@@ -1,0 +1,15 @@
+photo_id,feature,label,coords,status
+zara_09929122_a3d364c4f8,garment_type,trousers,null,verified
+zara_09929122_a3d364c4f8,neckline_shape,not_applicable,null,verified
+zara_09929122_a3d364c4f8,collar_shape,not_applicable,null,verified
+zara_09929122_a3d364c4f8,sleeve_length,not_applicable,null,verified
+zara_09929122_a3d364c4f8,pattern,unknown,null,verified
+zara_09929122_a3d364c4f8,decoration,unknown,null,verified
+zara_09929122_a3d364c4f8,hood,not_applicable,null,verified
+zara_09929122_a3d364c4f8,fit,regular,null,verified
+zara_09929122_a3d364c4f8,fabric_appearance,unknown,"{""type"":""rectangle"",""bbox"":[32.01884604409149,44.3064182194617,9.94760265447502,8.695652173913047]}",needs_review
+zara_09929122_a3d364c4f8,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[22.07124338961646,75.36231884057972,55.95526493142202,10.144927536231876]}",verified
+zara_09929122_a3d364c4f8,image_view,front,null,verified
+zara_09929122_a3d364c4f8,presentation,flat_lay,null,verified
+zara_09929122_a3d364c4f8,material_composition,"[{""fiber"": ""polyester"", ""percent"": 68}, {""fiber"": ""viscose"", ""percent"": 29}, {""fiber"": ""elastane"", ""percent"": 3}]",null,verified
+zara_09929122_a3d364c4f8,color,"{""priority"":1,""rgb"":[18,18,20]}","{""type"":""point"",""point"":[64.65941725408766,36.231884057971016]}",verified
