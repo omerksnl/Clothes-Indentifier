@@ -25,6 +25,7 @@ One row per photo. Required identifiers: `photo_id` and `product_id`. Prefix ret
 | `scraped_fit` | Fit from the source, including oversized where stated |
 | `scraped_fabric` | Explicit fabric/texture description |
 | `material_composition` | Optional JSON fiber/percentage list |
+| `scraped_leg_shape` | Explicit leg/hem shape from the source; see `leg_shape` below |
 
 Unavailable source information is `unknown`. A missing description never proves absence. Keep full descriptions out of the training input.
 
@@ -49,6 +50,44 @@ Update a prefilled row after review rather than retaining both snapshots as trai
 - Presentation: `flat_lay`, `hanger`, `model`.
 
 `unknown` is available for all label features. See the workbook for the remaining attribute vocabularies.
+
+### Trouser leg shape
+
+`scraped_leg_shape` in the collected-photo table prefills `feature=leg_shape` in the label table. This feature applies to `trousers` and `sweatpants`; upper garments use `not_applicable` in the label table and `unknown` in the source field. Keep `fit` separate: an oversized garment does not necessarily have wide legs.
+
+| Label | Meaning / explicit source wording |
+| --- | --- |
+| `straight` | Straight leg; düz paça |
+| `tapered` | Narrows toward the ankle; daralan paça |
+| `wide` | Wide leg; geniş / bol paça |
+| `flared` | Widens toward the hem; ispanyol / çan paça, bootcut |
+| `barrel` | Curved barrel silhouette; barrel / balon paça |
+| `cuffed` | Elasticated or ribbed ankle opening; lastikli / ribanalı paça. A rolled hem alone does not qualify. |
+| `other` | A clearly stated/visible shape outside these choices |
+| `unknown` | No reliable shape established |
+| `not_visible` | The relevant leg/hem is hidden in this photo |
+| `not_applicable` | Upper garment; no trouser legs |
+
+Use one primary label per annotated leg region. Prefer the most specific explicit source description; conflicting descriptions require `needs_review`. Do not infer shape from words about the waist, overall fit, or fabric. For example, an elastic waistband does not establish `cuffed`.
+
+Prefill with `coords=null`, `status=unreviewed`. In Label Studio, correct the label and mark each visible leg separately with a rectangle or polygon when regional evidence is needed. Do not generate coordinates from descriptions. If a cropped image hides the relevant shape, use `not_visible` and `coords=null`. Existing rows without evidence are migrated to `unknown`, never guessed.
+
+| Stage | Example |
+| --- | --- |
+| Source photo field | `scraped_leg_shape=wide` |
+| Prefilled label | `photo_id,leg_shape,wide,null,unreviewed` |
+| Training field | Existing long-format `feature=leg_shape`; `label=wide`; copy reviewed `coords` and the product split |
+
+The label and training CSVs already store one feature per row, so they need no new columns. `splits.csv` remains `photo_id,product_id,split`; leg shape does not change split membership. The scrape CSV gains `scraped_leg_shape` at the end to preserve existing column positions. The scraper/export code must adopt this schema before collection resumes; this change updates tables and documentation only.
+
+### Zara pilot collection plan
+
+Use the single-garment listing photo from View 3 and match its product and color to the product page for useful attributes. Do not use model/editorial photos merely because they appear first. View 3 is a site display setting, not an `image_view` label. A plain background does not establish `flat_lay`; review `image_view` and `presentation` from the actual photo and keep `unknown` when uncertain. The existing presentation vocabulary stays `flat_lay`, `hanger`, `model`.
+
+- Listing supplied for the pilot: [Zara TR women's trousers](https://www.zara.com/tr/tr/kadin-pantolonlar-l1335.html?v1=2420795).
+- Attribute example: [Soft trousers](https://www.zara.com/tr/tr/soft-pantolon-p05067678.html?v1=584978363&v2=2420795). The page states a wide leg, which supports `wide`. Its elastic waistband does not establish an elasticated ankle.
+
+The collection target remains 50 distinct products, 25 women's and 25 men's. The men's Zara listing and actual scraper behavior will be checked before collection. Keep previous H&M provenance unchanged; changing the pilot source does not turn existing records into Zara data. No Zara collection is claimed by this schema update.
 
 ### Missing values
 
