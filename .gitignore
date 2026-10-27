@@ -109,3 +109,13 @@ coverage/
 *.tar.gz
 *.7z
 *.inspect.ndjson
+
+# Team annotation handoffs: only reviewed tables and the conflict manifest.
+!/data/annotations/submissions/
+/data/annotations/submissions/**
+!/data/annotations/submissions/**/
+!/data/annotations/submissions/**/README.md
+!/data/annotations/submissions/**/.gitkeep
+!/data/annotations/submissions/**/labels.csv
+!/data/annotations/submissions/**/scrape_corrections.csv
+!/data/annotations/submissions/**/manifest.json

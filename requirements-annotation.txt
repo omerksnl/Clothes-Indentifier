@@ -1,0 +1,2 @@
+# Isolated Label Studio server environment (the Colab kernel stays unchanged).
+label-studio==1.23.2

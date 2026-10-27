@@ -45,6 +45,12 @@ The label table uses `photo_id, feature, label, coords, status`. Scraped values 
 
 See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_template.xlsx) for field definitions, examples, and the collection-to-annotation mapping. The workbook contains fictional examples, not collected data.
 
+## Team annotation notebook
+
+[Open Label Studio in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb). Works in a browser on macOS and Windows; a CPU runtime is enough. Each person chooses a different member ID, reviews scraped suggestions, draws feature/color regions, and downloads a handoff ZIP. Progress is backed up to private Drive every minute. A free ngrok account/token is needed for the Colab labeling page.
+
+Upload the extracted `labels.csv`, `scrape_corrections.csv` and `manifest.json` into `data/annotations/submissions/<member>/<handoff>/`. The source CSV stays unchanged until the owner applies verified corrections with `python -m src.annotation.merge <handoff-folder> --apply` (omit `--apply` for a dry run). See [the annotation guide](docs/annotation.md) for the full workflow.
+
 ## Planned comparison
 
 We will compare:

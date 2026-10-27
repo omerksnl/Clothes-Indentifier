@@ -1,0 +1,52 @@
+# Annotation with Label Studio in Colab
+
+[Open the notebook in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb).
+
+The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated server environment, mounts private Google Drive storage, creates the labeling project and imports only the member's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
+
+Choose a different `MEMBER` per person. Stable hashing of `product_id` assigns the current pilot as 93 / 84 / 89 photos. All colors and views of one article stay with the same person. Keep the same `MEMBER` and `BATCH` when resuming. Each person's saved task list is frozen at their first session; future collection batches should use a new BATCH and be coordinated before starting.
+
+## Review a photo
+
+The interface displays the photo, original scraped values and editable normalized attributes. Source predictions prefill a new annotation; if opening a prediction itself, copy it to a new annotation before editing. The photo-level selections correct the labels. Source color names and material composition use editable JSON fields; their formats are shown in the notebook. Source snapshots and IDs cannot be changed through those controls.
+
+Draw rectangles, polygons, ellipses or points for neckline, collar, sleeves, pattern, decoration, hood, fabric appearance and trouser legs. Choose a feature before drawing. Multiple regions for one feature, such as two sleeves, produce multiple long-format rows. A region can override the photo-level feature value; otherwise it inherits it. Fit and material composition require no geometry. Missing, hidden, inapplicable and known-absent values remain distinct. A missing hood or collar should not be drawn.
+
+For colors, mark at most three regions named `color_1` to `color_3`, ordered by garment coverage. A point samples that pixel; a larger region produces its median RGB. This is a representative sampled color, not automatic color-area measurement. Avoid background, skin, highlights and shadows; rank colors manually. A polygon is preferable when a box includes substantial background. Geometry is saved as image percentages; rotated images/boxes/ellipses are rejected on export to avoid losing orientation. Use an unrotated shape or polygon instead.
+
+Choose a review status explicitly and save with Submit. `verified` requires evidence for known visible regional features. `needs_review` permits incomplete regions; `rejected` flags an unsuitable photo. Unknown labels can be reviewed but remain masked prediction targets. Drafts, cancelled annotations and source predictions are not completed work and are not exported as reviewed labels.
+
+## Save, resume and hand off
+
+A background worker snapshots the local SQLite database with SQLite's backup API and copies a ZIP to private Drive every 60 seconds. Manual backup and final export create another snapshot. Abrupt runtime loss can lose work since the last successful snapshot; always run the final export before disconnecting. Resume using the same Drive folder, member and password. A damaged snapshot stops restoration rather than overwriting it. If the notebook reports a backup error, fix it or export before ending the runtime.
+
+The exported handoff ZIP contains exactly:
+
+| File | Contents |
+| --- | --- |
+| `labels.csv` | `photo_id,feature,label,coords,status`; reviewed targets and regions |
+| `scrape_corrections.csv` | `photo_id,column,old_value,new_value`; proposed source cell changes |
+| `manifest.json` | Member, reviewed photo IDs/statuses and baseline labels for conflict detection |
+
+Upload the extracted files into `data/annotations/submissions/<member>/<handoff>/`. The notebook does not modify canonical tables or automatically push to GitHub. Private Drive files (`runtime_secrets.json`, `server_state.zip`, `tasks.json`, raw exports and server logs) must stay out of Git. The delivery ZIP excludes them. Clear notebook outputs before saving it to GitHub.
+
+## Apply reviews
+
+From the repository root, run a dry run first:
+
+```sh
+python -m src.annotation.merge data/annotations/submissions/member1/<handoff> data/annotations/submissions/member2/<handoff>
+```
+
+Add `--apply` after reviewing the summary. Reviewed photo rows replace their previous rows in the label table, while other photos/retailers remain unchanged. Source corrections update matching `photo_id` cells in the existing brand CSV; they do not append duplicate source rows. Only `verified` source corrections are applied. Visual `not_visible` and `not_applicable` values do not erase source claims. JSON whitespace alone is not a correction. The old/new cell comparison and baseline-label comparison prevent overwriting intervening edits; conflicting submissions stop the whole merge. Reapplying the same handoff is idempotent.
+
+Before writing, originals are copied to `.cache/annotation-backups/`. Both files are validated before either changes; a write failure restores the originals. Review regenerated source seeds with care: manually reviewed labels and regions should remain protected from later scraping. Reports and collection-time audit snapshots describe the earlier unreviewed pilot and should not be mistaken for current annotation totals after a merge.
+
+## Verification and references
+
+Tests cover disjoint assignment, all geometry types, RGB sampling, required evidence, draft handling, source/label conflict detection, dry runs and idempotent updates. Label Studio's actual configuration parser and a local browser/server integration are checked separately. Google Drive authorization and the ngrok tunnel require the annotator's own Colab session; they cannot be exercised with this repository's test data alone.
+
+- [Label Studio start settings and ngrok setup](https://labelstud.io/guide/start.html)
+- [Prediction import and copying](https://labelstud.io/guide/predictions)
+- [Choices and regional controls](https://labelstud.io/tags/choices)
+- [Editable text controls](https://labelstud.io/tags/textarea.html)
