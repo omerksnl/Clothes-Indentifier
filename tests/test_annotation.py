@@ -49,10 +49,14 @@ class AnnotationTests(unittest.TestCase):
         self.assertEqual(color['priority'],1);self.assertEqual(len(color['rgb']),3)
         self.assertEqual(len(labels),14)
 
-    def test_missing_required_region_blocks_verified_export(self):
-        with self.assertRaisesRegex(ValueError,'leg_shape'):
-            export_bundle([self.submitted(region=False)],[self.task],self.bundle,self.root)
-        self.assertFalse(self.bundle.exists())
+    def test_missing_region_is_exported_for_review_without_blocking(self):
+        export_bundle([self.submitted(region=False)],[self.task],self.bundle,self.root)
+        labels=read_csv(self.bundle/'labels.csv')
+        leg=next(r for r in labels if r['feature']=='leg_shape')
+        self.assertEqual(leg['status'],'needs_review');self.assertEqual(leg['label'],'wide')
+        self.assertEqual(leg['coords'],'null')
+        self.assertEqual(next(r for r in labels if r['feature']=='fit')['status'],'verified')
+        merge([self.bundle],self.root,True)
 
     def test_needs_review_can_have_missing_regions_and_does_not_patch_source(self):
         export_bundle([self.submitted(status='needs_review',fit='regular',region=False)],[self.task],self.bundle,self.root)
@@ -122,6 +126,51 @@ class AnnotationTests(unittest.TestCase):
         with patch('src.annotation.merge.write_csv',side_effect=fail_second):
             with self.assertRaises(OSError):merge([self.bundle],self.root,True)
         self.assertEqual((a.read_bytes(),b.read_bytes()),before)
+
+    def test_unknown_fabric_region_is_preserved_and_only_feature_needs_review(self):
+        task=self.submitted(fit='regular')
+        task['annotations'][0]['result'] += [
+            {'id':'fabric','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
+            {'id':'fabric','from_name':'region_feature','type':'labels','value':{'labels':['fabric_appearance']}}]
+        export_bundle([task],[self.task],self.bundle,self.root)
+        labels=read_csv(self.bundle/'labels.csv')
+        fabric=next(r for r in labels if r['feature']=='fabric_appearance')
+        self.assertEqual(fabric['label'],'unknown');self.assertEqual(fabric['status'],'needs_review')
+        self.assertEqual(json.loads(fabric['coords'])['bbox'],[10,20,30,40])
+        self.assertEqual(next(r for r in labels if r['feature']=='fit')['status'],'verified')
+        merge([self.bundle],self.root,True)
+        self.assertEqual(read_csv(self.root/'data/raw/zara/scraped_products.csv')[0]['scraped_fit'],'regular')
+        self.assertEqual(next(r for r in read_csv(self.root/'data/annotations/labels.csv') if r['feature']=='fabric_appearance'),fabric)
+
+    def test_absent_hood_cannot_have_region(self):
+        task=self.submitted()
+        task['annotations'][0]['result'] += [
+            {'id':'hood','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
+            {'id':'hood','from_name':'region_feature','type':'labels','value':{'labels':['hood']}}]
+        with self.assertRaisesRegex(ValueError,self.photo):export_bundle([task],[self.task],self.bundle,self.root)
+
+    def test_unknown_decoration_region_is_preserved(self):
+        task=self.submitted()
+        task['annotations'][0]['result'] += [
+            {'id':'decor','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
+            {'id':'decor','from_name':'region_feature','type':'labels','value':{'labels':['decoration']}},
+            {'id':'decor','from_name':'region_decoration','type':'choices','value':{'choices':['unknown']}}]
+        export_bundle([task],[self.task],self.bundle,self.root)
+        row=next(r for r in read_csv(self.bundle/'labels.csv') if r['feature']=='decoration')
+        self.assertEqual(row['status'],'needs_review');self.assertNotEqual(row['coords'],'null')
+
+    def test_uncertain_fabric_does_not_erase_known_source_claim(self):
+        task=self.submitted(fit='regular')
+        self.task['data']['source_snapshot']['scraped_fabric']='smooth'
+        source=dict(self.base,scraped_fabric='smooth')
+        write_csv(self.root/'data/raw/zara/scraped_products.csv',list(source),[source])
+        task['annotations'][0]['result'] += [
+            {'id':'fabric','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
+            {'id':'fabric','from_name':'region_feature','type':'labels','value':{'labels':['fabric_appearance']}}]
+        export_bundle([task],[self.task],self.bundle,self.root)
+        merge([self.bundle],self.root,True)
+        saved=read_csv(self.root/'data/raw/zara/scraped_products.csv')[0]
+        self.assertEqual(saved['scraped_fabric'],'smooth');self.assertEqual(saved['scraped_fit'],'regular')
 
 
 if __name__=='__main__':unittest.main()

@@ -28,7 +28,7 @@ Draw rectangles, polygons, ellipses or points for neckline, collar, sleeves, pat
 
 For colors, mark at most three regions named `color_1` to `color_3`, ordered by garment coverage. A point samples that pixel; a larger region produces its median RGB. This is a representative sampled color, not automatic color-area measurement. Avoid background, skin, highlights and shadows; rank colors manually. A polygon is preferable when a box includes substantial background. Geometry is saved as image percentages; rotated images/boxes/ellipses are rejected on export to avoid losing orientation. Use an unrotated shape or polygon instead.
 
-Choose a review status explicitly and save with Submit. `verified` requires evidence for known visible regional features. `needs_review` permits incomplete regions; `rejected` flags an unsuitable photo. Unknown labels can be reviewed but remain masked prediction targets. Drafts, cancelled annotations and source predictions are not completed work and are not exported as reviewed labels.
+Choose a review status explicitly and save with Submit. `verified` records are exported with per-feature review flags: missing regional evidence and regions labeled `unknown` become `needs_review` for that feature, while the drawn coordinates and other verified features are preserved. Such uncertain features do not overwrite source claims. The handoff summary shows the review count and example photo/feature IDs. Contradictory regions for known-absent, hidden or inapplicable values still require correction. `needs_review` permits incomplete regions; `rejected` flags an unsuitable photo. Unknown labels can be reviewed but remain masked prediction targets. Drafts, cancelled annotations and source predictions are not completed work and are not exported as reviewed labels.
 
 ## Save, resume and hand off
 
@@ -40,7 +40,7 @@ The exported handoff ZIP contains exactly:
 | --- | --- |
 | `labels.csv` | `photo_id,feature,label,coords,status`; reviewed targets and regions |
 | `scrape_corrections.csv` | `photo_id,column,old_value,new_value`; proposed source cell changes |
-| `manifest.json` | Workspace, reviewed photo IDs/statuses and baseline labels for conflict detection |
+| `manifest.json` | Workspace, reviewed photo IDs/statuses and baseline labels and optional per-feature review overrides for conflict detection |
 
 Upload the extracted files into `data/annotations/submissions/shared/<handoff>/`. The notebook does not modify canonical tables or automatically push to GitHub. Private Drive files (`runtime_secrets.json`, `server_state.zip`, `tasks.json`, raw exports and server logs) must stay out of Git. The delivery ZIP excludes them. Clear notebook outputs before saving it to GitHub.
 
@@ -52,7 +52,7 @@ From the repository root, run a dry run first:
 python -m src.annotation.merge data/annotations/submissions/shared/<handoff>
 ```
 
-Add `--apply` after reviewing the summary. Reviewed photo rows replace their previous rows in the label table, while other photos/retailers remain unchanged. Source corrections update matching `photo_id` cells in the existing brand CSV; they do not append duplicate source rows. Only `verified` source corrections are applied. Visual `not_visible` and `not_applicable` values do not erase source claims. JSON whitespace alone is not a correction. The old/new cell comparison and baseline-label comparison prevent overwriting intervening edits; conflicting submissions stop the whole merge. Reapplying the same handoff is idempotent.
+Add `--apply` after reviewing the summary. Reviewed photo rows replace their previous rows in the label table, while other photos/retailers remain unchanged. Source corrections update matching `photo_id` cells in the existing brand CSV; they do not append duplicate source rows. Only `verified` source corrections are applied, and per-feature `needs_review` overrides hold back that feature even if the overall photo was submitted as verified. Visual `not_visible` and `not_applicable` values do not erase source claims. JSON whitespace alone is not a correction. The old/new cell comparison and baseline-label comparison prevent overwriting intervening edits; conflicting submissions stop the whole merge. Reapplying the same handoff is idempotent.
 
 Before writing, originals are copied to `.cache/annotation-backups/`. Both files are validated before either changes; a write failure restores the originals. Review regenerated source seeds with care: manually reviewed labels and regions should remain protected from later scraping. Reports and collection-time audit snapshots describe the earlier unreviewed pilot and should not be mistaken for current annotation totals after a merge.
 

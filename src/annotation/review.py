@@ -144,7 +144,7 @@ def convert_task(task,baseline,root):
         for f in ['neckline_shape','collar_shape','sleeve_length','hood']:
             if values[f]!='not_applicable':raise ValueError(f'Bottom garment: set {f} to not_applicable.')
     elif values['garment_type']!='unknown' and values['leg_shape']!='not_applicable':raise ValueError('Upper garment: set leg_shape to not_applicable.')
-    evidence=defaultdict(list);colors={}
+    evidence=defaultdict(list);colors={};uncertain_features=set()
     for group in regions.values():
         shapes=[r for r in group if r.get('type') in {'rectangle','polygon','ellipse','keypoint','rectanglelabels','polygonlabels','ellipselabels','keypointlabels'}]
         if not shapes:continue
@@ -163,7 +163,12 @@ def convert_task(task,baseline,root):
         override=[r['value']['choices'] for r in group if r.get('from_name')=='region_'+feature]
         chosen=override[0] if override else None
         value=validate_value(feature,json_text(chosen) if feature=='decoration' and chosen else (chosen[0] if chosen else values[feature]))
-        if value in {'unknown','not_visible','not_applicable','none','absent','collarless','sleeveless'}:raise ValueError(f'{feature}: this value should have no region.')
+        region_values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
+        if set(region_values)&{'not_visible','not_applicable','none','absent','collarless','sleeveless'}:
+            raise ValueError(f'{photo}: {feature}={value} should have no region. Remove that region or correct its label.')
+        if 'unknown' in region_values:
+            uncertain_features.add(feature)
+            value='unknown'
         evidence[feature].append((value,coords))
     color_state=choice('review_color_state')[0]
     if color_state not in {'annotated','unknown','not_visible'}:raise ValueError('Invalid color state.')
@@ -173,19 +178,20 @@ def convert_task(task,baseline,root):
     if status=='verified':
         for feature in REGIONS:
             value=values[feature]
-            if value not in {'unknown','not_visible','not_applicable','none','absent','collarless','sleeveless','["none"]','["unknown"]','["not_visible"]','["not_applicable"]'} and not evidence[feature]:raise ValueError(f'{photo}: mark {feature}, or use needs_review.')
+            if value not in {'unknown','not_visible','not_applicable','none','absent','collarless','sleeveless','["none"]','["unknown"]','["not_visible"]','["not_applicable"]'} and not evidence[feature]:uncertain_features.add(feature)
+    feature_status={feature:'needs_review' for feature in uncertain_features} if status=='verified' else {}
     rows=[]
     for feature,value in values.items():
         if feature=='source_colors':continue
-        for label,coords in evidence.get(feature,[(value,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,feature,label,json_text(coords),status])))
+        for label,coords in (evidence.get(feature) or [(value,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,feature,label,json_text(coords),feature_status.get(feature,status)])))
     for label,coords in (colors.values() if colors else [(color_state,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,'color',label,json_text(coords),status])))
     patches=[]
     for feature,column in SOURCE.items():
         value=source_value(feature,values[feature]);old=baseline[column]
         # Missing visual evidence is not a correction to a known source claim.
-        if values[feature] in {'not_visible','not_applicable'}:continue
+        if values[feature] in {'not_visible','not_applicable'} or feature in uncertain_features:continue
         if not equivalent(value,old):patches.append(dict(zip(PATCH_FIELDS,[photo,column,old,value])))
-    return rows,patches,status,controls.get('review_notes',{}).get('text',[])
+    return rows,patches,status,controls.get('review_notes',{}).get('text',[]),feature_status
 
 
 def export_bundle(exported,tasks,output,root=ROOT,workspace='shared'):
@@ -196,9 +202,9 @@ def export_bundle(exported,tasks,output,root=ROOT,workspace='shared'):
         seen.add(photo);data=originals[photo]
         converted=convert_task(task,data['source_snapshot'],root)
         if converted is None:continue
-        r,p,status,notes=converted;rows+=r;patches+=p;reviews.append({'photo_id':photo,'status':status,'baseline_labels':data['label_snapshot'],'notes':notes})
+        r,p,status,notes,feature_status=converted;rows+=r;patches+=p;reviews.append({'photo_id':photo,'status':status,'baseline_labels':data['label_snapshot'],'notes':notes,'feature_status':feature_status})
     output=Path(output)
     if not reviews:raise ValueError('No submitted annotations. Save with Submit, not only as a draft.')
     write_csv(output/'labels.csv',LABEL_FIELDS,rows);write_csv(output/'scrape_corrections.csv',PATCH_FIELDS,patches)
     write_json(output/'manifest.json',{'schema_version':1,'workspace':workspace,'reviews':reviews,'reviewed_photos':len(reviews)})
-    return {'reviewed_photos':len(reviews),'label_rows':len(rows),'source_corrections':len(patches)}
+    return {'reviewed_photos':len(reviews),'label_rows':len(rows),'source_corrections':len(patches),'needs_review_rows':sum(r['status']=='needs_review' for r in rows),'needs_review_examples':sorted({r['photo_id']+'/'+r['feature'] for r in rows if r['status']=='needs_review'})[:10]}

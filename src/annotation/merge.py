@@ -32,8 +32,10 @@ def merge(bundles,root=ROOT,apply=False):
             replacement=[r for r in incoming if r['photo_id']==photo]
             required={r['feature'] for r in review['baseline_labels']}
             if {r['feature'] for r in replacement}!=required:raise ValueError(f'{photo}: incomplete feature set.')
+            feature_status=review.get('feature_status',{})
+            if any(f not in required or v!='needs_review' or review['status']!='verified' for f,v in feature_status.items()):raise ValueError('Invalid feature review override.')
             for row in replacement:
-                if row['status']!=review['status'] or row['status'] not in {'verified','needs_review','rejected'}:raise ValueError('Review statuses do not match.')
+                if row['status']!=feature_status.get(row['feature'],review['status']) or row['status'] not in {'verified','needs_review','rejected'}:raise ValueError('Review statuses do not match.')
                 coords=json.loads(row['coords'])
                 if row['feature']!='color':validate_value(row['feature'],row['label'])
                 validate_coords(coords)
@@ -47,8 +49,8 @@ def merge(bundles,root=ROOT,apply=False):
             if set(patch)!=set(PATCH_FIELDS):raise ValueError('Invalid source correction columns.')
             photo=patch['photo_id'];column=patch['column'];key=(photo,column)
             if photo not in reviewed or column not in SOURCE.values():raise ValueError('Unknown photo or protected source column.')
-            if reviewed[photo]['status']!='verified':continue
             feature=next(f for f,c in SOURCE.items() if c==column)
+            if reviewed[photo].get('feature_status',{}).get(feature,reviewed[photo]['status'])!='verified':continue
             validate_value(feature,patch['new_value'])
             if key in corrections and not equivalent(corrections[key]['new_value'],patch['new_value']):errors.append(f'{photo}/{column}: conflicting source corrections')
             if not any(equivalent(byid[photo][column],v) for v in [patch['old_value'],patch['new_value']]):errors.append(f'{photo}/{column}: source changed since annotation started')
