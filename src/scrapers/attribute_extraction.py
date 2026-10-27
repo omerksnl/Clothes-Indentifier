@@ -295,7 +295,7 @@ def extract_fabric(text: str) -> str:
 
 _FIBER_NAMES = (
     r"cotton|polyester|polyamide|nylon|elastane|spandex"
-    r"|viscose|rayon|linen|wool|silk|acrylic|modal|lyocell|tencel"
+    r"|viscose|rayon|linen|wool|silk|acrylic|modal|lyocell|tencel|cashmere|alpaca|mohair"
     r"|recycled\s+\w+|organic\s+\w+"
 )
 

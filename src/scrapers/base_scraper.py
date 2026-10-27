@@ -35,6 +35,7 @@ from tenacity import (
     wait_exponential,
 )
 from tqdm import tqdm
+from .io_utils import atomic_csv
 
 # Project root is two levels up from src/scrapers/base_scraper.py
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -67,6 +68,7 @@ class ProductRecord:
     scraped_fit: str = "unknown"
     scraped_fabric: str = "unknown"
     material_composition: str = "unknown"    # JSON fiber/percent list
+    scraped_leg_shape: str = "unknown"
 
 
 SCRAPE_COLUMNS = [
@@ -74,7 +76,7 @@ SCRAPE_COLUMNS = [
     "image_path", "scraped_type", "scraped_colors", "scraped_neckline",
     "scraped_collar", "scraped_sleeve", "scraped_pattern",
     "scraped_decoration", "scraped_hood", "scraped_fit", "scraped_fabric",
-    "material_composition",
+    "material_composition", "scraped_leg_shape",
 ]
 
 # Query parameters that only control dynamic resizing/caching, NOT image identity
@@ -250,6 +252,8 @@ class BaseScraper(ABC):
             logger.debug("Saved verified image %s (%d bytes)", filepath, len(content))
             return self._format_output_path(filepath)
 
+        except OSError:
+            raise
         except Exception as e:
             logger.error("Failed to download image %s: %s", image_url, e)
             if filepath.exists():
@@ -361,18 +365,13 @@ class BaseScraper(ABC):
             logger.warning("No new records to save.")
             return None
 
-        self.output_dir.mkdir(parents=True, exist_ok=True)
-        fname = filename or f"scrape_{self.SOURCE_NAME}.csv"
-        outpath = self.output_dir / fname
+        if any(rec.source != self.SOURCE_NAME for rec in self._records):
+            raise ValueError('Cannot save another retailer\'s records in this brand table.')
+        brand_dir = self.output_dir / self.SOURCE_NAME
+        brand_dir.mkdir(parents=True, exist_ok=True)
+        outpath = brand_dir / (filename or 'scraped_products.csv')
 
         self._merge_and_write_csv(outpath)
-
-        # Also merge into the canonical tracked file `data/raw/scraped_products.csv`
-        # (whitelisted in .gitignore) when using the default filename
-        if filename is None:
-            canonical_path = self.output_dir / "scraped_products.csv"
-            if canonical_path.resolve() != outpath.resolve():
-                self._merge_and_write_csv(canonical_path)
 
         return outpath
 
@@ -432,11 +431,7 @@ class BaseScraper(ABC):
         all_merged = list(record_map.values())
 
         # Write merged dataset
-        with open(outpath, "w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=SCRAPE_COLUMNS)
-            writer.writeheader()
-            for row in all_merged:
-                writer.writerow(row)
+        atomic_csv(outpath, SCRAPE_COLUMNS, all_merged)
 
         logger.info(
             "Saved %d total records (added/updated %d) → %s",

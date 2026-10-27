@@ -1,19 +1,8 @@
-"""
-Prefill and visually enrich feature annotations from collected product data.
+"""Prefill source attributes while preserving manual annotation edits.
 
-Implements Step 3 & AI-assisted pre-checking of the Data Workflow in docs/data_spec.md:
-- Maps scraped_* columns to target feature names
-- Sets `not_applicable` for upper-body features (`neckline_shape`, `collar_shape`,
-  `sleeve_length`, `hood`) on bottom garments (`trousers`, `sweatpants`)
-- Infers `image_view` (`front`/`back`/`side`) and `presentation` (`flat_lay`/`model`)
-  from image metadata and pixel analysis
-- Extracts dominant garment RGB colors (`{"priority":1,"rgb":[R,G,B]}`) and sample
-  point coordinates (`{"type":"point","point":[x,y]}`) from the downloaded image
-- Computes bounding-box region coordinates (`{"type":"rectangle","bbox":[x,y,w,h]}`)
-  for visible regional attributes (`fabric_appearance`, `neckline_shape`,
-  `collar_shape`, `sleeve_length`, `hood=present`, `decoration`) while keeping
-  `coords="null"` for photo-level and `absent`/`collarless`/`none`/`unknown`/`not_applicable` rows
-- Preserves multi-region annotations and human-verified features on re-runs
+For Zara and H&M, regions, RGB colors, view and presentation remain manual.
+Source values start as unreviewed seeds with null coordinates. Legacy visual
+helpers are retained for other retailers and are not used for the Zara pilot.
 """
 
 from __future__ import annotations
@@ -30,6 +19,7 @@ import numpy as np
 from PIL import Image
 
 from .base_scraper import PROJECT_ROOT, ProductRecord
+from .io_utils import atomic_csv, atomic_json
 
 LABEL_COLUMNS = ["photo_id", "feature", "label", "coords", "status"]
 
@@ -45,6 +35,7 @@ SCRAPE_TO_FEATURE_MAP = {
     "scraped_fit": "fit",
     "scraped_fabric": "fabric_appearance",
     "material_composition": "material_composition",
+    "scraped_leg_shape": "leg_shape",
 }
 
 UPPER_BODY_ONLY_FEATURES = {"neckline_shape", "collar_shape", "sleeve_length", "hood"}
@@ -340,16 +331,28 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
     """
     label_rows: list[LabelRow] = []
     photo_meta_map = _load_photo_metadata()
+    issues_path = PROJECT_ROOT / 'data/interim/label_review_issues.json'
+    review_issues = json.loads(issues_path.read_text(encoding='utf-8')) if issues_path.exists() else {}
 
     for rec in records:
         is_bottom = rec.scraped_type in BOTTOM_GARMENT_TYPES
         meta = photo_meta_map.get(rec.photo_id, {})
-        fg_bbox, dominant_colors = _analyze_image_pixels(rec.image_path)
-        image_view, presentation = _infer_view_and_presentation(meta, fg_bbox)
+        manual_regions = rec.source in {"hm", "zara"}
+        if manual_regions:
+            fg_bbox, dominant_colors = None, []
+            image_view, presentation = "unknown", "unknown"
+        else:
+            fg_bbox, dominant_colors = _analyze_image_pixels(rec.image_path)
+            image_view, presentation = _infer_view_and_presentation(meta, fg_bbox)
 
         # 1. Mapped features from scrape record
         for scrape_field, feature_name in SCRAPE_TO_FEATURE_MAP.items():
             val = getattr(rec, scrape_field, "unknown")
+            needs_review = feature_name in review_issues.get(rec.photo_id, {})
+            if needs_review:
+                val = 'unknown'
+            if feature_name == 'leg_shape' and rec.scraped_type in {'tshirt', 'shirt', 'sweater', 'sweatshirt'}:
+                val = 'not_applicable'
 
             # Rule: Upper-body features on bottom garments (trousers/sweatpants) -> not_applicable
             if is_bottom and feature_name in UPPER_BODY_ONLY_FEATURES:
@@ -359,7 +362,7 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
                         feature=feature_name,
                         label="not_applicable",
                         coords="null",
-                        status="ai_checked",
+                        status="unreviewed" if manual_regions else "ai_checked",
                     )
                 )
                 continue
@@ -378,7 +381,7 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
                 continue
 
             # Visual inference when image pixels or photo metadata are available
-            has_visual = (fg_bbox is not None) or bool(meta)
+            has_visual = not manual_regions and ((fg_bbox is not None) or bool(meta))
 
             if has_visual and feature_name == "neckline_shape" and val == "unknown":
                 if rec.scraped_hood == "present":
@@ -422,7 +425,9 @@ def prefill_labels_from_records(records: Iterable[ProductRecord]) -> list[LabelR
                 continue
 
             coords_str = _compute_feature_region(feature_name, val, fg_bbox)
-            row_status = "ai_checked" if val != "unknown" else "unreviewed"
+            row_status = "ai_checked" if val != "unknown" and not manual_regions else "unreviewed"
+            if needs_review:
+                row_status = 'needs_review'
             label_rows.append(
                 LabelRow(
                     photo_id=rec.photo_id,
@@ -565,6 +570,8 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
     if not outpath.is_absolute():
         outpath = PROJECT_ROOT / outpath
     outpath.parent.mkdir(parents=True, exist_ok=True)
+    seed_path = outpath.with_suffix('.prefill.json')
+    previous_seeds = json.loads(seed_path.read_text(encoding='utf-8')) if seed_path.exists() else {}
 
     existing_rows: list[dict[str, str]] = []
     if outpath.exists() and outpath.stat().st_size > 0:
@@ -601,9 +608,19 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
     # Determine which existing (photo_id, feature) placeholders should be upgraded
     upgraded_pfs: set[tuple[str, str]] = set()
     for pf, old_group in existing_by_pf.items():
-        if _is_unreviewed_placeholder(old_group) and pf in incoming_by_pf:
+        seed_key = json.dumps(pf)
+        source_owned = (pf[1] in SCRAPE_TO_FEATURE_MAP.values() and len(old_group) == 1
+                        and old_group[0].get('status') in {'unreviewed', 'ai_checked'}
+                        and (old_group[0].get('coords') or 'null') == 'null'
+                        and previous_seeds.get(seed_key) == old_group[0].get('label'))
+        # Composition is source metadata, not a drawn visual annotation. Refresh
+        # unreviewed metadata when the source changes, preserving human review.
+        source_metadata = pf[1] == 'material_composition' and len(old_group) == 1 and all(
+            r.get('status') in {'unreviewed', 'ai_checked'} and (r.get('coords') or 'null') == 'null'
+            for r in old_group)
+        if (_is_unreviewed_placeholder(old_group) or source_metadata or source_owned) and pf in incoming_by_pf:
             new_group = incoming_by_pf[pf]
-            if any((nr.get("label") or "unknown").strip() != "unknown" for nr in new_group):
+            if source_owned or any(nr.get('status') == 'needs_review' for nr in new_group) or any((nr.get("label") or "unknown").strip() != "unknown" for nr in new_group):
                 upgraded_pfs.add(pf)
 
     merged: list[dict[str, str]] = []
@@ -622,10 +639,18 @@ def save_prefilled_labels(label_rows: list[LabelRow], output_path: Path | str) -
         if pf not in existing_by_pf:
             merged.extend(new_group)
 
-    with open(outpath, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=LABEL_COLUMNS)
-        writer.writeheader()
-        for r in merged:
-            writer.writerow(r)
+    atomic_csv(outpath, LABEL_COLUMNS, merged)
+    # Track only untouched source seeds. A user's changed value, status or region
+    # prevents future source refresh from overwriting their annotation.
+    merged_by_pf = defaultdict(list)
+    for row in merged:
+        merged_by_pf[(row['photo_id'], row['feature'])].append(row)
+    for pf, incoming in incoming_by_pf.items():
+        saved = merged_by_pf[pf]
+        if (pf[1] in SCRAPE_TO_FEATURE_MAP.values() and len(incoming) == len(saved) == 1
+                and saved[0]['status'] in {'unreviewed', 'ai_checked'}
+                and saved[0]['coords'] == 'null' and saved[0]['label'] == incoming[0]['label']):
+            previous_seeds[json.dumps(pf)] = incoming[0]['label']
+    atomic_json(seed_path, previous_seeds)
 
     return outpath

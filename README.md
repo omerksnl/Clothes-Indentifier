@@ -2,10 +2,10 @@
 
 A computer vision course project for recognizing clothing types and visual attributes from product photos, with a web demo planned for the final presentation.
 
-**Course:** CS423 Computer Vision, Fall 2026  
-**Track:** A — Application  
-**Repository:** https://github.com/omerksnl/CS423  
-**Status:** Project setup. Collection, annotation, training, and evaluation are not implemented yet.
+**Course:** CS423 Computer Vision, Fall 2026<br>
+**Track:** A — Application<br>
+**Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
+**Status:** Zara pilot collection and source-label prefilling are implemented. Manual region annotation, training, evaluation, and the web demo are next.
 
 ## What we are building
 
@@ -63,12 +63,12 @@ The main full-image comparison will give both the classifier and VLM the same ph
 ```text
 project/
 ├── app/                 # Planned web demo
-├── src/                 # Future implementation
+├── src/                 # Scrapers, annotation helpers and validation
 ├── notebooks/           # Pilot experiments
 ├── data/
-│   ├── raw/             # Downloaded images and source records; ignored
+│   ├── raw/             # Brand CSVs and tracked Zara pilot photos
 │   ├── interim/         # Working data; ignored
-│   ├── annotations/     # Label Studio tasks and exports; ignored
+│   ├── annotations/     # Tracked labels.csv; other exports ignored
 │   ├── processed/       # Training-ready data; ignored
 │   └── manifests/       # Split and data manifests; ignored
 ├── models/              # Weights and checkpoints; ignored
@@ -76,24 +76,68 @@ project/
 └── docs/                # Data specification and example workbook
 ```
 
-The folders are placeholders. There are no runnable scripts, dependencies, or installation commands yet.
+### Current Zara pilot — 27 October 2026
+
+| Garment | Women | Men | Products / photos |
+| --- | ---: | ---: | ---: |
+| Trousers | 25 | 25 | 50 |
+| T-shirts | 25 | 25 | 50 |
+| Shirts | 25 | 25 | 50 |
+| Sweaters | 25 | 25 | 50 |
+| Sweatshirts | 25 | 25 | 50 |
+| Sweatpants | 4 | 12 | 16 |
+| **Total** | **129** | **137** | **266** |
+
+The repository includes all 266 pilot JPEGs (about 3.6 MiB), their Zara source table, and 3,724 linked feature rows in the shared label table. These are source-prefilled labels, not verified training ground truth. Regions, RGB color priorities, image view and presentation still need manual review. Missing descriptions or composition stay `unknown`; no material is guessed from the photo. The existing H&M records have no downloaded photos and are not part of this usable Zara pilot.
+
+Sweatpants remain below 25 per gender because only eligible distinct articles were accepted. Different colors of one article and products repeated across sections do not fill extra slots. Soft wide trousers are not classified as sweatpants from an elastic waist alone.
+
+See [the pilot notes](docs/zara_pilot.md) for validation results and limitations.
+
+### Zara collection pilots
+
+```sh
+pip install -r requirements.txt
+python -m src.scrapers --source zara --garment-type trousers --max-products 50 --prefill-labels
+python -m src.scrapers --source zara --garment-type tshirt --max-products 50 --prefill-labels
+python -m src.scrapers --source zara --garment-type shirt --max-products 50 --prefill-labels
+python -m src.scrapers --source zara --garment-type sweater --max-products 50 --prefill-labels
+python -m src.scrapers --source zara --garment-type sweatshirt --max-products 50 --allow-partial --prefill-labels
+python -m src.scrapers --source zara --garment-type sweatpants --max-products 50 --allow-partial --prefill-labels
+```
+
+Use an installed Google Chrome. The scraper opens a separate local profile in `.cache/zara-browser/`, switches the selected men's and women's listings to **View 3**, and downloads one single-garment listing photo per distinct article. It checks the article and color against the matching product page before extracting attributes. Multiple colors of the same article do not count as distinct products.
+
+Each garment collection defaults to **50 products: 25 women's and 25 men's**. Change the even-numbered `--max-products` argument when ready; the default stays 50. Use `--allow-partial` to save the available eligible articles and continue to the other gender when a category has fewer products. Do not fill shortages with extra colors or unrelated garments. The target includes previously collected products, so increasing it reuses completed downloads. `trousers` includes jeans; leggings, shorts, jumpsuits and sweatpants are excluded. `tshirt` uses the supplied men's/women's T-shirt pages and excludes multipacks, `tshirt-paketi` links, numbered packs and editorial cards. Product names and descriptions are checked again before saving. `shirt` collects actual shirts, excluding blouses, tops, shirt dresses and shirt jackets. For women it uses the SHIRT section, with the WHITE section as a deduplicated fallback; all shirt colors are allowed. Zara's SHIRT family alone is not sufficient because it includes blouses. Neckline, collar and sleeve length come from explicit product descriptions; leg shape is not applicable to upper garments. `sweatshirt` checks the main sweatshirt sections, with deduplicated hoodie sections as fallbacks; matching bottoms, full sets, jackets, coats and sweaters are excluded. `sweater` requires an actual sweater name and excludes cardigans, vests, knit T-shirts and dresses. `sweatpants` checks jogger listings and suitable trouser candidates; an elastic waist and soft fabric alone are not sufficient. Wide soft trousers remain `trousers`. Explicit sweatpants, tracksuit-pants metadata, or fleece/terry joggers and cuffed bottoms provide positive evidence. An article already collected under another category is skipped before its detail page is fetched. Failed downloads do not count. `--max-products 2` is a one-per-category smoke test; `--no-images` is metadata-only and does not establish successful photo collection.
+
+Photos go to `data/raw/images/zara/`. Each retailer has exactly one source table: `data/raw/zara/scraped_products.csv`, `data/raw/hm/scraped_products.csv`, and so on. Collection merges into that retailer's table; no combined or pilot CSV copies are generated. `data/interim/zara_<garment_type>_pilot_50.json` records progress and the men's/women's split after every product. Garment-specific checkpoints keep an existing trouser run separate from a T-shirt run. Rerunning reuses successfully downloaded photos that pass file validation; this does not mark their labels as human-verified. Product HTML used for extraction is cached locally under `.cache/zara-pages/` for checking source attributes.
+
+Stored Zara photos are RGB JPEGs with a maximum long edge of 512 pixels (quality 90), preserving aspect ratio without cropping or upscaling. The current portrait photos are 341×512. Downloads request a smaller CDN image and also enforce the size locally because the CDN may return a larger rendition. Reruns also prepare already-downloaded photos, without recompressing images that are already prepared.
+
+Model-specific input sizing (for example 224×224), normalization and training augmentation belong in the training loader. Percentage coordinates remain valid for this proportional resize; any later crop or padding must also transform region annotations.
+
+CSV and label files are replaced atomically after complete writes. Each product is checkpointed; the larger CSV/label files flush every 10 successful products and when a run exits, including on failure. With `--prefill-labels`, interrupted runs also retain partial labels. Listing scrolls toward the requested target and stops when the catalog is exhausted; incomplete quotas are reported as incomplete.
+
+Scraped fields, including `scraped_leg_shape`, prefill unreviewed labels. A local `.prefill.json` sidecar records automatic source seeds, allowing future source corrections to update untouched seeds while preserving manual changes, regions and reviewed statuses. Color names remain source metadata; RGB priorities, regions, view and presentation need manual annotation. No boxes or view labels are guessed from listing layout. Access denials and rate limits stop collection; incomplete quotas are reported as incomplete.
+
+Run parser and quota tests with `python -m unittest discover -s tests -v`. Check the bundled data offline with `python -m src.scrapers.validate_zara`. A fresh clone includes the pilot photos; no scraping is needed to inspect them.
 
 ### Data file locations
 
 | File or folder | Contents |
 | --- | --- |
-| `data/raw/scraped_products.csv` | Collected product attributes, one row per photo |
+| `data/raw/<source>/scraped_products.csv` | Collected attributes for one retailer, one row per photo |
 | `data/raw/images/` | Downloaded photos; use `photo_id` in filenames |
 | `data/annotations/labels.csv` | Prefilled and reviewed feature/region labels |
 | `data/processed/training_data.csv` | Derived long-format training records, one feature/region per row |
 | `data/manifests/splits.csv` | Photo/product mapping to train, validation, or test |
 
-The CSV files initially contain headers only. Store `image_path` relative to the repository root, for example `data/raw/images/IMG01.jpg`. The four named CSVs are tracked; downloaded photos and other bulk data remain ignored. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating processed training data.
+Store `image_path` relative to the repository root, for example `data/raw/images/zara/<photo_id>.jpg`. The brand source tables, shared label table, training table and split manifest are tracked; the Zara pilot JPEGs are also tracked. Other brand images, caches and bulk exports remain ignored. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating processed training data.
 
 ## Working conventions
 
 - Keep label names and project documentation in English.
-- Commit code, documentation, the four agreed CSV files, and small approved examples. Keep dataset images, other bulk exports, model weights, credentials, and temporary outputs out of Git.
+- Commit code, documentation, the agreed CSV tables, and small approved examples. The current Zara pilot JPEGs are approved for this repository; keep other bulk exports, model weights, credentials, browser profiles and temporary outputs out of Git.
 - Keep source data unchanged. Save reviewed labels separately and derive training files from them.
 - Use `unknown` for missing information, not as a substitute for `absent`, `none`, or `collarless`.
 - Respect source access conditions and image-use restrictions. Public accessibility alone does not establish redistribution rights.

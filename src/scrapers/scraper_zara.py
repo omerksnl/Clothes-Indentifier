@@ -1,9 +1,7 @@
-"""
-Zara scraper — uses the undocumented itxrest API via curl_cffi
-for TLS-impersonated requests that bypass Akamai Bot Manager.
+"""Public Zara import and legacy shared Inditex helpers used by Bershka.
 
-Zara is an Inditex brand. Its API shares the same architecture with Bershka,
-so InditexBaseScraper provides the shared logic.
+ZaraScraper below points to the targeted Turkey trouser pilot in zara_pilot.py.
+That pilot uses the normal browser UI and public embedded product data.
 """
 
 from __future__ import annotations
@@ -377,45 +375,4 @@ class InditexBaseScraper(BaseScraper):
 
 # ─── Zara ────────────────────────────────────────────────────────────────────
 
-class ZaraScraper(InditexBaseScraper):
-    """
-    Scraper for zara.com.
-    """
-
-    SOURCE_NAME = "zara"
-    BASE_URL = "https://www.zara.com"
-
-    # Category IDs for Turkish market (can be adjusted per market)
-    CATEGORY_MAP = {
-        "tshirt": [
-            {"id": "2828641", "label": "men_tshirts"},
-            {"id": "1887434", "label": "women_tshirts"},
-        ],
-        "shirt": [
-            {"id": "2828675", "label": "men_shirts"},
-            {"id": "1887444", "label": "women_shirts"},
-        ],
-        "trousers": [
-            {"id": "2828717", "label": "men_trousers"},
-            {"id": "1887504", "label": "women_trousers"},
-        ],
-        "sweatpants": [
-            {"id": "2828725", "label": "men_sweatpants"},
-            {"id": "1887510", "label": "women_sweatpants"},
-        ],
-        "sweater": [
-            {"id": "2828679", "label": "men_sweaters"},
-            {"id": "1887448", "label": "women_sweaters"},
-        ],
-        "sweatshirt": [
-            {"id": "2828677", "label": "men_sweatshirts"},
-            {"id": "1887446", "label": "women_sweatshirts"},
-        ],
-    }
-
-    def __init__(self, **kwargs):
-        super().__init__(**kwargs)
-        self.session.headers.update({
-            "Referer": "https://www.zara.com/",
-            "Origin": "https://www.zara.com",
-        })
+from .zara_pilot import ZaraScraper  # Public import kept for existing callers.

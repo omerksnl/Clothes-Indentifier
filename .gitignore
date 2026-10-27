@@ -41,10 +41,16 @@ Desktop.ini
 # Local datasets, source records, labels and manifests
 /data/raw/*
 !/data/raw/.gitkeep
-!/data/raw/scraped_products.csv
+!/data/raw/*/
+/data/raw/*/*
+!/data/raw/*/scraped_products.csv
 !/data/raw/images/
 /data/raw/images/*
 !/data/raw/images/.gitkeep
+# Reviewed Zara pilot photos are intentionally versioned.
+!/data/raw/images/zara/
+/data/raw/images/zara/*
+!/data/raw/images/zara/*.jpg
 /data/interim/*
 !/data/interim/.gitkeep
 /data/annotations/*

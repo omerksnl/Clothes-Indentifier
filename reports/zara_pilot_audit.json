@@ -1,0 +1,21 @@
+{
+  "products": 266,
+  "photos": 266,
+  "unique_image_hashes": 266,
+  "types": {
+    "trousers": 50,
+    "tshirt": 50,
+    "shirt": 50,
+    "sweatpants": 16,
+    "sweater": 50,
+    "sweatshirt": 50
+  },
+  "label_rows": 3724,
+  "review_status": {
+    "unreviewed": 3723,
+    "needs_review": 1
+  },
+  "image_bytes": 3752327,
+  "snapshot_date": "2026-10-27",
+  "validation_scope": "Structural checks, not visual ground-truth verification"
+}
