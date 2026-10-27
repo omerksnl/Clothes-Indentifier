@@ -1,20 +1,23 @@
 """Colab runtime helpers. Credentials and server state stay in private Drive."""
 from __future__ import annotations
 from contextlib import closing
-import json,os,secrets,shutil,sqlite3,subprocess,tempfile,threading,time,zipfile
+import hashlib,json,os,secrets,shutil,sqlite3,subprocess,tempfile,threading,time,zipfile
 from pathlib import Path
 import requests
 from .schema import ROOT,label_config,prepare_tasks
+from .startup import wait_for_server
 
 
 class Session:
-    def __init__(self,python,workspace,member,root=ROOT,port=8080):
-        self.python=str(python);self.workspace=Path(workspace);self.member=member;self.root=Path(root);self.port=port
+    def __init__(self,python,workspace,root=ROOT,port=8080):
+        self.python=str(python);self.workspace=Path(workspace);self.root=Path(root);self.port=port
         self.workspace.mkdir(parents=True,exist_ok=True)
-        self.local=Path(tempfile.gettempdir())/f'clothes-labelstudio-{member}'
+        workspace_id=hashlib.sha256(str(self.workspace.resolve()).encode()).hexdigest()[:12]
+        self.local=Path(tempfile.gettempdir())/f'clothes-labelstudio-{workspace_id}'
         self.state=self.local/'state';self.state.mkdir(parents=True,exist_ok=True)
         self.base=f'http://127.0.0.1:{port}';self.process=None;self.stop_event=threading.Event();self.last_backup=None;self.backup_error=None
         self.lock=threading.Lock()
+        self.http=requests.Session();self.http.trust_env=False
         secret_file=self.workspace/'runtime_secrets.json'
         if secret_file.exists():self.secret=json.loads(secret_file.read_text())
         else:
@@ -24,12 +27,12 @@ class Session:
             except OSError:pass  # Drive mounts manage permissions themselves.
         self.headers={'Authorization':'Token '+self.secret['token']}
         self.task_file=self.workspace/'tasks.json'
-        self.tasks=json.loads(self.task_file.read_text()) if self.task_file.exists() else prepare_tasks(root,member)
-        if not self.tasks:raise ValueError('This member has no assigned products.')
+        self.tasks=json.loads(self.task_file.read_text()) if self.task_file.exists() else prepare_tasks(root)
+        if not self.tasks:raise ValueError('The shared project has no products.')
         if not self.task_file.exists():self.task_file.write_text(json.dumps(self.tasks,ensure_ascii=False),encoding='utf-8')
 
     def request(self,method,path,**kwargs):
-        response=requests.request(method,self.base+path,headers=self.headers,timeout=120,**kwargs)
+        response=self.http.request(method,self.base+path,headers=self.headers,timeout=120,**kwargs)
         response.raise_for_status();return response.json() if response.content else None
 
     def restore(self):
@@ -55,7 +58,7 @@ class Session:
         if self.process and self.process.poll() is None:return self.project_id
         self.restore();self.local.mkdir(exist_ok=True)
         env=os.environ.copy();env.update({'LABEL_STUDIO_BASE_DATA_DIR':str(self.state),
-          'LABEL_STUDIO_USERNAME':self.member+'@clothing.local','LABEL_STUDIO_PASSWORD':password,
+          'LABEL_STUDIO_USERNAME':'shared@clothing.local','LABEL_STUDIO_PASSWORD':password,
           'LABEL_STUDIO_USER_TOKEN':self.secret['token'],'LABEL_STUDIO_ENABLE_LEGACY_API_TOKEN':'true',
           'SECRET_KEY':self.secret['django_key'],'DISABLE_SIGNUP_WITHOUT_LINK':'true',
           'LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED':'true','LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT':str(self.root),
@@ -63,32 +66,28 @@ class Session:
           'COLLECT_ANALYTICS':'false','SENTRY_DSN':'','FRONTEND_SENTRY_DSN':''})
         # Never place passwords or tokens in process arguments or notebook output.
         self.log_handle=(self.local/'server.log').open('a',encoding='utf-8')
-        self.process=subprocess.Popen([self.python,'-m','label_studio.server','start','--no-browser','--port',str(self.port)],env=env,stdout=self.log_handle,stderr=subprocess.STDOUT)
-        for _ in range(150):
-            if self.process.poll() is not None:raise RuntimeError('Label Studio stopped. Check the local server log (do not publish it).')
-            try:
-                if requests.get(self.base+'/health',timeout=2).ok:break
-            except requests.RequestException:pass
-            time.sleep(2)
-        else:raise TimeoutError('Label Studio did not start in five minutes.')
+        print('Label Studio başlatılıyor; kayıtlı çalışma yükleniyor...',flush=True)
+        self.process=subprocess.Popen([self.python,'-u','-m','src.annotation.server_entry','start','--no-browser','--port',str(self.port)],cwd=self.root,env=env,stdout=self.log_handle,stderr=subprocess.STDOUT)
+        wait_for_server(self.process,self.base,self.local/'server.log',secrets=(password,*self.secret.values()),http=self.http)
         projects=self.request('GET','/api/projects/?page_size=100')
         projects=projects.get('results',[]) if isinstance(projects,dict) else projects
-        title='Clothing review - '+self.member
+        title='Clothing review'
         project=next((p for p in projects if p['title']==title),None)
         if project is None:
-            project=self.request('POST','/api/projects/',json={'title':title,'label_config':label_config(),'show_collab_predictions':True})
+            project=self.request('POST','/api/projects/',json={'title':title,'label_config':label_config(),'show_collab_predictions':True,'maximum_annotations':1})
             self.project_id=project['id']
             self.request('POST',f'/api/projects/{self.project_id}/import',json=self.tasks)
         else:
             self.project_id=project['id']
             info=self.request('GET',f'/api/projects/{self.project_id}/')
-            if info.get('task_number')!=len(self.tasks):raise ValueError('Saved project task count differs from the assignment. Do not reimport; inspect the workspace.')
+            if info.get('task_number')!=len(self.tasks):raise ValueError('Saved project task count differs from its task snapshot. Do not reimport; inspect the workspace.')
         storages=self.request('GET',f'/api/storages/localfiles/?project={self.project_id}')
         image_root=str(self.root/'data/raw/images/zara')
         if not any(s.get('path')==image_root for s in storages):
             # Register permission to serve images, but never sync/import the
             # whole directory: only this member's prepared tasks are assigned.
             self.request('POST','/api/storages/localfiles/',json={'project':self.project_id,'path':image_root,'use_blob_urls':True,'recursive_scan':False})
+        print(f'Proje hazır: {len(self.tasks)} ürün. Drive yedeği alınıyor...',flush=True)
         self.backup()
         if not getattr(self,'worker',None) or not self.worker.is_alive():
             self.stop_event.clear();self.worker=threading.Thread(target=self._periodic_backup,daemon=True);self.worker.start()
@@ -121,7 +120,7 @@ class Session:
         data=self.export_tasks()
         # Keep raw results private for recovery; the delivery zip excludes them.
         (self.workspace/'last_export.json').write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
-        result=export_bundle(data,self.tasks,destination,self.root,self.member)
+        result=export_bundle(data,self.tasks,destination,self.root,'shared')
         self.backup();return result
 
     def close(self):

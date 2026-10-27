@@ -10,7 +10,7 @@ class AnnotationTests(unittest.TestCase):
     def setUp(self):
         (ROOT/".cache").mkdir(exist_ok=True)
         self.temp=tempfile.TemporaryDirectory(dir=ROOT/".cache");self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
-        self.task=copy.deepcopy(prepare_tasks(member='member1')[0]);self.base=self.task['data']['source_snapshot'];self.photo=self.base['photo_id']
+        self.task=copy.deepcopy(next(t for t in prepare_tasks() if t['data']['source_snapshot']['scraped_type']=='trousers' and t['data']['source_snapshot']['scraped_leg_shape']=='wide'));self.base=self.task['data']['source_snapshot'];self.photo=self.base['photo_id']
         path=self.root/self.base['image_path'];path.parent.mkdir(parents=True);Image.new('RGB',(100,200),(25,50,75)).save(path)
         write_csv(self.root/'data/raw/zara/scraped_products.csv',list(self.base),[self.base])
         write_csv(self.root/'data/annotations/labels.csv',LABEL_FIELDS,self.task['data']['label_snapshot'])
@@ -34,11 +34,11 @@ class AnnotationTests(unittest.TestCase):
         task['annotations']=[{'id':1,'updated_at':'2026-10-27T12:00:00Z','result':results}]
         return task
 
-    def test_assignments_are_disjoint_and_cover_all_products(self):
-        groups=[prepare_tasks(member=m) for m in ['member1','member2','member3']]
-        ids=[{t['data']['photo_id'] for t in g} for g in groups]
-        self.assertTrue(all(ids));self.assertFalse(ids[0]&ids[1] or ids[1]&ids[2] or ids[0]&ids[2])
-        self.assertEqual(set.union(*ids),{r['photo_id'] for r in read_csv(ROOT/'data/raw/zara/scraped_products.csv')})
+    def test_shared_project_contains_every_product_once(self):
+        tasks=prepare_tasks()
+        ids=[t['data']['photo_id'] for t in tasks]
+        self.assertEqual(len(ids),len(set(ids)))
+        self.assertEqual(set(ids),{r['photo_id'] for r in read_csv(ROOT/'data/raw/zara/scraped_products.csv')})
 
     def test_export_keeps_geometry_and_samples_color(self):
         result=export_bundle([self.submitted()], [self.task], self.bundle,self.root)

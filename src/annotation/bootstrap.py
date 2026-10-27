@@ -1,7 +1,7 @@
 """Authenticated notebook checkout without putting tokens in URLs or Git config."""
 
 
-def ensure_checkout(url, destination, token=None):
+def ensure_checkout(url, destination, token=None, update=False):
     import base64
     import os
     import subprocess
@@ -9,9 +9,10 @@ def ensure_checkout(url, destination, token=None):
     from urllib.parse import urlparse
 
     destination = Path(destination)
-    if (destination / '.git').exists():
+    existing = (destination / '.git').exists()
+    if existing and not update:
         return destination
-    if destination.exists() and any(destination.iterdir()):
+    if not existing and destination.exists() and any(destination.iterdir()):
         raise RuntimeError('Hedef klasör dolu ama Git deposu değil. REPO için başka bir klasör seç; mevcut dosyalar silinmedi.')
     parsed = urlparse(url)
     if parsed.scheme != 'https' or parsed.hostname != 'github.com' or parsed.username or parsed.password:
@@ -24,7 +25,14 @@ def ensure_checkout(url, destination, token=None):
         encoded = base64.b64encode(('x-access-token:' + token).encode()).decode()
         env.update({'GIT_CONFIG_COUNT':'2', 'GIT_CONFIG_KEY_1':'http.https://github.com/.extraheader',
                     'GIT_CONFIG_VALUE_1':'Authorization: Basic ' + encoded})
-    result = subprocess.run(['git','clone','--depth','1',url,str(destination)],
+    if existing:
+        status = subprocess.run(['git','-C',str(destination),'status','--porcelain','--untracked-files=no'],env=env,capture_output=True,text=True,timeout=30)
+        if status.returncode or status.stdout.strip():
+            raise RuntimeError('Depodaki yerel değişiklikler korunuyor. Güncellemeden önce değişikliklerini kaydet veya REPO için yeni klasör seç.')
+        command = ['git','-C',str(destination),'pull','--ff-only']
+    else:
+        command = ['git','clone','--depth','1',url,str(destination)]
+    result = subprocess.run(command,
                             env=env,capture_output=True,text=True,timeout=180)
     if result.returncode:
         message = (result.stderr or result.stdout or 'Git clone başarısız.').strip()

@@ -2,7 +2,7 @@
 
 [Open the notebook in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb).
 
-The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated server environment, mounts private Google Drive storage, creates the labeling project and imports only the member's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. The ngrok token is passed through an in-memory `PyngrokConfig`, avoiding config-file rewrites on repeated runs. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
+The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated Python 3.12 server environment, mounts private Google Drive storage, creates the labeling project and imports only the shared project's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. The ngrok token is passed through an in-memory `PyngrokConfig`, avoiding config-file rewrites on repeated runs. A Label Studio password is entered through a hidden prompt as well. Do not save tokens in notebook source.
 
 ### Private repository access
 
@@ -10,9 +10,15 @@ Opening a private notebook through Colab's GitHub integration does not authentic
 
 For the repository owner, prefer a fine-grained token limited to this repository with **Contents: Read-only**. Each collaborator must have repository access as well. GitHub has limitations for fine-grained tokens on repositories owned by another personal account; a collaborator whose repository is unavailable in the fine-grained selector may need their own classic token with the `repo` scope. See [GitHub's token documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens). Do not share an account password or paste a token into the chat or notebook source.
 
-Authentication is passed only through the clone subprocess environment; the remote URL stays free of credentials and no token is written to Git configuration. Clone errors are captured, redacted and explained. An existing non-Git folder is preserved rather than deleted. A successful existing checkout is reused without asking for a token. If a previously saved Colab copy has the old first cell, reopen the notebook from GitHub to load the update.
+Authentication is passed only through the clone subprocess environment; the remote URL stays free of credentials and no token is written to Git configuration. Clone errors are captured, redacted and explained. An existing non-Git folder is preserved rather than deleted. The first cell updates a clean existing checkout with an authenticated fast-forward pull. Local tracked edits stop the update rather than being overwritten. If a previously saved Colab copy has the old first cell, reopen the notebook from GitHub to load the update.
 
-Choose a different `MEMBER` per person. Stable hashing of `product_id` assigns the current pilot as 93 / 84 / 89 photos. All colors and views of one article stay with the same person. Keep the same `MEMBER` and `BATCH` when resuming. Each person's saved task list is frozen at their first session; future collection batches should use a new BATCH and be coordinated before starting.
+## One shared project
+
+One person runs the notebook and keeps that Colab runtime active. Everyone joins the same Label Studio URL; separate Colab runtimes create separate databases and are not a shared project. The notebook imports all 266 pilot photos with no per-member partition. The owner can use Organization → Add Members to invite individual accounts to the same instance. Use the labeling queue rather than deliberately opening the same task in several browsers. One annotation is requested per task; conflicting review bundles are still rejected at merge time.
+
+The initial owner login is `shared@clothing.local`, using the password entered in the notebook. Backups go to `CS423_labeling/<BATCH>/shared` on the host's Drive. Other people do not need Drive access merely to label through the shared server. Keep the host runtime online while people work. A new host can resume only if they have a copy of the same private backup workspace; a fresh personal Drive does not automatically contain the shared project.
+
+The server environment is pinned to Python 3.12, independently of Colab's kernel. A free local port is selected for each launch. Startup uses an unbuffered log and periodic readiness messages. If startup stalls, the error includes redacted log output; on Linux it also captures a stack dump after 75 seconds. The timeout uses elapsed time, and local API calls bypass unrelated environment proxies.
 
 ## Review a photo
 
@@ -26,7 +32,7 @@ Choose a review status explicitly and save with Submit. `verified` requires evid
 
 ## Save, resume and hand off
 
-A background worker snapshots the local SQLite database with SQLite's backup API and copies a ZIP to private Drive every 60 seconds. Manual backup and final export create another snapshot. Abrupt runtime loss can lose work since the last successful snapshot; always run the final export before disconnecting. Resume using the same Drive folder, member and password. A damaged snapshot stops restoration rather than overwriting it. If the notebook reports a backup error, fix it or export before ending the runtime.
+A background worker snapshots the local SQLite database with SQLite's backup API and copies a ZIP to private Drive every 60 seconds. Manual backup and final export create another snapshot. Abrupt runtime loss can lose work since the last successful snapshot; always run the final export before disconnecting. Resume using the same Drive folder and password. A damaged snapshot stops restoration rather than overwriting it. If the notebook reports a backup error, fix it or export before ending the runtime.
 
 The exported handoff ZIP contains exactly:
 
@@ -34,16 +40,16 @@ The exported handoff ZIP contains exactly:
 | --- | --- |
 | `labels.csv` | `photo_id,feature,label,coords,status`; reviewed targets and regions |
 | `scrape_corrections.csv` | `photo_id,column,old_value,new_value`; proposed source cell changes |
-| `manifest.json` | Member, reviewed photo IDs/statuses and baseline labels for conflict detection |
+| `manifest.json` | Workspace, reviewed photo IDs/statuses and baseline labels for conflict detection |
 
-Upload the extracted files into `data/annotations/submissions/<member>/<handoff>/`. The notebook does not modify canonical tables or automatically push to GitHub. Private Drive files (`runtime_secrets.json`, `server_state.zip`, `tasks.json`, raw exports and server logs) must stay out of Git. The delivery ZIP excludes them. Clear notebook outputs before saving it to GitHub.
+Upload the extracted files into `data/annotations/submissions/shared/<handoff>/`. The notebook does not modify canonical tables or automatically push to GitHub. Private Drive files (`runtime_secrets.json`, `server_state.zip`, `tasks.json`, raw exports and server logs) must stay out of Git. The delivery ZIP excludes them. Clear notebook outputs before saving it to GitHub.
 
 ## Apply reviews
 
 From the repository root, run a dry run first:
 
 ```sh
-python -m src.annotation.merge data/annotations/submissions/member1/<handoff> data/annotations/submissions/member2/<handoff>
+python -m src.annotation.merge data/annotations/submissions/shared/<handoff>
 ```
 
 Add `--apply` after reviewing the summary. Reviewed photo rows replace their previous rows in the label table, while other photos/retailers remain unchanged. Source corrections update matching `photo_id` cells in the existing brand CSV; they do not append duplicate source rows. Only `verified` source corrections are applied. Visual `not_visible` and `not_applicable` values do not erase source claims. JSON whitespace alone is not a correction. The old/new cell comparison and baseline-label comparison prevent overwriting intervening edits; conflicting submissions stop the whole merge. Reapplying the same handoff is idempotent.
@@ -52,7 +58,7 @@ Before writing, originals are copied to `.cache/annotation-backups/`. Both files
 
 ## Verification and references
 
-Tests cover disjoint assignment, all geometry types, RGB sampling, required evidence, draft handling, source/label conflict detection, dry runs and idempotent updates. Label Studio's actual configuration parser and a local browser/server integration are checked separately. Google Drive authorization and the ngrok tunnel require the annotator's own Colab session; they cannot be exercised with this repository's test data alone.
+Tests cover complete shared-project coverage, all geometry types, RGB sampling, required evidence, draft handling, source/label conflict detection, dry runs and idempotent updates. Label Studio's actual configuration parser and a local browser/server integration are checked separately. Google Drive authorization and the ngrok tunnel require the annotator's own Colab session; they cannot be exercised with this repository's test data alone.
 
 - [Label Studio start settings and ngrok setup](https://labelstud.io/guide/start.html)
 - [Prediction import and copying](https://labelstud.io/guide/predictions)

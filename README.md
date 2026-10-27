@@ -47,9 +47,9 @@ See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_
 
 ## Team annotation notebook
 
-[Open Label Studio in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb). Works in a browser on macOS and Windows; a CPU runtime is enough. For the private repository, add a Colab Secret named `GITHUB_TOKEN` with repository read access, or use the hidden prompt in the first cell. Each person chooses a different member ID, reviews scraped suggestions, draws feature/color regions, and downloads a handoff ZIP. Progress is backed up to private Drive every minute. A free ngrok account/token is needed for the Colab labeling page.
+[Open Label Studio in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb). Works in a browser on macOS and Windows; a CPU runtime is enough. For the private repository, add a Colab Secret named `GITHUB_TOKEN` with repository read access, or use the hidden prompt in the first cell. One person starts the notebook; the team joins the same Label Studio instance and reviews all products in a shared project. Review scraped suggestions, draw feature/color regions, and export a handoff ZIP. Progress is backed up to private Drive every minute. A free ngrok account/token is needed for the Colab labeling page.
 
-Upload the extracted `labels.csv`, `scrape_corrections.csv` and `manifest.json` into `data/annotations/submissions/<member>/<handoff>/`. The source CSV stays unchanged until the owner applies verified corrections with `python -m src.annotation.merge <handoff-folder> --apply` (omit `--apply` for a dry run). See [the annotation guide](docs/annotation.md) for the full workflow.
+Upload the extracted `labels.csv`, `scrape_corrections.csv` and `manifest.json` into `data/annotations/submissions/shared/<handoff>/`. The source CSV stays unchanged until the owner applies verified corrections with `python -m src.annotation.merge <handoff-folder> --apply` (omit `--apply` for a dry run). See [the annotation guide](docs/annotation.md) for the full workflow.
 
 ## Planned comparison
 

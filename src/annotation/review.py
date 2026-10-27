@@ -188,7 +188,7 @@ def convert_task(task,baseline,root):
     return rows,patches,status,controls.get('review_notes',{}).get('text',[])
 
 
-def export_bundle(exported,tasks,output,root=ROOT,member='member1'):
+def export_bundle(exported,tasks,output,root=ROOT,workspace='shared'):
     originals={t['data']['photo_id']:t['data'] for t in tasks};seen=set();rows=[];patches=[];reviews=[]
     for task in exported:
         photo=task.get('data',{}).get('photo_id')
@@ -200,5 +200,5 @@ def export_bundle(exported,tasks,output,root=ROOT,member='member1'):
     output=Path(output)
     if not reviews:raise ValueError('No submitted annotations. Save with Submit, not only as a draft.')
     write_csv(output/'labels.csv',LABEL_FIELDS,rows);write_csv(output/'scrape_corrections.csv',PATCH_FIELDS,patches)
-    write_json(output/'manifest.json',{'schema_version':1,'member':member,'reviews':reviews,'reviewed_photos':len(reviews)})
+    write_json(output/'manifest.json',{'schema_version':1,'workspace':workspace,'reviews':reviews,'reviewed_photos':len(reviews)})
     return {'reviewed_photos':len(reviews),'label_rows':len(rows),'source_corrections':len(patches)}

@@ -1,6 +1,6 @@
 """The shared attribute vocabulary and Label Studio interface."""
 from __future__ import annotations
-import csv, hashlib, html, json
+import csv, html, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,17 +59,14 @@ def label_config():
     return '\n'.join(parts)
 
 
-def prepare_tasks(root=ROOT, member='member1', members=('member1','member2','member3')):
-    if member not in members or len(set(members))!=len(members):raise ValueError('Choose one of the distinct member IDs.')
+def prepare_tasks(root=ROOT):
     source=read_csv(Path(root)/'data/raw/zara/scraped_products.csv')
     labels=read_csv(Path(root)/'data/annotations/labels.csv')
     current={}
     for row in labels:
         if row['coords']=='null':current[(row['photo_id'],row['feature'])]=row['label']
-    # Stable article hashing keeps all photos/colors of a product with one member.
-    selected=[r for r in source if int(hashlib.sha256(r['product_id'].encode()).hexdigest(),16)%len(members)==members.index(member)]
     tasks=[]
-    for row in selected:
+    for row in source:
         seed={}
         for feature in VOCAB:
             value=current.get((row['photo_id'],feature),row.get(SOURCE.get(feature,''),'unknown'))

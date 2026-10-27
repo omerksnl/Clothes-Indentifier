@@ -54,7 +54,7 @@ class CheckoutTests(unittest.TestCase):
         from unittest.mock import MagicMock
         ngrok=MagicMock();ngrok.set_auth_token.side_effect=RuntimeError('Authtoken already set in configuration file')
         conf=SimpleNamespace(PyngrokConfig=lambda **kw:SimpleNamespace(**kw))
-        scope={'ngrok':ngrok,'conf':conf,'ngrok_token':' test-token '}
+        scope={'ngrok':ngrok,'conf':conf,'ngrok_token':' test-token ','LS_PORT':8080}
         tree=ast.parse(cell)
         nodes=[n for n in ast.walk(tree) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id in {'ngrok_config','tunnel'} for t in n.targets)]
         for _ in range(2):
