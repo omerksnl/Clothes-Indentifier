@@ -4,7 +4,7 @@ import csv, json, math
 from collections import defaultdict
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageStat
-from .schema import LABEL_FIELDS,PATCH_FIELDS,REGIONS,ROOT,SOURCE,VOCAB,read_csv
+from .schema import LABEL_FIELDS,OPTIONAL_FEATURES,PATCH_FIELDS,REGIONS,ROOT,SOURCE,VOCAB,read_csv
 
 
 def write_csv(path,fields,rows):
@@ -133,6 +133,8 @@ def convert_task(task,baseline,root):
     if status not in {'verified','needs_review','rejected'}:raise ValueError('Invalid review status.')
     photo=baseline['photo_id'];values={}
     for feature in VOCAB:
+        if feature in OPTIONAL_FEATURES and not controls.get('review_'+feature, {}).get('choices'):
+            continue  # Older annotations do not contain these controls.
         chosen=choice('review_'+feature)
         values[feature]=validate_value(feature,json_text(chosen) if feature=='decoration' and chosen[0] not in {'unknown','not_visible','not_applicable'} else chosen[0])
     for feature in ['source_colors','material_composition']:
@@ -145,6 +147,7 @@ def convert_task(task,baseline,root):
         inapplicable.update(('neckline_shape', 'collar_shape', 'sleeve_length', 'hood'))
     elif garment_type != 'unknown':
         inapplicable.add('leg_shape')
+        inapplicable.update(OPTIONAL_FEATURES.intersection(values))
     for feature in inapplicable:
         values[feature] = 'not_applicable'
     evidence=defaultdict(list);colors={};uncertain_features=set()

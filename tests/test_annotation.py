@@ -34,6 +34,17 @@ class AnnotationTests(unittest.TestCase):
         task['annotations']=[{'id':1,'updated_at':'2026-10-27T12:00:00Z','result':results}]
         return task
 
+    def test_optional_trouser_attributes_export_and_merge(self):
+        task = self.submitted(fit='loose')
+        task['annotations'][0]['result'].extend([
+            {'from_name':'review_trouser_length','type':'choices','value':{'choices':['cropped']}},
+            {'from_name':'review_pleats','type':'choices','value':{'choices':['present']}},
+        ])
+        export_bundle([task], [self.task], self.bundle, self.root)
+        merge([self.bundle], self.root, True)
+        labels = {r['feature']: r['label'] for r in read_csv(self.root/'data/annotations/labels.csv')}
+        self.assertEqual((labels['trouser_length'], labels['pleats'], labels['fit']), ('cropped', 'present', 'loose'))
+
     def test_shared_project_contains_every_product_once(self):
         tasks=prepare_tasks()
         ids=[t['data']['photo_id'] for t in tasks]

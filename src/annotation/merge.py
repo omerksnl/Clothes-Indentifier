@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse,csv,json,shutil
 from datetime import datetime,timezone
 from pathlib import Path
-from .schema import ROOT,LABEL_FIELDS,PATCH_FIELDS,SOURCE,read_csv
+from .schema import ROOT,LABEL_FIELDS,OPTIONAL_FEATURES,PATCH_FIELDS,SOURCE,read_csv
 from .review import write_csv,validate_value,validate_coords
 
 
@@ -31,7 +31,9 @@ def merge(bundles,root=ROOT,apply=False):
             if photo not in byid:raise ValueError(f'Unknown photo {photo}')
             replacement=[r for r in incoming if r['photo_id']==photo]
             required={r['feature'] for r in review['baseline_labels']}
-            if {r['feature'] for r in replacement}!=required:raise ValueError(f'{photo}: incomplete feature set.')
+            supplied = {r['feature'] for r in replacement}
+            if not required <= supplied or supplied - required - OPTIONAL_FEATURES:
+                raise ValueError(f'{photo}: incomplete or unsupported feature set.')
             feature_status=review.get('feature_status',{})
             if any(f not in required or v!='needs_review' or review['status']!='verified' for f,v in feature_status.items()):raise ValueError('Invalid feature review override.')
             for row in replacement:

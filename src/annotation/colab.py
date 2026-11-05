@@ -86,6 +86,9 @@ class Session:
             self.project_id=project['id']
             info=self.request('GET',f'/api/projects/{self.project_id}/')
             if info.get('task_number')!=len(self.tasks):raise ValueError('Saved project task count differs from its task snapshot. Do not reimport; inspect the workspace.')
+            config = label_config()
+            if info.get('label_config') != config:
+                self.request('PATCH', f'/api/projects/{self.project_id}/', json={'label_config': config})
         storages=self.request('GET',f'/api/storages/localfiles/?project={self.project_id}')
         image_root=str(self.root/'data/raw/images/zara')
         if not any(s.get('path')==image_root for s in storages):

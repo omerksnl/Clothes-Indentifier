@@ -5,19 +5,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 MISSING = ['unknown', 'not_visible', 'not_applicable']
+OPTIONAL_FEATURES = {'trouser_length', 'pleats'}
 VOCAB = {
  'garment_type': ['tshirt','shirt','trousers','sweatpants','sweater','sweatshirt','unknown'],
  'neckline_shape': ['round_crew','v','scoop_u','square','boat','high_neck','other'] + MISSING,
- 'collar_shape': ['collarless','shirt_collar','polo_collar','stand_collar','turtleneck','mock_neck','shawl_collar','other'] + MISSING,
+ 'collar_shape': ['collarless','shirt_collar','polo_collar','stand_collar','turtleneck','mock_neck','shawl_collar','other','button_down'] + MISSING,
  'sleeve_length': ['sleeveless','short','elbow','three_quarter','long'] + MISSING,
- 'pattern': ['solid','striped','checked','polka_dot','patterned_other'] + MISSING,
+ 'pattern': ['solid','striped','checked','polka_dot','patterned_other','heathered'] + MISSING,
  'decoration': ['text','floral','geometric','graphic_other','logo','none'] + MISSING,
  'hood': ['present','absent'] + MISSING,
- 'fit': ['regular','slim','relaxed','oversized','other','unknown'],
+ 'fit': ['regular','slim','relaxed','oversized','other','unknown','loose'],
  'fabric_appearance': ['denim','knitted','ribbed','fleece_fuzzy','corduroy','velvet_like','leather_like','shiny_satin_like','smooth','other'] + MISSING,
  'leg_shape': ['straight','tapered','wide','flared','barrel','cuffed','other'] + MISSING,
  'image_view': ['front','back','side','unknown'],
  'presentation': ['flat_lay','hanger','model','unknown'],
+ 'trouser_length': ['full_length', 'cropped'] + MISSING,
+ 'pleats': ['present', 'absent'] + MISSING,
 }
 SOURCE = {'garment_type':'scraped_type','neckline_shape':'scraped_neckline','collar_shape':'scraped_collar',
  'sleeve_length':'scraped_sleeve','pattern':'scraped_pattern','decoration':'scraped_decoration','hood':'scraped_hood',
@@ -50,6 +53,8 @@ def label_config():
     parts+=['</View><View style="flex:1;min-width:320px;max-width:600px"><Header value="Source information — compare with the photo"/>',
       '<View style="max-height:180px;overflow:auto;font-size:13px"><Text name="source_info" value="$source_info"/></View><Header value="Reviewed attributes — edit the source suggestions below"/>']
     for feature,values in VOCAB.items():parts += [f'<Header size="5" value="{feature}"/>',choices('review_'+feature,values)]
+    parts += ['<Header value="Trousers: draw leg_shape for the legs. Use barrel for a rounded balloon cut and tapered for a carrot cut that narrows toward the ankle."/>',
+              '<Header value="Trouser length and front pleats are separate attributes. Use not_applicable for tops. For plain smooth trouser fabric use smooth when visible; use unknown if unsure."/>']
     for field in ['source_colors','material_composition']:
         parts += [f'<Header value="{field} (source metadata; JSON or unknown)"/>',f'<TextArea name="review_{field}" toName="image" value="$seed_{field}" editable="true" transcription="true" rows="2" maxSubmissions="1"/>']
     parts += ['<Header value="Color regions: draw color_1, then optionally color_2 and color_3. A point samples its RGB; larger regions use their median RGB. Rank by garment area, excluding background."/>',
@@ -70,6 +75,8 @@ def prepare_tasks(root=ROOT):
         seed={}
         for feature in VOCAB:
             value=current.get((row['photo_id'],feature),row.get(SOURCE.get(feature,''),'unknown'))
+            if feature in OPTIONAL_FEATURES and value == 'unknown':
+                continue
             values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
             seed[feature]=values if all(v in VOCAB[feature] for v in values) else ['unknown']
         result=[{'from_name':'review_'+f,'to_name':'image','type':'choices','value':{'choices':values}} for f,values in seed.items()]
