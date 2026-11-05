@@ -154,7 +154,7 @@ class AnnotationTests(unittest.TestCase):
             {'id':'hood','from_name':'region_feature','type':'labels','value':{'labels':['hood']}}]
         with self.assertRaisesRegex(ValueError,self.photo):export_bundle([task],[self.task],self.bundle,self.root)
 
-    def test_trousers_export_ignores_inapplicable_sleeve_value_and_region(self):
+    def test_trousers_export_recovers_sleeve_region_as_leg_shape(self):
         task = self.submitted()
         results = task['annotations'][0]['result']
         next(r for r in results if r['from_name'] == 'review_sleeve_length')['value']['choices'] = ['long']
@@ -166,7 +166,10 @@ class AnnotationTests(unittest.TestCase):
         labels = read_csv(self.bundle/'labels.csv')
         sleeve = next(r for r in labels if r['feature'] == 'sleeve_length')
         self.assertEqual((sleeve['label'], sleeve['coords']), ('not_applicable', 'null'))
-        self.assertNotEqual(next(r for r in labels if r['feature'] == 'leg_shape')['coords'], 'null')
+        legs = [r for r in labels if r['feature'] == 'leg_shape']
+        self.assertEqual(len(legs), 2)
+        self.assertTrue(all(r['label'] == 'wide' for r in legs))
+        self.assertIn([10, 20, 30, 40], [json.loads(r['coords'])['bbox'] for r in legs])
 
     def test_unknown_decoration_region_is_preserved(self):
         task=self.submitted()

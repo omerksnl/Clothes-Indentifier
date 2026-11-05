@@ -153,6 +153,9 @@ def convert_task(task,baseline,root):
         if not shapes:continue
         if len(shapes)!=1:raise ValueError('A region must have exactly one geometry.')
         labels=[v for r in group for key in ['labels','rectanglelabels','polygonlabels','ellipselabels','keypointlabels'] for v in r.get('value',{}).get(key,[])]
+        if garment_type in {'trousers', 'sweatpants'}:
+            labels = ['leg_shape' if label == 'sleeve_length' else label for label in labels]
+        labels = list(dict.fromkeys(labels))
         if len(labels)!=1:raise ValueError('Choose one feature per region.')
         feature = labels[0]
         if feature in inapplicable:
