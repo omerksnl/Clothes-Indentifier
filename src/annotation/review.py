@@ -139,11 +139,14 @@ def convert_task(task,baseline,root):
         text=controls.get('review_'+feature,{}).get('text',[])
         if len(text)!=1:raise ValueError(f'Enter one value for {feature}.')
         values[feature]=validate_value(feature,text[0].strip())
-    bottom=values['garment_type'] in {'trousers','sweatpants'}
-    if bottom:
-        for f in ['neckline_shape','collar_shape','sleeve_length','hood']:
-            if values[f]!='not_applicable':raise ValueError(f'Bottom garment: set {f} to not_applicable.')
-    elif values['garment_type']!='unknown' and values['leg_shape']!='not_applicable':raise ValueError('Upper garment: set leg_shape to not_applicable.')
+    garment_type = values['garment_type']
+    inapplicable = set()
+    if garment_type in {'trousers', 'sweatpants'}:
+        inapplicable.update(('neckline_shape', 'collar_shape', 'sleeve_length', 'hood'))
+    elif garment_type != 'unknown':
+        inapplicable.add('leg_shape')
+    for feature in inapplicable:
+        values[feature] = 'not_applicable'
     evidence=defaultdict(list);colors={};uncertain_features=set()
     for group in regions.values():
         shapes=[r for r in group if r.get('type') in {'rectangle','polygon','ellipse','keypoint','rectanglelabels','polygonlabels','ellipselabels','keypointlabels'}]
@@ -151,7 +154,10 @@ def convert_task(task,baseline,root):
         if len(shapes)!=1:raise ValueError('A region must have exactly one geometry.')
         labels=[v for r in group for key in ['labels','rectanglelabels','polygonlabels','ellipselabels','keypointlabels'] for v in r.get('value',{}).get(key,[])]
         if len(labels)!=1:raise ValueError('Choose one feature per region.')
-        feature=labels[0];coords=geometry(shapes[0])
+        feature = labels[0]
+        if feature in inapplicable:
+            continue
+        coords = geometry(shapes[0])
         if feature.startswith('color_'):
             priority=int(feature[-1])
             if priority not in (1,2,3) or priority in colors:raise ValueError('Use one region per color priority, at most three.')
@@ -194,15 +200,28 @@ def convert_task(task,baseline,root):
     return rows,patches,status,controls.get('review_notes',{}).get('text',[]),feature_status
 
 
+class ExportValidationError(ValueError):
+    def __init__(self, issues):
+        self.issues = issues
+        super().__init__('\n'.join(f'{photo}: {message}' for photo, _, message in issues))
+
+
 def export_bundle(exported,tasks,output,root=ROOT,workspace='shared'):
     originals={t['data']['photo_id']:t['data'] for t in tasks};seen=set();rows=[];patches=[];reviews=[]
+    issues = []
     for task in exported:
         photo=task.get('data',{}).get('photo_id')
         if photo not in originals or photo in seen:raise ValueError('Export has unknown or repeated photo IDs.')
         seen.add(photo);data=originals[photo]
-        converted=convert_task(task,data['source_snapshot'],root)
+        try:
+            converted = convert_task(task, data['source_snapshot'], root)
+        except ValueError as error:
+            issues.append((photo, task.get('id'), str(error)))
+            continue
         if converted is None:continue
         r,p,status,notes,feature_status=converted;rows+=r;patches+=p;reviews.append({'photo_id':photo,'status':status,'baseline_labels':data['label_snapshot'],'notes':notes,'feature_status':feature_status})
+    if issues:
+        raise ExportValidationError(issues)
     output=Path(output)
     if not reviews:raise ValueError('No submitted annotations. Save with Submit, not only as a draft.')
     write_csv(output/'labels.csv',LABEL_FIELDS,rows);write_csv(output/'scrape_corrections.csv',PATCH_FIELDS,patches)

@@ -144,10 +144,29 @@ class AnnotationTests(unittest.TestCase):
 
     def test_absent_hood_cannot_have_region(self):
         task=self.submitted()
+        for result in task['annotations'][0]['result']:
+            if result['from_name'] == 'review_garment_type':
+                result['value']['choices'] = ['shirt']
+            if result['from_name'] == 'review_hood':
+                result['value']['choices'] = ['absent']
         task['annotations'][0]['result'] += [
             {'id':'hood','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
             {'id':'hood','from_name':'region_feature','type':'labels','value':{'labels':['hood']}}]
         with self.assertRaisesRegex(ValueError,self.photo):export_bundle([task],[self.task],self.bundle,self.root)
+
+    def test_trousers_export_ignores_inapplicable_sleeve_value_and_region(self):
+        task = self.submitted()
+        results = task['annotations'][0]['result']
+        next(r for r in results if r['from_name'] == 'review_sleeve_length')['value']['choices'] = ['long']
+        results.extend([
+            {'id':'sleeve','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
+            {'id':'sleeve','from_name':'region_feature','type':'labels','value':{'labels':['sleeve_length']}},
+        ])
+        export_bundle([task], [self.task], self.bundle, self.root)
+        labels = read_csv(self.bundle/'labels.csv')
+        sleeve = next(r for r in labels if r['feature'] == 'sleeve_length')
+        self.assertEqual((sleeve['label'], sleeve['coords']), ('not_applicable', 'null'))
+        self.assertNotEqual(next(r for r in labels if r['feature'] == 'leg_shape')['coords'], 'null')
 
     def test_unknown_decoration_region_is_preserved(self):
         task=self.submitted()
