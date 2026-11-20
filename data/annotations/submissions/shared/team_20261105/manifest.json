@@ -2826,6 +2826,1315 @@
       }
     },
     {
+      "photo_id": "zara_06861693_303efaf0bd",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "fit",
+          "label": "regular",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyester\", \"percent\": 64}, {\"fiber\": \"viscose\", \"percent\": 33}, {\"fiber\": \"elastane\", \"percent\": 3}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06861693_303efaf0bd",
+          "feature": "color",
+          "label": "{\"source_name\": \"\\u00e7ikolata\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_05854055_350642b491",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "fit",
+          "label": "slim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyester\", \"percent\": 67}, {\"fiber\": \"wool\", \"percent\": 16}, {\"fiber\": \"viscose\", \"percent\": 15}, {\"fiber\": \"elastane\", \"percent\": 2}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_05854055_350642b491",
+          "feature": "color",
+          "label": "{\"source_name\": \"kahverengi\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_06786325_4e2d1ca598",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "fit",
+          "label": "slim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 98}, {\"fiber\": \"elastane\", \"percent\": 2}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06786325_4e2d1ca598",
+          "feature": "color",
+          "label": "{\"source_name\": \"laci\\u0307vert\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_07147450_50387ca223",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyester\", \"percent\": 63}, {\"fiber\": \"viscose\", \"percent\": 33}, {\"fiber\": \"elastane\", \"percent\": 4}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_07147450_50387ca223",
+          "feature": "color",
+          "label": "{\"source_name\": \"antrasit grisi\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_08574431_d4b34286b1",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "fit",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "leg_shape",
+          "label": "straight",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08574431_d4b34286b1",
+          "feature": "color",
+          "label": "{\"source_name\": \"kahverengi\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_00774354_1bc09245a2",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "fit",
+          "label": "regular",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "fabric_appearance",
+          "label": "denim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "leg_shape",
+          "label": "straight",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774354_1bc09245a2",
+          "feature": "color",
+          "label": "{\"source_name\": \"k\\u00f6m\\u00fcr\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "kumaş görünümünü ekle labelladıklarıma"
+      ],
+      "feature_status": {
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_06096304_bb2e24bd3e",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "fit",
+          "label": "slim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyamide\", \"percent\": 89}, {\"fiber\": \"elastane\", \"percent\": 11}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_06096304_bb2e24bd3e",
+          "feature": "color",
+          "label": "{\"source_name\": \"mavi / gri\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_00774307_f365d84544",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "fabric_appearance",
+          "label": "denim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "leg_shape",
+          "label": "straight",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00774307_f365d84544",
+          "feature": "color",
+          "label": "{\"source_name\": \"laci\\u0307vert\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_00840337_2a01a9c85e",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "fit",
+          "label": "regular",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "fabric_appearance",
+          "label": "denim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "leg_shape",
+          "label": "straight",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00840337_2a01a9c85e",
+          "feature": "color",
+          "label": "{\"source_name\": \"i\\u0307ndigo\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_01063440_1f43b94149",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "fit",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "fabric_appearance",
+          "label": "smooth",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "leg_shape",
+          "label": "straight",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01063440_1f43b94149",
+          "feature": "color",
+          "label": "{\"source_name\": \"laci\\u0307vert\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_02634803_11881ee8e7",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyester\", \"percent\": 70}, {\"fiber\": \"lyocell\", \"percent\": 25}, {\"fiber\": \"viscose\", \"percent\": 4}, {\"fiber\": \"elastane\", \"percent\": 1}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_02634803_11881ee8e7",
+          "feature": "color",
+          "label": "{\"source_name\": \"i\\u0307ndigo\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "yumuşak kumaş gitmiş "
+      ],
+      "feature_status": {
+        "fabric_appearance": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_09794360_7915c1b512",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "garment_type",
+          "label": "trousers",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "fabric_appearance",
+          "label": "denim",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "leg_shape",
+          "label": "wide",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_09794360_7915c1b512",
+          "feature": "color",
+          "label": "{\"source_name\": \"siyah\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
       "photo_id": "zara_04424631_00ffb1ac36",
       "status": "verified",
       "baseline_labels": [
@@ -4434,8 +5743,8 @@
         "Unassigned region preserved: {\"labels\":[],\"coords\":{\"type\":\"rectangle\",\"bbox\":[33.43108504398827,22.65625,31.671554252199407,10.15625]}}"
       ],
       "feature_status": {
-        "neckline_shape": "needs_review",
-        "collar_shape": "needs_review"
+        "collar_shape": "needs_review",
+        "neckline_shape": "needs_review"
       }
     },
     {
@@ -5073,8 +6382,8 @@
       ],
       "notes": [],
       "feature_status": {
-        "decoration": "needs_review",
-        "color": "needs_review"
+        "color": "needs_review",
+        "decoration": "needs_review"
       }
     },
     {
@@ -5398,7 +6707,1101 @@
         "heathered pattern eklenecek"
       ],
       "feature_status": {}
+    },
+    {
+      "photo_id": "zara_00761352_5c30cbeff9",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "fit",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "leg_shape",
+          "label": "cuffed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00761352_5c30cbeff9",
+          "feature": "color",
+          "label": "{\"source_name\": \"siyah\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_01437352_85701edc84",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"polyester\", \"percent\": 65}, {\"fiber\": \"cotton\", \"percent\": 28}, {\"fiber\": \"elastane\", \"percent\": 7}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_01437352_85701edc84",
+          "feature": "color",
+          "label": "{\"source_name\": \"k\\u0131rm\\u0131z\\u0131\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_03443413_b1bd14ac1d",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "fit",
+          "label": "regular",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "leg_shape",
+          "label": "cuffed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_03443413_b1bd14ac1d",
+          "feature": "color",
+          "label": "{\"source_name\": \"laci\\u0307vert\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "linkler tıklanabilir olsun "
+      ],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_00526335_5a7c527acb",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "material_composition",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526335_5a7c527acb",
+          "feature": "color",
+          "label": "{\"source_name\": \"l\\u00e2l\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_04092376_2641b5c5ce",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "fit",
+          "label": "regular",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "material_composition",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "leg_shape",
+          "label": "cuffed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092376_2641b5c5ce",
+          "feature": "color",
+          "label": "{\"source_name\": \"gri marn\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_04092318_7dc2f4b2a8",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "decoration",
+          "label": "[\"logo\"]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "leg_shape",
+          "label": "cuffed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_04092318_7dc2f4b2a8",
+          "feature": "color",
+          "label": "{\"source_name\": \"laci\\u0307vert\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "havlu kumaş "
+      ],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_00526322_863bea1507",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 87}, {\"fiber\": \"polyester\", \"percent\": 13}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_00526322_863bea1507",
+          "feature": "color",
+          "label": "{\"source_name\": \"kahverengi\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "düz yüzeyliyi pamuklu olarak yaptım\n"
+      ],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_08054333_f602bdbdc3",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 100}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054333_f602bdbdc3",
+          "feature": "color",
+          "label": "{\"source_name\": \"kahverengi\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {
+        "fabric_appearance": "needs_review",
+        "pattern": "needs_review"
+      }
+    },
+    {
+      "photo_id": "zara_08054351_96868ca410",
+      "status": "needs_review",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "fabric_appearance",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 75}, {\"fiber\": \"polyester\", \"percent\": 25}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08054351_96868ca410",
+          "feature": "color",
+          "label": "{\"source_name\": \"a\\u00e7\\u0131k gri\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [],
+      "feature_status": {}
+    },
+    {
+      "photo_id": "zara_08281423_a4cf556d73",
+      "status": "verified",
+      "baseline_labels": [
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "garment_type",
+          "label": "sweatpants",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "neckline_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "collar_shape",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "sleeve_length",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "pattern",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "decoration",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "hood",
+          "label": "not_applicable",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "fit",
+          "label": "relaxed",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "fabric_appearance",
+          "label": "velvet_like",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "material_composition",
+          "label": "[{\"fiber\": \"cotton\", \"percent\": 83}, {\"fiber\": \"polyester\", \"percent\": 17}]",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "leg_shape",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "image_view",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "presentation",
+          "label": "unknown",
+          "coords": "null",
+          "status": "unreviewed"
+        },
+        {
+          "photo_id": "zara_08281423_a4cf556d73",
+          "feature": "color",
+          "label": "{\"source_name\": \"siyah\", \"priority\": \"unknown\", \"rgb\": \"unknown\"}",
+          "coords": "null",
+          "status": "unreviewed"
+        }
+      ],
+      "notes": [
+        "kol boyu=pant. boyu"
+      ],
+      "feature_status": {
+        "fabric_appearance": "needs_review"
+      }
     }
   ],
-  "reviewed_photos": 50
+  "reviewed_photos": 72
 }
