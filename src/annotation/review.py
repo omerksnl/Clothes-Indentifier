@@ -127,6 +127,8 @@ def convert_task(task,baseline,root):
             controls[r['from_name']]=r['value']
     def choice(name):
         values=controls.get(name,{}).get('choices',[])
+        if not values and name.removeprefix('review_') in VOCAB:
+            return ['unknown']
         if not values:raise ValueError(f'{baseline["photo_id"]}: select {name}.')
         return values
     status=choice('review_status')[0]
