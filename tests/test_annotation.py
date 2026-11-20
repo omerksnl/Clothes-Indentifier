@@ -7,6 +7,13 @@ from src.annotation.merge import merge
 
 
 class AnnotationTests(unittest.TestCase):
+    def test_form_choices_use_supported_frontend_layouts(self):
+        from xml.etree import ElementTree
+        from src.annotation.schema import label_config
+        form = ElementTree.fromstring(label_config())
+        for control in form.iter('Choices'):
+            self.assertIn(control.get('layout'), {'select', 'inline', 'vertical'})
+
     def setUp(self):
         (ROOT/".cache").mkdir(exist_ok=True)
         self.temp=tempfile.TemporaryDirectory(dir=ROOT/".cache");self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)

@@ -89,7 +89,7 @@ def choices(name, values, region=False, radio=False):
     multi = 'multiple' if name.endswith('decoration') else 'single'
     layout = 'select'
     if radio:
-        multi, layout = 'single-radio', 'horizontal'
+        multi, layout = 'single-radio', 'inline'
         extra += ' required="true"'
     return f'<Choices name="{name}" toName="image" choice="{multi}" layout="{layout}"{extra}>'+''.join(option('Choice', v, VALUES_TR) for v in values)+'</Choices>'
 
