@@ -390,7 +390,7 @@ zara_00774360_575dfd1f79,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[4
 zara_00774360_575dfd1f79,image_view,front,null,verified
 zara_00774360_575dfd1f79,presentation,flat_lay,null,verified
 zara_00774360_575dfd1f79,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,verified
-zara_00774360_575dfd1f79,color,unknown,null,needs_review
+zara_00774360_575dfd1f79,color,"{""priority"":2,""rgb"":[87,94,102]}","{""type"":""point"",""point"":[34.89736070381232,52.734375]}",needs_review
 zara_04424631_00ffb1ac36,garment_type,tshirt,null,verified
 zara_04424631_00ffb1ac36,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[37.5366568914956,24.21875,24.04692082111437,6.8359375]}",verified
 zara_04424631_00ffb1ac36,collar_shape,not_applicable,null,verified
@@ -433,7 +433,8 @@ zara_06050112_a6b622fe5b,leg_shape,not_applicable,null,verified
 zara_06050112_a6b622fe5b,image_view,front,null,verified
 zara_06050112_a6b622fe5b,presentation,flat_lay,null,verified
 zara_06050112_a6b622fe5b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 95}, {""fiber"": ""elastane"", ""percent"": 5}]",null,verified
-zara_06050112_a6b622fe5b,color,unknown,null,needs_review
+zara_06050112_a6b622fe5b,color,"{""priority"":2,""rgb"":[160,161,130]}","{""type"":""point"",""point"":[27.56598240469208,38.4765625]}",needs_review
+zara_06050112_a6b622fe5b,color,"{""priority"":3,""rgb"":[110,110,74]}","{""type"":""point"",""point"":[26.392961876832842,42.1875]}",needs_review
 zara_04424802_832dcfe622,garment_type,tshirt,null,verified
 zara_04424802_832dcfe622,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[37.5366568914956,22.65625,25.51319648093841,9.5703125]}",verified
 zara_04424802_832dcfe622,collar_shape,unknown,null,verified
@@ -688,7 +689,10 @@ zara_01165185_79f74dce3f,leg_shape,not_applicable,null,verified
 zara_01165185_79f74dce3f,image_view,front,null,verified
 zara_01165185_79f74dce3f,presentation,flat_lay,null,verified
 zara_01165185_79f74dce3f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,verified
-zara_01165185_79f74dce3f,color,unknown,null,needs_review
+zara_01165185_79f74dce3f,color,"{""priority"":1,""rgb"":[206,209,169]}","{""type"":""rectangle"",""bbox"":[55.42521994134898,40.03906249999999,13.78299120234604,5.664062500000001]}",needs_review
+zara_01165185_79f74dce3f,color,"{""priority"":1,""rgb"":[76,47,43]}","{""type"":""point"",""point"":[43.40175953079178,30.078125]}",needs_review
+zara_01165185_79f74dce3f,color,"{""priority"":2,""rgb"":[222,209,165]}","{""type"":""point"",""point"":[49.853372434017594,58.59375]}",needs_review
+zara_01165185_79f74dce3f,color,"{""priority"":3,""rgb"":[114,148,113]}","{""type"":""point"",""point"":[64.51612903225808,44.3359375]}",needs_review
 zara_01165151_707e01cb9c,garment_type,tshirt,null,verified
 zara_01165151_707e01cb9c,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[35.413009535661075,22.711745144120478,27.785592097211,9.252819243309517]}",verified
 zara_01165151_707e01cb9c,collar_shape,unknown,null,verified
@@ -702,7 +706,9 @@ zara_01165151_707e01cb9c,leg_shape,not_applicable,null,verified
 zara_01165151_707e01cb9c,image_view,front,null,verified
 zara_01165151_707e01cb9c,presentation,flat_lay,null,verified
 zara_01165151_707e01cb9c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,verified
-zara_01165151_707e01cb9c,color,unknown,null,needs_review
+zara_01165151_707e01cb9c,color,"{""priority"":2,""rgb"":[246,195,204]}","{""type"":""point"",""point"":[43.40175953079178,64.2578125]}",needs_review
+zara_01165151_707e01cb9c,color,"{""priority"":2,""rgb"":[95,63,40]}","{""type"":""point"",""point"":[46.45097220016094,65.3412323623122]}",needs_review
+zara_01165151_707e01cb9c,color,"{""priority"":3,""rgb"":[44,30,27]}","{""type"":""point"",""point"":[53.79236148466915,63.11874146563494]}",needs_review
 zara_03253804_eb52fae6ca,garment_type,tshirt,null,verified
 zara_03253804_eb52fae6ca,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[34.89736070381232,23.4375,29.032258064516128,17.3828125]}",verified
 zara_03253804_eb52fae6ca,collar_shape,unknown,null,verified

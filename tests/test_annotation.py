@@ -160,7 +160,7 @@ class AnnotationTests(unittest.TestCase):
         self.assertEqual(read_csv(self.root/'data/raw/zara/scraped_products.csv')[0]['scraped_fit'],'regular')
         self.assertEqual(next(r for r in read_csv(self.root/'data/annotations/labels.csv') if r['feature']=='fabric_appearance'),fabric)
 
-    def test_absent_hood_cannot_have_region(self):
+    def test_absent_hood_region_exports_for_review(self):
         task=self.submitted()
         for result in task['annotations'][0]['result']:
             if result['from_name'] == 'review_garment_type':
@@ -170,7 +170,10 @@ class AnnotationTests(unittest.TestCase):
         task['annotations'][0]['result'] += [
             {'id':'hood','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
             {'id':'hood','from_name':'region_feature','type':'labels','value':{'labels':['hood']}}]
-        with self.assertRaisesRegex(ValueError,self.photo):export_bundle([task],[self.task],self.bundle,self.root)
+        export_bundle([task],[self.task],self.bundle,self.root)
+        hood = next(r for r in read_csv(self.bundle/'labels.csv') if r['feature'] == 'hood')
+        self.assertEqual((hood['label'], hood['status']), ('unknown', 'needs_review'))
+        self.assertNotEqual(hood['coords'], 'null')
 
     def test_trousers_export_recovers_sleeve_region_as_leg_shape(self):
         task = self.submitted()

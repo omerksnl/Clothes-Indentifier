@@ -150,7 +150,8 @@ def convert_task(task,baseline,root):
         inapplicable.update(OPTIONAL_FEATURES.intersection(values))
     for feature in inapplicable:
         values[feature] = 'not_applicable'
-    evidence=defaultdict(list);colors={};uncertain_features=set()
+    evidence=defaultdict(list);colors=defaultdict(list);uncertain_features=set()
+    notes = list(controls.get('review_notes', {}).get('text', []))
     for group in regions.values():
         shapes=[r for r in group if r.get('type') in {'rectangle','polygon','ellipse','keypoint','rectanglelabels','polygonlabels','ellipselabels','keypointlabels'}]
         if not shapes:continue
@@ -159,17 +160,21 @@ def convert_task(task,baseline,root):
         if garment_type in {'trousers', 'sweatpants'}:
             labels = ['leg_shape' if label == 'sleeve_length' else label for label in labels]
         labels = list(dict.fromkeys(labels))
-        if len(labels)!=1:raise ValueError('Choose one feature per region.')
+        if len(labels)!=1:
+            notes.append('Unassigned region preserved: ' + json_text({'labels': labels, 'coords': geometry(shapes[0])}))
+            continue
         feature = labels[0]
         if feature in inapplicable:
             continue
         coords = geometry(shapes[0])
         if feature.startswith('color_'):
             priority=int(feature[-1])
-            if priority not in (1,2,3) or priority in colors:raise ValueError('Use one region per color priority, at most three.')
+            if priority not in (1,2,3):raise ValueError('Invalid color priority.')
+            if priority in colors:
+                uncertain_features.add('color')
             image=(Path(root)/baseline['image_path']).resolve()
             if not image.is_relative_to(Path(root).resolve()):raise ValueError('Image is outside the repository.')
-            colors[priority]=(json_text({'priority':priority,'rgb':sample_rgb(image,coords)}),coords)
+            colors[priority].append((json_text({'priority':priority,'rgb':sample_rgb(image,coords)}),coords))
             continue
         if feature not in REGIONS:raise ValueError(f'Unknown regional feature: {feature}')
         override=[r['value']['choices'] for r in group if r.get('from_name')=='region_'+feature]
@@ -177,16 +182,19 @@ def convert_task(task,baseline,root):
         value=validate_value(feature,json_text(chosen) if feature=='decoration' and chosen else (chosen[0] if chosen else values[feature]))
         region_values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
         if set(region_values)&{'not_visible','not_applicable','none','absent','collarless','sleeveless'}:
-            raise ValueError(f'{photo}: {feature}={value} should have no region. Remove that region or correct its label.')
+            notes.append(f'{feature}: selected value {value} conflicts with a drawn region; region preserved with unknown label.')
+            uncertain_features.add(feature)
+            value = 'unknown'
         if 'unknown' in region_values:
             uncertain_features.add(feature)
             value='unknown'
         evidence[feature].append((value,coords))
     color_state=choice('review_color_state')[0]
     if color_state not in {'annotated','unknown','not_visible'}:raise ValueError('Invalid color state.')
-    if colors and color_state!='annotated':raise ValueError('Color regions exist: choose annotated for color state.')
-    if color_state=='annotated' and sorted(colors)!=list(range(1,len(colors)+1)):raise ValueError('Color priorities must be consecutive, starting at 1.')
-    if color_state=='annotated' and not colors:raise ValueError('Mark at least color_1.')
+    if (colors and color_state!='annotated') or (color_state=='annotated' and not colors) or (colors and sorted(colors)!=list(range(1,len(colors)+1))):
+        uncertain_features.add('color')
+    if color_state == 'annotated' and not colors:
+        color_state = 'unknown'
     if status=='verified':
         for feature in REGIONS:
             value=values[feature]
@@ -196,14 +204,15 @@ def convert_task(task,baseline,root):
     for feature,value in values.items():
         if feature=='source_colors':continue
         for label,coords in (evidence.get(feature) or [(value,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,feature,label,json_text(coords),feature_status.get(feature,status)])))
-    for label,coords in (colors.values() if colors else [(color_state,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,'color',label,json_text(coords),status])))
+    color_regions = [region for priority in sorted(colors) for region in colors[priority]]
+    for label,coords in (color_regions or [(color_state,None)]):rows.append(dict(zip(LABEL_FIELDS,[photo,'color',label,json_text(coords),feature_status.get('color',status)])))
     patches=[]
     for feature,column in SOURCE.items():
         value=source_value(feature,values[feature]);old=baseline[column]
         # Missing visual evidence is not a correction to a known source claim.
         if values[feature] in {'not_visible','not_applicable'} or feature in uncertain_features:continue
         if not equivalent(value,old):patches.append(dict(zip(PATCH_FIELDS,[photo,column,old,value])))
-    return rows,patches,status,controls.get('review_notes',{}).get('text',[]),feature_status
+    return rows,patches,status,notes,feature_status
 
 
 class ExportValidationError(ValueError):

@@ -2817,10 +2817,12 @@
           "status": "unreviewed"
         }
       ],
-      "notes": [],
+      "notes": [
+        "Unassigned region preserved: {\"labels\":[],\"coords\":{\"type\":\"point\",\"point\":[40.469208211143695,58.59375]}}"
+      ],
       "feature_status": {
-        "fabric_appearance": "needs_review",
-        "color": "needs_review"
+        "color": "needs_review",
+        "fabric_appearance": "needs_review"
       }
     },
     {
@@ -2928,8 +2930,8 @@
       ],
       "notes": [],
       "feature_status": {
-        "pattern": "needs_review",
-        "sleeve_length": "needs_review"
+        "sleeve_length": "needs_review",
+        "pattern": "needs_review"
       }
     },
     {
@@ -3143,7 +3145,9 @@
           "status": "unreviewed"
         }
       ],
-      "notes": [],
+      "notes": [
+        "Unassigned region preserved: {\"labels\":[],\"coords\":{\"type\":\"point\",\"point\":[26.68621700879765,34.765625]}}"
+      ],
       "feature_status": {
         "color": "needs_review"
       }
@@ -3251,7 +3255,9 @@
           "status": "unreviewed"
         }
       ],
-      "notes": [],
+      "notes": [
+        "Unassigned region preserved: {\"labels\":[],\"coords\":{\"type\":\"point\",\"point\":[44.868035190615835,50.78125]}}"
+      ],
       "feature_status": {
         "color": "needs_review"
       }
@@ -3995,7 +4001,9 @@
           "status": "unreviewed"
         }
       ],
-      "notes": [],
+      "notes": [
+        "sleeve_length: selected value sleeveless conflicts with a drawn region; region preserved with unknown label."
+      ],
       "feature_status": {
         "sleeve_length": "needs_review"
       }
@@ -4422,11 +4430,12 @@
         }
       ],
       "notes": [
-        "button-down collar eklenecek"
+        "button-down collar eklenecek",
+        "Unassigned region preserved: {\"labels\":[],\"coords\":{\"type\":\"rectangle\",\"bbox\":[33.43108504398827,22.65625,31.671554252199407,10.15625]}}"
       ],
       "feature_status": {
-        "collar_shape": "needs_review",
-        "neckline_shape": "needs_review"
+        "neckline_shape": "needs_review",
+        "collar_shape": "needs_review"
       }
     },
     {
