@@ -140,6 +140,29 @@ Run parser and quota tests with `python -m unittest discover -s tests -v`. Check
 
 Store `image_path` relative to the repository root, for example `data/raw/images/zara/<photo_id>.jpg`. The brand source tables, shared label table, training table and split manifest are tracked; the Zara pilot JPEGs are also tracked. Other brand images, caches and bulk exports remain ignored. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating processed training data.
 
+## Pilot model training
+
+Open [Pilot Training in Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Pilot_Training_Colab.ipynb)
+and select a GPU runtime. Use the existing private-repo GitHub token in Colab
+Secrets. The notebook fine-tunes ImageNet-pretrained EfficientNetV2-S on
+`data/combined/` for categorical attributes, multilabel decoration and ranked RGB
+colors. It saves checkpoints, predictions and metrics to the host's Drive.
+
+The default split contains 232 training products (73 human and 159 AI), 17 human
+validation products and 17 human test products. Product IDs and exact image
+duplicates stay in one split. Evaluation uses only verified human feature labels.
+Unknown, invisible, inapplicable and conflicting targets are masked. AI training
+labels have weight 0.35. Missing verified test classes and attributes are listed
+in the coverage report. In particular, the current human test set cannot measure
+shirt or sweater recognition. This pilot predicts image-level attributes and RGB
+colors. Region boxes are displayed for inspection. Material percentages stay in
+the source metadata. Fit labels mostly come from retailer descriptions.
+
+The notebook includes learning curves, per-attribute metrics, a garment confusion
+matrix, photo upload inference and a results ZIP. Keep the same run name/settings
+to resume, or choose a new run name for a human-only comparison. Local dependencies
+are listed in `requirements-training.txt`.
+
 ## Working conventions
 
 - Keep label names and project documentation in English.
