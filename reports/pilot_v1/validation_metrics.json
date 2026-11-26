@@ -1,0 +1,246 @@
+{
+  "garment_type": {
+    "count": 13,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "tshirt",
+      "trousers",
+      "sweatpants",
+      "sweatshirt"
+    ],
+    "unrepresented_classes": [
+      "shirt",
+      "sweater"
+    ]
+  },
+  "neckline_shape": {
+    "count": 5,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "round_crew"
+    ],
+    "unrepresented_classes": [
+      "v",
+      "scoop_u",
+      "square",
+      "boat",
+      "high_neck",
+      "other"
+    ]
+  },
+  "collar_shape": {
+    "count": 2,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "collarless"
+    ],
+    "unrepresented_classes": [
+      "shirt_collar",
+      "polo_collar",
+      "stand_collar",
+      "turtleneck",
+      "mock_neck",
+      "shawl_collar",
+      "other",
+      "button_down"
+    ]
+  },
+  "sleeve_length": {
+    "count": 7,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "short",
+      "long"
+    ],
+    "unrepresented_classes": [
+      "sleeveless",
+      "elbow",
+      "three_quarter"
+    ]
+  },
+  "pattern": {
+    "count": 9,
+    "accuracy": 0.5555555555555556,
+    "macro_f1_observed_classes": 0.2380952380952381,
+    "observed_classes": [
+      "solid",
+      "striped",
+      "patterned_other"
+    ],
+    "unrepresented_classes": [
+      "checked",
+      "polka_dot",
+      "heathered"
+    ]
+  },
+  "hood": {
+    "count": 6,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "present",
+      "absent"
+    ],
+    "unrepresented_classes": []
+  },
+  "fit": {
+    "count": 13,
+    "accuracy": 0.3076923076923077,
+    "macro_f1_observed_classes": 0.26136363636363635,
+    "observed_classes": [
+      "regular",
+      "slim",
+      "relaxed",
+      "oversized"
+    ],
+    "unrepresented_classes": [
+      "other",
+      "loose"
+    ]
+  },
+  "fabric_appearance": {
+    "count": 7,
+    "accuracy": 0.7142857142857143,
+    "macro_f1_observed_classes": 0.5523809523809523,
+    "observed_classes": [
+      "knitted",
+      "fleece_fuzzy",
+      "smooth"
+    ],
+    "unrepresented_classes": [
+      "denim",
+      "ribbed",
+      "corduroy",
+      "velvet_like",
+      "leather_like",
+      "shiny_satin_like",
+      "terry",
+      "other"
+    ]
+  },
+  "leg_shape": {
+    "count": 6,
+    "accuracy": 0.6666666666666666,
+    "macro_f1_observed_classes": 0.625,
+    "observed_classes": [
+      "straight",
+      "tapered",
+      "wide",
+      "cuffed"
+    ],
+    "unrepresented_classes": [
+      "flared",
+      "barrel",
+      "other"
+    ]
+  },
+  "image_view": {
+    "count": 13,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "front"
+    ],
+    "unrepresented_classes": [
+      "back",
+      "side"
+    ]
+  },
+  "presentation": {
+    "count": 10,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "flat_lay"
+    ],
+    "unrepresented_classes": [
+      "hanger",
+      "model"
+    ]
+  },
+  "trouser_length": {
+    "count": 6,
+    "accuracy": 1.0,
+    "macro_f1_observed_classes": 1.0,
+    "observed_classes": [
+      "full_length"
+    ],
+    "unrepresented_classes": [
+      "cropped"
+    ]
+  },
+  "pleats": {
+    "count": 6,
+    "accuracy": 0.8333333333333334,
+    "macro_f1_observed_classes": 0.45454545454545453,
+    "observed_classes": [
+      "present",
+      "absent"
+    ],
+    "unrepresented_classes": []
+  },
+  "selection_macro_f1": 0.7793373293373295,
+  "decoration": {
+    "count": 12,
+    "micro_f1": 0.75
+  },
+  "color": {
+    "rgb_samples": 13,
+    "mae_rgb_0_255": 57.559096629802994,
+    "presence_micro_f1": 0.8275862068965517
+  },
+  "garment_confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ]
+}

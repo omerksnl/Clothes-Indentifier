@@ -1,0 +1,128 @@
+{
+  "config": {
+    "seed": 423,
+    "use_ai": true,
+    "ai_weight": 0.35,
+    "image_size": 384,
+    "batch_size": 16,
+    "epochs": 20,
+    "frozen_epochs": 3,
+    "patience": 5,
+    "backbone_lr": 2e-05,
+    "head_lr": 0.0003
+  },
+  "metadata": {
+    "dataset_sha256": "e80eafe1c64bff406336051f4739bcf912d09b6d0ffc38116716a3b1e6b595d5",
+    "seed": 423,
+    "classes": {
+      "garment_type": [
+        "tshirt",
+        "shirt",
+        "trousers",
+        "sweatpants",
+        "sweater",
+        "sweatshirt"
+      ],
+      "neckline_shape": [
+        "round_crew",
+        "v",
+        "scoop_u",
+        "square",
+        "boat",
+        "high_neck",
+        "other"
+      ],
+      "collar_shape": [
+        "collarless",
+        "shirt_collar",
+        "polo_collar",
+        "stand_collar",
+        "turtleneck",
+        "mock_neck",
+        "shawl_collar",
+        "other",
+        "button_down"
+      ],
+      "sleeve_length": [
+        "sleeveless",
+        "short",
+        "elbow",
+        "three_quarter",
+        "long"
+      ],
+      "pattern": [
+        "solid",
+        "striped",
+        "checked",
+        "polka_dot",
+        "patterned_other",
+        "heathered"
+      ],
+      "hood": [
+        "present",
+        "absent"
+      ],
+      "fit": [
+        "regular",
+        "slim",
+        "relaxed",
+        "oversized",
+        "other",
+        "loose"
+      ],
+      "fabric_appearance": [
+        "denim",
+        "knitted",
+        "ribbed",
+        "fleece_fuzzy",
+        "corduroy",
+        "velvet_like",
+        "leather_like",
+        "shiny_satin_like",
+        "smooth",
+        "terry",
+        "other"
+      ],
+      "leg_shape": [
+        "straight",
+        "tapered",
+        "wide",
+        "flared",
+        "barrel",
+        "cuffed",
+        "other"
+      ],
+      "image_view": [
+        "front",
+        "back",
+        "side"
+      ],
+      "presentation": [
+        "flat_lay",
+        "hanger",
+        "model"
+      ],
+      "trouser_length": [
+        "full_length",
+        "cropped"
+      ],
+      "pleats": [
+        "present",
+        "absent"
+      ]
+    },
+    "decorations": [
+      "text",
+      "floral",
+      "geometric",
+      "graphic_other",
+      "logo",
+      "none"
+    ],
+    "split_counts": {
+      "train": 232,
+      "test": 17,
+      "validation": 17
+    }
+  }
+}

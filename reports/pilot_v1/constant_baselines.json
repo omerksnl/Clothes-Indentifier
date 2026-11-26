@@ -1,0 +1,96 @@
+{
+  "garment_type": {
+    "constant_label": "trousers",
+    "count": 13,
+    "accuracy": 0.3076923076923077,
+    "macro_f1": 0.11764705882352941
+  },
+  "neckline_shape": {
+    "constant_label": "round_crew",
+    "count": 4,
+    "accuracy": 0.25,
+    "macro_f1": 0.1
+  },
+  "collar_shape": {
+    "constant_label": "collarless",
+    "count": 5,
+    "accuracy": 0.4,
+    "macro_f1": 0.19047619047619047
+  },
+  "sleeve_length": {
+    "constant_label": "long",
+    "count": 7,
+    "accuracy": 0.8571428571428571,
+    "macro_f1": 0.46153846153846156
+  },
+  "pattern": {
+    "constant_label": "solid",
+    "count": 5,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "hood": {
+    "constant_label": "absent",
+    "count": 7,
+    "accuracy": 0.8571428571428571,
+    "macro_f1": 0.46153846153846156
+  },
+  "fit": {
+    "constant_label": "regular",
+    "count": 13,
+    "accuracy": 0.38461538461538464,
+    "macro_f1": 0.1388888888888889
+  },
+  "fabric_appearance": {
+    "constant_label": "smooth",
+    "count": 7,
+    "accuracy": 0.0,
+    "macro_f1": 0.0
+  },
+  "leg_shape": {
+    "constant_label": "straight",
+    "count": 6,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.125
+  },
+  "image_view": {
+    "constant_label": "front",
+    "count": 12,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "presentation": {
+    "constant_label": "flat_lay",
+    "count": 10,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "trouser_length": {
+    "constant_label": "full_length",
+    "count": 5,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "pleats": {
+    "constant_label": "absent",
+    "count": 5,
+    "accuracy": 0.6,
+    "macro_f1": 0.375
+  },
+  "rgb": {
+    "mae_rgb_0_255": 74.02236593774936,
+    "count": 15
+  },
+  "decoration": {
+    "micro_f1": 0.8461538461538461,
+    "count": 13,
+    "constant_vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  }
+}

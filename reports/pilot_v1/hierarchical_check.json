@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "trousers": 4,
+    "tshirt": 4,
+    "sweatpants": 2,
+    "sweatshirt": 3
+  },
+  "upper_lower_accuracy": 1.0,
+  "upper": {
+    "correct": 7,
+    "total": 7,
+    "subtype_accuracy": 1.0,
+    "group_only_constant": "sweatshirt",
+    "baseline_correct": 3
+  },
+  "lower": {
+    "correct": 5,
+    "total": 6,
+    "subtype_accuracy": 0.8333333333333334,
+    "group_only_constant": "trousers",
+    "baseline_correct": 4
+  },
+  "coarse_group_only_baseline_accuracy": 0.5384615384615384
+}

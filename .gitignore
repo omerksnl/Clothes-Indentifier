@@ -119,3 +119,8 @@ coverage/
 !/data/annotations/submissions/**/labels.csv
 !/data/annotations/submissions/**/scrape_corrections.csv
 !/data/annotations/submissions/**/manifest.json
+
+# Approved trained pilot checkpoint and its exact configuration.
+!/models/efficientnetv2s_pilot_v1/
+!/models/efficientnetv2s_pilot_v1/best.pt
+!/models/efficientnetv2s_pilot_v1/run.json

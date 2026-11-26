@@ -1,0 +1,13 @@
+{
+  "analysis_date": "2026-11-26",
+  "model_path": "models/efficientnetv2s_pilot_v1/best.pt",
+  "model_sha256": "3e1132a6b6fbd8bdc16291613c0b7b960b0cc48531ac2f3365b96f7a3a68e7bd",
+  "model_bytes": 82035409,
+  "source_archive_sha256": "d339335792635ab1346e23875af3af7e0843b1683b4c2c02f2ae8f8d2c9f4f30",
+  "executed_notebook_sha256": "025df8fe220dbab872cd9e9ab07138ef81f3e9c6b78cf7e86e922593187d7fa5",
+  "notebook_code_matches_repository": true,
+  "best_epoch_from_history": 11,
+  "checkpoint_load": "torch.load(map_location=cpu, weights_only=True), strict state_dict match",
+  "reproduced_test_macro_f1": 0.601925425002348,
+  "dataset_LF_sha256_matches_saved_run": true
+}

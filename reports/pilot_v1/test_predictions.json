@@ -1,0 +1,1224 @@
+[
+  {
+    "photo_id": "zara_01478534_cd353e17f2",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.913
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.94
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "slim",
+        "probability": 0.339
+      },
+      "fabric_appearance": {
+        "label": "other",
+        "probability": 0.586
+      },
+      "leg_shape": {
+        "label": "tapered",
+        "probability": 0.346
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.99
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.993
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.954
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.814
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            27,
+            22,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_03199635_f876b15250",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.955
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.964
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "slim",
+        "probability": 0.391
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.453
+      },
+      "leg_shape": {
+        "label": "straight",
+        "probability": 0.32
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.992
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.995
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.936
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.889
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            39,
+            25,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_01255527_a3e1626187",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.917
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.934
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.396
+      },
+      "fabric_appearance": {
+        "label": "other",
+        "probability": 0.67
+      },
+      "leg_shape": {
+        "label": "tapered",
+        "probability": 0.248
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.983
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.991
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.891
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.631
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            48,
+            44,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_04344242_214bac66f0",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.873
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.929
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "slim",
+        "probability": 0.393
+      },
+      "fabric_appearance": {
+        "label": "other",
+        "probability": 0.368
+      },
+      "leg_shape": {
+        "label": "wide",
+        "probability": 0.284
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.982
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.986
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.832
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.534
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            80,
+            58,
+            65
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_07967595_27a6c377da",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.732
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.907
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.323
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.536
+      },
+      "leg_shape": {
+        "label": "wide",
+        "probability": 0.331
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.986
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.991
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.92
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.781
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            73,
+            41,
+            50
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_00347890_71e3ff74d7",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.733
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.961
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.54
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.806
+      },
+      "leg_shape": {
+        "label": "tapered",
+        "probability": 0.337
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.997
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.997
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.987
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.99
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            35,
+            29,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_07147450_50387ca223",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.921
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.965
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.483
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.602
+      },
+      "leg_shape": {
+        "label": "straight",
+        "probability": 0.549
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.997
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.995
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.965
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.976
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            40,
+            35,
+            41
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_01063440_1f43b94149",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.922
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.963
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.506
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.493
+      },
+      "leg_shape": {
+        "label": "straight",
+        "probability": 0.651
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.996
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.994
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.95
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.98
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            41,
+            38,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_03641864_02738dd210",
+    "prediction": {
+      "garment_type": {
+        "label": "tshirt",
+        "probability": 0.737
+      },
+      "neckline_shape": {
+        "label": "v",
+        "probability": 0.363
+      },
+      "collar_shape": {
+        "label": "stand_collar",
+        "probability": 0.727
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.953
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.888
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.991
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.541
+      },
+      "fabric_appearance": {
+        "label": "knitted",
+        "probability": 0.884
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.992
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.987
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            43,
+            57,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_01044626_c9fffd19bf",
+    "prediction": {
+      "garment_type": {
+        "label": "tshirt",
+        "probability": 0.884
+      },
+      "neckline_shape": {
+        "label": "round_crew",
+        "probability": 0.818
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.79
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.472
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.744
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.997
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.672
+      },
+      "fabric_appearance": {
+        "label": "knitted",
+        "probability": 0.724
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.97
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.944
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            141,
+            153,
+            141
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_05644684_f204de563e",
+    "prediction": {
+      "garment_type": {
+        "label": "tshirt",
+        "probability": 0.858
+      },
+      "neckline_shape": {
+        "label": "round_crew",
+        "probability": 0.424
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.434
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.832
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.826
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.998
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.71
+      },
+      "fabric_appearance": {
+        "label": "knitted",
+        "probability": 0.916
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.977
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.973
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            69,
+            74,
+            73
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_03641831_b861a60dd3",
+    "prediction": {
+      "garment_type": {
+        "label": "tshirt",
+        "probability": 0.778
+      },
+      "neckline_shape": {
+        "label": "round_crew",
+        "probability": 0.652
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.636
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.874
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.883
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.997
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.617
+      },
+      "fabric_appearance": {
+        "label": "knitted",
+        "probability": 0.871
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.988
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.982
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            111,
+            119,
+            130
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_04813836_f04644bcc7",
+    "prediction": {
+      "garment_type": {
+        "label": "trousers",
+        "probability": 0.881
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.904
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "regular",
+        "probability": 0.389
+      },
+      "fabric_appearance": {
+        "label": "other",
+        "probability": 0.419
+      },
+      "leg_shape": {
+        "label": "tapered",
+        "probability": 0.312
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.989
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.995
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.928
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.965
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            38,
+            36,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_00526335_5a7c527acb",
+    "prediction": {
+      "garment_type": {
+        "label": "sweatpants",
+        "probability": 0.519
+      },
+      "neckline_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "collar_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "sleeve_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.899
+      },
+      "hood": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.757
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.831
+      },
+      "leg_shape": {
+        "label": "wide",
+        "probability": 0.401
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.991
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.984
+      },
+      "trouser_length": {
+        "label": "full_length",
+        "probability": 0.977
+      },
+      "pleats": {
+        "label": "absent",
+        "probability": 0.964
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            64,
+            40,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_00962364_0d7d31cc06",
+    "prediction": {
+      "garment_type": {
+        "label": "sweatshirt",
+        "probability": 0.76
+      },
+      "neckline_shape": {
+        "label": "round_crew",
+        "probability": 0.809
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.889
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.966
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.848
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.917
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.477
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.377
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.986
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.911
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            96,
+            95,
+            95
+          ]
+        },
+        {
+          "priority": 2,
+          "rgb": [
+            152,
+            134,
+            118
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_00761311_f51f52bef8",
+    "prediction": {
+      "garment_type": {
+        "label": "sweatshirt",
+        "probability": 0.766
+      },
+      "neckline_shape": {
+        "label": "high_neck",
+        "probability": 0.514
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.596
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.992
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.898
+      },
+      "hood": {
+        "label": "absent",
+        "probability": 0.836
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.603
+      },
+      "fabric_appearance": {
+        "label": "smooth",
+        "probability": 0.356
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.99
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.887
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            81,
+            76,
+            102
+          ]
+        },
+        {
+          "priority": 2,
+          "rgb": [
+            111,
+            83,
+            94
+          ]
+        },
+        {
+          "priority": 3,
+          "rgb": [
+            97,
+            72,
+            79
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "photo_id": "zara_06224378_070c43d503",
+    "prediction": {
+      "garment_type": {
+        "label": "sweatshirt",
+        "probability": 0.948
+      },
+      "neckline_shape": {
+        "label": "high_neck",
+        "probability": 0.445
+      },
+      "collar_shape": {
+        "label": "collarless",
+        "probability": 0.742
+      },
+      "sleeve_length": {
+        "label": "long",
+        "probability": 0.963
+      },
+      "pattern": {
+        "label": "solid",
+        "probability": 0.838
+      },
+      "hood": {
+        "label": "present",
+        "probability": 0.744
+      },
+      "fit": {
+        "label": "relaxed",
+        "probability": 0.673
+      },
+      "fabric_appearance": {
+        "label": "fleece_fuzzy",
+        "probability": 0.701
+      },
+      "leg_shape": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "image_view": {
+        "label": "front",
+        "probability": 0.965
+      },
+      "presentation": {
+        "label": "flat_lay",
+        "probability": 0.845
+      },
+      "trouser_length": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "pleats": {
+        "label": "not_applicable",
+        "probability": null
+      },
+      "decoration": [
+        "none"
+      ],
+      "colors": [
+        {
+          "priority": 1,
+          "rgb": [
+            93,
+            99,
+            109
+          ]
+        },
+        {
+          "priority": 2,
+          "rgb": [
+            138,
+            111,
+            114
+          ]
+        }
+      ]
+    }
+  }
+]
