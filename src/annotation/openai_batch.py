@@ -16,7 +16,7 @@ from .review import export_bundle, write_json
 
 MODEL = "gpt-5.4-mini-2026-03-17"
 HUMAN = ROOT / "data/annotations/submissions/shared/team_20261105"
-RUN = ROOT / ".cache/openai-labeling"
+RUN = ROOT / ".cache/openai-labeling-v2"
 # USD per million tokens, Batch rates checked 2026-11-26.
 RATES = {"input": 0.375, "cached": 0.0375, "output": 2.25}
 
@@ -36,6 +36,10 @@ Surface pattern is separate from printed decoration. At most three dominant
 garment colors, ranked by visible garment area, excluding skin and background.
 For colors return representative interior points; code samples actual RGB pixels.
 Regions use percentages of the entire supplied image, top-left origin.
+Every coordinate must be in 0..100 percent. Do not return pixel coordinates or
+0..1 normalized fractions. For a 341x512 image, its center is x=50,y=50,
+not x=170,y=256. Rectangle fields are x,y,width,height, never x1,y1,x2,y2.
+For each rectangle x+width<=100 and y+height<=100; use positive width/height.
 Use tight unrotated rectangles for visible neckline, collar, each sleeve, hood,
 texture sample, pattern sample, decoration and each trouser leg. Preserve the
 team's leg regions (lower leg and/or the visible whole leg). Never put trouser
@@ -56,13 +60,23 @@ def output_schema():
         "type": "array", "items": {
             "type": "object", "properties": {
                 "feature": {"type": "string", "enum": REGIONS},
-                "bbox": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+                "bbox": {
+                    "type": "object", "properties": {
+                        field: {"type": "number", "minimum": 0, "maximum": 100,
+                                "description": field + " as a percentage of the entire image, range 0..100"}
+                        for field in ("x", "y", "width", "height")
+                    }, "required": ["x", "y", "width", "height"], "additionalProperties": False,
+                },
             }, "required": ["feature", "bbox"], "additionalProperties": False,
         },
     }
     properties["color_points"] = {
         "type": "array", "maxItems": 3, "items": {
-            "type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2,
+            "type": "object", "properties": {
+                field: {"type": "number", "minimum": 0, "maximum": 100,
+                        "description": field + " as a percentage of the entire image, range 0..100"}
+                for field in ("x", "y")
+            }, "required": ["x", "y"], "additionalProperties": False,
         },
     }
     properties["notes"] = {"type": "string"}
@@ -157,6 +171,12 @@ def submit(run):
 
 def to_task(task, prediction):
     results = []
+    prediction = dict(prediction)
+    decorations = prediction["decoration"]
+    concrete = [value for value in decorations if value not in {"none", "unknown", "not_visible", "not_applicable"}]
+    if concrete and len(concrete) != len(decorations):
+        prediction["decoration"] = concrete
+        prediction["notes"] += " Mixed decoration uncertainty preserved here; concrete decoration labels retained."
     for feature in VOCAB:
         value = prediction[feature]
         results.append({"from_name": "review_" + feature, "type": "choices", "value": {"choices": value if isinstance(value, list) else [value]}})
@@ -164,12 +184,14 @@ def to_task(task, prediction):
         results.append({"from_name": "review_" + feature, "type": "textarea", "value": {"text": [task["data"]["source_snapshot"][column]]}})
     for index, region in enumerate(prediction["regions"]):
         region_id = "r" + str(index)
-        x, y, width, height = region["bbox"]
+        box = region["bbox"]
+        x, y, width, height = (box[f] for f in ("x", "y", "width", "height")) if isinstance(box, dict) else box
         results.extend([
             {"id": region_id, "from_name": "box", "type": "rectangle", "value": {"x": x, "y": y, "width": width, "height": height}},
             {"id": region_id, "from_name": "region_feature", "type": "labels", "value": {"labels": [region["feature"]]}},
         ])
-    for index, (x, y) in enumerate(prediction["color_points"], 1):
+    for index, point in enumerate(prediction["color_points"], 1):
+        x, y = (point["x"], point["y"]) if isinstance(point, dict) else point
         region_id = "c" + str(index)
         results.extend([
             {"id": region_id, "from_name": "point", "type": "keypoint", "value": {"x": x, "y": y}},

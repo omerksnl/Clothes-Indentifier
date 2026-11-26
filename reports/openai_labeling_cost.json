@@ -1,0 +1,33 @@
+{
+  "currency": "USD",
+  "pricing_date": "2026-11-26",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "human_products": 107,
+  "ai_products": 159,
+  "runs": [
+    {
+      "batch_id": "batch_6b0835502c6481909d4a7c04242e6101",
+      "cost_usd": 0.24742275000000008,
+      "input_tokens": 198910,
+      "output_tokens": 76814,
+      "cached_input_tokens": 0
+    },
+    {
+      "batch_id": "batch_6b083677586c81909feb861b028bf5b5",
+      "cost_usd": 0.25491637500000003,
+      "input_tokens": 234685,
+      "output_tokens": 74182,
+      "cached_input_tokens": 0
+    }
+  ],
+  "total_cost_usd": 0.5023391250000001,
+  "total_cost_per_product_usd": 0.0031593655660377366,
+  "final_run_cost_per_product_usd": 0.001603247641509434,
+  "first_run_issue": "Coordinate units were inconsistent; replaced with a second batch using named bounded percentage coordinates.",
+  "rates_usd_per_million": {
+    "input": 0.375,
+    "cached": 0.0375,
+    "output": 2.25
+  },
+  "cost_method": "Returned API token usage multiplied by published Batch rates, including billed output reasoning tokens; account billing may differ."
+}

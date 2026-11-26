@@ -83,7 +83,7 @@ times out, inspect the account's batches using the recorded input file ID before
 starting another submission. Failed and missing requests are listed in the report.
 
 Collection writes a normal review bundle under
-`data/annotations/submissions/openai/openai-labeling/`, including AI provenance.
+`data/annotations/submissions/openai/openai-labeling-v2/`, including AI provenance.
 All model labels have `needs_review` status. The existing merge command can apply
 the label rows, while source corrections await human verification. Color RGBs are
 sampled from the original image pixels at the model-selected coordinates.
@@ -91,7 +91,7 @@ sampled from the original image pixels at the model-selected coordinates.
 The default model is `gpt-5.4-mini-2026-03-17`. Batch token rates are configured
 as USD 0.375 input, 0.0375 cached input and 2.25 output per million tokens,
 checked on 2026-11-26. The preparation estimate assumes 5,000 input and 1,500
-output tokens per product. The final `.cache/openai-labeling/cost.json` reports
+output tokens per product. The final `.cache/openai-labeling-v2/cost.json` reports
 returned usage, calculated cost, failed/missing products and cost per successful
 product. It is a usage-based calculation, not an account billing statement.
 Model quality and coordinate accuracy require inspection of the returned labels.
@@ -107,3 +107,20 @@ Tests cover complete shared-project coverage, all geometry types, RGB sampling, 
 - [Prediction import and copying](https://labelstud.io/guide/predictions)
 - [Choices and regional controls](https://labelstud.io/tags/choices)
 - [Editable text controls](https://labelstud.io/tags/textarea.html)
+
+## Completed labeling run on 2026-11-26
+
+The 107 human-labeled products remain in
+`data/annotations/submissions/shared/team_20261105/labels.csv`.
+The other 159 products have 2,958 AI label rows in
+`data/annotations/submissions/openai/openai-labeling-v2/labels.csv`.
+The product sets have no overlap. AI labels are marked `needs_review`.
+An independent human-reviewed evaluation is needed to measure label accuracy.
+
+The first batch cost USD 0.24742275 and produced inconsistent coordinate units.
+A second batch used named, bounded percentage fields and cost USD 0.254916375.
+Total usage-based cost was USD 0.502339125, or USD 0.0031593656 per final product
+including the discarded first run. The report in
+`reports/openai_labeling_cost.json` records both batch IDs and token counts.
+One response combined a concrete decoration with unknown. The concrete label
+was retained and the uncertainty was preserved in the annotation note.
