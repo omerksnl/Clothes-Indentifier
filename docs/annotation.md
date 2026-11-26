@@ -56,6 +56,49 @@ Add `--apply` after reviewing the summary. Reviewed photo rows replace their pre
 
 Before writing, originals are copied to `.cache/annotation-backups/`. Both files are validated before either changes; a write failure restores the originals. Review regenerated source seeds with care: manually reviewed labels and regions should remain protected from later scraping. Reports and collection-time audit snapshots describe the earlier unreviewed pilot and should not be mistaken for current annotation totals after a merge.
 
+## OpenAI Batch labeling
+
+The current human delivery contains 107 products. The remaining 159 products can
+be labeled with image input and retailer metadata using the Batch Responses API.
+The human work uses boxes for sleeves, legs and texture samples, and mostly points
+for colors. Fit and composition use source metadata. The prompt distinguishes
+cotton composition from smooth appearance and visible fleece from hidden lining.
+The human set covers trousers, sweatpants, T-shirts and sweatshirts. It provides
+no reviewed shirt or sweater examples, and its uncertain rows are not ground truth.
+
+Store the API key in the ignored project-root `.env` as `OPENAI_API_KEY=...`.
+Run these commands from the repository root:
+
+```sh
+python -m src.annotation.openai_batch prepare
+python -m src.annotation.openai_batch submit
+python -m src.annotation.openai_batch collect
+```
+
+Preparation writes local images as data URLs into an ignored JSONL file. Each
+product has a unique custom ID and the human-reviewed products are excluded.
+Submission records the remote batch ID locally and blocks repeated submission
+from the same run folder. Collect again while the batch is pending. If creation
+times out, inspect the account's batches using the recorded input file ID before
+starting another submission. Failed and missing requests are listed in the report.
+
+Collection writes a normal review bundle under
+`data/annotations/submissions/openai/openai-labeling/`, including AI provenance.
+All model labels have `needs_review` status. The existing merge command can apply
+the label rows, while source corrections await human verification. Color RGBs are
+sampled from the original image pixels at the model-selected coordinates.
+
+The default model is `gpt-5.4-mini-2026-03-17`. Batch token rates are configured
+as USD 0.375 input, 0.0375 cached input and 2.25 output per million tokens,
+checked on 2026-11-26. The preparation estimate assumes 5,000 input and 1,500
+output tokens per product. The final `.cache/openai-labeling/cost.json` reports
+returned usage, calculated cost, failed/missing products and cost per successful
+product. It is a usage-based calculation, not an account billing statement.
+Model quality and coordinate accuracy require inspection of the returned labels.
+
+- [Model and pricing](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
+- [Batch API](https://developers.openai.com/api/docs/guides/batch)
+
 ## Verification and references
 
 Tests cover complete shared-project coverage, all geometry types, RGB sampling, required evidence, draft handling, source/label conflict detection, dry runs and idempotent updates. Label Studio's actual configuration parser and a local browser/server integration are checked separately. Google Drive authorization and the ngrok tunnel require the annotator's own Colab session; they cannot be exercised with this repository's test data alone.
