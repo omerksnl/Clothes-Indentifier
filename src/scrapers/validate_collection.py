@@ -123,6 +123,7 @@ def validate_collection(root=ROOT, brand='lcw'):
                       table_hashes={name:hashlib.sha256((folder/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()
                                     for name in ['scraped_products.csv','photos.csv','source_metadata.json']})
     report['validation'] = validation
+    report.pop('validation_stale',None)
     atomic_json(report_path, report)
     return validation
 

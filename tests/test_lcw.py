@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.scrapers.lcw import (LCWScraper, composition, garment_type, image_key,
+from src.scrapers.lcw import (LCWScraper, composition, garment_type, image_key,fabric_hint,
                               listing, product_details, product_row, select_images)
 from src.scrapers.mango import PRODUCT_COLUMNS, atomic_csv, atomic_json
 
@@ -80,6 +80,27 @@ class LCWTests(unittest.TestCase):
         self.assertEqual(garment_type('2 İplik Erkek Sweatshirt'),'sweatshirt')
         self.assertEqual(garment_type('Baskılı Erkek Kalın Hoodie'),'sweatshirt')
         self.assertEqual(garment_type('Slim Fit Erkek Takım Elbise Pantolonu'),'trousers')
+        self.assertEqual(garment_type('Gömlek Detaylı Oversize Kalın Hoodie'),'sweatshirt')
+
+    def test_declared_turkish_fabric_is_mapped_without_guessing_from_fiber(self):
+        self.assertEqual(fabric_hint('Kadın Kazak','',{'Kumaş':'Triko'}),'knitted')
+        self.assertEqual(fabric_hint('Erkek Sweatshirt','',{'Kumaş':'İnterlok'}),'smooth')
+        self.assertEqual(fabric_hint('Fitilli Kadife Gömlek','',{'Kumaş':'Kadife'}),'corduroy')
+        self.assertEqual(fabric_hint('Pamuklu Tişört','',{'Kumaş':'Pamuk'}),'unknown')
+
+    def test_pattern_translation_does_not_mistake_straight_legs_for_plain(self):
+        def row(name):
+            return product_row({'reference':'W6ABCZ8','item':{'ProductDescription':name,'SeoUrl':'/item-o-10'}},{})
+        self.assertEqual(row('Ekose Erkek Gömlek')['scraped_pattern'],'checked')
+        self.assertEqual(row('Puantiyeli Kadın Tişört')['scraped_pattern'],'polka_dot')
+        self.assertEqual(row('Düz Erkek Tişört')['scraped_pattern'],'solid')
+        self.assertEqual(row('Düz Paça Erkek Pantolon')['scraped_pattern'],'unknown')
+
+    def test_conflicting_sleeve_sources_remain_unknown(self):
+        candidate={'reference':'W6ABCZ8','item':{'ProductDescription':'Uzun Kollu Erkek Gömlek','SeoUrl':'/shirt-o-10'}}
+        self.assertEqual(product_row(candidate,{'description':'Kısa kollu gömlek'})['scraped_sleeve'],'unknown')
+        fibers=json.loads(composition(['Ana Kumaş: %60 Koyun Yünü, %40 Modakrilik']))
+        self.assertEqual(fibers,[{'fiber':'wool','percent':60},{'fiber':'modacrylic','percent':40}])
 
     def test_image_size_is_not_part_of_identity_and_no_label_inferred(self):
         a='https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/a.jpg'

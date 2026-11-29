@@ -170,7 +170,10 @@ def composition(sections):
         fiber = translated(fiber).strip()
         fiber = {'poliester':'polyester','polipropilen':'polypropylene','diger elyaf':'other_fiber',
                  'metalize lif':'metallic_fiber','asetat':'acetate','naylon':'nylon',
-                 'poliuretan':'polyurethane','polivinilklorur':'polyvinyl_chloride','viskon':'viscose'}.get(fiber,fiber)
+                 'poliuretan':'polyurethane','polivinilklorur':'polyvinyl_chloride','viskon':'viscose',
+                 'koyun yunu':'wool','metalik iplik':'metallic_fiber','metalik elyaf':'metallic_fiber',
+                 'polietilen':'polyethylene','modakrilik':'modacrylic','moher (tiftik)':'mohair',
+                 'kenevir':'hemp','rami':'ramie'}.get(fiber,fiber)
         values.append(dict(fiber=fiber, percent=int(value) if value.is_integer() else value))
     if not values or abs(sum(v['percent'] for v in values) - 100) > .01:
         return 'unknown'
@@ -185,7 +188,11 @@ def source_text(text):
                'yakasiz':'without collar','sifir kol':'sleeveless',
                'uzun kol':'long sleeve','kisa kol':'short sleeve',
                'yazi baskili':'text print','cicek baskili':'floral print',
-               'geometrik baskili':'geometric print','logo baskili':'logo print'}
+               'geometrik baskili':'geometric print','logo baskili':'logo print',
+               'ekose':'checked','puantiyeli':'polka dot','puantiye':'polka dot',
+               'kamuflaj':'camouflage','leopar desenli':'animal print',
+               'cicek desenli':'floral pattern','u yaka':'u neck',
+               'fitilli kadife':'corduroy','deri gorunumlu':'faux leather','suni deri':'faux leather'}
     result = raw
     for phrase,value in sorted(phrases.items(),key=lambda pair:-len(pair[0])):
         result = re.sub(r'\b'+re.escape(phrase)+r'\b',value,result)
@@ -193,6 +200,39 @@ def source_text(text):
     if re.search(r'\bdik yaka\b',raw):
         result += ' stand collar'
     return result
+
+
+FABRIC_HINTS = {'triko':'knitted','triko gorunumlu':'knitted','interlok':'smooth',
+               'dalgic kumasi':'smooth','poplin':'smooth','oxford':'smooth','kanvas':'smooth',
+               'penye':'smooth','ribana':'ribbed','kaskorse':'ribbed','kadife':'velvet_like',
+               'denim':'denim','denim gorunumlu':'denim','saten':'shiny_satin_like',
+               'suni deri':'leather_like','polar':'fleece_fuzzy','pelus':'fleece_fuzzy',
+               'havlu kumas':'terry'}
+
+
+def fabric_hint(name,description,properties):
+    raw=folded(name+' '+description+' '+str(properties.get('Kumaş','')))
+    if re.search(r'\bfitilli kadife\b',raw):
+        return 'corduroy'
+    fabric=extract.extract_fabric(source_text(raw))
+    declared=FABRIC_HINTS.get(folded(str(properties.get('Kumaş',''))),'unknown')
+    if declared=='ribbed' and fabric in ('unknown','knitted'):
+        return declared
+    return declared if fabric=='unknown' else fabric
+
+
+def attribute_disagreements(name,description,garment):
+    functions={'scraped_pattern':extract.extract_pattern}
+    if garment not in ('trousers','sweatpants'):
+        functions.update(scraped_neckline=extract.extract_neckline,scraped_collar=extract.extract_collar,
+                         scraped_sleeve=extract.extract_sleeve,scraped_hood=extract.extract_hood)
+    a,b=source_text(name),source_text(description)
+    issues=[]
+    for feature,function in functions.items():
+        title_value,description_value=function(a),function(b)
+        if title_value!='unknown' and description_value!='unknown' and title_value!=description_value:
+            issues.append(dict(feature=feature,title_value=title_value,description_value=description_value))
+    return issues
 
 
 def product_row(candidate, details):
@@ -226,6 +266,12 @@ def product_row(candidate, details):
         if re.search(term, pattern):
             row['scraped_pattern'] = label
             break
+    # An explicit "plain" upper-garment title is a pattern hint. Never infer it
+    # from "straight leg/fit" or the absence of a print in the description.
+    if row['scraped_pattern']=='unknown' and garment not in ('trousers','sweatpants'):
+        if re.search(r'\bduz\b(?!\s+(?:yaka|kalip|kesim|fit|bel|paca))',folded(name)):
+            row['scraped_pattern']='solid'
+    row['scraped_fabric']=fabric_hint(name,details.get('description',''),props)
     row['material_composition'] = composition(details.get('compositions', []))
     if garment in ('trousers', 'sweatpants'):
         for key in ['neckline', 'collar', 'sleeve', 'hood']:
@@ -239,6 +285,9 @@ def product_row(candidate, details):
                 break
     else:
         row['scraped_leg_shape'] = 'not_applicable'
+    for issue in attribute_disagreements(name,details.get('description',''),garment):
+        if issue['feature'] in ('scraped_neckline','scraped_sleeve','scraped_hood'):
+            row[issue['feature']]='unknown'
     return row
 
 

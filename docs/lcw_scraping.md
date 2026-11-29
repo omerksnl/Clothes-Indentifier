@@ -100,3 +100,17 @@ labels, combined training files and the Label Studio interface are unchanged.
 Alternative photos stay grouped for the planned choose-one-photo workflow:
 visual labels and region coordinates must attach to the selected `photo_id`,
 while product metadata stays shared. Keep all views of a product in one split.
+
+## Audit saved attributes
+
+```bash
+python -m src.scrapers.audit_lcw
+python -m src.scrapers.audit_lcw --apply
+python -m src.scrapers.validate_collection --brand lcw
+```
+
+The first command previews changes in `reports/generated/lcw_audit_preview.json`.
+`--apply` rebuilds raw product attributes from saved source evidence, backs up the
+old CSV under `.cache/lcw/audit_backups/`, and records cell changes and source
+disagreements in `reports/lcw_data_audit.json`. It does not fetch new pages or
+change human/AI annotations. Validate again after applying changes.

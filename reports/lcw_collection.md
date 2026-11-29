@@ -5,11 +5,11 @@ Collected **7,766 distinct retailer product references** and **30,805 photo reco
 | Preliminary class | Women | Men | Total |
 | --- | ---: | ---: | ---: |
 | tshirt | 485 | 870 | 1,355 |
-| shirt | 635 | 796 | 1,431 |
+| shirt | 633 | 796 | 1,429 |
 | trousers | 1,226 | 1,088 | 2,314 |
 | sweatpants | 310 | 293 | 603 |
 | sweater | 498 | 367 | 865 |
-| sweatshirt | 549 | 649 | 1,198 |
+| sweatshirt | 551 | 649 | 1,200 |
 | **Total** | **3,703** | **4,063** | **7,766** |
 
 ## Integrity and evidence
@@ -38,3 +38,9 @@ Sweater vests, tank tops, shackets and knitted tunics remain outside the six-cla
 - `data/raw/images/lcw/`: all active compact JPEGs.
 
 Usage and resume instructions: [LCW collection guide](../docs/lcw_scraping.md). Source links and initial estimate: [LCW research](lcw_source_research.md).
+
+## Attribute audit
+
+A saved-source audit corrected 2,111 fields across 1,976 products: 1,725 fabric appearance mappings, 219 pattern mappings, 157 fibre-name normalizations, seven neckline values, one sleeve value and two hoodie class assignments. The two hoodies moved from shirt to sweatshirt. No product IDs, selected colours, photos or annotations changed.
+
+Eight title/description disagreements remain recorded for review; incompatible neckline/sleeve/hood evidence is left unknown. All image asset references matched the selected product and colour. Full integrity validation passed after repair, and a second audit proposed zero changes. See the [per-field audit and review items](lcw_data_audit.json). These checks establish source consistency, not visual ground truth.

@@ -10,11 +10,11 @@
     "men/sweatshirt": 649,
     "men/sweatpants": 293,
     "men/shirt": 796,
-    "women/sweatshirt": 549,
+    "women/sweatshirt": 551,
     "women/trousers": 1226,
     "women/tshirt": 485,
     "men/sweater": 367,
-    "women/shirt": 635,
+    "women/shirt": 633,
     "women/sweater": 498,
     "women/sweatpants": 310
   },
@@ -5348,7 +5348,7 @@
   "max_products": null,
   "pass_candidate_models": 899,
   "validation": {
-    "checked_at": "2026-11-29T03:48:13.399322+00:00",
+    "checked_at": "2026-11-29T17:00:51.693755+00:00",
     "passed": true,
     "products": 7766,
     "photos": 30805,
@@ -5362,9 +5362,9 @@
     "counts": {
       "trousers": 2314,
       "tshirt": 1355,
-      "sweatshirt": 1198,
+      "sweatshirt": 1200,
       "sweatpants": 603,
-      "shirt": 1431,
+      "shirt": 1429,
       "sweater": 865
     },
     "all_catalogues_complete": true,
@@ -6920,7 +6920,7 @@
     "issues": [],
     "issue_count": 0,
     "table_hashes": {
-      "scraped_products.csv": "5ddedc75e3598fe936efe3f7af6fe0a7521ec3198f0df9899df96bb839ef9185",
+      "scraped_products.csv": "142274815f4962f9c750d7ae676eb131dc2ccb61a3a8ad883d6b67f84cd72049",
       "photos.csv": "46234c88b22d2e14cb2a3378ff88d094ef693b823f893700d1a033dfae37bb55",
       "source_metadata.json": "695804bc84db522e6cdace34cb3d9f0b9910bf003f963886aff50695124daa88"
     }
@@ -6930,5 +6930,24 @@
     "unused_files_archived": 6,
     "archive_path": ".cache/lcw/unused_images/",
     "active_jpeg_files": 30805
+  },
+  "semantic_audit": {
+    "audited_at": "2026-11-29T16:59:48.311732+00:00",
+    "applied": true,
+    "products": 7766,
+    "photos": 30805,
+    "changed_products": 1976,
+    "changed_cells": 2111,
+    "changes_by_feature": {
+      "scraped_fabric": 1725,
+      "scraped_pattern": 219,
+      "material_composition": 157,
+      "scraped_neckline": 7,
+      "scraped_sleeve": 1,
+      "scraped_type": 2
+    },
+    "source_disagreement_count": 8,
+    "asset_reference_colour_mismatches": 0,
+    "evidence_report": "reports/lcw_data_audit.json"
   }
 }
