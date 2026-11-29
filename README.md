@@ -174,6 +174,11 @@ presentation values. Human and AI origins remain available for every annotation.
 
 ## Working conventions
 
+LC Waikiki collection is available with `python -m src.scrapers.lcw --workers 8`.
+It covers all six adult categories for women and men, collects first-party seller
+products, and keeps up to four compact photo alternatives per model. See
+[the LCW collection guide](docs/lcw_scraping.md).
+
 Mango collection is available with `python -m src.scrapers.mango` (all configured
 women's and men's categories, no product cap). It writes separate brand product
 and photo tables without changing existing labels or combined training data.
@@ -181,7 +186,7 @@ See [the Mango collection guide](docs/mango_scraping.md) for links, resumable
 collection, image sizing and review requirements.
 
 - Keep label names and project documentation in English.
-- Commit code, documentation, the agreed CSV tables, and small approved examples. The Zara pilot and Mango collection JPEGs are approved for this repository; keep other bulk exports, model weights, credentials, browser profiles and temporary outputs out of Git.
+- Commit code, documentation, the agreed CSV tables, and small approved examples. The Zara pilot, Mango and LC Waikiki collection JPEGs are approved for this repository; keep other bulk exports, model weights, credentials, browser profiles and temporary outputs out of Git.
 - Keep source data unchanged. Save reviewed labels separately and derive training files from them.
 - Use `unknown` for missing information, not as a substitute for `absent`, `none`, or `collarless`.
 - Respect source access conditions and image-use restrictions. Public accessibility alone does not establish redistribution rights.

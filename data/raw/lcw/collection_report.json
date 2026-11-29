@@ -1,0 +1,6934 @@
+{
+  "collected_at": "2026-11-29T03:40:44.722890+00:00",
+  "candidate_models": 8461,
+  "products": 7766,
+  "photos": 30805,
+  "downloaded": 30805,
+  "counts": {
+    "men/trousers": 1088,
+    "men/tshirt": 870,
+    "men/sweatshirt": 649,
+    "men/sweatpants": 293,
+    "men/shirt": 796,
+    "women/sweatshirt": 549,
+    "women/trousers": 1226,
+    "women/tshirt": 485,
+    "men/sweater": 367,
+    "women/shirt": 635,
+    "women/sweater": 498,
+    "women/sweatpants": 310
+  },
+  "categories": [
+    {
+      "url": "https://www.lcw.com/kadin-gomlek-t-176",
+      "gender": "women",
+      "expected_type": "shirt",
+      "total_items": 1604,
+      "total_pages": 17,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 99
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 93
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 93
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 14
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 2
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 34
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 36
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 23
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 51
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 48
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 63
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 17,
+          "items": 4,
+          "own_items": 4
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-pantolon-t-263",
+      "gender": "women",
+      "expected_type": "trousers",
+      "total_items": 2986,
+      "total_pages": 30,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 98
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 93
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 77
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 24
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 3
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 39
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 47
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 17
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 26
+        },
+        {
+          "page": 17,
+          "items": 100,
+          "own_items": 24
+        },
+        {
+          "page": 18,
+          "items": 100,
+          "own_items": 39
+        },
+        {
+          "page": 19,
+          "items": 100,
+          "own_items": 37
+        },
+        {
+          "page": 20,
+          "items": 100,
+          "own_items": 26
+        },
+        {
+          "page": 21,
+          "items": 100,
+          "own_items": 52
+        },
+        {
+          "page": 22,
+          "items": 100,
+          "own_items": 19
+        },
+        {
+          "page": 23,
+          "items": 100,
+          "own_items": 25
+        },
+        {
+          "page": 24,
+          "items": 100,
+          "own_items": 80
+        },
+        {
+          "page": 25,
+          "items": 100,
+          "own_items": 51
+        },
+        {
+          "page": 26,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 27,
+          "items": 100,
+          "own_items": 36
+        },
+        {
+          "page": 28,
+          "items": 101,
+          "own_items": 104
+        },
+        {
+          "page": 29,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 30,
+          "items": 86,
+          "own_items": 86
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-jean-t-196",
+      "gender": "women",
+      "expected_type": "trousers",
+      "total_items": 1132,
+      "total_pages": 12,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 98
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 77
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 28
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 28
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 40
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 36
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 31
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 58
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 92
+        },
+        {
+          "page": 12,
+          "items": 32,
+          "own_items": 32
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-tisort-t-348",
+      "gender": "women",
+      "expected_type": "tshirt",
+      "total_items": 3025,
+      "total_pages": 31,
+      "pages": [
+        {
+          "page": 1,
+          "items": 103,
+          "own_items": 161
+        },
+        {
+          "page": 2,
+          "items": 102,
+          "own_items": 113
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 98
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 81
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 55
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 94
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 4
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 4
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 11
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 54
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 14
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 36
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 21
+        },
+        {
+          "page": 17,
+          "items": 100,
+          "own_items": 46
+        },
+        {
+          "page": 18,
+          "items": 100,
+          "own_items": 47
+        },
+        {
+          "page": 19,
+          "items": 100,
+          "own_items": 13
+        },
+        {
+          "page": 20,
+          "items": 100,
+          "own_items": 55
+        },
+        {
+          "page": 21,
+          "items": 100,
+          "own_items": 46
+        },
+        {
+          "page": 22,
+          "items": 100,
+          "own_items": 5
+        },
+        {
+          "page": 23,
+          "items": 100,
+          "own_items": 27
+        },
+        {
+          "page": 24,
+          "items": 100,
+          "own_items": 96
+        },
+        {
+          "page": 25,
+          "items": 100,
+          "own_items": 16
+        },
+        {
+          "page": 26,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 27,
+          "items": 100,
+          "own_items": 22
+        },
+        {
+          "page": 28,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 29,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 30,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 31,
+          "items": 25,
+          "own_items": 25
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-esofman-alti-t-3528",
+      "gender": "women",
+      "expected_type": "sweatpants",
+      "total_items": 986,
+      "total_pages": 10,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 96
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 85
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 21
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 17
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 22
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 55
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 48
+        },
+        {
+          "page": 10,
+          "items": 86,
+          "own_items": 37
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-kazak-t-202",
+      "gender": "women",
+      "expected_type": "sweater",
+      "total_items": 1329,
+      "total_pages": 14,
+      "pages": [
+        {
+          "page": 1,
+          "items": 116,
+          "own_items": 162
+        },
+        {
+          "page": 2,
+          "items": 114,
+          "own_items": 124
+        },
+        {
+          "page": 3,
+          "items": 116,
+          "own_items": 116
+        },
+        {
+          "page": 4,
+          "items": 116,
+          "own_items": 116
+        },
+        {
+          "page": 5,
+          "items": 116,
+          "own_items": 116
+        },
+        {
+          "page": 6,
+          "items": 116,
+          "own_items": 116
+        },
+        {
+          "page": 7,
+          "items": 116,
+          "own_items": 111
+        },
+        {
+          "page": 8,
+          "items": 116,
+          "own_items": 112
+        },
+        {
+          "page": 9,
+          "items": 116,
+          "own_items": 92
+        },
+        {
+          "page": 10,
+          "items": 116,
+          "own_items": 62
+        },
+        {
+          "page": 11,
+          "items": 116,
+          "own_items": 69
+        },
+        {
+          "page": 12,
+          "items": 116,
+          "own_items": 72
+        },
+        {
+          "page": 13,
+          "items": 116,
+          "own_items": 68
+        },
+        {
+          "page": 14,
+          "items": 29,
+          "own_items": 29
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/kadin-sweatshirt-t-303",
+      "gender": "women",
+      "expected_type": "sweatshirt",
+      "total_items": 1641,
+      "total_pages": 17,
+      "pages": [
+        {
+          "page": 1,
+          "items": 101,
+          "own_items": 105
+        },
+        {
+          "page": 2,
+          "items": 102,
+          "own_items": 110
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 99
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 98
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 94
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 88
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 34
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 2
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 33
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 19
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 21
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 43
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 10
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 36
+        },
+        {
+          "page": 17,
+          "items": 41,
+          "own_items": 18
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-tisort-t-345",
+      "gender": "men",
+      "expected_type": "tshirt",
+      "total_items": 5077,
+      "total_pages": 51,
+      "pages": [
+        {
+          "page": 1,
+          "items": 103,
+          "own_items": 178
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 98
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 91
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 44
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 8
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 46
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 19
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 5
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 3
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 1
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 26
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 24
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 39
+        },
+        {
+          "page": 17,
+          "items": 100,
+          "own_items": 13
+        },
+        {
+          "page": 18,
+          "items": 100,
+          "own_items": 9
+        },
+        {
+          "page": 19,
+          "items": 100,
+          "own_items": 25
+        },
+        {
+          "page": 20,
+          "items": 100,
+          "own_items": 15
+        },
+        {
+          "page": 21,
+          "items": 100,
+          "own_items": 13
+        },
+        {
+          "page": 22,
+          "items": 100,
+          "own_items": 13
+        },
+        {
+          "page": 23,
+          "items": 100,
+          "own_items": 10
+        },
+        {
+          "page": 24,
+          "items": 100,
+          "own_items": 16
+        },
+        {
+          "page": 25,
+          "items": 100,
+          "own_items": 78
+        },
+        {
+          "page": 26,
+          "items": 100,
+          "own_items": 8
+        },
+        {
+          "page": 27,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 28,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 29,
+          "items": 100,
+          "own_items": 11
+        },
+        {
+          "page": 30,
+          "items": 100,
+          "own_items": 57
+        },
+        {
+          "page": 31,
+          "items": 101,
+          "own_items": 16
+        },
+        {
+          "page": 32,
+          "items": 101,
+          "own_items": 20
+        },
+        {
+          "page": 33,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 34,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 35,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 36,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 37,
+          "items": 100,
+          "own_items": 7
+        },
+        {
+          "page": 38,
+          "items": 100,
+          "own_items": 9
+        },
+        {
+          "page": 39,
+          "items": 100,
+          "own_items": 80
+        },
+        {
+          "page": 40,
+          "items": 100,
+          "own_items": 32
+        },
+        {
+          "page": 41,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 42,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 43,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 44,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 45,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 46,
+          "items": 100,
+          "own_items": 82
+        },
+        {
+          "page": 47,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 48,
+          "items": 101,
+          "own_items": 104
+        },
+        {
+          "page": 49,
+          "items": 101,
+          "own_items": 104
+        },
+        {
+          "page": 50,
+          "items": 100,
+          "own_items": 100
+        },
+        {
+          "page": 51,
+          "items": 80,
+          "own_items": 80
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-gomlek-t-158",
+      "gender": "men",
+      "expected_type": "shirt",
+      "total_items": 4251,
+      "total_pages": 43,
+      "pages": [
+        {
+          "page": 1,
+          "items": 104,
+          "own_items": 104
+        },
+        {
+          "page": 2,
+          "items": 105,
+          "own_items": 111
+        },
+        {
+          "page": 3,
+          "items": 104,
+          "own_items": 100
+        },
+        {
+          "page": 4,
+          "items": 104,
+          "own_items": 88
+        },
+        {
+          "page": 5,
+          "items": 104,
+          "own_items": 32
+        },
+        {
+          "page": 6,
+          "items": 104,
+          "own_items": 45
+        },
+        {
+          "page": 7,
+          "items": 104,
+          "own_items": 75
+        },
+        {
+          "page": 8,
+          "items": 104,
+          "own_items": 13
+        },
+        {
+          "page": 9,
+          "items": 104,
+          "own_items": 2
+        },
+        {
+          "page": 10,
+          "items": 104,
+          "own_items": 1
+        },
+        {
+          "page": 11,
+          "items": 104,
+          "own_items": 28
+        },
+        {
+          "page": 12,
+          "items": 104,
+          "own_items": 67
+        },
+        {
+          "page": 13,
+          "items": 104,
+          "own_items": 38
+        },
+        {
+          "page": 14,
+          "items": 104,
+          "own_items": 8
+        },
+        {
+          "page": 15,
+          "items": 104,
+          "own_items": 30
+        },
+        {
+          "page": 16,
+          "items": 104,
+          "own_items": 36
+        },
+        {
+          "page": 17,
+          "items": 104,
+          "own_items": 32
+        },
+        {
+          "page": 18,
+          "items": 104,
+          "own_items": 23
+        },
+        {
+          "page": 19,
+          "items": 105,
+          "own_items": 26
+        },
+        {
+          "page": 20,
+          "items": 104,
+          "own_items": 22
+        },
+        {
+          "page": 21,
+          "items": 104,
+          "own_items": 24
+        },
+        {
+          "page": 22,
+          "items": 104,
+          "own_items": 54
+        },
+        {
+          "page": 23,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 24,
+          "items": 104,
+          "own_items": 16
+        },
+        {
+          "page": 25,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 26,
+          "items": 104,
+          "own_items": 64
+        },
+        {
+          "page": 27,
+          "items": 104,
+          "own_items": 2
+        },
+        {
+          "page": 28,
+          "items": 104,
+          "own_items": 16
+        },
+        {
+          "page": 29,
+          "items": 104,
+          "own_items": 1
+        },
+        {
+          "page": 30,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 31,
+          "items": 104,
+          "own_items": 4
+        },
+        {
+          "page": 32,
+          "items": 104,
+          "own_items": 16
+        },
+        {
+          "page": 33,
+          "items": 104,
+          "own_items": 86
+        },
+        {
+          "page": 34,
+          "items": 104,
+          "own_items": 28
+        },
+        {
+          "page": 35,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 36,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 37,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 38,
+          "items": 104,
+          "own_items": 0
+        },
+        {
+          "page": 39,
+          "items": 104,
+          "own_items": 50
+        },
+        {
+          "page": 40,
+          "items": 106,
+          "own_items": 114
+        },
+        {
+          "page": 41,
+          "items": 104,
+          "own_items": 104
+        },
+        {
+          "page": 42,
+          "items": 104,
+          "own_items": 104
+        },
+        {
+          "page": 43,
+          "items": 28,
+          "own_items": 28
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-pantolon-t-260",
+      "gender": "men",
+      "expected_type": "trousers",
+      "total_items": 1814,
+      "total_pages": 19,
+      "pages": [
+        {
+          "page": 1,
+          "items": 125,
+          "own_items": 164
+        },
+        {
+          "page": 2,
+          "items": 127,
+          "own_items": 125
+        },
+        {
+          "page": 3,
+          "items": 125,
+          "own_items": 116
+        },
+        {
+          "page": 4,
+          "items": 125,
+          "own_items": 85
+        },
+        {
+          "page": 5,
+          "items": 125,
+          "own_items": 26
+        },
+        {
+          "page": 6,
+          "items": 125,
+          "own_items": 68
+        },
+        {
+          "page": 7,
+          "items": 125,
+          "own_items": 37
+        },
+        {
+          "page": 8,
+          "items": 125,
+          "own_items": 39
+        },
+        {
+          "page": 9,
+          "items": 128,
+          "own_items": 49
+        },
+        {
+          "page": 10,
+          "items": 126,
+          "own_items": 30
+        },
+        {
+          "page": 11,
+          "items": 125,
+          "own_items": 56
+        },
+        {
+          "page": 12,
+          "items": 125,
+          "own_items": 5
+        },
+        {
+          "page": 13,
+          "items": 125,
+          "own_items": 58
+        },
+        {
+          "page": 14,
+          "items": 125,
+          "own_items": 70
+        },
+        {
+          "page": 15,
+          "items": 125,
+          "own_items": 14
+        },
+        {
+          "page": 16,
+          "items": 125,
+          "own_items": 53
+        },
+        {
+          "page": 17,
+          "items": 125,
+          "own_items": 125
+        },
+        {
+          "page": 18,
+          "items": 114,
+          "own_items": 114
+        },
+        {
+          "page": 19,
+          "items": 14,
+          "own_items": 14
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-esofman-alti-t-3527",
+      "gender": "men",
+      "expected_type": "sweatpants",
+      "total_items": 1184,
+      "total_pages": 12,
+      "pages": [
+        {
+          "page": 1,
+          "items": 101,
+          "own_items": 113
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 90
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 40
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 33
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 18
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 29
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 30
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 44
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 46
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 25
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 45
+        },
+        {
+          "page": 12,
+          "items": 84,
+          "own_items": 59
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-jean-t-194",
+      "gender": "men",
+      "expected_type": "trousers",
+      "total_items": 545,
+      "total_pages": 6,
+      "pages": [
+        {
+          "page": 1,
+          "items": 101,
+          "own_items": 211
+        },
+        {
+          "page": 2,
+          "items": 100,
+          "own_items": 81
+        },
+        {
+          "page": 3,
+          "items": 100,
+          "own_items": 77
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 87
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 84
+        },
+        {
+          "page": 6,
+          "items": 45,
+          "own_items": 45
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-kazak-t-199",
+      "gender": "men",
+      "expected_type": "sweater",
+      "total_items": 2363,
+      "total_pages": 24,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100,
+          "own_items": 177
+        },
+        {
+          "page": 2,
+          "items": 101,
+          "own_items": 110
+        },
+        {
+          "page": 3,
+          "items": 101,
+          "own_items": 100
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 94
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 72
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 44
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 72
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 78
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 4
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 15
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 77
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 11
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 43
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 46
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 30
+        },
+        {
+          "page": 16,
+          "items": 101,
+          "own_items": 66
+        },
+        {
+          "page": 17,
+          "items": 100,
+          "own_items": 40
+        },
+        {
+          "page": 18,
+          "items": 100,
+          "own_items": 54
+        },
+        {
+          "page": 19,
+          "items": 100,
+          "own_items": 8
+        },
+        {
+          "page": 20,
+          "items": 100,
+          "own_items": 2
+        },
+        {
+          "page": 21,
+          "items": 100,
+          "own_items": 67
+        },
+        {
+          "page": 22,
+          "items": 100,
+          "own_items": 5
+        },
+        {
+          "page": 23,
+          "items": 100,
+          "own_items": 4
+        },
+        {
+          "page": 24,
+          "items": 63,
+          "own_items": 63
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://www.lcw.com/erkek-sweatshirt-t-300",
+      "gender": "men",
+      "expected_type": "sweatshirt",
+      "total_items": 2655,
+      "total_pages": 27,
+      "pages": [
+        {
+          "page": 1,
+          "items": 101,
+          "own_items": 153
+        },
+        {
+          "page": 2,
+          "items": 102,
+          "own_items": 119
+        },
+        {
+          "page": 3,
+          "items": 102,
+          "own_items": 113
+        },
+        {
+          "page": 4,
+          "items": 100,
+          "own_items": 91
+        },
+        {
+          "page": 5,
+          "items": 100,
+          "own_items": 83
+        },
+        {
+          "page": 6,
+          "items": 100,
+          "own_items": 81
+        },
+        {
+          "page": 7,
+          "items": 100,
+          "own_items": 42
+        },
+        {
+          "page": 8,
+          "items": 100,
+          "own_items": 27
+        },
+        {
+          "page": 9,
+          "items": 100,
+          "own_items": 80
+        },
+        {
+          "page": 10,
+          "items": 100,
+          "own_items": 33
+        },
+        {
+          "page": 11,
+          "items": 100,
+          "own_items": 7
+        },
+        {
+          "page": 12,
+          "items": 100,
+          "own_items": 24
+        },
+        {
+          "page": 13,
+          "items": 100,
+          "own_items": 58
+        },
+        {
+          "page": 14,
+          "items": 100,
+          "own_items": 42
+        },
+        {
+          "page": 15,
+          "items": 100,
+          "own_items": 27
+        },
+        {
+          "page": 16,
+          "items": 100,
+          "own_items": 53
+        },
+        {
+          "page": 17,
+          "items": 100,
+          "own_items": 25
+        },
+        {
+          "page": 18,
+          "items": 100,
+          "own_items": 66
+        },
+        {
+          "page": 19,
+          "items": 100,
+          "own_items": 52
+        },
+        {
+          "page": 20,
+          "items": 100,
+          "own_items": 19
+        },
+        {
+          "page": 21,
+          "items": 100,
+          "own_items": 66
+        },
+        {
+          "page": 22,
+          "items": 100,
+          "own_items": 9
+        },
+        {
+          "page": 23,
+          "items": 100,
+          "own_items": 2
+        },
+        {
+          "page": 24,
+          "items": 100,
+          "own_items": 76
+        },
+        {
+          "page": 25,
+          "items": 100,
+          "own_items": 0
+        },
+        {
+          "page": 26,
+          "items": 100,
+          "own_items": 22
+        },
+        {
+          "page": 27,
+          "items": 55,
+          "own_items": 55
+        }
+      ],
+      "coverage_complete": true
+    }
+  ],
+  "skipped": [
+    {
+      "reference": "W6F027Z8",
+      "name": "Dik Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI51Z8",
+      "name": "V Yaka %100 Pamuklu Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BI91Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI65Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6N487Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ82Z8",
+      "name": "U Yaka Taşlı Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI87Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JT34Z8",
+      "name": "Yarım Balıkçı Yaka Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EM09Z8",
+      "name": "Rahat Kalıp Erkek Jean Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HJ63Z8",
+      "name": "Fırfırlı Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H607Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6S726Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FT02Z8",
+      "name": "Relax Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FS09Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H432Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM58Z8",
+      "name": "Kayık Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IC35Z8",
+      "name": "V Yaka %100 Pamuklu Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DI16Z8",
+      "name": "Dik Yaka Parmak Geçmeli Kadın Spor Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T078Z8",
+      "name": "Asimetrik Kesim Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL87Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IT58Z8",
+      "name": "Balıkçı Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6V961Z8",
+      "name": "Yıldız Desenli Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U654Z8",
+      "name": "Polo Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EI16Z8",
+      "name": "U Yaka Kadın Bodysuit",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BI59Z8",
+      "name": "Relax Fit Ekose Desenli Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HS71Z8",
+      "name": "Dik Yaka Çizgili Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JY77Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CH17Z8",
+      "name": "Dik Yaka Desenli Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AK71Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T995Z8",
+      "name": "İspanyol Kollu Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6N269Z8",
+      "name": "Yarım Balıkçı Yaka Desenli Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H678Z8",
+      "name": "Bisiklet Yaka Oversize Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U517Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA87Z8",
+      "name": "Bisiklet Yaka Desenli Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IH79Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JD89Z8",
+      "name": "Polo Yaka Çizgili Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BI42Z8",
+      "name": "Leopar Desenli Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6M855Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H674Z8",
+      "name": "Yarım Balıkçı Yaka Oversize Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AJ73Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6O468Z8",
+      "name": "Bisiklet Yaka %100 Pamuklu Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM77Z8",
+      "name": "2'li Regular Fit İnce Kumaş Tişört /03",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JR40Z8",
+      "name": "Dik Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BD26Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HI20Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7QK10Z8",
+      "name": "Soft Touch Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG59Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CM70Z8",
+      "name": "Baklava Desenli Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD91Z8",
+      "name": "Cepli Kaşe Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JH90Z8",
+      "name": "Dik Yaka Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6M876Z8",
+      "name": "U Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AK21Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JU68Z8",
+      "name": "Polo Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6V143Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U518Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI59Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6A409Z8",
+      "name": "Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6M856Z8",
+      "name": "Yarım Balıkçı Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C987Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U174Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T796Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IK87Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI55Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ61Z8",
+      "name": "Kare Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y468Z8",
+      "name": "V Yaka %39 Yün Karışımlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BO50Z8",
+      "name": "Polo Yaka Baklava Desenli Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6N353Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W67394Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W62156Z8",
+      "name": "Standart Kalıp Yün Karışımlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6A325Z8",
+      "name": "V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6A320Z8",
+      "name": "Regular Fit Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6E934Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W66308Z8",
+      "name": "Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I427Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6E957Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W64815Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W63368Z8",
+      "name": "Fermuarlı Standar Kalıp Yün Karışımlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6B380Z8",
+      "name": "Standart Kalıp Polo Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W63030Z8",
+      "name": "Regular Fit Kapüşonlu Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W68930Z8",
+      "name": "Polo Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HA29Z8",
+      "name": "Matal Aplikeli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IY13Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EH71Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IP96Z8",
+      "name": "Dik Yaka Puantiyeli Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JC62Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IK53Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GF48Z8",
+      "name": "Bisiklet Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GC90Z8",
+      "name": "U Yaka Puantiyeli Kadın Bodysuit",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FH79Z8",
+      "name": "U Yaka Ajurlu Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DT04Z8",
+      "name": "Bisiklet Yakalı Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W4ES49Z8",
+      "name": "U Yaka Düz Askılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EG00Z8",
+      "name": "Dik Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HR77Z8",
+      "name": "Büyük Beden Dantel Detaylı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HS22Z8",
+      "name": "Büyük Beden %100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FD51Z8",
+      "name": "Bisiklet Yaka Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IH03Z8",
+      "name": "Büyük Beden Kadın Body 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6II37Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OO11Z8",
+      "name": "Bisiklet Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IO38Z8",
+      "name": "Büyük Beden Zımba Detaylı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG99Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OL05Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JK34Z8",
+      "name": "V Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JY75Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GS47Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KR30Z8",
+      "name": "Leopar Desenli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JI74Z8",
+      "name": "Fırfırlı Dik Yaka Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EA89Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GS52Z8",
+      "name": "Fırfırlı Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KL56Z8",
+      "name": "Kare Yaka İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BA04Z8",
+      "name": "U Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T077Z8",
+      "name": "Bisiklet Yaka İspanyol Kol Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA75Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DD59Z8",
+      "name": "Dik Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6S727Z8",
+      "name": "V Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JV73Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA86Z8",
+      "name": "Dik Yaka Leopar Desenli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6V149Z8",
+      "name": "Bisiklet Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI48Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EI43Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EE94Z8",
+      "name": "Bisiklet Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JV64Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IQ02Z8",
+      "name": "Pencere Detaylı Soft Touch Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JU69Z8",
+      "name": "Polo Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IY42Z8",
+      "name": "Bisiklet Yaka Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LB42Z8",
+      "name": "Tül Detaylı Parlak Dokulu Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GS46Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T464Z8",
+      "name": "Dik Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KV22Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6O783Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6K164Z8",
+      "name": "Pencere Detaylı Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LK84Z8",
+      "name": "Süslü Düğmeli Askılı Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG97Z8",
+      "name": "Dik Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DD62Z8",
+      "name": "Dik Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KT14Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM88Z8",
+      "name": "Dik Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HG22Z8",
+      "name": "U Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AI78Z8",
+      "name": "Dik Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HG26Z8",
+      "name": "U Yaka İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C985Z8",
+      "name": "Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA85Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG95Z8",
+      "name": "Büyük Beden Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IQ01Z8",
+      "name": "Balıkçı Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM59Z8",
+      "name": "Dik Yaka Asimetrik Kesim Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GS58Z8",
+      "name": "Soft Touch Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JR48Z8",
+      "name": "Kalp Yaka İp Askılı Kaplı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RU46Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL33Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG01Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6O822Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ81Z8",
+      "name": "U Yaka Taşlı Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H058Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ59Z8",
+      "name": "Balıkçı Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA76Z8",
+      "name": "Metal Toka Detaylı Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6N453Z8",
+      "name": "Dik Yaka Uzun Kollu Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DF04Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I375Z8",
+      "name": "V Yaka Fitilli Fırfırlı Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I182Z8",
+      "name": "U Yaka Boncuk İşlemeli Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6J092Z8",
+      "name": "Polo Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5DV39Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DD20Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EF91Z8",
+      "name": "Kare Yaka Kadın Fitilli Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KT51Z8",
+      "name": "Bisiklet Yaka Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LR00Z8",
+      "name": "Balıkçı Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HU33Z8",
+      "name": "Nakışlı Kadın Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IO19Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JU36Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GP29Z8",
+      "name": "Büyük Beden U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HE36Z8",
+      "name": "Büyük Beden Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FR10Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA84Z8",
+      "name": "Parlak Taşlı Süslü Düğmeli Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HG25Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GH51Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KR32Z8",
+      "name": "Dik Yaka Leopar Desenli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM57Z8",
+      "name": "Bisiklet Yaka Kadın Bodysuit",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OO10Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KE23Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I181Z8",
+      "name": "Bisiklet Yaka Büzgülü Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IM69Z8",
+      "name": "Dik Yaka Kadın Büzgülü Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EO76Z8",
+      "name": "Bisiklet Yaka Taşlı Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JY76Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IO60Z8",
+      "name": "Bisiklet Yaka Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I284Z8",
+      "name": "U Yaka Çizgili Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ62Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GK65Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FH95Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6V150Z8",
+      "name": "Bisiklet Yaka Dantel Detaylı Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IN16Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GH53Z8",
+      "name": "V Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FD95Z8",
+      "name": "Chip and Dale Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IT99Z8",
+      "name": "Bisiklet Yaka Kadın Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ29Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EP29Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AS63Z8",
+      "name": "Kaçık Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7J510Z8",
+      "name": "%100 Pamuklu Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OI01Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5MY78Z8",
+      "name": "Kalp Yaka Kendinden Desenli Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OO99Z8",
+      "name": "V Yaka İp Askılı Kadın Atlet 5'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5M407Z8",
+      "name": "Bisiklet Yaka Kadın Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LC96Z8",
+      "name": "Bisiklet Yaka Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5ON65Z8",
+      "name": "Dik Yaka Kadın Body\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ80Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7F859Z8",
+      "name": "Bisiklet Yaka Fitilli Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C494Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FD45Z8",
+      "name": "Bisiklet Yaka Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FD43Z8",
+      "name": "Fransa Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LR39Z8",
+      "name": "Bisiklet Yaka Dokulu Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS92Z8",
+      "name": "Halter Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L043Z8",
+      "name": "Bisiklet Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KT15Z8",
+      "name": "Kare Yaka Askılı Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6Q222Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5N264Z8",
+      "name": "Bisiklet Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OI69Z8",
+      "name": "%100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OL23Z8",
+      "name": "Kayık Yaka Kadın Body 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5K674Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LA19Z8",
+      "name": "Kare Yaka Dokulu İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB75Z8",
+      "name": "Kare Yaka Büzgülü Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RT53Z8",
+      "name": "Bisiklet Yaka Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7C542Z8",
+      "name": "Bisiklet Yaka Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7PU95Z8",
+      "name": "Kare Yaka Dantel Detaylı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IN41Z8",
+      "name": "Dik Yaka Büzgülü Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6U177Z8",
+      "name": "Bisiklet Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OI47Z8",
+      "name": "Kayık Yaka %100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KH46Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L331Z8",
+      "name": "Polo Yaka Fitilli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KP06Z8",
+      "name": "V Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OL02Z8",
+      "name": "Bisiklet Yaka Soft Touch Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB76Z8",
+      "name": "Bisiklet Yaka Kadın Crop 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5MY91Z8",
+      "name": "Kruvaze Yaka Büzgülü Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NE22Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L979Z8",
+      "name": "Kare Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LA13Z8",
+      "name": "Bisiklet Yaka Modal Karışımlı Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LA16Z8",
+      "name": "V Yaka Modal Karışımlı Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB74Z8",
+      "name": "Halter Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NU60Z8",
+      "name": "Büyük Beden Dik Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RU54Z8",
+      "name": "Bisiklet Yaka Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5N267Z8",
+      "name": "Halter Yaka İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KJ47Z8",
+      "name": "U Yaka Puantiyeli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KK44Z8",
+      "name": "U Yaka Desenli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5ND83Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7G873Z8",
+      "name": "U Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6K121Z8",
+      "name": "U Yaka Kadın Fitilli Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7J556Z8",
+      "name": "Yakası Çıtçıtlı Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LU60Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LR99Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JC59Z8",
+      "name": "Dik Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NK06Z8",
+      "name": "U Yaka İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OI63Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LE71Z8",
+      "name": "Kare Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LD02Z8",
+      "name": "%100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB77Z8",
+      "name": "Baskılı Oversize %100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L990Z8",
+      "name": "V Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB73Z8",
+      "name": "Bisiklet Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W4JI24Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W53328Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7D894Z8",
+      "name": "Bisiklet Yaka Çizgili Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD59Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Spor Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GC93Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OI00Z8",
+      "name": "Büyük Beden U Yaka Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GP27Z8",
+      "name": "Büyük Beden Kare Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5K494Z8",
+      "name": "V Yaka Fitilli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5K497Z8",
+      "name": "Halter Yaka Fitilli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB08Z8",
+      "name": "U Yaka Çizgili Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OM19Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5IE07Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5K203Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RA03Z8",
+      "name": "Bisiklet Yaka Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ82Z8",
+      "name": "Büyük Beden Halter Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ78Z8",
+      "name": "Büyük Beden U Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS76Z8",
+      "name": "Büyük Beden Kare Yaka İp Askılı Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS10Z8",
+      "name": "Büyük Beden V Yaka Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6NB98Z8",
+      "name": "Bisiklet Yaka Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L042Z8",
+      "name": "U Yaka İp Askılı Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5MP95Z8",
+      "name": "Bisiklet Yaka Crop Kadın Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6R141Z8",
+      "name": "Bisiklet Yaka Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7PQ15Z8",
+      "name": "Polo Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MN23Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5MY86Z8",
+      "name": "Dik Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OA07Z8",
+      "name": "Kayık Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L774Z8",
+      "name": "Kare Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6E987Z8",
+      "name": "Fırfırlı Dik Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LF02Z8",
+      "name": "Bisiklet Yaka Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ81Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OD74Z8",
+      "name": "Büyük Beden Bisiklet Yaka Büzgülü Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6P046Z8",
+      "name": "V Yaka İp Askılı Kadın Atlet 5'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7HH01Z8",
+      "name": "U Yaka Baskılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7G901Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7TA53Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7IP56Z8",
+      "name": "İp Askılı Puantiyeli Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RY99Z8",
+      "name": "Bahamas Baskılı İp Askılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ83Z8",
+      "name": "Büyük Beden Kare Yaka Büzgülü Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS75Z8",
+      "name": "Büyük Beden Kare Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS21Z8",
+      "name": "Baskılı %100 Pamuklu Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W53323Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5OH33Z8",
+      "name": "Kare Yaka Desenli Askılı Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LL63Z8",
+      "name": "Kayık Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NE29Z8",
+      "name": "Bisiklet Yaka Kadın Bodysuit",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W57945Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L259Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NU75Z8",
+      "name": "Büyük Beden V Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OA08Z8",
+      "name": "Büyük Beden Dik Yaka Büzgülü Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W59461Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6PD45Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6L937Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QG26Z8",
+      "name": "V Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB79Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6C981Z8",
+      "name": "Çizgili Kadın Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QR09Z8",
+      "name": "Büzgülü Modal Karışımlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5MF02Z8",
+      "name": "U Yaka Fitilli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6R881Z8",
+      "name": "Bisiklet Yaka Dokulu Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6V149Z8",
+      "name": "V Yaka Simli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6Q218Z8",
+      "name": "U Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QB15Z8",
+      "name": "Sırtı Çapraz Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6U856Z8",
+      "name": "V Yaka Modal Karışımlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QD85Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QI58Z8",
+      "name": "V Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6Q217Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6C852Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QI91Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LS90Z8",
+      "name": "Kare Yaka İp Askılı Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5G526Z8",
+      "name": "Bisiklet Yaka Dokulu Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5G995Z8",
+      "name": "Bisiklet Yaka Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5JC06Z8",
+      "name": "Bisiklet Yaka Desenli Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5EU58Z8",
+      "name": "Bisiklet Yaka Parlak Görünümlü Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5PU06Z8",
+      "name": "Tek Omuz Crop Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6HR24Z8",
+      "name": "Bisiklet Yaka Baskılı Oversize Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MN29Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MD18Z8",
+      "name": "Kare Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6L535Z8",
+      "name": "U Yaka Kadın Atlet\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6K440Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MA98Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6F224Z8",
+      "name": "Kare Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6A266Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6D224Z8",
+      "name": "Bisiklet Yaka Kadın Atlet\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6E258Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6D494Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6E031Z8",
+      "name": "Petite Bisiklet Yaka Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MU20Z8",
+      "name": "U Yaka Metal Aplikeli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6A196Z8",
+      "name": "Bisiklet Yaka Bambi Baskılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EO99Z8",
+      "name": "Süslü Düğmeli Oversize Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IS75Z8",
+      "name": "Büyük Beden Süet Görünümlü Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6B761Z8",
+      "name": "U Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6C755Z8",
+      "name": "V Yaka Düğmeli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L607Z8",
+      "name": "Bisiklet Yaka Kadın Body 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LB78Z8",
+      "name": "Kayık Yaka Kadın Body 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6S391Z8",
+      "name": "Bisiklet Yaka Çift Katmanlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6U166Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6R453Z8",
+      "name": "Kalp Yaka Ekose Fırfırlı Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6KQ34Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7F184Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QR02Z8",
+      "name": "İp Askılı Asimetrik Kesim Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QG13Z8",
+      "name": "U Yaka İp Askılı Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QS50Z8",
+      "name": "Büyük Beden U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6IE67Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6OY76Z8",
+      "name": "Bisiklet Yaka Taşlı Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6C854Z8",
+      "name": "Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QP93Z8",
+      "name": "Halter Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7G902Z8",
+      "name": "U Yaka Nakışlı Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7G900Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RB52Z8",
+      "name": "Bebe Yakalı Fırfırlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6E563Z8",
+      "name": "Büzgülü Modal Karışımlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7TA38Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6MJ04Z8",
+      "name": "Bisiklet Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7IP55Z8",
+      "name": "U Yaka Puantiyeli İp Askılı Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6PY70Z8",
+      "name": "Şerit Detaylı Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RK08Z8",
+      "name": "U Yaka Taşlı Soft Touch Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7SU62Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7RY91Z8",
+      "name": "İp Askılı Bahamas Baskılı Kadın Crop Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W4AA68Z8",
+      "name": "Kadın Bisiklet Yaka Düz Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RL41Z8",
+      "name": "Bisiklet Yaka Soft Touch Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7G871Z8",
+      "name": "U Yaka Kadın Fitilli Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RL99Z8",
+      "name": "V Yaka Nakışlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6Q329Z8",
+      "name": "U Yaka Metal Aplikeli Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5G527Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Crop",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6O212Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Atlet\t",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5IC31Z8",
+      "name": "Bisiklet Yaka Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5NB24Z8",
+      "name": "Bisiklet Yaka Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5QL89Z8",
+      "name": "U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QS58Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L253Z8",
+      "name": "Bisiklet Yaka Modal Karışımlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L258Z8",
+      "name": "Büyük Beden U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W59462Z8",
+      "name": "Bisiklet Yaka Çizgili Kadın Body",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5O699Z8",
+      "name": "Büyük Beden U Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OM25Z8",
+      "name": "V Yaka İp Askılı Kadın Atlet 5'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LG70Z8",
+      "name": "Büyük Beden U Yaka Taşlı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L802Z8",
+      "name": "V Yaka İp Askılı Kadın Atlet 5'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L813Z8",
+      "name": "V Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LQ77Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QS47Z8",
+      "name": "Büyük Beden %100 Pamuklu Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IS01Z8",
+      "name": "V Yaka Bağcıklı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QS53Z8",
+      "name": "Büyük Beden Asimetrik Kesim Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QS38Z8",
+      "name": "Büyük Beden Asimetrik Kesim Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QV13Z8",
+      "name": "Büyük Beden Kadın Triko Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RJ11Z8",
+      "name": "Büyük Beden Bisiklet Yaka Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RK33Z8",
+      "name": "Büyük Beden V Yaka Kadın Atlet 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6PC03Z8",
+      "name": "Büyük Beden İp Askılı Kadın Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CD81Z8",
+      "name": "Oversize Kadın Jean Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IY29Z8",
+      "name": "Modal Karışımlı Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6V963Z8",
+      "name": "Gabardin Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W66637Z8",
+      "name": "Ekose Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IO48Z8",
+      "name": "Kruvaze Yaka Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GC96Z8",
+      "name": "Şal Yaka Desenli Beli Kuşaklı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W66638Z8",
+      "name": "Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6PJ21Z8",
+      "name": "Şal Yaka Desenli Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KB36Z8",
+      "name": "Taşlı Jean Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IG08Z8",
+      "name": "Büyük Beden Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FC27Z8",
+      "name": "Oversize Kadın Jean Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5JO45Z8",
+      "name": "Şal Yaka Dokulu Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L392Z8",
+      "name": "Kruvaze Yaka Dokulu Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OE30Z8",
+      "name": "Büyük Beden Kadın Süet Görünümlü Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NT43Z8",
+      "name": "Kruvaze Yaka Deri Görünümlü Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5QH15Z8",
+      "name": "Şal Yaka Modal Karışımlı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5KR86Z8",
+      "name": "Kruvaze Yaka Dokulu Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OA48Z8",
+      "name": "Oversize Kadın Süet Görünümlü Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S56021Z8",
+      "name": "Kadın Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5BI76Z8",
+      "name": "Kadın Kaşe Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S4JJ29Z8",
+      "name": "Şal Yaka Düz Oversize Keten Görünümlü Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6P768Z8",
+      "name": "V Yaka Desenli Bağlamalı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6V603Z8",
+      "name": "Şal Yaka Desenli Kuşaklı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6Y576Z8",
+      "name": "Oversize Keten Karışımlı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6U737Z8",
+      "name": "Şal Yaka Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5L487Z8",
+      "name": "Şal Yaka Oversize Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6LO80Z8",
+      "name": "Kruvaze Yaka Dokulu Modal Karışımlı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QU42Z8",
+      "name": "V Yaka Çizgili Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6RI62Z8",
+      "name": "V Yaka Bağlamalı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6D832Z8",
+      "name": "Kruvaze Yaka Keten Karışımlı Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6U593Z8",
+      "name": "Şal Yaka Desenli Kadın Kimono",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HU49Z8",
+      "name": "Düğme Detaylı Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AV28Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GJ03Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6P719Z8",
+      "name": "Yarım Balıkçı Yaka Kadın Oversize Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HD45Z8",
+      "name": "Oversize Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CG97Z8",
+      "name": "Yarım Balıkçı Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LM11Z8",
+      "name": "Yün Karışımlı Çizgili Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I025Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GI26Z8",
+      "name": "Oversize Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6L544Z8",
+      "name": "Bisiklet Yaka Çiçek Nakışlı Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BL68Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GH14Z8",
+      "name": "V Yaka Saç Örgülü Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IR58Z8",
+      "name": "Asimetrik Dik Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y079Z8",
+      "name": "Yarım Balıkçı Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BD45Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6J820Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD80Z8",
+      "name": "Bisiklet Yaka Nakışlı Kadın Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HU40Z8",
+      "name": "Saç Örgüsü Desenli Yaka Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KE75Z8",
+      "name": "Asimetrik Dökümlü Yaka Taşlı Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GY19Z8",
+      "name": "Dik Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6P237Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JR51Z8",
+      "name": "Parlak Dokulu Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD89Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HD42Z8",
+      "name": "Desenli Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6M854Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KE46Z8",
+      "name": "Çizgili Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H697Z8",
+      "name": "Balıkçı Yaka Desenli Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JE95Z8",
+      "name": "Bisiklet Yaka Kadın Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KH32Z8",
+      "name": "Yarım Balıkçı Yaka Simli Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6S258Z8",
+      "name": "Bisiklet Yaka Dantel Detaylı Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EB22Z8",
+      "name": "Baklava Desenli Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6L564Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LP89Z8",
+      "name": "Dantel Detaylı Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6II56Z8",
+      "name": "Baklava Desenli Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S7T595Z8",
+      "name": "Yarım Balıkçı Yaka Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD81Z8",
+      "name": "Çiçekli Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y203Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KM37Z8",
+      "name": "Bisiklet Yaka Kadın Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CN47Z8",
+      "name": "Dik Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HA79Z8",
+      "name": "Kadın Basic Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GJ04Z8",
+      "name": "İp Bağlamalı Oversize Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HF24Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JY74Z8",
+      "name": "Baklava Desenli Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HS64Z8",
+      "name": "Yün Karışımlı Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JT43Z8",
+      "name": "Çizgili Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6N271Z8",
+      "name": "Dik Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IS03Z8",
+      "name": "V Yaka Dantel Detaylı Kadın Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6G380Z8",
+      "name": "Dik Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JL28Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD94Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL76Z8",
+      "name": "Büyük Beden Kadın Triko Kazak ve Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CI51Z8",
+      "name": "Beli Kemerli Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KK61Z8",
+      "name": "Yarım Balıkçı Yaka Kadın Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KK97Z8",
+      "name": "Bisiklet Yaka Desenli Kadın Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L708Z8",
+      "name": "Bisiklet Yaka Köpek Desenli Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FK37Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FK39Z8",
+      "name": "Bisiklet Yaka Ajurlu Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JA43Z8",
+      "name": "Baklava Desenli Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KV18Z8",
+      "name": "Bisiklet Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5HB50Z8",
+      "name": "Bisiklet Yaka Kadın Triko Tunik",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JN38Z8",
+      "name": "V Yaka Kadın Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GS74Z8",
+      "name": "Hakim Yaka Çin Düğmeli Kadın Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y189Z8",
+      "name": "Bisiklet Yaka Erkek Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W62276Z8",
+      "name": "Kapüşonlu Erkek Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S61994Z8",
+      "name": "Kapüşonlu Erkek Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL36Z8",
+      "name": "Bisiklet Yaka Erkek Tişört 2'lİ Paket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GD13Z8",
+      "name": "U Yaka Fitilli Penye Erkek Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL13Z8",
+      "name": "Bisiklet Yaka Erkek Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL19Z8",
+      "name": "Bisiklet Yaka Erkek Tişört 2'li Paket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL15Z8",
+      "name": "Bisiklet Yaka Erkek Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6ET14Z8",
+      "name": "Bisiklet Yaka Erkek Tişört 2'li",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L025Z8",
+      "name": "Bisiklet Yaka Kolsuz Erkek Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5L026Z8",
+      "name": "Bisiklet Yaka Kolsuz Erkek Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6DI64Z8",
+      "name": "Bisiklet Yaka Baskılı Erkek Sporcu Atleti",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6JN44Z8",
+      "name": " V Yaka Baskılı  Erkek Sporcu Atlet",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6J453Z8",
+      "name": "Kapüşonlu Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I520Z8",
+      "name": "Loose Fit Kadife Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W68369Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FM15Z8",
+      "name": "Regular Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FK65Z8",
+      "name": "Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FK16Z8",
+      "name": "Loose Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U421Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I215Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6HL50Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60935Z8",
+      "name": "Loose Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FS12Z8",
+      "name": "Regular Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CA72Z8",
+      "name": "Relaxed Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6O561Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JS75Z8",
+      "name": "Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60021Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U175Z8",
+      "name": "Relax Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60018Z8",
+      "name": "Rahat Kalıp Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KF87Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60949Z8",
+      "name": "Loose Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W64853Z8",
+      "name": "Relax Fit Nakışlı Erkek Gabardin Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6K535Z8",
+      "name": "Relax Fit Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EH81Z8",
+      "name": "Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CM79Z8",
+      "name": "Relax Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6D751Z8",
+      "name": "Relaxed Fit Oduncu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6D752Z8",
+      "name": "Relax Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DD78Z8",
+      "name": "Loose Fit Erkek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5NC95Z8",
+      "name": "Regular Fit Uzun Kollu Kaşe Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60934Z8",
+      "name": "Rahat Kalıp Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6L333Z8",
+      "name": "Regular Fit Erkek Kaşe Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CA73Z8",
+      "name": "Relax Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T987Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T981Z8",
+      "name": "Ekoseli Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60020Z8",
+      "name": "Rahat Kalıp Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FS10Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JP46Z8",
+      "name": "Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T684Z8",
+      "name": "Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T683Z8",
+      "name": "Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6O917Z8",
+      "name": "Relax Fit Dik Yaka Erkek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6I641Z8",
+      "name": "Relax Fit Kapüşonlu Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T596Z8",
+      "name": "Regular Fit Erkek Dokulu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6AU65Z8",
+      "name": "Relax Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60932Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I860Z8",
+      "name": "Regular Fit Çizgili Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60022Z8",
+      "name": "Rahat Kalıp Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BC72Z8",
+      "name": "Relax Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5J119Z8",
+      "name": "Rahat Kalıp Uzun Kollu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5GN81Z8",
+      "name": "Ekose Desenli Yün Karışımlı Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W50891Z8",
+      "name": "Rahat Kalıp Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FS16Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60933Z8",
+      "name": "Loose Fit Kapüşonlu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I213Z8",
+      "name": "Loose Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U184Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IT03Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5GF00Z8",
+      "name": "Regular Fit Kareli Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5H503Z8",
+      "name": "Regular Fit Uzun Kollu Süet Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BM01Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60931Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T686Z8",
+      "name": "Relax Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6A901Z8",
+      "name": "Rahat Kalıp Kapüşonlu Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5OO27Z8",
+      "name": "Regular Fit Erkek Dokulu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W55170Z8",
+      "name": "Regular Fit Yün Karışımlı Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I216Z8",
+      "name": "Regular Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6U080Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T988Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KG24Z8",
+      "name": "Regular Fit Ekose Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LQ33Z8",
+      "name": "Çizgili Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JG75Z8",
+      "name": "Regular Fit Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W64954Z8",
+      "name": "Relax Fit Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W55145Z8",
+      "name": "Regular Fit Uzun Kollu Kaşe Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5FN78Z8",
+      "name": "Regular Fit Uzun Kollu Kaşe Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5FR28Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I211Z8",
+      "name": "Regular Fit Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5DE51Z8",
+      "name": "Rahat Kalıp Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W60950Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6T979Z8",
+      "name": "Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6H838Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W4KA92Z8",
+      "name": "Regular Fit Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W54725Z8",
+      "name": "Regular Fit Uzun Kollu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5DE54Z8",
+      "name": "Rahat Kalıp Uzun Kollu Kadife Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5AB83Z8",
+      "name": "Rahat Kalıp Ekose Yün Karışımlı Erkek Oduncu Gömlek Ceket\n",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5DE52Z8",
+      "name": "Rahat Kalıp Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W59859Z8",
+      "name": "Rahat Kalıp Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W4KA94Z8",
+      "name": "Regular Fit Uzun Kollu Ekose Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6JP33Z8",
+      "name": "Loose Fit Erkek Gabardin Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6ID38Z8",
+      "name": "Rahat Kalıp Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S68793Z8",
+      "name": "Regular Fit Erkek Kaşe Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S63573Z8",
+      "name": "Loose Fit Gabardin Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S55716Z8",
+      "name": "Regular Fit Uzun Kollu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5LP39Z8",
+      "name": "Regular Fit Ekose Yün Karışımlı Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S55669Z8",
+      "name": "Regular Fit Uzun Kollu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5AJ50Z8",
+      "name": "Regular Fit Uzun Kollu Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W59857Z8",
+      "name": "İçi Pelüş Ekose Erkek Oduncu Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5HK31Z8",
+      "name": " Rahat Kalıp Ekose Erkek Pelüş Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5BD86Z8",
+      "name": "Regular Fit Kaşe Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6QP50Z8",
+      "name": "Relax Fit Nakışlı Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S69918Z8",
+      "name": "Regular Fit Erkek Gömlek Ceket",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DE65Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6D064Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FF37Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6B281Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W64820Z8",
+      "name": "Regular Fit Kolej Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52332Z8",
+      "name": "Büyük Beden Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FF32Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W63022Z8",
+      "name": "Slim Fit Ceket Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W65173Z8",
+      "name": "Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KA31Z8",
+      "name": "Kapüşonlu Nakışlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5CL87Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y673Z8",
+      "name": "Polo Yaka Fitilli Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6D571Z8",
+      "name": "V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6CP86Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6L523Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5AA60Z8",
+      "name": "Büyük Beden Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FF34Z8",
+      "name": "Regular Fit Kolej Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6K344Z8",
+      "name": "Relax Fit V Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6E170Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C385Z8",
+      "name": "Regular Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6B555Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EI84Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BM75Z8",
+      "name": "V Yaka Baklava Desenli Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6ER81Z8",
+      "name": "V Yaka Desenli Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EY13Z8",
+      "name": "V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W66967Z8",
+      "name": "Standart Kalıp Baklava Desenli Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I559Z8",
+      "name": "Ceket Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KA32Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KI76Z8",
+      "name": "Kapüşonlu Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6Y672Z8",
+      "name": "Regular Fit Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6F087Z8",
+      "name": "V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6GH00Z8",
+      "name": "V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C018Z8",
+      "name": "Standart Kalıp Polo Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6BN97Z8",
+      "name": "V Yaka Desenli Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LB31Z8",
+      "name": "Regular Fit Çizgili Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6A372Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I706Z8",
+      "name": "V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FF31Z8",
+      "name": "Regular Fit Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6FC30Z8",
+      "name": "Dik Yaka Kadife Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6IJ24Z8",
+      "name": "Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7F397Z8",
+      "name": "Regular Fit Dik Yaka Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W62607Z8",
+      "name": "Yün Karışımlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5DS29Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I777Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W64817Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W57752Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I707Z8",
+      "name": "Regular Fit Gömlek Yaka Erkek Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JO57Z8",
+      "name": "Loose Fit V Yaka Erkek Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KC33Z8",
+      "name": "Erkek Kadife Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LD05Z8",
+      "name": "V Yaka Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EQ98Z8",
+      "name": "Regular Fit Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I778Z8",
+      "name": "Regular Fit Şal Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6J899Z8",
+      "name": "Regular Fit Ceket Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LN06Z8",
+      "name": "Gömlek Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7GE04Z8",
+      "name": "Regular Fit Kapüşonlu Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7PS61Z8",
+      "name": "V Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KJ36Z8",
+      "name": "V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KR61Z8",
+      "name": "V Yaka Desenli Triko Süveter",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EE69Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5CL89Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52934Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LQ16Z8",
+      "name": "Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W67586Z8",
+      "name": "Slim Fit Ceket Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I685Z8",
+      "name": "Regular Fit Kapüşonlu Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I493Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6EI82Z8",
+      "name": "Regular Fit Ceket Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5LY73Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52336Z8",
+      "name": "Standart Kalıp Kolej Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7GB41Z8",
+      "name": "Regular Fit Kolej Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LQ35Z8",
+      "name": "Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7D397Z8",
+      "name": "Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7J028Z8",
+      "name": "Polo Yaka Yün Karışımlı Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LQ18Z8",
+      "name": "Dik Yaka Nakışlı Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W65336Z8",
+      "name": "Polo Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I426Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W67218Z8",
+      "name": "Regular Fit Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6C555Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7I481Z8",
+      "name": "Regular Fit V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7GB40Z8",
+      "name": "Dik Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W7GB53Z8",
+      "name": "Polo Yaka Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W5AC48Z8",
+      "name": "Standart Kalıp Polo Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W63621Z8",
+      "name": "Standart Kalıp Baklava Desenli Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6JL52Z8",
+      "name": "Balıkçı Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52333Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6KJ96Z8",
+      "name": "Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6LC31Z8",
+      "name": "Baklava Desenli Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W54936Z8",
+      "name": "Standart Kalıp Yün Karışımlı Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6N365Z8",
+      "name": "Standart Kalıp Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S5LT84Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W51806Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6O750Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S54523Z8",
+      "name": "Standart Kalıp Dik Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52988Z8",
+      "name": "Standart Kalıp Kolej Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W52281Z8",
+      "name": "Kapüşonlu Uzun Kollu Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6K879Z8",
+      "name": "Standart Kalıp V Yaka Erkek Triko Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6A118Z8",
+      "name": "V Yaka Erkek Hırka",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "W6DF08Z8",
+      "name": "Dik Yaka Erkek Pelüş Mont",
+      "reason": "outside fixed taxonomy or pack"
+    },
+    {
+      "reference": "S6I611Z8",
+      "name": "Rahat Kalıp Kapüşonlu Erkek Mont",
+      "reason": "outside fixed taxonomy or pack"
+    }
+  ],
+  "failures": [
+    {
+      "stage": "detail",
+      "reference": "W7J123Z8",
+      "url": "https://www.lcw.com/lcw-classic-kahverengi-kadife-duz-standart-regular-erkek-gomlek-o-5630765",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W6I759Z8",
+      "url": "https://www.lcw.com/regular-fit-erkek-kargo-pantolon-siyah-o-5409197",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7I295Z8",
+      "url": "https://www.lcw.com/regular-fit-erkek-jogger-esofman-alti-siyah-o-5433581",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7HF60Z8",
+      "url": "https://www.lcw.com/100-pamuklu-kadin-tisort-beyaz-o-5661488",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7Y791Z8",
+      "url": "https://www.lcw.com/cin-dugmeli-kadin-gomlek-beyaz-o-5643735",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7MN03Z8",
+      "url": "https://www.lcw.com/lcw-everyday-kahverengi-dalgic-kumasi-leopar-standart-regular-genis-paca-kadin-pantolon-o-5674939",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7MO83Z8",
+      "url": "https://www.lcw.com/xside-murdum-dalgic-kumasi-duz-oversize-kadin-sweatshirt-o-5675285",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7C297Z8",
+      "url": "https://www.lcw.com/lcw-everyday-kahverengi-dalgic-kumasi-baskili-oversize-kadin-sweatshirt-tunik-o-5686220",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7MN00Z8",
+      "url": "https://www.lcw.com/lcw-everyday-kahverengi-dalgic-kumasi-leopar-oversize-kadin-sweatshirt-tunik-o-5675255",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7J253Z8",
+      "url": "https://www.lcw.com/southblue-lacivert-jakar-ekose-dar-slim-erkek-gomlek-o-5682941",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7K206Z8",
+      "url": "https://www.lcw.com/southblue-beyaz-duz-dar-slim-erkek-gomlek-o-5685513",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7N410Z8",
+      "url": "https://www.lcw.com/regular-fit-armurlu-erkek-gomlek-kahverengi-o-5539919",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7I447Z8",
+      "url": "https://www.lcw.com/xside-kahverengi-duz-standart-regular-duz-paca-erkek-kargo-pantolon-o-5462958",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7VI82Z8",
+      "url": "https://www.lcw.com/xside-yesil-duz-standart-regular-lastikli-paca-erkek-kargo-pantolon-o-5687119",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7C112Z8",
+      "url": "https://www.lcw.com/standart-kalip-erkek-pantolon-siyah-o-5566364",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "S7L266Z8",
+      "url": "https://www.lcw.com/regular-fit-erkek-pantolon-beyaz-o-5532677",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7I292Z8",
+      "url": "https://www.lcw.com/regular-fit-erkek-jogger-esofman-alti-haki-o-5433698",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    },
+    {
+      "stage": "detail",
+      "reference": "W7PH73Z8",
+      "url": "https://www.lcw.com/lcw-vision-siyah-3-iplik-cizgili-standart-regular-erkek-sweatshirt-o-5689181",
+      "error": "Product identity/colour mismatch; using original listing evidence only."
+    }
+  ],
+  "duplicate_photo_aliases": [
+    {
+      "photo_id": "lcw_w4kj88z8_cb79117fd7",
+      "duplicate_of": "lcw_w4kj88z8_bacb0c3b05",
+      "product_id": "lcw_w4kj88z8"
+    },
+    {
+      "photo_id": "lcw_w4kj88z8_d8ca1fc637",
+      "duplicate_of": "lcw_w4kj88z8_974a6df7a6",
+      "product_id": "lcw_w4kj88z8"
+    },
+    {
+      "photo_id": "lcw_s6f725z8_c7005efe4b",
+      "duplicate_of": "lcw_s6f725z8_8eb61ba0f6",
+      "product_id": "lcw_s6f725z8"
+    },
+    {
+      "photo_id": "lcw_w6y910z8_84f56108ef",
+      "duplicate_of": "lcw_w6y910z8_02279155fa",
+      "product_id": "lcw_w6y910z8"
+    },
+    {
+      "photo_id": "lcw_w6y909z8_986d8cf0eb",
+      "duplicate_of": "lcw_w6y909z8_4ce742e12d",
+      "product_id": "lcw_w6y909z8"
+    },
+    {
+      "photo_id": "lcw_w4m078z8_c0d6840727",
+      "duplicate_of": "lcw_w4m078z8_7267933a52",
+      "product_id": "lcw_w4m078z8"
+    }
+  ],
+  "max_images_per_model": 4,
+  "max_products": null,
+  "pass_candidate_models": 899,
+  "validation": {
+    "checked_at": "2026-11-29T03:48:13.399322+00:00",
+    "passed": true,
+    "products": 7766,
+    "photos": 30805,
+    "verified_images": 30805,
+    "pending_images": 0,
+    "active_image_bytes": 727025553,
+    "max_photos_per_product": 4,
+    "products_without_photos": 0,
+    "composition_known": 7717,
+    "detail_verified": 7748,
+    "counts": {
+      "trousers": 2314,
+      "tshirt": 1355,
+      "sweatshirt": 1198,
+      "sweatpants": 603,
+      "shirt": 1431,
+      "sweater": 865
+    },
+    "all_catalogues_complete": true,
+    "duplicate_product_photo_bytes": 0,
+    "unique_image_hashes": 30667,
+    "shared_image_groups": 137,
+    "shared_frame_type_groups": 6,
+    "identical_gallery_group_count": 26,
+    "cross_product_duplicate_groups": [
+      [
+        {
+          "photo_id": "lcw_s60370z8_647951c74b",
+          "product_id": "lcw_s60370z8"
+        },
+        {
+          "photo_id": "lcw_s7m748z8_2c9e7a1adc",
+          "product_id": "lcw_s7m748z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s60370z8_7e817936f6",
+          "product_id": "lcw_s60370z8"
+        },
+        {
+          "photo_id": "lcw_s7m748z8_6fe83bb4ca",
+          "product_id": "lcw_s7m748z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s60370z8_a201fe2061",
+          "product_id": "lcw_s60370z8"
+        },
+        {
+          "photo_id": "lcw_s7m748z8_dd023bb1bb",
+          "product_id": "lcw_s7m748z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s60370z8_f78a84c9f4",
+          "product_id": "lcw_s60370z8"
+        },
+        {
+          "photo_id": "lcw_s7m748z8_e74347c20b",
+          "product_id": "lcw_s7m748z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s61986z8_9854c2e382",
+          "product_id": "lcw_s61986z8"
+        },
+        {
+          "photo_id": "lcw_w62275z8_92b8c2a9c3",
+          "product_id": "lcw_w62275z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s61986z8_a13f3cf53e",
+          "product_id": "lcw_s61986z8"
+        },
+        {
+          "photo_id": "lcw_w62275z8_c0ea8fa3b3",
+          "product_id": "lcw_w62275z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s61986z8_bee9ab9ee4",
+          "product_id": "lcw_s61986z8"
+        },
+        {
+          "photo_id": "lcw_w62275z8_4980bad73b",
+          "product_id": "lcw_w62275z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6c225z8_105aa7a575",
+          "product_id": "lcw_s6c225z8"
+        },
+        {
+          "photo_id": "lcw_w6o515z8_73721ee304",
+          "product_id": "lcw_w6o515z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6c225z8_cb7eb9473d",
+          "product_id": "lcw_s6c225z8"
+        },
+        {
+          "photo_id": "lcw_w6o515z8_9c78c883eb",
+          "product_id": "lcw_w6o515z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6c225z8_e055e90d71",
+          "product_id": "lcw_s6c225z8"
+        },
+        {
+          "photo_id": "lcw_w6o515z8_dfe9229fdc",
+          "product_id": "lcw_w6o515z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6c225z8_e160ea8d88",
+          "product_id": "lcw_s6c225z8"
+        },
+        {
+          "photo_id": "lcw_w6o515z8_b751b35ef7",
+          "product_id": "lcw_w6o515z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6cs49z8_64f08aac4b",
+          "product_id": "lcw_s6cs49z8"
+        },
+        {
+          "photo_id": "lcw_w5ee73z8_1ff7b3493b",
+          "product_id": "lcw_w5ee73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6cs49z8_71f5c7b2d8",
+          "product_id": "lcw_s6cs49z8"
+        },
+        {
+          "photo_id": "lcw_w5ee73z8_0ba10e0961",
+          "product_id": "lcw_w5ee73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6cs49z8_b8d0ae76e7",
+          "product_id": "lcw_s6cs49z8"
+        },
+        {
+          "photo_id": "lcw_w5ee73z8_a6502e1f25",
+          "product_id": "lcw_w5ee73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6cs49z8_ca67536b35",
+          "product_id": "lcw_s6cs49z8"
+        },
+        {
+          "photo_id": "lcw_w5ee73z8_ae0f6af4ef",
+          "product_id": "lcw_w5ee73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6dq61z8_3abcf24a7e",
+          "product_id": "lcw_s6dq61z8"
+        },
+        {
+          "photo_id": "lcw_w5ek39z8_4e9b3912c7",
+          "product_id": "lcw_w5ek39z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6dq61z8_6b229747de",
+          "product_id": "lcw_s6dq61z8"
+        },
+        {
+          "photo_id": "lcw_w5ek39z8_0b065fe08f",
+          "product_id": "lcw_w5ek39z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6dq61z8_6dbffde7a8",
+          "product_id": "lcw_s6dq61z8"
+        },
+        {
+          "photo_id": "lcw_w5ek39z8_3b4d55d76f",
+          "product_id": "lcw_w5ek39z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6dq61z8_febbc5d54a",
+          "product_id": "lcw_s6dq61z8"
+        },
+        {
+          "photo_id": "lcw_w5ek39z8_0b4e043eaa",
+          "product_id": "lcw_w5ek39z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l445z8_1e7b901457",
+          "product_id": "lcw_s6l445z8"
+        },
+        {
+          "photo_id": "lcw_w5dt32z8_c0520acc0f",
+          "product_id": "lcw_w5dt32z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l445z8_9f477a4d3e",
+          "product_id": "lcw_s6l445z8"
+        },
+        {
+          "photo_id": "lcw_w5dt32z8_75a0c84887",
+          "product_id": "lcw_w5dt32z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l445z8_e2d6dfeef0",
+          "product_id": "lcw_s6l445z8"
+        },
+        {
+          "photo_id": "lcw_w5dt32z8_021ff9e22b",
+          "product_id": "lcw_w5dt32z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l445z8_f203bb0e2d",
+          "product_id": "lcw_s6l445z8"
+        },
+        {
+          "photo_id": "lcw_w5dt32z8_517ad102e5",
+          "product_id": "lcw_w5dt32z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_52e6bfbc8f",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_6047194731",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_6fdf7bcecb",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_7ecf247b15",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_bb036ed080",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_226423072c",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_bb37d3e348",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nu99z8_30d3493526",
+          "product_id": "lcw_w5nu99z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6m432z8_6cb9d5d944",
+          "product_id": "lcw_s6m432z8"
+        },
+        {
+          "photo_id": "lcw_w5l220z8_2896f45dea",
+          "product_id": "lcw_w5l220z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6p825z8_3e1893287f",
+          "product_id": "lcw_s6p825z8"
+        },
+        {
+          "photo_id": "lcw_s6re17z8_da54114949",
+          "product_id": "lcw_s6re17z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6ra22z8_0f520e3154",
+          "product_id": "lcw_s6ra22z8"
+        },
+        {
+          "photo_id": "lcw_s6ra23z8_8669b80bfe",
+          "product_id": "lcw_s6ra23z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w41250z8_18b0d0753b",
+          "product_id": "lcw_w41250z8"
+        },
+        {
+          "photo_id": "lcw_w50806z8_96d61b4b02",
+          "product_id": "lcw_w50806z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w41250z8_e55c86249d",
+          "product_id": "lcw_w41250z8"
+        },
+        {
+          "photo_id": "lcw_w50806z8_ebe952fbdd",
+          "product_id": "lcw_w50806z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w42313z8_0c53cb7833",
+          "product_id": "lcw_w42313z8"
+        },
+        {
+          "photo_id": "lcw_w58636z8_6796f8caf3",
+          "product_id": "lcw_w58636z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w42313z8_14b7094afc",
+          "product_id": "lcw_w42313z8"
+        },
+        {
+          "photo_id": "lcw_w58636z8_17107a88f0",
+          "product_id": "lcw_w58636z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w42313z8_e3a6e5a97b",
+          "product_id": "lcw_w42313z8"
+        },
+        {
+          "photo_id": "lcw_w58636z8_7c00ac8fa7",
+          "product_id": "lcw_w58636z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w42313z8_f327db8326",
+          "product_id": "lcw_w42313z8"
+        },
+        {
+          "photo_id": "lcw_w58636z8_97691978e0",
+          "product_id": "lcw_w58636z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w54341z8_5404978f97",
+          "product_id": "lcw_w54341z8"
+        },
+        {
+          "photo_id": "lcw_w63378z8_155a41807a",
+          "product_id": "lcw_w63378z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w54341z8_63d0782343",
+          "product_id": "lcw_w54341z8"
+        },
+        {
+          "photo_id": "lcw_w63378z8_6ce4d9597c",
+          "product_id": "lcw_w63378z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w54341z8_8f6aa05aa8",
+          "product_id": "lcw_w54341z8"
+        },
+        {
+          "photo_id": "lcw_w63378z8_03ca8c1fb0",
+          "product_id": "lcw_w63378z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w54341z8_d0e37a5722",
+          "product_id": "lcw_w54341z8"
+        },
+        {
+          "photo_id": "lcw_w63378z8_44ae05faf4",
+          "product_id": "lcw_w63378z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57040z8_83f5fd5eaa",
+          "product_id": "lcw_w57040z8"
+        },
+        {
+          "photo_id": "lcw_w6h197z8_54c97b8d00",
+          "product_id": "lcw_w6h197z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57040z8_a3f33d5ec9",
+          "product_id": "lcw_w57040z8"
+        },
+        {
+          "photo_id": "lcw_w6h197z8_46c28f863d",
+          "product_id": "lcw_w6h197z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57040z8_bfec2fedd1",
+          "product_id": "lcw_w57040z8"
+        },
+        {
+          "photo_id": "lcw_w6h197z8_a382979fab",
+          "product_id": "lcw_w6h197z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57040z8_c95bd6010d",
+          "product_id": "lcw_w57040z8"
+        },
+        {
+          "photo_id": "lcw_w6h197z8_bdac6cccf9",
+          "product_id": "lcw_w6h197z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57288z8_7709d0ecd6",
+          "product_id": "lcw_w57288z8"
+        },
+        {
+          "photo_id": "lcw_w6h198z8_10ca3b49c2",
+          "product_id": "lcw_w6h198z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57288z8_a72ed49390",
+          "product_id": "lcw_w57288z8"
+        },
+        {
+          "photo_id": "lcw_w6h198z8_3d269ee3af",
+          "product_id": "lcw_w6h198z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57288z8_c7e88b9d0b",
+          "product_id": "lcw_w57288z8"
+        },
+        {
+          "photo_id": "lcw_w6h198z8_e58b0a221c",
+          "product_id": "lcw_w6h198z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57288z8_dbd282a59c",
+          "product_id": "lcw_w57288z8"
+        },
+        {
+          "photo_id": "lcw_w6h198z8_4304293968",
+          "product_id": "lcw_w6h198z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57921z8_542da9c628",
+          "product_id": "lcw_w57921z8"
+        },
+        {
+          "photo_id": "lcw_w5lo12z8_78a2f75e0e",
+          "product_id": "lcw_w5lo12z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57921z8_8e72a68f55",
+          "product_id": "lcw_w57921z8"
+        },
+        {
+          "photo_id": "lcw_w5lo12z8_67f628772b",
+          "product_id": "lcw_w5lo12z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57921z8_ac76bb290a",
+          "product_id": "lcw_w57921z8"
+        },
+        {
+          "photo_id": "lcw_w5lo12z8_14aa0183df",
+          "product_id": "lcw_w5lo12z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w57921z8_fa447bc6c7",
+          "product_id": "lcw_w57921z8"
+        },
+        {
+          "photo_id": "lcw_w5lo12z8_8be8642d70",
+          "product_id": "lcw_w5lo12z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w59381z8_233eeeb47b",
+          "product_id": "lcw_w59381z8"
+        },
+        {
+          "photo_id": "lcw_w5ll55z8_f3d8c79678",
+          "product_id": "lcw_w5ll55z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w59381z8_c4d76f9009",
+          "product_id": "lcw_w59381z8"
+        },
+        {
+          "photo_id": "lcw_w5ll55z8_4a8362c3c3",
+          "product_id": "lcw_w5ll55z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w59381z8_fe821df5c0",
+          "product_id": "lcw_w59381z8"
+        },
+        {
+          "photo_id": "lcw_w5ll55z8_e70d8d9508",
+          "product_id": "lcw_w5ll55z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5bj46z8_6c4410d332",
+          "product_id": "lcw_w5bj46z8"
+        },
+        {
+          "photo_id": "lcw_w6cb48z8_fda0a27075",
+          "product_id": "lcw_w6cb48z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5bj66z8_0035da48b0",
+          "product_id": "lcw_w5bj66z8"
+        },
+        {
+          "photo_id": "lcw_w6b446z8_ba0a58f72d",
+          "product_id": "lcw_w6b446z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5bj66z8_0c7b289f57",
+          "product_id": "lcw_w5bj66z8"
+        },
+        {
+          "photo_id": "lcw_w6b446z8_1f6ee72469",
+          "product_id": "lcw_w6b446z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5bj66z8_4c5b2ceb4f",
+          "product_id": "lcw_w5bj66z8"
+        },
+        {
+          "photo_id": "lcw_w6b446z8_6f22bae462",
+          "product_id": "lcw_w6b446z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5bj66z8_f8327ef3bb",
+          "product_id": "lcw_w5bj66z8"
+        },
+        {
+          "photo_id": "lcw_w6b446z8_eb861b0097",
+          "product_id": "lcw_w6b446z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5g931z8_06cf320473",
+          "product_id": "lcw_w5g931z8"
+        },
+        {
+          "photo_id": "lcw_w6p980z8_0fea89f84b",
+          "product_id": "lcw_w6p980z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5gf81z8_3fdd5e514e",
+          "product_id": "lcw_w5gf81z8"
+        },
+        {
+          "photo_id": "lcw_w6m865z8_9a307102a1",
+          "product_id": "lcw_w6m865z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5gf81z8_8ece1d69ed",
+          "product_id": "lcw_w5gf81z8"
+        },
+        {
+          "photo_id": "lcw_w6m865z8_239639f9b9",
+          "product_id": "lcw_w6m865z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5gf81z8_a892c5343e",
+          "product_id": "lcw_w5gf81z8"
+        },
+        {
+          "photo_id": "lcw_w6m865z8_b03fa56bad",
+          "product_id": "lcw_w6m865z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5gf81z8_a915676aa0",
+          "product_id": "lcw_w5gf81z8"
+        },
+        {
+          "photo_id": "lcw_w6m865z8_416393915e",
+          "product_id": "lcw_w6m865z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5ic72z8_0e4b5a3ef6",
+          "product_id": "lcw_w5ic72z8"
+        },
+        {
+          "photo_id": "lcw_w5lp02z8_e656b92db9",
+          "product_id": "lcw_w5lp02z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5ic72z8_232cbadaef",
+          "product_id": "lcw_w5ic72z8"
+        },
+        {
+          "photo_id": "lcw_w5lp02z8_cf288a0fbb",
+          "product_id": "lcw_w5lp02z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5ic72z8_45a89f1121",
+          "product_id": "lcw_w5ic72z8"
+        },
+        {
+          "photo_id": "lcw_w5lp02z8_246f7cabd5",
+          "product_id": "lcw_w5lp02z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5ic72z8_aa95fc0611",
+          "product_id": "lcw_w5ic72z8"
+        },
+        {
+          "photo_id": "lcw_w5lp02z8_da30da495e",
+          "product_id": "lcw_w5lp02z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5jy58z8_30650fcf21",
+          "product_id": "lcw_w5jy58z8"
+        },
+        {
+          "photo_id": "lcw_w6dh81z8_0c76c158ee",
+          "product_id": "lcw_w6dh81z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5jy58z8_d258895bc4",
+          "product_id": "lcw_w5jy58z8"
+        },
+        {
+          "photo_id": "lcw_w6dh81z8_4668c4e9d0",
+          "product_id": "lcw_w6dh81z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5jy58z8_f783d9ea04",
+          "product_id": "lcw_w5jy58z8"
+        },
+        {
+          "photo_id": "lcw_w6dh81z8_44144115cc",
+          "product_id": "lcw_w6dh81z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5k833z8_b8ab6d5fdb",
+          "product_id": "lcw_w5k833z8"
+        },
+        {
+          "photo_id": "lcw_w6n874z8_97ba6d7761",
+          "product_id": "lcw_w6n874z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l257z8_0c50141aff",
+          "product_id": "lcw_w5l257z8"
+        },
+        {
+          "photo_id": "lcw_w5o286z8_4e1ce73b84",
+          "product_id": "lcw_w5o286z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l257z8_61a89f99a0",
+          "product_id": "lcw_w5l257z8"
+        },
+        {
+          "photo_id": "lcw_w5o286z8_19909fd36f",
+          "product_id": "lcw_w5o286z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l257z8_af87192f62",
+          "product_id": "lcw_w5l257z8"
+        },
+        {
+          "photo_id": "lcw_w5o286z8_794bc2dcbb",
+          "product_id": "lcw_w5o286z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l257z8_b10ff53de6",
+          "product_id": "lcw_w5l257z8"
+        },
+        {
+          "photo_id": "lcw_w5o286z8_5187892ce1",
+          "product_id": "lcw_w5o286z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l260z8_6d7207f8cd",
+          "product_id": "lcw_w5l260z8"
+        },
+        {
+          "photo_id": "lcw_w5o700z8_ca1737e2e5",
+          "product_id": "lcw_w5o700z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l260z8_8aa34cb8e1",
+          "product_id": "lcw_w5l260z8"
+        },
+        {
+          "photo_id": "lcw_w5o700z8_09da02caf2",
+          "product_id": "lcw_w5o700z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l260z8_ad346482e5",
+          "product_id": "lcw_w5l260z8"
+        },
+        {
+          "photo_id": "lcw_w5o700z8_2e44ef25f3",
+          "product_id": "lcw_w5o700z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l260z8_f9b494b41b",
+          "product_id": "lcw_w5l260z8"
+        },
+        {
+          "photo_id": "lcw_w5o700z8_f013c968b3",
+          "product_id": "lcw_w5o700z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l261z8_4b5f96a500",
+          "product_id": "lcw_w5l261z8"
+        },
+        {
+          "photo_id": "lcw_w5oa49z8_d31c7ab3dd",
+          "product_id": "lcw_w5oa49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l261z8_69a73ac890",
+          "product_id": "lcw_w5l261z8"
+        },
+        {
+          "photo_id": "lcw_w5oa49z8_ca2b2ad11d",
+          "product_id": "lcw_w5oa49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l261z8_a0cd55d9c9",
+          "product_id": "lcw_w5l261z8"
+        },
+        {
+          "photo_id": "lcw_w5oa49z8_1a7ae29264",
+          "product_id": "lcw_w5oa49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l261z8_de37f5208a",
+          "product_id": "lcw_w5l261z8"
+        },
+        {
+          "photo_id": "lcw_w5oa49z8_aab026a6ac",
+          "product_id": "lcw_w5oa49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l335z8_0b20cb76fa",
+          "product_id": "lcw_w5l335z8"
+        },
+        {
+          "photo_id": "lcw_w5o702z8_2dd7dbf872",
+          "product_id": "lcw_w5o702z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l335z8_6cd19e76b7",
+          "product_id": "lcw_w5l335z8"
+        },
+        {
+          "photo_id": "lcw_w5o702z8_2d7cf83028",
+          "product_id": "lcw_w5o702z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l335z8_96abfdbc6f",
+          "product_id": "lcw_w5l335z8"
+        },
+        {
+          "photo_id": "lcw_w5o702z8_ddd5816af0",
+          "product_id": "lcw_w5o702z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5l335z8_d0b92ac303",
+          "product_id": "lcw_w5l335z8"
+        },
+        {
+          "photo_id": "lcw_w5o702z8_b8162bc308",
+          "product_id": "lcw_w5o702z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5lk63z8_012f439c27",
+          "product_id": "lcw_w5lk63z8"
+        },
+        {
+          "photo_id": "lcw_w5o533z8_30db1b0cd9",
+          "product_id": "lcw_w5o533z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5lk63z8_11b8dc99a4",
+          "product_id": "lcw_w5lk63z8"
+        },
+        {
+          "photo_id": "lcw_w5o533z8_81e576160c",
+          "product_id": "lcw_w5o533z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5lk63z8_43367a5209",
+          "product_id": "lcw_w5lk63z8"
+        },
+        {
+          "photo_id": "lcw_w5o533z8_d121ef3880",
+          "product_id": "lcw_w5o533z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5lk63z8_c50dadd460",
+          "product_id": "lcw_w5lk63z8"
+        },
+        {
+          "photo_id": "lcw_w5o533z8_69788d56c2",
+          "product_id": "lcw_w5o533z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m440z8_0211d41f24",
+          "product_id": "lcw_w5m440z8"
+        },
+        {
+          "photo_id": "lcw_w6f997z8_b5f058e841",
+          "product_id": "lcw_w6f997z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m440z8_2e048bb9af",
+          "product_id": "lcw_w5m440z8"
+        },
+        {
+          "photo_id": "lcw_w6f997z8_6b4ff41cc4",
+          "product_id": "lcw_w6f997z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m440z8_4eda618504",
+          "product_id": "lcw_w5m440z8"
+        },
+        {
+          "photo_id": "lcw_w6f997z8_823248952a",
+          "product_id": "lcw_w6f997z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m440z8_cd8de3d793",
+          "product_id": "lcw_w5m440z8"
+        },
+        {
+          "photo_id": "lcw_w6f997z8_87cf89a4a3",
+          "product_id": "lcw_w6f997z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m505z8_0bb229f586",
+          "product_id": "lcw_w5m505z8"
+        },
+        {
+          "photo_id": "lcw_w6g272z8_b8b7534db5",
+          "product_id": "lcw_w6g272z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m505z8_236520a3a9",
+          "product_id": "lcw_w5m505z8"
+        },
+        {
+          "photo_id": "lcw_w6g272z8_3782ba6a59",
+          "product_id": "lcw_w6g272z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5m505z8_3e3a55b01e",
+          "product_id": "lcw_w5m505z8"
+        },
+        {
+          "photo_id": "lcw_w6g272z8_06d37a83c6",
+          "product_id": "lcw_w6g272z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5o698z8_12b08af569",
+          "product_id": "lcw_w5o698z8"
+        },
+        {
+          "photo_id": "lcw_w5oo49z8_7603cefbd3",
+          "product_id": "lcw_w5oo49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5o698z8_3e73f6a461",
+          "product_id": "lcw_w5o698z8"
+        },
+        {
+          "photo_id": "lcw_w5oo49z8_9568a059a4",
+          "product_id": "lcw_w5oo49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5o698z8_ada791f5f3",
+          "product_id": "lcw_w5o698z8"
+        },
+        {
+          "photo_id": "lcw_w5oo49z8_950035e188",
+          "product_id": "lcw_w5oo49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5o698z8_f4d44d0b18",
+          "product_id": "lcw_w5o698z8"
+        },
+        {
+          "photo_id": "lcw_w5oo49z8_630f57bf9e",
+          "product_id": "lcw_w5oo49z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5og92z8_66ca8b666f",
+          "product_id": "lcw_w5og92z8"
+        },
+        {
+          "photo_id": "lcw_w5og96z8_f00269e54b",
+          "product_id": "lcw_w5og96z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5og92z8_7bce682167",
+          "product_id": "lcw_w5og92z8"
+        },
+        {
+          "photo_id": "lcw_w5og96z8_2c6bfb6113",
+          "product_id": "lcw_w5og96z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5og92z8_c7dd39688b",
+          "product_id": "lcw_w5og92z8"
+        },
+        {
+          "photo_id": "lcw_w5og96z8_da6a59cb7a",
+          "product_id": "lcw_w5og96z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w5og92z8_d9fba026e8",
+          "product_id": "lcw_w5og92z8"
+        },
+        {
+          "photo_id": "lcw_w5og96z8_91afb11dc6",
+          "product_id": "lcw_w5og96z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6a443z8_0c9dc6e49b",
+          "product_id": "lcw_w6a443z8"
+        },
+        {
+          "photo_id": "lcw_w6fs25z8_f9720b63b3",
+          "product_id": "lcw_w6fs25z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6a443z8_2738eae6f9",
+          "product_id": "lcw_w6a443z8"
+        },
+        {
+          "photo_id": "lcw_w6fs25z8_8e6994b73a",
+          "product_id": "lcw_w6fs25z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6a443z8_55694e1132",
+          "product_id": "lcw_w6a443z8"
+        },
+        {
+          "photo_id": "lcw_w6fs25z8_54f89a3685",
+          "product_id": "lcw_w6fs25z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6a443z8_9aa7afdb72",
+          "product_id": "lcw_w6a443z8"
+        },
+        {
+          "photo_id": "lcw_w6fs25z8_2174cbd77b",
+          "product_id": "lcw_w6fs25z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6a617z8_c3ef89e22e",
+          "product_id": "lcw_w6a617z8"
+        },
+        {
+          "photo_id": "lcw_w6jr43z8_72a380611d",
+          "product_id": "lcw_w6jr43z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6c442z8_09f9a625b1",
+          "product_id": "lcw_w6c442z8"
+        },
+        {
+          "photo_id": "lcw_w6y348z8_b3a24bdcd6",
+          "product_id": "lcw_w6y348z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6c442z8_67da6fa935",
+          "product_id": "lcw_w6c442z8"
+        },
+        {
+          "photo_id": "lcw_w6y348z8_5712a1a640",
+          "product_id": "lcw_w6y348z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6c442z8_c1e2ce74e2",
+          "product_id": "lcw_w6c442z8"
+        },
+        {
+          "photo_id": "lcw_w6y348z8_6beac82283",
+          "product_id": "lcw_w6y348z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6c442z8_c7da2755ad",
+          "product_id": "lcw_w6c442z8"
+        },
+        {
+          "photo_id": "lcw_w6y348z8_65f32023e6",
+          "product_id": "lcw_w6y348z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6cd89z8_73affc4258",
+          "product_id": "lcw_w6cd89z8"
+        },
+        {
+          "photo_id": "lcw_w6t305z8_6652168b3e",
+          "product_id": "lcw_w6t305z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6cd89z8_cd53de8df7",
+          "product_id": "lcw_w6cd89z8"
+        },
+        {
+          "photo_id": "lcw_w6t305z8_7b94bea4a4",
+          "product_id": "lcw_w6t305z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6cd89z8_dfeade16b4",
+          "product_id": "lcw_w6cd89z8"
+        },
+        {
+          "photo_id": "lcw_w6t305z8_a12b2ba4c4",
+          "product_id": "lcw_w6t305z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6dd58z8_3d00f61e41",
+          "product_id": "lcw_w6dd58z8"
+        },
+        {
+          "photo_id": "lcw_w6ik73z8_02c2d770a4",
+          "product_id": "lcw_w6ik73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6dd58z8_7cd251bc75",
+          "product_id": "lcw_w6dd58z8"
+        },
+        {
+          "photo_id": "lcw_w6ik73z8_2d2912ac13",
+          "product_id": "lcw_w6ik73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6dd58z8_bacdcd7745",
+          "product_id": "lcw_w6dd58z8"
+        },
+        {
+          "photo_id": "lcw_w6ik73z8_b27c7fd601",
+          "product_id": "lcw_w6ik73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6dd58z8_eca60df30c",
+          "product_id": "lcw_w6dd58z8"
+        },
+        {
+          "photo_id": "lcw_w6ik73z8_52bc2f9939",
+          "product_id": "lcw_w6ik73z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6du63z8_31306d32ea",
+          "product_id": "lcw_w6du63z8"
+        },
+        {
+          "photo_id": "lcw_w6du64z8_7c83dcb52e",
+          "product_id": "lcw_w6du64z8"
+        },
+        {
+          "photo_id": "lcw_w6fs27z8_bbb83dba53",
+          "product_id": "lcw_w6fs27z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6du69z8_4abe62e767",
+          "product_id": "lcw_w6du69z8"
+        },
+        {
+          "photo_id": "lcw_w6h640z8_aabadbb05f",
+          "product_id": "lcw_w6h640z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6du69z8_62495c84ac",
+          "product_id": "lcw_w6du69z8"
+        },
+        {
+          "photo_id": "lcw_w6h640z8_b7870f7782",
+          "product_id": "lcw_w6h640z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6du69z8_8409efc78d",
+          "product_id": "lcw_w6du69z8"
+        },
+        {
+          "photo_id": "lcw_w6h640z8_3ef304e8a1",
+          "product_id": "lcw_w6h640z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6du69z8_c1093a999f",
+          "product_id": "lcw_w6du69z8"
+        },
+        {
+          "photo_id": "lcw_w6h640z8_6f2282bfe1",
+          "product_id": "lcw_w6h640z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6em05z8_fa437b5352",
+          "product_id": "lcw_w6em05z8"
+        },
+        {
+          "photo_id": "lcw_w6er24z8_70d783ccd4",
+          "product_id": "lcw_w6er24z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6er88z8_c60934d2a3",
+          "product_id": "lcw_w6er88z8"
+        },
+        {
+          "photo_id": "lcw_w6y748z8_6813a311ea",
+          "product_id": "lcw_w6y748z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6go15z8_38f2214b46",
+          "product_id": "lcw_w6go15z8"
+        },
+        {
+          "photo_id": "lcw_w6go18z8_9a86e94549",
+          "product_id": "lcw_w6go18z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6he30z8_7341a3328f",
+          "product_id": "lcw_w6he30z8"
+        },
+        {
+          "photo_id": "lcw_w6kt40z8_c285928d16",
+          "product_id": "lcw_w6kt40z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6he30z8_df171ffef6",
+          "product_id": "lcw_w6he30z8"
+        },
+        {
+          "photo_id": "lcw_w6kt40z8_eefc44f885",
+          "product_id": "lcw_w6kt40z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6hj33z8_7b97c24e74",
+          "product_id": "lcw_w6hj33z8"
+        },
+        {
+          "photo_id": "lcw_w6hj41z8_4202e3d2d0",
+          "product_id": "lcw_w6hj41z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6hq86z8_a766796941",
+          "product_id": "lcw_w6hq86z8"
+        },
+        {
+          "photo_id": "lcw_w6hq87z8_71347dd5e3",
+          "product_id": "lcw_w6hq87z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6o581z8_ed6577bb98",
+          "product_id": "lcw_w6o581z8"
+        },
+        {
+          "photo_id": "lcw_w6y328z8_0e725d1a09",
+          "product_id": "lcw_w6y328z8"
+        }
+      ]
+    ],
+    "identical_gallery_groups": [
+      [
+        "lcw_s60370z8",
+        "lcw_s7m748z8"
+      ],
+      [
+        "lcw_s6c225z8",
+        "lcw_w6o515z8"
+      ],
+      [
+        "lcw_s6cs49z8",
+        "lcw_w5ee73z8"
+      ],
+      [
+        "lcw_s6dq61z8",
+        "lcw_w5ek39z8"
+      ],
+      [
+        "lcw_s6l445z8",
+        "lcw_w5dt32z8"
+      ],
+      [
+        "lcw_w42313z8",
+        "lcw_w58636z8"
+      ],
+      [
+        "lcw_w54341z8",
+        "lcw_w63378z8"
+      ],
+      [
+        "lcw_w57040z8",
+        "lcw_w6h197z8"
+      ],
+      [
+        "lcw_w57288z8",
+        "lcw_w6h198z8"
+      ],
+      [
+        "lcw_w57921z8",
+        "lcw_w5lo12z8"
+      ],
+      [
+        "lcw_w59381z8",
+        "lcw_w5ll55z8"
+      ],
+      [
+        "lcw_w5bj66z8",
+        "lcw_w6b446z8"
+      ],
+      [
+        "lcw_w5gf81z8",
+        "lcw_w6m865z8"
+      ],
+      [
+        "lcw_w5ic72z8",
+        "lcw_w5lp02z8"
+      ],
+      [
+        "lcw_w5l257z8",
+        "lcw_w5o286z8"
+      ],
+      [
+        "lcw_w5l260z8",
+        "lcw_w5o700z8"
+      ],
+      [
+        "lcw_w5l261z8",
+        "lcw_w5oa49z8"
+      ],
+      [
+        "lcw_w5l335z8",
+        "lcw_w5o702z8"
+      ],
+      [
+        "lcw_w5lk63z8",
+        "lcw_w5o533z8"
+      ],
+      [
+        "lcw_w5m440z8",
+        "lcw_w6f997z8"
+      ],
+      [
+        "lcw_w5o698z8",
+        "lcw_w5oo49z8"
+      ],
+      [
+        "lcw_w5og92z8",
+        "lcw_w5og96z8"
+      ],
+      [
+        "lcw_w6a443z8",
+        "lcw_w6fs25z8"
+      ],
+      [
+        "lcw_w6c442z8",
+        "lcw_w6y348z8"
+      ],
+      [
+        "lcw_w6dd58z8",
+        "lcw_w6ik73z8"
+      ],
+      [
+        "lcw_w6du69z8",
+        "lcw_w6h640z8"
+      ]
+    ],
+    "shared_frames_different_garment_types": [
+      [
+        {
+          "photo_id": "lcw_s6l927z8_52e6bfbc8f",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_6047194731",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_6fdf7bcecb",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_7ecf247b15",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_bb036ed080",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nd72z8_226423072c",
+          "product_id": "lcw_w5nd72z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_s6l927z8_bb37d3e348",
+          "product_id": "lcw_s6l927z8"
+        },
+        {
+          "photo_id": "lcw_w5nu99z8_30d3493526",
+          "product_id": "lcw_w5nu99z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6go15z8_38f2214b46",
+          "product_id": "lcw_w6go15z8"
+        },
+        {
+          "photo_id": "lcw_w6go18z8_9a86e94549",
+          "product_id": "lcw_w6go18z8"
+        }
+      ],
+      [
+        {
+          "photo_id": "lcw_w6hj33z8_7b97c24e74",
+          "product_id": "lcw_w6hj33z8"
+        },
+        {
+          "photo_id": "lcw_w6hj41z8_4202e3d2d0",
+          "product_id": "lcw_w6hj41z8"
+        }
+      ]
+    ],
+    "issues": [],
+    "issue_count": 0,
+    "table_hashes": {
+      "scraped_products.csv": "5ddedc75e3598fe936efe3f7af6fe0a7521ec3198f0df9899df96bb839ef9185",
+      "photos.csv": "46234c88b22d2e14cb2a3378ff88d094ef693b823f893700d1a033dfae37bb55",
+      "source_metadata.json": "695804bc84db522e6cdace34cb3d9f0b9910bf003f963886aff50695124daa88"
+    }
+  },
+  "related_types_policy": "Excluded pending optional team taxonomy choice: sweater vests, tank tops, shackets, knitted tunics.",
+  "cleanup": {
+    "unused_files_archived": 6,
+    "archive_path": ".cache/lcw/unused_images/",
+    "active_jpeg_files": 30805
+  }
+}

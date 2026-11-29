@@ -477,7 +477,7 @@ class MangoScraper:
             LOG.warning('Product failed %s: %s', reference, error)
             return None, None
 
-    def run(self, max_products=None, max_images=4, gender=None, download=True, workers=4, prune_views=False):
+    def run(self, max_products=None, max_images=4, gender=None, download=True, workers=4, prune_views=False, checkpoint_every=5):
         candidates, category_reports = self.collect(gender)
         products, photos, provenance, skipped = {}, {}, {}, []
         # Merge existing records on limited runs; never wipe other collected categories.
@@ -540,7 +540,7 @@ class MangoScraper:
                         photos[photo['photo_id']] = photo
                     LOG.info('%s/%s %s %s %s (%s photos)', index, len(todo), row['product_id'],
                              source['gender'], row['scraped_type'], len(photo_rows))
-                if index % 5 == 0 or index == 1:
+                if index % checkpoint_every == 0 or index == 1:
                     checkpoint()
         checkpoint()
         LOG.info('Finished: %s products, %s photos, %s failures', len(products), len(photos), len(self.failures))

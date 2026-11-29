@@ -58,6 +58,13 @@ Desktop.ini
 !/data/raw/images/mango/
 /data/raw/images/mango/*
 !/data/raw/images/mango/*.jpg
+# Approved LC Waikiki collection and audit metadata.
+!/data/raw/lcw/photos.csv
+!/data/raw/lcw/source_metadata.json
+!/data/raw/lcw/collection_report.json
+!/data/raw/images/lcw/
+/data/raw/images/lcw/*
+!/data/raw/images/lcw/*.jpg
 /data/interim/*
 !/data/interim/.gitkeep
 /data/annotations/*
