@@ -1,0 +1,1497 @@
+{
+  "collected_at": "2026-11-29T02:20:26.089969+00:00",
+  "candidate_models": 1789,
+  "products": 1617,
+  "photos": 6392,
+  "downloaded": 6392,
+  "counts": {
+    "women/trousers": 515,
+    "men/trousers": 264,
+    "women/sweater": 217,
+    "men/sweater": 78,
+    "women/shirt": 100,
+    "men/tshirt": 94,
+    "men/shirt": 182,
+    "men/sweatshirt": 36,
+    "women/tshirt": 122,
+    "women/sweatshirt": 9
+  },
+  "categories": [
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/tisort/8e23bdfb",
+      "gender": "women",
+      "expected_type": "tshirt",
+      "catalog": "prendas_she.camisetas_she",
+      "ssr_total_items": 204,
+      "total_items": 204,
+      "total_pages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 4
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/gomlekler-ve-bluzlar/gomlek/f738c04a",
+      "gender": "women",
+      "expected_type": "shirt",
+      "catalog": "prendas_she.camisas_she:Camisas",
+      "ssr_total_items": 122,
+      "total_items": 121,
+      "total_pages": 2,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 21
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/kazaklar-ve-hırkalar/kazak/b4bc95e0",
+      "gender": "women",
+      "expected_type": "sweater",
+      "catalog": "prendas_she.cardigans_she:Jerseis",
+      "ssr_total_items": 300,
+      "total_items": 298,
+      "total_pages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 98
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/kazaklar-ve-hırkalar/sweatshirtler/6a947b5e",
+      "gender": "women",
+      "expected_type": "sweatshirt",
+      "catalog": "prendas_she.cardigans_she:Sudaderas",
+      "ssr_total_items": 9,
+      "total_items": 9,
+      "total_pages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "items": 9
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/pantolon/0bf28b3b",
+      "gender": "women",
+      "expected_type": "trousers",
+      "catalog": "prendas_she.pantalones_she",
+      "ssr_total_items": 497,
+      "total_items": 497,
+      "total_pages": 5,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 100
+        },
+        {
+          "page": 4,
+          "items": 100
+        },
+        {
+          "page": 5,
+          "items": 97
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/kadin/jean/164d8c42",
+      "gender": "women",
+      "expected_type": "trousers",
+      "catalog": "prendas_she.vaqueros_she",
+      "ssr_total_items": 227,
+      "total_items": 227,
+      "total_pages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 27
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/tisort/05a59413",
+      "gender": "men",
+      "expected_type": "tshirt",
+      "catalog": "prendas_he.camisetas_he",
+      "ssr_total_items": 189,
+      "total_items": 189,
+      "total_pages": 2,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 89
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/gomlek/85ceefeb",
+      "gender": "men",
+      "expected_type": "shirt",
+      "catalog": "prendas_he.camisas_he",
+      "ssr_total_items": 298,
+      "total_items": 298,
+      "total_pages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 98
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/hırka-ve-kazak/kazak/6f7ace43",
+      "gender": "men",
+      "expected_type": "sweater",
+      "catalog": "prendas_he.cardigans_he:Jerseys",
+      "ssr_total_items": 129,
+      "total_items": 129,
+      "total_pages": 2,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 29
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/sweatshirt/f0789c5b",
+      "gender": "men",
+      "expected_type": "sweatshirt",
+      "catalog": "prendas_he.sudaderas_he",
+      "ssr_total_items": 64,
+      "total_items": 64,
+      "total_pages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "items": 64
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/pantolon/b126cc9c",
+      "gender": "men",
+      "expected_type": "trousers",
+      "catalog": "prendas_he.pantalones_he",
+      "ssr_total_items": 324,
+      "total_items": 324,
+      "total_pages": 4,
+      "pages": [
+        {
+          "page": 1,
+          "items": 100
+        },
+        {
+          "page": 2,
+          "items": 100
+        },
+        {
+          "page": 3,
+          "items": 100
+        },
+        {
+          "page": 4,
+          "items": 24
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/jean/2402cc2c",
+      "gender": "men",
+      "expected_type": "trousers",
+      "catalog": "prendas_he.tejanos_he",
+      "ssr_total_items": 70,
+      "total_items": 70,
+      "total_pages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "items": 70
+        }
+      ],
+      "coverage_complete": true
+    },
+    {
+      "url": "https://shop.mango.com/tr/tr/c/erkek/pantolon/jogger-tarz/5faaf818",
+      "gender": "men",
+      "expected_type": "sweatpants",
+      "catalog": "prendas_he.pantalones_he:Jogger",
+      "ssr_total_items": 8,
+      "total_items": 8,
+      "total_pages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "items": 8
+        }
+      ],
+      "coverage_complete": true
+    }
+  ],
+  "skipped": [
+    {
+      "reference": "37077793",
+      "name": "Strass taşlı asimetrik bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37027782",
+      "name": "Broş detaylı triko bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37074072",
+      "name": "Kayık yakalı dekoratif düğmeli bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37092937",
+      "name": "Yüksek yaka pamuklu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17056357",
+      "name": "Uzun kollu kristal işlemeli body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37017784",
+      "name": "Dantelli yaka asimetrik bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37097790",
+      "name": "Yarı saydam devore bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37037781",
+      "name": "Parlak perkins yaka bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37079119",
+      "name": "Metal broşlu kayık yaka bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37069124",
+      "name": "Uzun kollu parlak body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37057778",
+      "name": "Dantel detaylı kadife bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47091496",
+      "name": "Kalp yaka body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37039138",
+      "name": "Dekolte yakalı çıtçıtlı body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37029141",
+      "name": "Sırtı açık body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37049139",
+      "name": "Asimetrik drape body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37087781",
+      "name": "Askılı body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37079137",
+      "name": "Uzun kollu dantelli body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37029140",
+      "name": "Sırtı açık body",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37067794",
+      "name": "Süet görünümlü gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37014082",
+      "name": "V yaka büzgülü bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37024088",
+      "name": "Volanlı dantel detaylı bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37072551",
+      "name": "Yarı saydam dokulu şifon bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37075881",
+      "name": "Pamuklu crop bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37037784",
+      "name": "Çoban düğmeli düz kesim bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37062528",
+      "name": "Dantel çiçek desenli bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37004078",
+      "name": "Asimetrik kesimli kareli bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87118652",
+      "name": "İşlemeli polo yaka bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17072905",
+      "name": "Truvakar kollu palmiye desenli bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47081391",
+      "name": "Yarı transparan saten panelli bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37007797",
+      "name": "V yaka ribana bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37007811",
+      "name": "Kısa kollu kırçıllı triko bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37077789",
+      "name": "Düz triko pelerin",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37007806",
+      "name": "Boncuk detaylı kolsuz triko bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37024117",
+      "name": "Ribana asimetrik hırka",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17005835",
+      "name": "Hırka tarzı kazak",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47051450",
+      "name": "Birleşik fularlı hırka",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37058288",
+      "name": "Kazayağı desenli kumaş bermuda",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37026366",
+      "name": "Yünlü takım elbise pantolonu",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37061399",
+      "name": "Orta bel pileli denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091398",
+      "name": "Orta bel pileli denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37042892",
+      "name": "Orta bel düz kesim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37094800",
+      "name": "Orta bel düz kesim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37041377",
+      "name": "Çizgili düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37084077",
+      "name": "Pileli straight fit bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081416",
+      "name": "Düz kesim keten bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091385",
+      "name": "Paçaları dikişsiz denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37054472",
+      "name": "Düz yüksek bel bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081328",
+      "name": "Paçaları dikişsiz denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071466",
+      "name": "Yüksek bel dikişli şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091383",
+      "name": "Kemerli kroşe şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37082528",
+      "name": "Bağ detaylı şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37061376",
+      "name": "Beli büzgülü düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091417",
+      "name": "Dikey çizgili pileli bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051387",
+      "name": "Paçaları dikişsiz denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37092894",
+      "name": "Kareli düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071456",
+      "name": "Dalgalı çizgili triko şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37016370",
+      "name": "Yünlü takım elbise pantolonu",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37021468",
+      "name": "Bağ detaylı düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37041349",
+      "name": "Kapaklı cepli denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051372",
+      "name": "Volan detaylı pamuklu şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081370",
+      "name": "Düz kesimli paçaları püsküllü bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051386",
+      "name": "Dantel detaylı düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051431",
+      "name": "Orta bel düz kesim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37052534",
+      "name": "Zımbalı denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081410",
+      "name": "Toka detaylı denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071335",
+      "name": "Paçaları dikişsiz denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37092892",
+      "name": "Çiçek desenli pileli şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37021348",
+      "name": "Düz denim Bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051348",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37052533",
+      "name": "Strass detaylı denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081369",
+      "name": "Düşük bel düz kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37061489",
+      "name": "Düz kesim çizgili Bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37061446",
+      "name": "Kontrast şeritli mini şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37062554",
+      "name": "Yüksek belli denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37031494",
+      "name": "Çizgili düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37082553",
+      "name": "Yüksek belli denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081351",
+      "name": "Yüksek bel düz kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071358",
+      "name": "Çizgili kroşe şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051329",
+      "name": "Paçaları dikişsiz denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37031352",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37041392",
+      "name": "Kontrast çizgili keten pamuk karışımlı şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37051400",
+      "name": "Orta bel pileli denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37041467",
+      "name": "Dantel detaylı düz kesim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37052527",
+      "name": "Yüksek bel düz kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37041432",
+      "name": "Düz kesim lyocell bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071346",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091332",
+      "name": "Düşük bel düz kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37081366",
+      "name": "Dantel işlemeli pamuklu şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37071470",
+      "name": "Çizgili dantel şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091333",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091344",
+      "name": "Yüksek bel düz kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37094109",
+      "name": "İnce triko şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37095854",
+      "name": "Dikişli düz kesim tayt",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37091345",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87089205",
+      "name": "Taş detaylı pamuklu şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "27067139",
+      "name": "Orta bel çizgili bermuda jort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87078641",
+      "name": "Yüksek belli denim bermuda jort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87058642",
+      "name": "Düz kesim denim rinse wash bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17066356",
+      "name": "Altı fermuarlı tayt",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "27072546",
+      "name": "Orta belli tüvit şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77040383",
+      "name": "Elastik belli pamuklu şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77060372",
+      "name": "Düz kesim triko şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77050282",
+      "name": "Düz denim Bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77060368",
+      "name": "Pensli lyocell Bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77050347",
+      "name": "Dökümlü desenli şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87040604",
+      "name": "Yüksek bel cepli denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87049211",
+      "name": "Düz kroşe şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87079217",
+      "name": "Çizgili keten karışımı bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87098651",
+      "name": "Düz kesim lyocell bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87147147",
+      "name": "%100 keten şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37059122",
+      "name": "İşlemeli kadife şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37049123",
+      "name": "İşleme detaylı şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47051437",
+      "name": "Üzengili tayt",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37049129",
+      "name": "Parlak şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47081436",
+      "name": "Paçaları yırtmaçlı tayt",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37099143",
+      "name": "Orta bel britli şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47022541",
+      "name": "Düz kesim denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47081397",
+      "name": "Ajurlu nakış detaylı şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37011438",
+      "name": "Slim fit pamuklu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "27041301",
+      "name": "2'li pamuklu stretch tişört seti",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37031437",
+      "name": "Slim fit pamuklu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "27081227",
+      "name": "Kareli yün karışımlı gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37087920",
+      "name": "Cepli fitilli kadife gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37092888",
+      "name": "Pamuklu keten regular fit gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37077938",
+      "name": "Cepli yün gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37027901",
+      "name": "Kareli flanel gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37087903",
+      "name": "Cepli yün karışımlı gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37077900",
+      "name": "Kareli yün karışımlı gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37057885",
+      "name": "Regular fit dokulu gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37084404",
+      "name": "Cepli denim gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37077884",
+      "name": "Cepli yün karışımlı gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37037939",
+      "name": "Yün karışımlı cepli regular fit gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37092889",
+      "name": "Pamuk keten karışımlı regular fit gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37084406",
+      "name": "%100 pamuklu denim gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17086726",
+      "name": "Cepli regular kesim gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17041243",
+      "name": "Ajur detaylı pamuklu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17022915",
+      "name": "Ajur detaylı pamuklu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47071408",
+      "name": "Regular fit kareli gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47091422",
+      "name": "%100 pamuklu, regular fit, balıksırtı desenli takım elbise gömleği",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47081322",
+      "name": "Regular kesimli cepli gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47071371",
+      "name": "%100 pamuklu cepli fitilli kadife gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37038276",
+      "name": "İnce triko %100 kaşmir triko bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37056738",
+      "name": "Thermolite® kapitone ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37057898",
+      "name": "Fırçalı görünümlü ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37007917",
+      "name": "Regular kesim flanel gömlek ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37007919",
+      "name": "Fermuarlı palto kumaşı ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "27051258",
+      "name": "Fermuarlı palto kumaşı ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87020639",
+      "name": "Grafik desenli kapüşonlu bluz",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47081349",
+      "name": "Cepli kürk görünümlü ceket",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87089204",
+      "name": "Pamuk keten karışımı bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87037888",
+      "name": "Keten karışımlı bağ detaylı bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87057895",
+      "name": "Gofre kumaş bağcıklı bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87057887",
+      "name": "Düz kesim dökümlü bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87075930",
+      "name": "Bağcıklı denim şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87007899",
+      "name": "Slim fit lyocell keten bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87055924",
+      "name": "İpli pamuklu bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17081220",
+      "name": "Slim fit kot bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17031223",
+      "name": "Slim fit kot bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17071290",
+      "name": "İpli pamuklu bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "87017889",
+      "name": "Keten karışımlı çizgili bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17021261",
+      "name": "%100 pamuk büzgülü ipli bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17012901",
+      "name": "Rahat kesim denim bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17022903",
+      "name": "Keten karışımlı çizgili bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17021227",
+      "name": "Regular fit jean bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17051162",
+      "name": "Dar kesim chino pamuklu bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17061142",
+      "name": "Dar kesim %100 keten bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17062902",
+      "name": "Keten karışımlı elastik belli bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17062923",
+      "name": "Kalıplı triko bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "17081161",
+      "name": "İçi lastik bantlı pamuklu bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "77062532",
+      "name": "Pileli pamuklu bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "37057772",
+      "name": "%100 keten regular fit bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    },
+    {
+      "reference": "47041495",
+      "name": "%100 pamuklu elastik belli bermuda şort",
+      "reason": "outside fixed taxonomy or multipack"
+    }
+  ],
+  "failures": [],
+  "duplicate_photo_aliases": [
+    {
+      "photo_id": "mango_17006364_5d53718c4b",
+      "duplicate_of": "mango_17006364_286af6cdbe",
+      "product_id": "mango_17006364"
+    },
+    {
+      "photo_id": "mango_17006365_7e8a280f0c",
+      "duplicate_of": "mango_17006365_649c9acaef",
+      "product_id": "mango_17006365"
+    },
+    {
+      "photo_id": "mango_17011251_718d8bb339",
+      "duplicate_of": "mango_17011251_6303f2b8c0",
+      "product_id": "mango_17011251"
+    },
+    {
+      "photo_id": "mango_17011251_79a1493dd5",
+      "duplicate_of": "mango_17011251_6303f2b8c0",
+      "product_id": "mango_17011251"
+    },
+    {
+      "photo_id": "mango_17029208_96da6563cd",
+      "duplicate_of": "mango_17029208_6da5a82024",
+      "product_id": "mango_17029208"
+    },
+    {
+      "photo_id": "mango_17029208_eead3fba86",
+      "duplicate_of": "mango_17029208_6da5a82024",
+      "product_id": "mango_17029208"
+    },
+    {
+      "photo_id": "mango_17031159_4782492db1",
+      "duplicate_of": "mango_17031159_07724fff98",
+      "product_id": "mango_17031159"
+    },
+    {
+      "photo_id": "mango_17041220_f43857be77",
+      "duplicate_of": "mango_17041220_d443e0ec24",
+      "product_id": "mango_17041220"
+    },
+    {
+      "photo_id": "mango_17042535_40479879de",
+      "duplicate_of": "mango_17042535_2c51da938f",
+      "product_id": "mango_17042535"
+    },
+    {
+      "photo_id": "mango_17051160_7e9dbff7da",
+      "duplicate_of": "mango_17051160_1b8dcdd00c",
+      "product_id": "mango_17051160"
+    },
+    {
+      "photo_id": "mango_17062900_9d8e9d24ba",
+      "duplicate_of": "mango_17062900_93baa13ca7",
+      "product_id": "mango_17062900"
+    },
+    {
+      "photo_id": "mango_17068266_598c3a9dcb",
+      "duplicate_of": "mango_17068266_2e093cad55",
+      "product_id": "mango_17068266"
+    },
+    {
+      "photo_id": "mango_17076737_c13b6ce154",
+      "duplicate_of": "mango_17076737_545e74b816",
+      "product_id": "mango_17076737"
+    },
+    {
+      "photo_id": "mango_27014103_9516345615",
+      "duplicate_of": "mango_27014103_17a95a8f39",
+      "product_id": "mango_27014103"
+    },
+    {
+      "photo_id": "mango_27021272_d45bc72b3e",
+      "duplicate_of": "mango_27021272_cfa6cf2fb4",
+      "product_id": "mango_27021272"
+    },
+    {
+      "photo_id": "mango_27035932_869afe3217",
+      "duplicate_of": "mango_27035932_24b0d4acd6",
+      "product_id": "mango_27035932"
+    },
+    {
+      "photo_id": "mango_27035932_c75aa29522",
+      "duplicate_of": "mango_27035932_24b0d4acd6",
+      "product_id": "mango_27035932"
+    },
+    {
+      "photo_id": "mango_27051249_ac9ac3866f",
+      "duplicate_of": "mango_27051249_66477e63e9",
+      "product_id": "mango_27051249"
+    },
+    {
+      "photo_id": "mango_27081270_300b9922d2",
+      "duplicate_of": "mango_27081270_17c9a0b634",
+      "product_id": "mango_27081270"
+    },
+    {
+      "photo_id": "mango_77022918_8ba5102cbb",
+      "duplicate_of": "mango_77022918_1f12e1cd71",
+      "product_id": "mango_77022918"
+    },
+    {
+      "photo_id": "mango_77050250_605bde8a65",
+      "duplicate_of": "mango_77050250_2cf5dbd9d2",
+      "product_id": "mango_77050250"
+    },
+    {
+      "photo_id": "mango_87004414_ae67ce8332",
+      "duplicate_of": "mango_87004414_9ac0e66a31",
+      "product_id": "mango_87004414"
+    },
+    {
+      "photo_id": "mango_87005941_67088b82cd",
+      "duplicate_of": "mango_87005941_3cf6e70740",
+      "product_id": "mango_87005941"
+    },
+    {
+      "photo_id": "mango_87007901_e89608aa5d",
+      "duplicate_of": "mango_87007901_166a460641",
+      "product_id": "mango_87007901"
+    },
+    {
+      "photo_id": "mango_87015936_cbc083280a",
+      "duplicate_of": "mango_87015936_804bcb6977",
+      "product_id": "mango_87015936"
+    },
+    {
+      "photo_id": "mango_87015954_b7aee5303a",
+      "duplicate_of": "mango_87015954_80bed73f36",
+      "product_id": "mango_87015954"
+    },
+    {
+      "photo_id": "mango_87015954_f4f361831b",
+      "duplicate_of": "mango_87015954_80bed73f36",
+      "product_id": "mango_87015954"
+    },
+    {
+      "photo_id": "mango_87015954_fe0629b95c",
+      "duplicate_of": "mango_87015954_80bed73f36",
+      "product_id": "mango_87015954"
+    },
+    {
+      "photo_id": "mango_87017718_59bbae3be0",
+      "duplicate_of": "mango_87017718_39988cd511",
+      "product_id": "mango_87017718"
+    },
+    {
+      "photo_id": "mango_87030434_2a119d952f",
+      "duplicate_of": "mango_87030434_04e36da312",
+      "product_id": "mango_87030434"
+    },
+    {
+      "photo_id": "mango_87030454_cf775b7050",
+      "duplicate_of": "mango_87030454_c751ad20f7",
+      "product_id": "mango_87030454"
+    },
+    {
+      "photo_id": "mango_87030455_74b324544b",
+      "duplicate_of": "mango_87030455_08a2d833eb",
+      "product_id": "mango_87030455"
+    },
+    {
+      "photo_id": "mango_87030455_ee770e78de",
+      "duplicate_of": "mango_87030455_08a2d833eb",
+      "product_id": "mango_87030455"
+    },
+    {
+      "photo_id": "mango_87035917_fcce1a4133",
+      "duplicate_of": "mango_87035917_7f41e69796",
+      "product_id": "mango_87035917"
+    },
+    {
+      "photo_id": "mango_87035918_d5cd4a0521",
+      "duplicate_of": "mango_87035918_637051d440",
+      "product_id": "mango_87035918"
+    },
+    {
+      "photo_id": "mango_87038267_edf4448156",
+      "duplicate_of": "mango_87038267_4dfa393507",
+      "product_id": "mango_87038267"
+    },
+    {
+      "photo_id": "mango_87038647_feb2a6782d",
+      "duplicate_of": "mango_87038647_64f1228e42",
+      "product_id": "mango_87038647"
+    },
+    {
+      "photo_id": "mango_87048646_aac64c54a7",
+      "duplicate_of": "mango_87048646_995c8ce3b1",
+      "product_id": "mango_87048646"
+    },
+    {
+      "photo_id": "mango_87050636_fac7a30dff",
+      "duplicate_of": "mango_87050636_08b993f035",
+      "product_id": "mango_87050636"
+    },
+    {
+      "photo_id": "mango_87054410_69e0de3f92",
+      "duplicate_of": "mango_87054410_064ef7e6e5",
+      "product_id": "mango_87054410"
+    },
+    {
+      "photo_id": "mango_87057898_1371c0b8e3",
+      "duplicate_of": "mango_87057898_08cda1ec94",
+      "product_id": "mango_87057898"
+    },
+    {
+      "photo_id": "mango_87065937_cb14fac627",
+      "duplicate_of": "mango_87065937_9231ce81dc",
+      "product_id": "mango_87065937"
+    },
+    {
+      "photo_id": "mango_87068643_a5d258ffdf",
+      "duplicate_of": "mango_87068643_96789ee225",
+      "product_id": "mango_87068643"
+    },
+    {
+      "photo_id": "mango_87074423_c469a3d9f9",
+      "duplicate_of": "mango_87074423_b1136e1b45",
+      "product_id": "mango_87074423"
+    },
+    {
+      "photo_id": "mango_87079204_a8a886dd62",
+      "duplicate_of": "mango_87079204_8d4d83883a",
+      "product_id": "mango_87079204"
+    },
+    {
+      "photo_id": "mango_87087886_ad3a31bd10",
+      "duplicate_of": "mango_87087886_312e945292",
+      "product_id": "mango_87087886"
+    },
+    {
+      "photo_id": "mango_87089211_e2c0d91caa",
+      "duplicate_of": "mango_87089211_c0d9e4bdd9",
+      "product_id": "mango_87089211"
+    },
+    {
+      "photo_id": "mango_87094388_ddb0fc351e",
+      "duplicate_of": "mango_87094388_82aefaca2f",
+      "product_id": "mango_87094388"
+    },
+    {
+      "photo_id": "mango_87097896_734186dbf7",
+      "duplicate_of": "mango_87097896_2eb483a45a",
+      "product_id": "mango_87097896"
+    },
+    {
+      "photo_id": "mango_17031180_c1c4d9c151",
+      "duplicate_of": "mango_17031180_5a1a3c6075",
+      "product_id": "mango_17031180"
+    },
+    {
+      "photo_id": "mango_17031181_e5afea6d67",
+      "duplicate_of": "mango_17031181_08aef1f4c1",
+      "product_id": "mango_17031181"
+    },
+    {
+      "photo_id": "mango_27015943_d5df8e877e",
+      "duplicate_of": "mango_27015943_4a78d44160",
+      "product_id": "mango_27015943"
+    },
+    {
+      "photo_id": "mango_27015943_f94eb805aa",
+      "duplicate_of": "mango_27015943_4a78d44160",
+      "product_id": "mango_27015943"
+    },
+    {
+      "photo_id": "mango_27015944_608e3319ba",
+      "duplicate_of": "mango_27015944_4110b08cc5",
+      "product_id": "mango_27015944"
+    },
+    {
+      "photo_id": "mango_27015944_ca650c2f34",
+      "duplicate_of": "mango_27015944_4110b08cc5",
+      "product_id": "mango_27015944"
+    },
+    {
+      "photo_id": "mango_87005939_8e3d82ef2e",
+      "duplicate_of": "mango_87005939_59725e71be",
+      "product_id": "mango_87005939"
+    },
+    {
+      "photo_id": "mango_87010590_567de6f5aa",
+      "duplicate_of": "mango_87010590_500e013c50",
+      "product_id": "mango_87010590"
+    },
+    {
+      "photo_id": "mango_87010590_ea43652529",
+      "duplicate_of": "mango_87010590_500e013c50",
+      "product_id": "mango_87010590"
+    },
+    {
+      "photo_id": "mango_87010630_43687e7ac7",
+      "duplicate_of": "mango_87010630_1be705cbb4",
+      "product_id": "mango_87010630"
+    },
+    {
+      "photo_id": "mango_87015929_736f585033",
+      "duplicate_of": "mango_87015929_66f3ce1f48",
+      "product_id": "mango_87015929"
+    },
+    {
+      "photo_id": "mango_87020633_cb904515dd",
+      "duplicate_of": "mango_87020633_b14ebfc994",
+      "product_id": "mango_87020633"
+    },
+    {
+      "photo_id": "mango_87025925_c9ef5c13bc",
+      "duplicate_of": "mango_87025925_b4e5254402",
+      "product_id": "mango_87025925"
+    },
+    {
+      "photo_id": "mango_87090612_ad0b9fbc5a",
+      "duplicate_of": "mango_87090612_4a7016f7ec",
+      "product_id": "mango_87090612"
+    }
+  ],
+  "max_images_per_model": 4,
+  "max_products": null,
+  "image_retry": {
+    "attempted": 392,
+    "remaining": 0
+  },
+  "validation": {
+    "all_images_decoded": true,
+    "all_images_rgb_jpeg": true,
+    "max_image_edge": 512,
+    "all_image_hashes_match": true,
+    "duplicate_product_photo_bytes": 0,
+    "active_image_bytes": 127844601,
+    "max_photos_per_product": 4,
+    "unused_images_archived": 116
+  }
+}

@@ -51,6 +51,13 @@ Desktop.ini
 !/data/raw/images/zara/
 /data/raw/images/zara/*
 !/data/raw/images/zara/*.jpg
+# Approved Mango collection and its audit metadata.
+!/data/raw/mango/photos.csv
+!/data/raw/mango/source_metadata.json
+!/data/raw/mango/collection_report.json
+!/data/raw/images/mango/
+/data/raw/images/mango/*
+!/data/raw/images/mango/*.jpg
 /data/interim/*
 !/data/interim/.gitkeep
 /data/annotations/*
