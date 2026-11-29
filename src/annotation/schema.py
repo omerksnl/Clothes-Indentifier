@@ -18,7 +18,7 @@ VOCAB = {
  'fabric_appearance': ['denim','knitted','ribbed','fleece_fuzzy','corduroy','velvet_like','leather_like','shiny_satin_like','smooth','terry','other'] + MISSING,
  'leg_shape': ['straight','tapered','wide','flared','barrel','cuffed','other'] + MISSING,
  'image_view': ['front','back','side','unknown'],
- 'presentation': ['flat_lay','hanger','model','unknown'],
+ 'presentation': ['product_only','flat_lay','hanger','model','mannequin','unknown'],
  'trouser_length': ['full_length', 'cropped'] + MISSING,
  'pleats': ['present', 'absent'] + MISSING,
 }
@@ -69,7 +69,8 @@ VALUES_TR = {
     'straight': 'Düz paça', 'tapered': 'Daralan paça', 'wide': 'Geniş paça',
     'flared': 'İspanyol paça', 'barrel': 'Balon paça (barrel)', 'cuffed': 'Manşetli paça',
     'front': 'Ön', 'back': 'Arka', 'side': 'Yan',
-    'flat_lay': 'Serili', 'hanger': 'Askıda', 'model': 'Model üzerinde',
+    'product_only': 'Tek ürün görseli', 'flat_lay': 'Serili (flat lay)', 'hanger': 'Askıda',
+    'model': 'Kişi üzerinde', 'mannequin': 'Cansız manken üzerinde',
     'full_length': 'Tam boy', 'cropped': 'Kısa boy (crop)',
     'annotated': 'Renk işaretlendi', 'verified': 'Onaylandı',
     'needs_review': 'Tekrar bakılmalı', 'rejected': 'Reddedildi',
@@ -126,6 +127,13 @@ def prepare_tasks(root=ROOT):
     current={}
     for row in labels:
         if row['coords']=='null':current[(row['photo_id'],row['feature'])]=row['label']
+    photo_metadata = {}
+    if (Path(root)/'data/combined/photos.csv').exists():
+        from src.dataset.combined import load_combined
+        joined, curated = load_combined(root)
+        photo_metadata = {row['photo_id']: row for row in joined}
+        for row in curated:
+            current[(row['photo_id'],row['feature'])] = row['label']
     source_titles = {column: TITLES_TR[feature] for feature, column in SOURCE.items()}
     source_titles['product_url'] = TITLES_TR['product_url']
     tasks=[]
@@ -133,6 +141,8 @@ def prepare_tasks(root=ROOT):
         seed={}
         for feature in VOCAB:
             value=current.get((row['photo_id'],feature),row.get(SOURCE.get(feature,''),'unknown'))
+            if feature in {'image_view', 'presentation'} and row['photo_id'] in photo_metadata:
+                value = photo_metadata[row['photo_id']][feature]
             if feature in OPTIONAL_FEATURES and value == 'unknown':
                 continue
             values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]

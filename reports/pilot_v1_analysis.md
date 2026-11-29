@@ -1,5 +1,10 @@
 # Pilot v1 eğitim analizi
 
+Bu rapor 26 Kasım pilotuna ait. Kullanılan veri sürümü
+`data/snapshots/pilot_v1/` altında arşivlendi. 29 Kasım tablo düzenlemesinin
+etiket kapsamı ve eğitim başlıkları [veri rehberinde](../docs/data_labeling.md)
+açıklanıyor.
+
 Bu çalışma, EfficientNetV2-S ile kıyafet özelliklerinin öğrenilebildiğini sınayan
 küçük bir pilot. Çıkan yüzdeler genel kullanım başarısını göstermek için yetersiz.
 Test, aynı markanın benzer ürün fotoğraflarından oluşuyor. Bazı özelliklerde tek

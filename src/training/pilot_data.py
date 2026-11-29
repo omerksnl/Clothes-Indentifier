@@ -9,9 +9,10 @@ from pathlib import Path
 from statistics import median
 
 from src.annotation.schema import ROOT, VOCAB, read_csv
+from src.dataset.combined import load_combined
 
 MISSING = {'unknown', 'not_visible', 'not_applicable'}
-FEATURES = [feature for feature in VOCAB if feature != 'decoration']
+FEATURES = [feature for feature in VOCAB if feature not in {'decoration', 'fit', 'image_view', 'presentation'}]
 CLASSES = {feature: [value for value in VOCAB[feature] if value not in MISSING] for feature in FEATURES}
 DECORATIONS = [value for value in VOCAB['decoration'] if value not in MISSING]
 
@@ -42,8 +43,9 @@ def color_targets(rows, strict):
     for row in selected:
         if row['label'] in MISSING:
             continue
-        value = json.loads(row['label'])
-        priorities[value['priority']].append(value['rgb'])
+        values = json.loads(row['label'])
+        for value in values if isinstance(values, list) else [values]:
+            priorities[value['priority']].append(value['rgb'])
     if sorted(priorities) != list(range(1, len(priorities) + 1)):
         return {}, False
     colors = {priority: [median(rgb[channel] for rgb in samples) / 255 for channel in range(3)]
@@ -53,8 +55,7 @@ def color_targets(rows, strict):
 
 def prepare_dataset(root=ROOT, seed=423, use_ai=True, ai_weight=0.35):
     root = Path(root)
-    products = read_csv(root / 'data/combined/products.csv')
-    labels = read_csv(root / 'data/combined/labels.csv')
+    products, labels = load_combined(root)
     grouped = defaultdict(list)
     for row in labels:
         grouped[row['photo_id']].append(row)
@@ -77,7 +78,7 @@ def prepare_dataset(root=ROOT, seed=423, use_ai=True, ai_weight=0.35):
         photo = product['photo_id']
         image = root / product['image_path']
         image_hash = hashlib.sha256(image.read_bytes()).hexdigest()
-        for key in (('product', product['product_id']), ('image', image_hash)):
+        for key in (('product', product['source'], product['product_id']), ('image', image_hash)):
             if key in keys:
                 parent[find(photo)] = find(keys[key])
             keys[key] = photo
@@ -121,14 +122,17 @@ def prepare_dataset(root=ROOT, seed=423, use_ai=True, ai_weight=0.35):
         colors, color_known = color_targets(rows, strict=split != 'train')
         records.append({
             'photo_id': photo, 'product_id': product['product_id'], 'image_path': product['image_path'],
+            'target_bbox': json.loads(product.get('target_bbox', 'null')),
             'group': find(photo), 'split': split, 'annotator': product['annotator'],
             'targets': targets, 'weights': weights, 'colors': colors, 'color_known': color_known,
             'color_weight': ai_weight if is_ai else 0.5 if any(
                 row['feature'] == 'color' and row['status'] == 'needs_review' for row in rows) else 1.0,
         })
     signature = hashlib.sha256()
-    for path in ('data/combined/products.csv', 'data/combined/labels.csv'):
-        signature.update((root / path).read_bytes())
+    for name in ('products.csv', 'labels.csv', 'photos.csv', 'product_labels.csv', 'regions.csv'):
+        path = root / 'data/combined' / name
+        if path.exists():
+            signature.update(path.read_bytes().replace(b'\r\n', b'\n'))
     return records, {'dataset_sha256': signature.hexdigest(), 'seed': seed,
                      'classes': CLASSES, 'decorations': DECORATIONS,
                      'split_counts': dict(Counter(record['split'] for record in records))}

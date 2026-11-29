@@ -155,13 +155,22 @@ Unknown, invisible, inapplicable and conflicting targets are masked. AI training
 labels have weight 0.35. Missing verified test classes and attributes are listed
 in the coverage report. In particular, the current human test set cannot measure
 shirt or sweater recognition. This pilot predicts image-level attributes and RGB
-colors. Region boxes are displayed for inspection. Material percentages stay in
-the source metadata. Fit labels mostly come from retailer descriptions.
+colors. Region boxes are displayed for inspection. Fit and material composition
+are product metadata. Photo angle and presentation are photo metadata. These
+metadata fields are excluded from the visual CNN heads in the current schema.
+Single-class validation heads are reported separately and do not contribute to
+checkpoint selection.
 
 The notebook includes learning curves, per-attribute metrics, a garment confusion
 matrix, photo upload inference and a results ZIP. Keep the same run name/settings
 to resume, or choose a new run name for a human-only comparison. Local dependencies
 are listed in `requirements-training.txt`.
+
+The current product/photo/attribute/region tables and the labeling method are
+documented in [the data guide](docs/data_labeling.md). The original pilot-v1
+combined tables are archived in `data/snapshots/pilot_v1/`. Current photo metadata
+uses the separate `product_only`, `flat_lay`, `hanger`, `model` and `mannequin`
+presentation values. Human and AI origins remain available for every annotation.
 
 ## Working conventions
 

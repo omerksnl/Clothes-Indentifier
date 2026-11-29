@@ -1,0 +1,26 @@
+{
+  "created_date": "2026-11-26",
+  "products": 266,
+  "label_rows": 4660,
+  "products_by_annotator": {
+    "human": 107,
+    "ai": 159
+  },
+  "label_rows_by_annotator": {
+    "human": 1702,
+    "ai": 2958
+  },
+  "sources": [
+    {
+      "path": "data/annotations/submissions/shared/team_20261105/labels.csv",
+      "sha256": "64c8cf4825323f73d7c33c458e64fa0db96fab7b732bfa3ddad020fccd746016"
+    },
+    {
+      "path": "data/annotations/submissions/openai/openai-labeling-v2/labels.csv",
+      "sha256": "b01ad6e9c41fdc828f855b7245ebd47280cf95dbe10fe91eca11a5a28b480306"
+    }
+  ],
+  "images": "Use products.csv image_path to locate the tracked images.",
+  "source_attributes": "products.csv retains retailer metadata. Reviewed values and geometry are in labels.csv, joined by photo_id.",
+  "review_status": "Preserved from the original deliveries. AI labels require review."
+}

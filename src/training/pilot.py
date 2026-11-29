@@ -41,6 +41,10 @@ class ClothingDataset(Dataset):
     def __getitem__(self, index):
         record = self.records[index]
         with Image.open(self.root / record['image_path']) as image:
+            if record.get('target_bbox'):
+                x, y, width, height = record['target_bbox']['bbox']
+                image = image.crop((image.width*x/100, image.height*y/100,
+                                    image.width*(x+width)/100, image.height*(y+height)/100))
             tensor = image_tensor(image, self.size, self.augment)
         categories = {feature: torch.tensor(record['targets'][feature] if record['targets'][feature] is not None else -100)
                       for feature in FEATURES}
@@ -62,14 +66,16 @@ class ClothingDataset(Dataset):
 
 
 class ClothingModel(nn.Module):
-    def __init__(self, pretrained=True):
+    def __init__(self, pretrained=True, classes=None, decorations=None):
         super().__init__()
         self.backbone = efficientnet_v2_s(weights=EfficientNet_V2_S_Weights.DEFAULT if pretrained else None)
         width = self.backbone.classifier[1].in_features
         self.backbone.classifier = nn.Identity()
         self.dropout = nn.Dropout(0.3)
-        self.heads = nn.ModuleDict({feature: nn.Linear(width, len(values)) for feature, values in CLASSES.items()})
-        self.heads['decoration'] = nn.Linear(width, len(DECORATIONS))
+        self.class_specs = CLASSES if classes is None else classes
+        self.decoration_specs = DECORATIONS if decorations is None else decorations
+        self.heads = nn.ModuleDict({feature: nn.Linear(width, len(values)) for feature, values in self.class_specs.items()})
+        self.heads['decoration'] = nn.Linear(width, len(self.decoration_specs))
         self.heads['rgb'] = nn.Linear(width, 9)
         self.heads['color_present'] = nn.Linear(width, 3)
 
@@ -135,16 +141,19 @@ def evaluate(model, loader, device):
         present = sorted(set(actual))
         if actual:
             score = f1_score(actual, guess, labels=present, average='macro', zero_division=0)
-            scores.append(float(score))
+            if len(present) >= 2:
+                scores.append(float(score))
             metrics[feature] = {
                 'count': len(actual), 'accuracy': float(accuracy_score(actual, guess)),
                 'macro_f1_observed_classes': float(score),
+                'included_in_selection': len(present) >= 2,
                 'observed_classes': [CLASSES[feature][i] for i in present],
                 'unrepresented_classes': [label for i, label in enumerate(CLASSES[feature]) if i not in present],
             }
         else:
-            metrics[feature] = {'count': 0, 'accuracy': None, 'macro_f1_observed_classes': None}
+            metrics[feature] = {'count': 0, 'accuracy': None, 'macro_f1_observed_classes': None, 'included_in_selection': False}
     metrics['selection_macro_f1'] = float(np.mean(scores)) if scores else None
+    metrics['selection_features'] = [feature for feature in FEATURES if metrics[feature]['included_in_selection']]
     metrics['decoration'] = {'count': len(decoration_truth), 'micro_f1': float(f1_score(
         decoration_truth, decoration_predicted, average='micro', zero_division=0)) if decoration_truth else None}
     metrics['color'] = {'rgb_samples': len(errors), 'mae_rgb_0_255': float(np.mean(errors)) if errors else None,
@@ -280,14 +289,14 @@ def predict(model, path, size=384):
     model.eval()
     output = model(tensor)
     result = {}
-    for feature, values in CLASSES.items():
+    for feature, values in model.class_specs.items():
         probability, index = output[feature].softmax(1)[0].max(0)
         result[feature] = {'label': values[int(index)], 'probability': round(float(probability), 3)}
     garment = result['garment_type']['label']
     excluded = ['neckline_shape', 'collar_shape', 'sleeve_length', 'hood'] if garment in {'trousers', 'sweatpants'} else ['leg_shape', 'trouser_length', 'pleats']
     for feature in excluded:
         result[feature] = {'label': 'not_applicable', 'probability': None}
-    decorations = [value for value, probability in zip(DECORATIONS, output['decoration'][0].sigmoid()) if probability >= 0.5]
+    decorations = [value for value, probability in zip(model.decoration_specs, output['decoration'][0].sigmoid()) if probability >= 0.5]
     if len(decorations) > 1 and 'none' in decorations:
         decorations.remove('none')
     result['decoration'] = decorations or ['unknown']
@@ -295,3 +304,13 @@ def predict(model, path, size=384):
     result['colors'] = [{'priority': index + 1, 'rgb': [round(float(value) * 255) for value in rgb]}
                         for index, rgb in enumerate(output['rgb'][0]) if present[:index + 1].all()]
     return result
+
+
+def load_model(path, device='cpu'):
+    """Use the checkpoint's original heads, including archived pilot-v1 models."""
+    state = torch.load(path, map_location=device, weights_only=True)
+    model = ClothingModel(pretrained=False, classes=state['metadata']['classes'],
+                          decorations=state['metadata']['decorations']).to(device)
+    model.load_state_dict(state['model'], strict=True)
+    model.eval()
+    return model, state['config']

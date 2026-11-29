@@ -1,0 +1,134 @@
+# Veri düzeni ve etiketleme yöntemi
+
+## Tabloların görevleri
+
+Güncel veri `data/combined/` altında. Ürün, fotoğraf, özellik değeri ve çizilen
+bölge farklı kayıtlar. Aynı ürünün ön ve arka fotoğrafı aynı ürün kimliğine,
+farklı fotoğraf kimliklerine sahip olur.
+
+| Dosya | Bir satırın anlamı | Temel alanlar |
+| --- | --- | --- |
+| `products.csv` | Mağazadaki bir ürün ve kaynaktan alınan bilgiler | `source`, `product_id`, `product_url`, `scraped_*`, `material_composition` |
+| `product_labels.csv` | Bir ürünün gözden geçirilmiş türü, kalıbı veya kumaş içeriği | `source`, `product_id`, `feature`, `label`, `status`, `annotator`, `model`, `reviewer` |
+| `photos.csv` | Bir ürünün bir fotoğrafı | `photo_id`, `source`, `product_id`, `image_url`, `image_path`, `image_view`, `presentation`, `target_bbox` |
+| `labels.csv` | Fotoğrafta bir özellik için verilen tek genel değer | `photo_id`, `feature`, `label`, `status`, `annotator`, `model`, `reviewer` |
+| `regions.csv` | Fotoğraf üzerinde çizilen bir bölge ve o bölgenin etiketi | `region_id`, `photo_id`, `feature`, `label`, `coords`, `status`, `annotator`, `model`, `reviewer` |
+
+`source + product_id`, ürün tablolarının ortak anahtarı. Fotoğraf ve görsel
+etiketler `photo_id` ile birleşir. Bir fotoğraftaki tek özellik için birden fazla
+bölge çizilebilir. Örneğin iki kol veya iki paça iki bölge olarak tutulur.
+Genel özellik tablosunda yine bir `sleeve_length` veya `leg_shape` satırı vardır.
+Çizilen kutunun koordinatları genel özellik satırında tekrarlanmaz.
+
+`annotator`, ilk etiketi insanın mı AI'ın mı ürettiğini gösterir. `reviewer`,
+sonraki açık incelemeyi kaydeder. İnsan ve AI'ın orijinal teslim CSV'leri
+`data/annotations/submissions/shared/` ve `data/annotations/submissions/openai/`
+altında ayrı durur. Güncel birleşik tablolar bu teslimlerden ve
+`data/annotations/review_overrides.csv` inceleme kararlarından üretilir.
+
+## Fotoğraf bilgileri
+
+`image_view`, hedef kıyafetin hangi tarafının göründüğüdür. Değerleri `front`
+(ön), `back` (arka), `side` (yan) ve `unknown` (belirsiz). Bir renk detayı veya
+çok yakın çekim, yön belirlenemiyorsa `unknown` olur. Galerideki sıra numarası
+yönü belirlemez.
+
+`presentation`, kıyafetin nasıl sunulduğudur. Fotoğraf açısıyla bağımsızdır.
+
+| Değer | Label Studio'daki ad | Kullanım |
+| --- | --- | --- |
+| `product_only` | Tek ürün görseli | Tek kıyafet görünür. Kişi, askı, cansız manken ve üzerine serildiği yüzey görünmez. Dekupe/ghost-mannequin görseller bu grupta olabilir. |
+| `flat_lay` | Serili (flat lay) | Kıyafet bir zemin veya yüzey üzerine serilmiş olarak görünür. |
+| `hanger` | Askıda | Kıyafeti taşıyan askı görünür. |
+| `model` | Kişi üzerinde | Gerçek kişinin giydiği kıyafet. |
+| `mannequin` | Cansız manken üzerinde | Görünür bir cansız mankenin giydiği kıyafet. |
+| `unknown` | Belirsiz | Fotoğraftan sunum belirlenemiyor. |
+
+Örnek olarak ön taraftan çekilmiş bir kişi fotoğrafı `front + model`, arka tarafı
+gösteren tek ürün görseli `back + product_only` olabilir. Arka planın beyaz olması
+tek başına sunum sınıfını belirlemez.
+
+`target_bbox`, özellikle kişi üzerinde birden fazla kıyafet görünen fotoğraflarda
+hangi ürünün hedef olduğunu gösterebilen isteğe bağlı dikdörtgendir. Mevcut
+fotoğraflar için bu alan `null`. İleride kullanılacak koordinatlar bütün
+fotoğrafa göre yüzde cinsindedir. Aynı ürüne ait bütün fotoğraflar eğitim/test
+bölünmesinde birlikte tutulur.
+
+## Özellikler nasıl etiketlenir?
+
+Label Studio'nun yerleşimi ve mevcut araçları korunur. Aşağıdaki yöntemler veri
+rehberidir. Formun içine uzun açıklamalar eklenmez.
+
+| Özellik | Kapsam ve yöntem | Bölge |
+| --- | --- | --- |
+| Kıyafet türü | Altı sabit tür. Polo veya düğmeli yaka, tek başına tişörtü gömlek yapmaz. Ürün adı ve fotoğraf birlikte kontrol edilir. | Gerekmez. Ürün etiketi. |
+| Kalıp | Mağazanın regular/slim/relaxed/oversize/loose bilgisi gözden geçirilir. | Gerekmez. Ürün bilgisi. |
+| Kumaş içeriği | Yalnızca kaynaktaki lif ve yüzde bilgisi. Fotoğraftan yüzde tahmini yapılmaz. | Gerekmez. Ürün bilgisi. |
+| Yaka açıklığı | Boynun geçtiği açıklığın biçimi. | Görünen açıklık işaretlenir. |
+| Yaka tipi | Gömlek yakası, polo yaka, dik yaka gibi yakanın yapısı. Yaka açıklığından ayrı seçilir. | Varsa yaka yapısı işaretlenir. Yakasız için bölge gerekmez. |
+| Kol boyu | Yalnızca üst giyim. Sıfır/kısa/dirsek/truvakar/uzun kol. | Her görünen kol ayrı olabilir. |
+| Paça tipi | Yalnızca alt giyim. Düz/daralan/geniş/İspanyol/balon/manşetli. | Görünen bacak veya paça bölgesi. Kol aracıyla paça işaretlenmez. |
+| Pantolon boyu | Tam boy veya crop. | Genel seçim yeterli. Kol boyu alanı kullanılmaz. |
+| Desen | Düz, çizgili, kareli, puantiyeli, melanj gibi yüzey deseni. | Deseni temsil eden bir alan. |
+| Baskı ve süsleme | Yazı, çiçek, geometrik şekil, logo. Birden fazla değer birlikte olabilir. | Her görünen baskı/süsleme alanı. `none` için çizim gerekmez. |
+| Kapüşon | Görünen kapüşon veya güvenilir yokluk. Arkada kalıyorsa fotoğraf etiketi görünmüyor olabilir. | Görünüyorsa kapüşon. |
+| Kumaş görünümü | Ana dış yüzeyin görünür dokusu. Düz yüzey, örgü, fitil, kot, tüy, havlu gibi. Pamuk oranından görünüm çıkarılmaz. | Doku seçilebilen bir örnek alan. |
+| Ön pile | Bel altındaki kumaş katı. Ütü çizgisiyle karıştırılmaz. Bel görünmüyorsa görünmüyor seçilir. | Genel seçim yeterli. |
+| Renk | En çok alan kaplayan en fazla üç ana renk. Sıralamayı etiketleyen kişi belirler. | Temiz bir iç noktadan RGB veya temsil edici bir alan. Ten, arka plan, düğme ve etiketi ana renk gibi örneklememek gerekir. |
+
+Bir fotoğrafın yaka, kol veya paça için yeterli bilgi sağlamaması diğer
+özelliklerinin kullanılmasını engellemez. Üst giyimde paça ve pantolon boyu,
+alt giyimde yaka/kol/kapüşon `not_applicable` olur.
+
+Bir özelliğin birden fazla bölgesinde çelişen etiketler varsa çizimler korunur,
+genel değer `unknown` ve inceleme durumu `needs_review` olur. Böylece aynı
+özelliğin hem sınıf değeri hem bölge değerleri birbirine karışmaz.
+
+## Renk ve koordinat biçimi
+
+`labels.csv` içindeki `color` değeri fotoğrafın sıralı ana renklerini tek JSON
+listesinde tutar. Örnek değer
+`[{"priority":1,"rgb":[30,30,30]},{"priority":2,"rgb":[240,240,240]}]`.
+
+`regions.csv`, her noktanın/bölgenin kendi RGB örneğini ve koordinatını korur.
+Aynı önceliğe ait birden fazla örnek varsa genel renk değeri kanal medyanıyla
+oluşturulur. RGB benzerliği, renklerin gerçekten iki ayrı ana renk olduğunu
+kanıtlamaz. Benzer öncelikler inceleme kuyruğuna eklenir.
+
+Koordinatlar bütün görüntüye göre 0–100 yüzde aralığında. Dikdörtgen biçimi
+`{"type":"rectangle","bbox":[x,y,width,height]}`, nokta biçimi
+`{"type":"point","point":[x,y]}`. Poligon ve elips kayıtları da korunur.
+`null`, o özellik için çizim yapılmadığı anlamına gelir.
+
+## Belirsizlik ve veri kontrolü
+
+- `unknown`: değer belirlenememiş.
+- `not_visible`: özellik bu fotoğrafta görünmüyor.
+- `not_applicable`: özellik bu kıyafet türüne uygulanmıyor.
+- `none`, `absent`, `collarless`, `sleeveless`: ilgili somut yokluk/sıfır kol
+  sınıfı. Belirsizlik yerine kullanılmaz.
+- `verified`, `needs_review`, `rejected`: inceleme durumu. AI üretimi, insan
+  tarafından onaylanmadan `needs_review` olarak kalır.
+
+`review_queue.csv` şüpheli renk, doku ve etiketsiz bölge kayıtlarını listeler.
+`corrections.csv` değer değişikliklerini ve nedenlerini kaydeder. İnceleme
+gerektiren bir kaydın varlığı diğer ürünlerin teslimini durdurmaz.
+
+## 29 Kasım düzenlemesi
+
+266 mevcut fotoğraf görsel olarak tarandı. Görünür kişi veya askı olmadığı hâlde
+`model` olan 16 ve `hanger` olan 4 sunum etiketi düzeltildi. Mevcut görseller
+`product_only` olarak kaydedildi. Dört ana tür hatası ürün bağlantısı ve görselle
+kontrol edilerek düzeltildi. Etiketsiz kalmış dört çizim `regions.csv` içinde
+`unassigned` olarak geri alındı. Kumaş görünümü ve benzer renk tonlarıyla ilgili
+belirsizlikler inceleme kuyruğunda tutuldu.
+
+Eski pilotun kullandığı birleşik tablo sürümü `data/snapshots/pilot_v1/`
+altında arşivlendi. Pilot-v1 raporundaki metrikler bu eski sürüme aittir.
+Yeni eğitim, fotoğraf sunumu, fotoğraf açısı ve mağazadan gelen kalıbı görsel
+özellik skoru ortalamasına katmaz. Eski checkpoint kendi kayıtlı sınıf başlıkları
+ile `src.training.pilot.load_model` üzerinden yüklenebilir.
+
+Tabloları yeniden üretmek için depo kökünde
+`python -m src.dataset.curate` çalıştırılır. Mevcut sürüm, onaylanmış Zara
+kaynakları ve iki etiket teslimi için yapılandırılmıştır.

@@ -147,6 +147,7 @@ class AnnotationTests(unittest.TestCase):
 
     def test_unknown_fabric_region_is_preserved_and_only_feature_needs_review(self):
         task=self.submitted(fit='regular')
+        next(r for r in task['annotations'][0]['result'] if r['from_name']=='review_fabric_appearance')['value']['choices']=['unknown']
         task['annotations'][0]['result'] += [
             {'id':'fabric','from_name':'box','type':'rectangle','value':{'x':10,'y':20,'width':30,'height':40}},
             {'id':'fabric','from_name':'region_feature','type':'labels','value':{'labels':['fabric_appearance']}}]
@@ -204,6 +205,7 @@ class AnnotationTests(unittest.TestCase):
 
     def test_uncertain_fabric_does_not_erase_known_source_claim(self):
         task=self.submitted(fit='regular')
+        next(r for r in task['annotations'][0]['result'] if r['from_name']=='review_fabric_appearance')['value']['choices']=['unknown']
         self.task['data']['source_snapshot']['scraped_fabric']='smooth'
         source=dict(self.base,scraped_fabric='smooth')
         write_csv(self.root/'data/raw/zara/scraped_products.csv',list(source),[source])

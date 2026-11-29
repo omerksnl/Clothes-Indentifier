@@ -1,5 +1,10 @@
 # Annotation with Label Studio in Colab
 
+The current labeling method, table relationships and presentation definitions are
+documented in [the data and labeling guide](data_labeling.md). Label Studio keeps
+its existing layout. Delivery CSVs remain recoverable source annotations; the
+scoped product/photo/attribute/region tables are generated under `data/combined/`.
+
 [Open the notebook in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb).
 
 The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated Python 3.12 server environment, mounts private Google Drive storage, creates the labeling project and imports only the shared project's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. The ngrok token is passed through an in-memory `PyngrokConfig`, avoiding config-file rewrites on repeated runs. Label Studio gets a freshly generated random password on each server launch; no personal password is requested. Do not save tokens in notebook source.
