@@ -1,5 +1,8 @@
 # Veri düzeni ve etiketleme yöntemi
 
+Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
+Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
+
 ## Tabloların görevleri
 
 Güncel veri `data/combined/` altında. Ürün, fotoğraf, özellik değeri ve çizilen
@@ -23,8 +26,12 @@ Genel özellik tablosunda yine bir `sleeve_length` veya `leg_shape` satırı var
 `annotator`, ilk etiketi insanın mı AI'ın mı ürettiğini gösterir. `reviewer`,
 sonraki açık incelemeyi kaydeder. İnsan ve AI'ın orijinal teslim CSV'leri
 `data/annotations/submissions/shared/` ve `data/annotations/submissions/openai/`
-altında ayrı durur. Güncel birleşik tablolar bu teslimlerden ve
-`data/annotations/review_overrides.csv` inceleme kararlarından üretilir.
+altında ayrı durur. İlk teslimler değişmeden saklanır. Güncel insan ve AI etiketleri ayrı ayrı
+`data/annotations/current/human_labels.csv` ve `ai_labels.csv` dosyalarındadır.
+`scope`, ürün / fotoğraf / özellik / bölge ayrımını belirtir. Birleşik tablolar
+bu iki güncel dosyadan üretilir; sonraki Label Studio teslimleri de bunları günceller.
+`reviewer`, rehbere uyarlamayı yapanı gösterir. Yeni çizimler AI incelemesidir;
+insan kaynaklı eski bir kayıt otomatik olarak yeni insan doğrulaması sayılmaz.
 
 ## Fotoğraf bilgileri
 
@@ -66,19 +73,20 @@ rehberidir. Formun içine uzun açıklamalar eklenmez.
 | Kumaş içeriği | Yalnızca kaynaktaki lif ve yüzde bilgisi. Fotoğraftan yüzde tahmini yapılmaz. | Gerekmez. Ürün bilgisi. |
 | Yaka açıklığı | Boynun geçtiği açıklığın biçimi. | Görünen açıklık işaretlenir. |
 | Yaka tipi | Gömlek yakası, polo yaka, dik yaka gibi yakanın yapısı. Yaka açıklığından ayrı seçilir. | Varsa yaka yapısı işaretlenir. Yakasız için bölge gerekmez. |
-| Kol boyu | Yalnızca üst giyim. Sıfır/kısa/dirsek/truvakar/uzun kol. | Her görünen kol ayrı olabilir. |
+| Kol boyu | Yalnızca üst giyim. Sıfır/kısa/dirsek/truvakar/uzun kol. | Rehberdeki gibi uzun referans kutusu. Kısa kolda kutu aşağı uzanabilir; bu bir segmentasyon maskesi değildir. |
 | Paça tipi | Yalnızca alt giyim. Düz/daralan/geniş/İspanyol/balon/manşetli. | Görünen bacak veya paça bölgesi. Kol aracıyla paça işaretlenmez. |
 | Pantolon boyu | Tam boy veya crop. | Genel seçim yeterli. Kol boyu alanı kullanılmaz. |
 | Desen | Düz, çizgili, kareli, puantiyeli, melanj gibi yüzey deseni. | Deseni temsil eden bir alan. |
 | Baskı ve süsleme | Yazı, çiçek, geometrik şekil, logo. Birden fazla değer birlikte olabilir. | Her görünen baskı/süsleme alanı. `none` için çizim gerekmez. |
 | Kapüşon | Görünen kapüşon veya güvenilir yokluk. Arkada kalıyorsa fotoğraf etiketi görünmüyor olabilir. | Görünüyorsa kapüşon. |
 | Kumaş görünümü | Ana dış yüzeyin görünür dokusu. Düz yüzey, örgü, fitil, kot, tüy, havlu gibi. Pamuk oranından görünüm çıkarılmaz. | Doku seçilebilen bir örnek alan. |
-| Ön pile | Bel altındaki kumaş katı. Ütü çizgisiyle karıştırılmaz. Bel görünmüyorsa görünmüyor seçilir. | Genel seçim yeterli. |
+| Bel tipi | Düğmeli / fermuarlı, bağcıklı, kapamasız, diğer. Düğmeli / fermuarlı ve bağcıklı birlikte olabilir. Bel yüksekliği veya lastik yapısı ayrı sınıf değildir. | Görünen kapama ve bel bandı. Belirsiz / görünmüyor için bölge çizilmez. |
+| Ön pile | Bel altındaki kumaş katı. Ütü çizgisi ve lastik büzgüsü pile değildir. | Var ise bel bandının altındaki kat; Yok / Belirsiz için bölge gerekmez. |
 | Renk | En çok alan kaplayan en fazla üç ana renk. Sıralamayı etiketleyen kişi belirler. | Temiz bir iç noktadan RGB veya temsil edici bir alan. Ten, arka plan, düğme ve etiketi ana renk gibi örneklememek gerekir. |
 
 Bir fotoğrafın yaka, kol veya paça için yeterli bilgi sağlamaması diğer
 özelliklerinin kullanılmasını engellemez. Üst giyimde paça ve pantolon boyu,
-alt giyimde yaka/kol/kapüşon `not_applicable` olur.
+alt giyimde yaka/kol/kapüşon `not_applicable` olur. Üst giyimde bel tipi ve ön pile de `not_applicable` olur.
 
 Bir özelliğin birden fazla bölgesinde çelişen etiketler varsa çizimler korunur,
 genel değer `unknown` ve inceleme durumu `needs_review` olur. Böylece aynı
@@ -132,3 +140,12 @@ ile `src.training.pilot.load_model` üzerinden yüklenebilir.
 Tabloları yeniden üretmek için depo kökünde
 `python -m src.dataset.curate` çalıştırılır. Mevcut sürüm, onaylanmış Zara
 kaynakları ve iki etiket teslimi için yapılandırılmıştır.
+
+## Rehbere uyarlama ve yeniden üretim
+
+`python -m src.dataset.curate` güncel insan/AI tablolarından birleşik veriyi yeniden üretir.
+`python -m src.dataset.reconcile_guide --apply` yalnızca kayıtlı, fotoğraf hashleri
+eşleşen 30 Kasım inceleme kararlarını uygular; sonraki ekip düzeltmeleri varsa
+eski incelemeyi tekrar uygulamayı reddeder. Kararlar `data/annotations/guide_review.json`
+dosyasındadır. Tarihsel teslimler ve eski pilotun sabit veri anlık görüntüsü değişmez.
+Fotoğrafı bulunmayan 70 eski H&M kaydı aktif tablolardan çıkarılmıştır.

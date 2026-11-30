@@ -1,138 +1,183 @@
 photo_id,feature,issue,details
-zara_08372242_aa170dde2f,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_00774360_575dfd1f79,color,missing_color_priority,"Rank 1, 2, 3 should be consecutive."
-zara_06050112_a6b622fe5b,color,missing_color_priority,"Rank 1, 2, 3 should be consecutive."
-zara_01044636_2f978dc8f6,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01165185_79f74dce3f,color,multiple_samples_per_priority,RGB medians form the image target; every original sample is preserved in regions.csv.
-zara_01165151_707e01cb9c,color,missing_color_priority,"Rank 1, 2, 3 should be consecutive."
-zara_01165151_707e01cb9c,color,multiple_samples_per_priority,RGB medians form the image target; every original sample is preserved in regions.csv.
-zara_04393304_6873571398,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05644356_2c681b098e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01887429_30cd8d25af,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_00761333_e0bb1582e1,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04087348_e9b915603e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01887400_dfc4239dac,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05584398_942e8c819e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02621308_42987dfd35,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04087200_1390c694a9,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04090034_4d3c05645a,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04231032_e8fd0b6b8b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04231030_39885c5b1a,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04087034_591d593841,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_07521253_b0a3a20c04,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08059577_1df43a449c,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04387273_08265b7ad1,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08050758_5e7ac7accc,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_09060340_f2ce8a395b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08096623_9cf3b1cf17,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_07707002_83b64dacd2,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08672457_4156fc0f15,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08741267_24de9032dd,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_07983219_3f3199d245,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03564177_057f066025,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04786271_d9ff9a7a72,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04772043_531813d8b9,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08618829_96f518e763,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05029188_c57c73b197,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04786282_b8ec2eb906,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06987350_fcb4feff26,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03085500_19731706db,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06544094_a5148d0a19,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_00975301_c54e3e600d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03772482_692d1b71b3,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01957806_1760403854,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06540089_e62c25da65,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03277300_6c5ae01709,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06887402_7c3e3becc2,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03798310_ff997fc23d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01195310_ccd267e913,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04280163_cdd97d62fd,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06887417_15688d59c8,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03501826_a6b2ae7e9b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_07545312_106e72895e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03715840_44a8496e81,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04493144_9aadcadd86,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02615807_08f7f1185f,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03921111_bae67f4e3d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893145_d163319a80,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04192129_70d2d213f3,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893167_7c1398493b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893146_0eb9cdeab2,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04192124_37ab86f5d1,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02142295_f9eb391462,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02142280_eb5379e70e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03644104_1fb18dc913,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05536010_a6e5d780b0,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05755118_4991988c8d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02142165_5adf3680fe,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05536049_ffb5f73796,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01822106_815fed9a7d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02632320_9dfbdce807,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05755315_c39cf20c10,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_09325301_87e22cb3c6,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_09598333_2f61b6da20,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893370_e0ed2ddedb,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03920145_fa26d931aa,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03166340_4bb3be110d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05755372_eedb3e21e2,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893369_008586778a,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03920583_7251758bcf,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04216303_de1d8f891e,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_09598318_98605da095,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02142318_bd8303d0f0,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05755310_82dbc1ffcb,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05755370_5b44df9317,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_09325336_ab44d588b8,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02893367_e16370e10d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03443332_c7aa63e130,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08574433_085affea33,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02335644_c2350f1b92,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08417800_10a76637fc,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_05039843_23b1a62f0d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03641814_157899d0da,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06145125_52062c5a5a,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06050838_cca3fb9ace,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_02335668_33ba4e2a7d,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08417151_a6db51afa3,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06050140_52827f6170,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04174717_ae1d45d1f4,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04174671_e8d67ca46b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06145120_18bb73a7e1,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_06145116_58c683155c,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_00085138_5607b615c7,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03199636_c9b37bbf84,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04174673_aa0a6064c4,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_08417802_4652ba568f,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_03253103_ef6d3ab499,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_00761350_15fc034ccf,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04092360_98c118f46b,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01437329_2d44106ef1,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04729300_4883e405bc,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_04729301_752a6b1ca2,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_00526329_953d502a37,color,similar_color_priorities,Distinct priorities may represent lighting/shading of the same color. Review visually.
-zara_01437330_15769b5797,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443333_d06d17d342,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_08574434_bf04c078cc,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_08054370_ff60d90f57,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_00962364_0d7d31cc06,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_00962364_0d7d31cc06,color,multiple_samples_per_priority,RGB medians form the image target; every original sample is preserved in regions.csv.
-zara_03443356_3749195f0f,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443417_4247a18cbe,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443417_4247a18cbe,color,multiple_samples_per_priority,RGB medians form the image target; every original sample is preserved in regions.csv.
-zara_00761311_f51f52bef8,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_06462404_5d787217c5,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_04393340_2e0564f551,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_04393340_2e0564f551,color,multiple_samples_per_priority,RGB medians form the image target; every original sample is preserved in regions.csv.
-zara_04393341_d1c156f589,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443340_443d94e471,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443329_92d4c7c1dc,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_04393305_79c1b624ec,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_06224368_dc47c42c66,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_06224376_f234c7200d,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_06224378_070c43d503,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_04387316_974213eaac,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_03443415_2c3b21c3be,fabric_appearance,outer_texture_needs_review,Team notes confuse cotton content and fuzzy texture; confirm visible exterior before using as verified evidence.
-zara_00774360_575dfd1f79,unassigned,missing_region_feature,"{""type"":""point"",""point"":[40.469208211143695,58.59375]}"
-zara_06050112_a6b622fe5b,unassigned,missing_region_feature,"{""type"":""point"",""point"":[26.68621700879765,34.765625]}"
-zara_04424802_832dcfe622,unassigned,missing_region_feature,"{""type"":""point"",""point"":[44.868035190615835,50.78125]}"
-zara_04174666_e26fec4439,unassigned,missing_region_feature,"{""type"":""rectangle"",""bbox"":[33.43108504398827,22.65625,31.671554252199407,10.15625]}"
+zara_09929122_a3d364c4f8,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_09929122_a3d364c4f8,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01478301_be6cb45d28,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04745222_0698588361,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01478534_cd353e17f2,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01478534_cd353e17f2,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01478534_cd353e17f2,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05067678_8b798a88a8,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05067678_8b798a88a8,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05067678_8b798a88a8,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01608300_34358459b8,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199635_f876b15250,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08372248_b4c331698b,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08372242_aa170dde2f,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02015312_fbf9a9ebb2,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02015312_fbf9a9ebb2,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03641839_3ffe221e5d,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08372278_f2175a52f1,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08372278_f2175a52f1,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01255527_a3e1626187,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01255527_a3e1626187,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01255527_a3e1626187,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00695250_848a9ce82d,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04387174_9556c8dd52,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04387174_9556c8dd52,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08741277_5d1cc3de4b,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08741277_5d1cc3de4b,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02018992_7e2fbe19ad,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04344242_214bac66f0,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04745229_17aa398f6f,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08008728_56f5d1b82f,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05039844_03da154dae,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07977661_355df87c79,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07977661_355df87c79,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07967595_27a6c377da,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07967595_27a6c377da,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07967595_27a6c377da,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08372328_cac5305c6d,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08913666_32d5185970,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08913666_32d5185970,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08281740_e8567191db,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00774360_575dfd1f79,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00706650_f5c402b650,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03991377_b3b88610b8,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01195327_0e377e416e,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00774333_117dc55a34,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06861331_fe81475d1c,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06861331_fe81475d1c,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437342_8cf4b24398,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04391440_7f1779e589,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04391440_7f1779e589,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04470350_4525adc6e6,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00347890_71e3ff74d7,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07147460_9627145625,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06861693_303efaf0bd,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05854055_350642b491,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05854055_350642b491,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06786325_4e2d1ca598,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07147450_50387ca223,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07147450_50387ca223,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08574431_d4b34286b1,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00774354_1bc09245a2,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06096304_bb2e24bd3e,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00774307_f365d84544,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00840337_2a01a9c85e,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01063440_1f43b94149,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01063440_1f43b94149,pleats,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02634803_11881ee8e7,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_09794360_7915c1b512,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01198470_d863fad97b,fabric_appearance,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437330_15769b5797,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437330_15769b5797,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443333_d06d17d342,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443333_d06d17d342,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08574434_bf04c078cc,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08054370_ff60d90f57,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08054370_ff60d90f57,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443417_4247a18cbe,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443417_4247a18cbe,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04393340_2e0564f551,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04393340_2e0564f551,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443340_443d94e471,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443340_443d94e471,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443340_443d94e471,fabric_appearance,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06224378_070c43d503,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06224378_070c43d503,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04387316_974213eaac,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04387316_974213eaac,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02615807_08f7f1185f,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02615807_08f7f1185f,waist_closure,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04813836_f04644bcc7,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199637_3ae995d1a8,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00264161_5ca4a1e5fa,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00761352_5c30cbeff9,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437352_85701edc84,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443413_b1bd14ac1d,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00526335_5a7c527acb,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04092376_2641b5c5ce,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04092318_7dc2f4b2a8,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00526322_863bea1507,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08054333_f602bdbdc3,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08054351_96868ca410,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08281423_a4cf556d73,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07521253_b0a3a20c04,decoration,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07521253_b0a3a20c04,fabric_appearance,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08059577_1df43a449c,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05107264_0ccc58d0d3,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04387273_08265b7ad1,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08741239_def11550de,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08050758_5e7ac7accc,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_09060340_f2ce8a395b,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08096623_9cf3b1cf17,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08672457_4156fc0f15,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08019146_b8424755a9,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08741267_24de9032dd,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07983219_3f3199d245,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03564177_057f066025,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03564183_92f733bd91,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08023458_37fe37843f,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04786271_d9ff9a7a72,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08920816_8ec29f2da0,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04772043_531813d8b9,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08618829_96f518e763,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08497372_1260ad9de9,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05029188_c57c73b197,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05029254_e0ef7948b8,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04786282_b8ec2eb906,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06987350_fcb4feff26,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03085500_19731706db,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437346_f2f0ab35b0,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06544094_a5148d0a19,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00975301_c54e3e600d,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03772482_692d1b71b3,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01957806_1760403854,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06540089_e62c25da65,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03715810_fd4d4fe160,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03277300_6c5ae01709,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06887402_7c3e3becc2,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03798310_ff997fc23d,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_09632350_d4d43e69ab,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06085302_4623f5811e,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01195310_ccd267e913,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04280163_cdd97d62fd,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07545455_4a64a967d6,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04183905_ddd733a1c0,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06887417_15688d59c8,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03501826_a6b2ae7e9b,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_07545312_106e72895e,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03715840_44a8496e81,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04493144_9aadcadd86,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_05588305_8762ae2270,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199634_5f6da58cda,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199634_5f6da58cda,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03641814_157899d0da,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03641814_157899d0da,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06145125_52062c5a5a,decoration,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06050838_cca3fb9ace,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06050838_cca3fb9ace,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02335668_33ba4e2a7d,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_02335668_33ba4e2a7d,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06050140_52827f6170,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06050140_52827f6170,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04174717_ae1d45d1f4,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04174717_ae1d45d1f4,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04174671_e8d67ca46b,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06050132_7fea0b934a,fabric_appearance,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06145120_18bb73a7e1,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_06145120_18bb73a7e1,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199800_6404d686b9,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03199800_6404d686b9,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04174673_aa0a6064c4,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04174673_aa0a6064c4,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00761350_15fc034ccf,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_00761350_15fc034ccf,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437329_2d44106ef1,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_01437329_2d44106ef1,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04729300_4883e405bc,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04729300_4883e405bc,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04729301_752a6b1ca2,neckline_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_04729301_752a6b1ca2,collar_shape,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_03443332_c7aa63e130,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.
+zara_08574433_085affea33,trouser_length,uncertain_after_guide_review,Value remains masked; the reference does not justify guessing hidden information.

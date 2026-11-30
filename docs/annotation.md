@@ -1,5 +1,7 @@
 # Annotation with Label Studio in Colab
 
+The current visual annotation rules are in [the team labeling reference](etiketleme_rehberi.png).
+
 The current labeling method, table relationships and presentation definitions are
 documented in [the data and labeling guide](data_labeling.md). Label Studio keeps
 its existing layout. Delivery CSVs remain recoverable source annotations; the

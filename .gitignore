@@ -71,6 +71,10 @@ Desktop.ini
 !/data/annotations/.gitkeep
 !/data/annotations/labels.csv
 !/data/annotations/review_overrides.csv
+!/data/annotations/guide_review.json
+!/data/annotations/current/
+!/data/annotations/current/*.csv
+!/data/annotations/current/manifest.json
 /data/processed/*
 !/data/processed/.gitkeep
 !/data/processed/training_data.csv
@@ -113,6 +117,8 @@ node_modules/
 coverage/
 
 # Generated and scratch outputs
+/docs/**/*.drawio
+/docs/*.drawio
 /outputs/
 /output/
 /tmp/

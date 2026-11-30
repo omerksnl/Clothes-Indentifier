@@ -12,7 +12,7 @@ from src.annotation.schema import ROOT, VOCAB, read_csv
 from src.dataset.combined import load_combined
 
 MISSING = {'unknown', 'not_visible', 'not_applicable'}
-FEATURES = [feature for feature in VOCAB if feature not in {'decoration', 'fit', 'image_view', 'presentation'}]
+FEATURES = [feature for feature in VOCAB if feature not in {'decoration', 'waist_closure', 'fit', 'image_view', 'presentation'}]
 CLASSES = {feature: [value for value in VOCAB[feature] if value not in MISSING] for feature in FEATURES}
 DECORATIONS = [value for value in VOCAB['decoration'] if value not in MISSING]
 

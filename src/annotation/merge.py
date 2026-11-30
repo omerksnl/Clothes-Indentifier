@@ -32,10 +32,10 @@ def merge(bundles,root=ROOT,apply=False):
             replacement=[r for r in incoming if r['photo_id']==photo]
             required={r['feature'] for r in review['baseline_labels']}
             supplied = {r['feature'] for r in replacement}
-            if not required <= supplied or supplied - required - OPTIONAL_FEATURES:
+            if not required - OPTIONAL_FEATURES <= supplied or supplied - required - OPTIONAL_FEATURES:
                 raise ValueError(f'{photo}: incomplete or unsupported feature set.')
             feature_status=review.get('feature_status',{})
-            if any(f not in required or v!='needs_review' or review['status']!='verified' for f,v in feature_status.items()):raise ValueError('Invalid feature review override.')
+            if any(f not in required | OPTIONAL_FEATURES or v!='needs_review' or review['status']!='verified' for f,v in feature_status.items()):raise ValueError('Invalid feature review override.')
             for row in replacement:
                 if row['status']!=feature_status.get(row['feature'],review['status']) or row['status'] not in {'verified','needs_review','rejected'}:raise ValueError('Review statuses do not match.')
                 coords=json.loads(row['coords'])
@@ -71,6 +71,8 @@ def merge(bundles,root=ROOT,apply=False):
         try:
             write_csv(source_path,list(source[0]),source)
             write_csv(label_path,LABEL_FIELDS,merged)
+            from src.dataset.reconcile_guide import sync_label_studio_reviews
+            sync_label_studio_reviews(root,updates)
         except BaseException:
             shutil.copy2(backup/'scraped_products.csv',source_path);shutil.copy2(backup/'labels.csv',label_path)
             raise

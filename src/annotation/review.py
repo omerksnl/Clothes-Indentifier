@@ -4,7 +4,7 @@ import csv, json, math
 from collections import defaultdict
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageStat
-from .schema import LABEL_FIELDS,OPTIONAL_FEATURES,PATCH_FIELDS,REGIONS,ROOT,SOURCE,VOCAB,read_csv
+from .schema import LABEL_FIELDS,OPTIONAL_FEATURES,MULTI_FEATURES,PATCH_FIELDS,REGIONS,ROOT,SOURCE,VOCAB,read_csv
 
 
 def write_csv(path,fields,rows):
@@ -42,10 +42,12 @@ def source_value(feature,value):
 
 def validate_value(feature,value):
     if feature in VOCAB:
-        values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
+        values=json.loads(value) if feature in MULTI_FEATURES and value.startswith('[') else [value]
         if not values or any(v not in VOCAB[feature] for v in values):raise ValueError(f'Invalid {feature}: {value}')
         if feature=='decoration' and len(values)>1 and set(values)&{'none','unknown','not_visible','not_applicable'}:
             raise ValueError('Decoration missing/none values cannot be combined with decorations.')
+        if feature=='waist_closure' and len(values)>1 and set(values)&{'pull_on','unknown','not_visible','not_applicable','other'}:
+            raise ValueError('Only button_zip and drawstring can coexist for waist closure.')
     elif feature=='source_colors':
         if value!='unknown':
             data=json.loads(value)
@@ -136,9 +138,14 @@ def convert_task(task,baseline,root):
     photo=baseline['photo_id'];values={}
     for feature in VOCAB:
         if feature in OPTIONAL_FEATURES and not controls.get('review_'+feature, {}).get('choices'):
-            continue  # Older annotations do not contain these controls.
+            existing=[r['label'] for r in task.get('data',{}).get('label_snapshot',[]) if r['feature']==feature]
+            # source_snapshot and annotation snapshot are separate in older tasks;
+            # absent optional controls must not invent values or block their export.
+            if not existing:continue
+            values[feature]=validate_value(feature,existing[0])
+            continue
         chosen=choice('review_'+feature)
-        values[feature]=validate_value(feature,json_text(chosen) if feature=='decoration' and chosen[0] not in {'unknown','not_visible','not_applicable'} else chosen[0])
+        values[feature]=validate_value(feature,json_text(chosen) if feature in MULTI_FEATURES and chosen[0] not in {'unknown','not_visible','not_applicable'} else chosen[0])
     for feature in ['source_colors','material_composition']:
         text=controls.get('review_'+feature,{}).get('text',[])
         if len(text)!=1:raise ValueError(f'Enter one value for {feature}.')
@@ -181,8 +188,8 @@ def convert_task(task,baseline,root):
         if feature not in REGIONS:raise ValueError(f'Unknown regional feature: {feature}')
         override=[r['value']['choices'] for r in group if r.get('from_name')=='region_'+feature]
         chosen=override[0] if override else None
-        value=validate_value(feature,json_text(chosen) if feature=='decoration' and chosen else (chosen[0] if chosen else values[feature]))
-        region_values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
+        value=validate_value(feature,json_text(chosen) if feature in MULTI_FEATURES and chosen else (chosen[0] if chosen else values.get(feature,'unknown')))
+        region_values=json.loads(value) if feature in MULTI_FEATURES and value.startswith('[') else [value]
         if set(region_values)&{'not_visible','not_applicable','none','absent','collarless','sleeveless'}:
             notes.append(f'{feature}: selected value {value} conflicts with a drawn region; region preserved with unknown label.')
             uncertain_features.add(feature)
@@ -199,6 +206,7 @@ def convert_task(task,baseline,root):
         color_state = 'unknown'
     if status=='verified':
         for feature in REGIONS:
+            if feature not in values:continue
             value=values[feature]
             if value not in {'unknown','not_visible','not_applicable','none','absent','collarless','sleeveless','["none"]','["unknown"]','["not_visible"]','["not_applicable"]'} and not evidence[feature]:uncertain_features.add(feature)
     feature_status={feature:'needs_review' for feature in uncertain_features} if status=='verified' else {}

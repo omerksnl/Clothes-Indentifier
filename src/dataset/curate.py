@@ -16,7 +16,7 @@ PRODUCT_FEATURES = {'garment_type', 'fit', 'material_composition'}
 PHOTO_FEATURES = {'image_view', 'presentation'}
 VISUAL_FEATURES = [feature for feature in VOCAB if feature not in PRODUCT_FEATURES | PHOTO_FEATURES] + ['color']
 UPPER_ONLY = {'neckline_shape', 'collar_shape', 'sleeve_length', 'hood'}
-LOWER_ONLY = {'leg_shape', 'trouser_length', 'pleats'}
+LOWER_ONLY = {'leg_shape', 'trouser_length', 'pleats', 'waist_closure'}
 MISSING = {'unknown', 'not_visible', 'not_applicable'}
 LABEL_FIELDS = ['photo_id', 'feature', 'label', 'status', 'annotator', 'model', 'reviewer']
 
@@ -30,6 +30,9 @@ def canonical(value):
 
 def curate(root=ROOT):
     root = Path(root)
+    if (root / 'data/annotations/current/manifest.json').exists():
+        from .reconcile_guide import rebuild_combined
+        return rebuild_combined(root)
     destination = root / 'data/combined'
     source_path = root / 'data/raw/zara/scraped_products.csv'
     handoffs = [root / 'data/annotations/submissions/shared/team_20261105',

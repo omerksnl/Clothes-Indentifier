@@ -65,7 +65,8 @@ class AnnotationTests(unittest.TestCase):
         self.assertEqual(json.loads(leg['coords'])['bbox'],[10,20,30,60])
         color=json.loads(next(r['label'] for r in labels if r['feature']=='color'))
         self.assertEqual(color['priority'],1);self.assertEqual(len(color['rgb']),3)
-        self.assertEqual(len(labels),14)
+        self.assertEqual({r['feature'] for r in labels},
+                         {r['feature'] for r in self.task['data']['label_snapshot']})
 
     def test_missing_region_is_exported_for_review_without_blocking(self):
         export_bundle([self.submitted(region=False)],[self.task],self.bundle,self.root)

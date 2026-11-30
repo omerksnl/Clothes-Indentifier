@@ -5,7 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 MISSING = ['unknown', 'not_visible', 'not_applicable']
-OPTIONAL_FEATURES = {'trouser_length', 'pleats'}
+OPTIONAL_FEATURES = {'trouser_length', 'pleats', 'waist_closure'}
+MULTI_FEATURES = {'decoration', 'waist_closure'}
 VOCAB = {
  'garment_type': ['tshirt','shirt','trousers','sweatpants','sweater','sweatshirt','unknown'],
  'neckline_shape': ['round_crew','v','scoop_u','square','boat','high_neck','other'] + MISSING,
@@ -21,12 +22,13 @@ VOCAB = {
  'presentation': ['product_only','flat_lay','hanger','model','mannequin','unknown'],
  'trouser_length': ['full_length', 'cropped'] + MISSING,
  'pleats': ['present', 'absent'] + MISSING,
+ 'waist_closure': ['button_zip', 'drawstring', 'pull_on', 'other'] + MISSING,
 }
 SOURCE = {'garment_type':'scraped_type','neckline_shape':'scraped_neckline','collar_shape':'scraped_collar',
  'sleeve_length':'scraped_sleeve','pattern':'scraped_pattern','decoration':'scraped_decoration','hood':'scraped_hood',
  'fit':'scraped_fit','fabric_appearance':'scraped_fabric','leg_shape':'scraped_leg_shape',
  'material_composition':'material_composition','source_colors':'scraped_colors'}
-REGIONS = ['neckline_shape','collar_shape','sleeve_length','pattern','decoration','hood','fabric_appearance','leg_shape']
+REGIONS = ['neckline_shape','collar_shape','sleeve_length','pattern','decoration','hood','fabric_appearance','leg_shape','waist_closure','pleats']
 LABEL_FIELDS = ['photo_id','feature','label','coords','status']
 PATCH_FIELDS = ['photo_id','column','old_value','new_value']
 
@@ -38,6 +40,7 @@ TITLES_TR = {
     'fabric_appearance': 'Kumaş görünümü', 'leg_shape': 'Paça tipi',
     'image_view': 'Fotoğraf açısı', 'presentation': 'Kıyafet nasıl gösterilmiş?',
     'trouser_length': 'Pantolon boyu', 'pleats': 'Ön pile (bel altındaki kumaş katı)',
+    'waist_closure': 'Bel tipi',
     'source_colors': 'Mağazanın belirttiği renkler', 'material_composition': 'Kumaş içeriği',
     'color_1': '1. Baskın renk', 'color_2': '2. İkinci renk', 'color_3': '3. Üçüncü renk',
     'product_url': 'Ürün bağlantısı',
@@ -72,6 +75,7 @@ VALUES_TR = {
     'product_only': 'Tek ürün görseli', 'flat_lay': 'Serili (flat lay)', 'hanger': 'Askıda',
     'model': 'Kişi üzerinde', 'mannequin': 'Cansız manken üzerinde',
     'full_length': 'Tam boy', 'cropped': 'Kısa boy (crop)',
+    'button_zip': 'Düğmeli / fermuarlı', 'drawstring': 'Bağcıklı', 'pull_on': 'Kapamasız',
     'annotated': 'Renk işaretlendi', 'verified': 'Onaylandı',
     'needs_review': 'Tekrar bakılmalı', 'rejected': 'Reddedildi',
 }
@@ -88,7 +92,7 @@ def read_csv(path):
 
 def choices(name, values, region=False, radio=False):
     extra = ' perRegion="true"' if region else ''
-    multi = 'multiple' if name.endswith('decoration') else 'single'
+    multi = 'multiple' if any(name.endswith(f) for f in MULTI_FEATURES) else 'single'
     layout = 'select'
     if radio:
         multi, layout = 'single-radio', 'inline'
@@ -145,7 +149,7 @@ def prepare_tasks(root=ROOT):
                 value = photo_metadata[row['photo_id']][feature]
             if feature in OPTIONAL_FEATURES and value == 'unknown':
                 continue
-            values=json.loads(value) if feature=='decoration' and value.startswith('[') else [value]
+            values=json.loads(value) if feature in MULTI_FEATURES and value.startswith('[') else [value]
             seed[feature]=values if all(v in VOCAB[feature] for v in values) else ['unknown']
         result=[{'from_name':'review_'+f,'to_name':'image','type':'choices','value':{'choices':values}} for f,values in seed.items()]
         data={'image':'/data/local-files/?d='+row['image_path'],'identity':row['photo_id']+' | '+row['product_id'],

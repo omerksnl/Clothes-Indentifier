@@ -1,20 +1,20 @@
 {
-  "schema_version": 2,
-  "created_date": "2026-11-29",
+  "schema_version": 3,
+  "created_date": "2026-11-30",
   "products": 266,
   "photos": 266,
-  "visual_attribute_rows": 2926,
+  "visual_attribute_rows": 3192,
   "product_label_rows": 798,
-  "regions": 1507,
-  "review_queue_rows": 137,
-  "corrections": 321,
+  "regions": 1664,
+  "review_queue_rows": 182,
+  "corrections": 1082,
   "photos_by_annotator": {
     "human": 107,
     "ai": 159
   },
   "sources": [
-    "data/annotations/submissions/shared/team_20261105",
-    "data/annotations/submissions/openai/openai-labeling-v2"
+    "data/annotations/current/human_labels.csv",
+    "data/annotations/current/ai_labels.csv"
   ],
   "photo_metadata_review": "data/annotations/review_overrides.csv",
   "legacy_pilot_snapshot": "data/snapshots/pilot_v1",
@@ -31,5 +31,9 @@
     "back",
     "side",
     "unknown"
-  ]
+  ],
+  "guide": "docs/etiketleme_rehberi.png",
+  "guide_sha256": "9471579dbcfd271d1c97e7941b8c99e00014390b2a14aea1196dd9b2713b3649",
+  "review_decisions": "data/annotations/guide_review.json",
+  "geometry_review": "AI-reviewed reference boxes, not segmentation masks or new human gold labels."
 }
