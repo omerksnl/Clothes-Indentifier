@@ -1,0 +1,49 @@
+{
+  "batch_id": "balanced_600_v1",
+  "seed": 423,
+  "products": 600,
+  "photos": 600,
+  "class_counts": {
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
+  },
+  "counts": {
+    "shirt/men/lcw": 25,
+    "shirt/men/mango": 25,
+    "shirt/women/lcw": 25,
+    "shirt/women/mango": 25,
+    "sweater/men/lcw": 25,
+    "sweater/men/mango": 25,
+    "sweater/women/lcw": 25,
+    "sweater/women/mango": 25,
+    "sweatpants/men/lcw": 50,
+    "sweatpants/women/lcw": 50,
+    "sweatshirt/men/lcw": 25,
+    "sweatshirt/men/mango": 25,
+    "sweatshirt/women/lcw": 41,
+    "sweatshirt/women/mango": 9,
+    "trousers/men/lcw": 25,
+    "trousers/men/mango": 25,
+    "trousers/women/lcw": 25,
+    "trousers/women/mango": 25,
+    "tshirt/men/lcw": 25,
+    "tshirt/men/mango": 25,
+    "tshirt/women/lcw": 25,
+    "tshirt/women/mango": 25
+  },
+  "source_counts": {
+    "mango": 234,
+    "lcw": 366
+  },
+  "task_sha256": "cd08015f98302497e76b8d8e76e2efbcc51685eaaf02c6322ac8ccd12dca245d",
+  "notes": [
+    "One selected photo per distinct product; gallery references retained, not annotated.",
+    "Retailer seeds are unreviewed, not AI labels or human ground truth.",
+    "No Zara products, source tables or existing annotation workspaces were changed.",
+    "Human/AI assignment awaits the owner; no API call has been made."
+  ]
+}

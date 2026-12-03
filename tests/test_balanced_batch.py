@@ -1,0 +1,100 @@
+"""Acceptance checks for the actual portable annotation round, without services."""
+import copy
+import hashlib
+import io
+import json
+import tempfile
+import unittest
+import zipfile
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+from PIL import Image
+from src.annotation.balanced_batch import BATCH, KINDS, SESSION_CLASS, build
+from src.annotation.schema import ROOT, label_config
+from src.annotation.review import export_bundle
+
+
+class BalancedBatchTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        temporary = tempfile.TemporaryDirectory(dir=ROOT / '.cache')
+        cls.addClassCleanup(temporary.cleanup)
+        cls.folder = Path(temporary.name)
+        build(ROOT, cls.folder)
+        cls.tasks = json.loads((cls.folder / 'tasks.json').read_text(encoding='utf-8'))
+        cls.manifest = json.loads((cls.folder / 'manifest.json').read_text(encoding='utf-8'))
+
+    def test_six_classes_and_gender_balance_without_product_or_photo_duplicates(self):
+        tasks = self.tasks
+        self.assertEqual(Counter(t['data']['source_snapshot']['scraped_type'] for t in tasks), {k: 100 for k in KINDS})
+        self.assertEqual(Counter((t['data']['source_snapshot']['scraped_type'], t['data']['gender']) for t in tasks),
+                         {(k, g): 50 for k in KINDS for g in ('women', 'men')})
+        self.assertEqual(len({(t['data']['source'], t['data']['product_id']) for t in tasks}), 600)
+        self.assertEqual(len({t['data']['photo_id'] for t in tasks}), 600)
+        self.assertTrue(all(t['data']['source'] in ('mango', 'lcw') for t in tasks))
+
+    def test_portable_archive_contains_every_decodable_photo_and_unchanged_form(self):
+        self.assertEqual(hashlib.sha256((self.folder / 'tasks.json').read_bytes()).hexdigest(), self.manifest['task_sha256'])
+        hashes = set()
+        with zipfile.ZipFile(self.folder / (BATCH + '.zip')) as z:
+            self.assertIsNone(z.testzip())
+            self.assertEqual(z.read('label_config.xml').decode('utf-8').replace('\r\n', '\n'), label_config())
+            ElementTree.fromstring(z.read('label_config.xml'))
+            for task in self.tasks:
+                data = task['data']
+                relative = data['source_snapshot']['image_path']
+                self.assertEqual(data['image'], '/data/local-files/?d=' + relative)
+                image_bytes = z.read(relative)
+                self.assertEqual(image_bytes, (ROOT / relative).read_bytes())
+                with Image.open(io.BytesIO(image_bytes)) as image:
+                    image.load()
+                    self.assertEqual(image.mode, 'RGB')
+                    self.assertLessEqual(max(image.size), 512)
+                hashes.add(hashlib.sha256(image_bytes).hexdigest())
+            self.assertEqual(len(hashes), 600)
+            self.assertEqual(sum(name.endswith('.jpg') for name in z.namelist()), 600)
+
+    def test_all_600_submitted_tasks_export_with_the_existing_converter(self):
+        exported = copy.deepcopy(self.tasks)
+        for task in exported:
+            data = task['data']
+            result = copy.deepcopy(task['predictions'][0]['result'])
+            for feature, value in [('source_colors', data['seed_source_colors']), ('material_composition', data['seed_material_composition'])]:
+                result.append(dict(from_name='review_' + feature, type='textarea', value={'text': [value]}))
+            for feature, value in [('status', 'needs_review'), ('color_state', 'unknown')]:
+                result.append(dict(from_name='review_' + feature, type='choices', value={'choices': [value]}))
+            task['annotations'] = [dict(id=1, result=result)]
+        with tempfile.TemporaryDirectory(dir=ROOT / '.cache') as temp:
+            summary = export_bundle(exported, self.tasks, Path(temp), ROOT, BATCH)
+            self.assertEqual(summary['reviewed_photos'], 600)
+            self.assertEqual(summary['source_corrections'], 0)
+
+    def test_notebook_compiles_and_registers_selected_brand_storage_without_sync(self):
+        notebook = json.loads((self.folder / 'Label_Studio_600_Colab.ipynb').read_text(encoding='utf-8'))
+        for i, cell in enumerate(notebook['cells']):
+            if cell['cell_type'] == 'code':
+                compile(''.join(cell['source']), f'cell_{i}', 'exec')
+                self.assertEqual(cell['outputs'], [])
+        calls = []
+        class BaseSession:
+            def _start(self, password, public_url=None): return 42
+            def request(self, method, path, **kwargs):
+                calls.append((method, path, kwargs))
+                return [] if method == 'GET' else {}
+            def backup(self): pass
+        namespace = dict(BaseSession=BaseSession, BATCH_CONFIG=label_config())
+        exec(SESSION_CLASS, namespace)
+        session = namespace['Session']()
+        session.root = ROOT
+        session.tasks = self.tasks
+        self.assertEqual(session._start('temporary'), 42)
+        registered = [kwargs['json'] for method, path, kwargs in calls if method == 'POST']
+        self.assertEqual({Path(r['path']).name for r in registered}, {'mango', 'lcw'})
+        self.assertTrue(all(not r['recursive_scan'] for r in registered))
+        self.assertFalse(any('/sync' in path or '/import' in path for _, path, _ in calls))
+
+
+if __name__ == '__main__':
+    unittest.main()
