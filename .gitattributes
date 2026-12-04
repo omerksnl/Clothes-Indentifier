@@ -11,3 +11,6 @@
 *.png binary
 *.jpg binary
 *.jpeg binary
+
+# Preserve the exact API review snapshots and their hashes.
+/data/annotations/submissions/openai/balanced600_v1/* -text whitespace=cr-at-eol,-blank-at-eof

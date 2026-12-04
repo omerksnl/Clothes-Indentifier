@@ -1,0 +1,70 @@
+{
+  "round": "balanced600_v1",
+  "batch_id": "batch_6b13296b26c48190ab6e67c9c6d8fa76",
+  "files": {
+    "ai_labels.csv": {
+      "bytes": 1214946,
+      "sha256": "185b062400f12c22ab8aa776c7e529d235a276b75af7ff50a8b4ddbc7e190663"
+    },
+    "cost.json": {
+      "bytes": 269603,
+      "sha256": "c1f7c0bdcf182d4f928683d1f076e2cc03772a5a4a7f2bba20f70cfca7d12663"
+    },
+    "failures.csv": {
+      "bytes": 11218,
+      "sha256": "4a8b70096d589213dbfb955f117d96fabd63c6505bbf142c22b1a2f78bd3be72"
+    },
+    "feedback.json": {
+      "bytes": 717,
+      "sha256": "cf1aa1d0e2fa1d43ee6f71ee241e9fdc02ecdc7e4211d5bbc555c183c62bc4ef"
+    },
+    "instructions.txt": {
+      "bytes": 8603,
+      "sha256": "d87060a6a47fec8c48d5ec8f84b9a6ed68986ba477cca2b3a130945889560d1b"
+    },
+    "label_studio_predictions.json": {
+      "bytes": 7428698,
+      "sha256": "805f50b7d476f62426fc48d10e192aed7cf9546a5d64939fcd5eff505b48cc03"
+    },
+    "labels.csv": {
+      "bytes": 688703,
+      "sha256": "eabff7f62bc50a3c4db4d2fdacbd1aa1590f3eaf72d81dd9867793d0fb3e0341"
+    },
+    "manifest.json": {
+      "bytes": 1782844,
+      "sha256": "d1c337ce8118b5dd96fa9020bb8c201f387b9f2b40c23208ae1352e3e27696e6"
+    },
+    "model_predictions.json": {
+      "bytes": 1188841,
+      "sha256": "ba10a8298f2f8d6c7a52afc2652da809f1d3e54c310b29a71bbe1ac284db4bcd"
+    },
+    "plan.json": {
+      "bytes": 1316,
+      "sha256": "af58f9ed1d0c77355818718712756f22b601c602980a6df9f6a5d76be9186761"
+    },
+    "raw_responses.jsonl": {
+      "bytes": 32279466,
+      "sha256": "7b81abbcf5bd19100dda489d5a8618fee66a04b9567fb8c5ea5690be7473b514"
+    },
+    "README.md": {
+      "bytes": 4326,
+      "sha256": "9b827217bae63456fe285ada64d5bd07fcabe3ce62c20060a60dbfedcd514be9"
+    },
+    "review_queue.csv": {
+      "bytes": 3271,
+      "sha256": "c4021be1802b1cc7cacad95ea98a02a839ad0d6ed3299df164658d9d3068d532"
+    },
+    "schema.json": {
+      "bytes": 8790,
+      "sha256": "3e029ba1591049467cde080181b064e797f3fb357bf6ba91fa2a2cb6e28ffc74"
+    },
+    "scrape_corrections.csv": {
+      "bytes": 82360,
+      "sha256": "db4b2f5513b9efdc66e3d9f7e161685cf139c05ed0985b24de691dbc494708d0"
+    },
+    "task_snapshot.json": {
+      "bytes": 6653946,
+      "sha256": "3083f68a1f5823f4bb178591d1b7126a77f53bfd5cc202970596eff627508c05"
+    }
+  }
+}
