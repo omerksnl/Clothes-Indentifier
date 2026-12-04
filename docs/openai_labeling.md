@@ -1,0 +1,106 @@
+# OpenAI annotation of the balanced 600-product round
+
+Use `notebooks/OpenAI_Labeling_Colab.ipynb` for automated annotation. This reuses
+`src.annotation.openai_batch`; the human Label Studio notebook and layout remain
+unchanged. A CPU Colab runtime is sufficient.
+
+## Data and rules
+
+The input is the fixed `output/balanced_600_v1/tasks.json` selection: 100 products
+in each of six classes, with one selected photo per product. Selection identities,
+image hashes and the task manifest are checked before requests are prepared.
+Human annotations and other gallery photos are not sent to the model.
+
+The prompt includes the current annotation-method section from
+`docs/data_labeling.md`, plus the reference-box and target-garment rules from
+`docs/etiketleme_rehberi.png`. Both guide hashes, the exact prompt, JSON schema,
+task snapshot, model snapshot and request hash are saved with each run.
+
+Sleeves use the team's long reference rectangles; trouser regions show the lower
+leg and hem. Waist closure is separate from front pleats and supports simultaneous
+button/zip and drawstring labels. Fabric composition and fit come from source
+metadata. Color RGB values are sampled locally from the supplied photo at the
+model's ranked points. Visibility and geometry are never copied to another photo.
+
+All AI rows remain `needs_review`. Geometry checks verify coordinate validity and
+label consistency, not whether a box is visually correct. Review the notebook's
+overlays and `review_queue.csv` before using these labels for training. AI labels
+are not independent human validation/test references.
+
+## Model and cost
+
+Default model: `gpt-5.4-mini-2026-03-17`, high-detail image input, medium reasoning,
+Responses API with structured outputs and Batch processing. This is a practical
+volume/cost choice, not a measured claim of annotation accuracy on this dataset.
+
+Batch rates recorded on 4 December 2026, USD per million tokens:
+
+| Input | Cached input | Output |
+| ---: | ---: | ---: |
+| 0.375 | 0.0375 | 2.25 |
+
+The initial estimate assumes 9,000 input and 2,500 output tokens per product:
+approximately **USD 5.40 for 600 products**. This is not a spending cap or an
+invoice. Actual cost is calculated from returned input/cached/output token usage
+and the saved rates, including billed reasoning and unusable responses. Reports
+identify completed responses with missing usage instead of silently treating them
+as free. If changing models, explicitly supply that model's verified Batch rates.
+
+Sources: [model and supported interfaces](https://developers.openai.com/api/docs/models/gpt-5.4-mini),
+[Batch workflow and limits](https://developers.openai.com/api/docs/guides/batch),
+[Batch pricing](https://developers.openai.com/api/docs/pricing?pricing=batch).
+
+## Colab workflow
+
+1. Add `GITHUB_TOKEN` (read access to the private repo) and `OPENAI_API_KEY` to
+   Colab Secrets, with notebook access enabled.
+2. Run the setup and Drive cells. Keep the same `RUN_NAME` when resuming.
+3. Run preparation to validate 600 images and inspect the estimate. This makes no
+   API calls. Prepared request JSONL stays below the 200 MB Batch limit.
+4. Run the submission cell to send the paid Batch. Its identifier is saved on
+   Drive. Re-running returns that identifier rather than sending a duplicate.
+5. Run the status/results cell as needed. OpenAI processing continues if Colab
+   closes; reopen with the same run name to collect the results.
+6. Review the sample overlays and download the delivery ZIP.
+
+If Batch creation times out after file upload, inspect the API dashboard using
+the saved input-file identifier before retrying. The code refuses a blind second
+submission. Failed/expired/cancelled batches may contain usable partial results;
+successful responses are exported and missing/error rows are listed separately.
+There is no automatic paid retry. Repeated collection overwrites the same
+per-batch report and does not accumulate duplicate charges in the report.
+
+## Outputs
+
+Run state and raw request/response files stay under the owner's private Drive:
+`MyDrive/CS423_labeling/openai/<RUN_NAME>/`.
+
+The `delivery/` folder contains:
+
+- `ai_labels.csv`: labels and regions with AI/model/Batch provenance.
+- `labels.csv`, `scrape_corrections.csv`, `manifest.json`: the existing handoff
+  format. These do not update source tables automatically.
+- `label_studio_predictions.json`: importable review predictions, not human
+  annotations; uses the existing Label Studio interface and local image paths.
+- `model_predictions.json`: original parsed model outputs, including outputs that
+  later fail annotation validation.
+- `failures.csv`, `review_queue.csv`: failed/missing responses and review issues.
+- `cost.json`: saved rate table, usage totals, derived cost and class coverage.
+
+Keep this AI delivery separate from the human annotation delivery. The old
+Zara-only merge command is not a multi-brand ingestion pipeline and must not be
+applied directly to this Mango/LCW round. Tokens are loaded into process memory;
+the delivery ZIP excludes credentials and base64 request files.
+
+## Local preparation
+
+From the repository root:
+
+```powershell
+python -m src.annotation.openai_batch prepare --tasks output/balanced_600_v1/tasks.json --run .cache/balanced600_openai
+python -m src.annotation.openai_batch submit --run .cache/balanced600_openai
+python -m src.annotation.openai_batch collect --run .cache/balanced600_openai
+```
+
+Only the first command is offline. The next command submits paid requests. The
+local helper uses `OPENAI_API_KEY` from the environment or the ignored `.env`.
