@@ -16,6 +16,7 @@ from .schema import ROOT, VOCAB, REGIONS, MULTI_FEATURES, prepare_tasks
 from .review import export_bundle, write_json, validate_value, validate_coords, convert_task
 
 MODEL = "gpt-5.4-mini-2026-03-17"
+NOTEBOOK_API_VERSION = 1
 HUMAN = ROOT / "data/annotations/submissions/shared/team_20261105"
 RUN = ROOT / ".cache/openai-labeling-v2"
 # USD per million tokens, Batch rates checked 2026-12-04.

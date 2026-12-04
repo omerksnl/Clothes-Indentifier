@@ -156,6 +156,18 @@ class OpenAIBatchTests(unittest.TestCase):
                 compile(''.join(cell['source']), f'cell_{i}', 'exec')
                 self.assertEqual(cell['outputs'], [])
 
+    def test_notebook_preserves_turkish_text_and_checks_helper_version(self):
+        nb = json.loads((ROOT / 'notebooks/OpenAI_Labeling_Colab.ipynb').read_text(encoding='utf-8'))
+        self.assertIn('600 ürün', ''.join(nb['cells'][0]['source']))
+        self.assertIn('Ücretsiz hazırlık', ''.join(nb['cells'][3]['source']))
+        self.assertIn('Türler:', ''.join(nb['cells'][2]['source']))
+        self.assertIn('NOTEBOOK_API_VERSION', ''.join(nb['cells'][1]['source']))
+        self.assertIn('git push origin main', ''.join(nb['cells'][1]['source']))
+        for cell in nb['cells']:
+            text = ''.join(cell['source']).replace('?pricing=batch', '')
+            self.assertNotIn('?', text)
+            self.assertNotIn('\ufffd', text)
+
 
 if __name__ == '__main__':
     unittest.main()
