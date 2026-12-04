@@ -156,6 +156,35 @@ class OpenAIBatchTests(unittest.TestCase):
                 compile(''.join(cell['source']), f'cell_{i}', 'exec')
                 self.assertEqual(cell['outputs'], [])
 
+    def test_notebook_preserves_turkish_and_explains_stale_helper(self):
+        import ast
+        from types import SimpleNamespace
+        nb = json.loads((ROOT / 'notebooks/OpenAI_Labeling_Colab.ipynb').read_text(encoding='utf-8'))
+        text = '\n'.join(''.join(c['source']) for c in nb['cells'])
+        self.assertIn('600 ürün etiketleme', text)
+        self.assertIn('Ücretsiz hazırlık', text)
+        self.assertIn('Türler:', text)
+        self.assertNotIn('?', text.replace('?pricing=batch', ''))
+        source = ''.join(nb['cells'][1]['source'])
+        tree = ast.parse(source)
+        function = next(node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name == 'check_labeling_version')
+        namespace = {}
+        exec(compile(ast.Module(body=[function], type_ignores=[]), 'version_check', 'exec'), namespace)
+        namespace['check_labeling_version'](batch)
+        with self.assertRaisesRegex(RuntimeError, 'git push origin main'):
+            namespace['check_labeling_version'](SimpleNamespace())
+
+    def test_background_key_loading_and_blank_key_cannot_submit(self):
+        from src.annotation import run_labeling
+        env_path = self.folder / 'empty.env'
+        env_path.write_text('OPENAI_API_KEY=\n', encoding='utf-8')
+        run = self.folder / 'background'
+        with patch.object(run_labeling.labeling, 'prepare', return_value={'requests':600,'estimated_usd':5.4}), patch.object(run_labeling.labeling, 'submit') as submit:
+            with self.assertRaisesRegex(RuntimeError, 'empty'):
+                run_labeling.execute(env_path, run=run)
+            submit.assert_not_called()
+        self.assertFalse((run / 'worker.lock').exists())
+
     def test_notebook_preserves_turkish_text_and_checks_helper_version(self):
         nb = json.loads((ROOT / 'notebooks/OpenAI_Labeling_Colab.ipynb').read_text(encoding='utf-8'))
         self.assertIn('600 ürün', ''.join(nb['cells'][0]['source']))

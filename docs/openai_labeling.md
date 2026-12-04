@@ -94,6 +94,20 @@ the delivery ZIP excludes credentials and base64 request files.
 
 ## Local preparation
 
+For the local background worker, put the API key in the ignored
+`.env.labeling600` file as `OPENAI_API_KEY=...`. Then run
+`python -m src.annotation.run_labeling`. The worker saves its Batch identifier,
+status, cost report and delivery under `.cache/balanced600_openai_background_v1/`.
+It polls every 30 seconds and can resume the same Batch after restarting. Do not
+run two workers for the same run; a lock prevents concurrent submission. If a
+process is forcibly terminated, check that its PID is no longer running before
+removing a stale `worker.lock`. `--prepare-only` validates and prepares all 600
+requests without reading a key or contacting OpenAI.
+
+The Colab setup cell also detects an old helper module and explains that local
+changes must be pushed before a notebook can clone them. Re-run setup after
+pushing. Downloading only the notebook does not update the helper Python files.
+
 From the repository root:
 
 ```powershell
