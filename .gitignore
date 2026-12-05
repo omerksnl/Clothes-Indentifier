@@ -75,12 +75,6 @@ Desktop.ini
 !/data/annotations/current/
 !/data/annotations/current/*.csv
 !/data/annotations/current/manifest.json
-/data/processed/*
-!/data/processed/.gitkeep
-!/data/processed/training_data.csv
-/data/manifests/*
-!/data/manifests/.gitkeep
-!/data/manifests/splits.csv
 
 # Downloaded models and training artifacts
 /models/*
@@ -150,4 +144,3 @@ coverage/
 !/data/annotations/README.md
 /data/etiketlenecek/*/*.zip
 /data/etiketli/*/*.zip
-/data/arsiv/yerel_paketler/

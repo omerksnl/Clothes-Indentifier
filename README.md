@@ -71,8 +71,8 @@ An existing selection is never overwritten. The Bora and Emir selections are alr
 
 Reusable scripts live in `src/`; their checks live in `tests/`. `tmp/` is for
 disposable work. `.cache/` also holds scraper progress, browser profiles and
-annotation backups, so its contents should not be deleted wholesale. Previous
-local delivery packages are kept in `data/arsiv/yerel_paketler/` and ignored by Git.
+annotation backups, so its contents should not be deleted wholesale. Superseded
+600-product API runs and intermediate copies were removed; Git history retains them.
 
 ## Planned comparison
 
@@ -100,10 +100,9 @@ project/
 │   ├── etiketli/        # omer; completed first-pass labels
 │   ├── etiketlenecek/   # bora, emir; reserved new 600-product selections
 │   ├── inceleme/       # Corrections and findings by reviewer
-│   ├── arsiv/          # Previous attempts
 │   ├── annotations/    # Legacy Zara pilot
-│   ├── processed/       # Training-ready data; ignored
-│   └── manifests/       # Split and data manifests; ignored
+│   ├── combined/       # Current Zara pilot training tables
+│   └── snapshots/      # Frozen tables used to reproduce pilot results
 ├── models/              # Weights and checkpoints; ignored
 ├── reports/             # Report, presentation, and selected results
 └── docs/                # Data specification and example workbook
@@ -162,10 +161,10 @@ Run parser and quota tests with `python -m unittest discover -s tests -v`. Check
 | `data/raw/<source>/scraped_products.csv` | Collected attributes for one retailer, one row per photo |
 | `data/raw/images/` | Downloaded photos; use `photo_id` in filenames |
 | `data/annotations/labels.csv` | Prefilled and reviewed feature/region labels |
-| `data/processed/training_data.csv` | Derived long-format training records, one feature/region per row |
-| `data/manifests/splits.csv` | Photo/product mapping to train, validation, or test |
+| `data/combined/` | Pilot product, photo, attribute and region tables |
+| `reports/pilot_v1/splits.csv` | Pilot train, validation and test assignments |
 
-Store `image_path` relative to the repository root, for example `data/raw/images/zara/<photo_id>.jpg`. The brand source tables, shared label table, training table and split manifest are tracked; the Zara pilot JPEGs are also tracked. Other brand images, caches and bulk exports remain ignored. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating processed training data.
+Store `image_path` relative to the repository root, for example `data/raw/images/zara/<photo_id>.jpg`. Source tables, working labels, combined pilot tables and saved pilot split assignments are tracked. JSON values inside CSV cells must be properly CSV-quoted. Do not overwrite source records when generating training data.
 
 ## Pilot model training
 

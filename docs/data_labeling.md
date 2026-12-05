@@ -6,7 +6,7 @@ Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde
 Güncel ilk 600 `data/etiketli/omer/` altında: 598 AI etiketli, 2 dışlanmış.
 Yeni seçimler `data/etiketlenecek/bora/` ve `data/etiketlenecek/emir/` altındadır.
 Bora Ömer'in, Emir Bora'nın etiketlerini düzeltir ve ardından kendi yeni 600'ünü etiketler.
-İnceleme kayıtları `data/inceleme/<inceleyen>/`; eski denemeler `data/arsiv/` altındadır.
+İnceleme kayıtları `data/inceleme/<inceleyen>/` altındadır; kullanılmayan eski denemeler Git geçmişindedir.
 `etiketli` insan onayı değildir; AI kökeni ve belirsizlik durumları korunur.
 Tam talimat: [ekip promptu](annotation_review_prompt.md).
 

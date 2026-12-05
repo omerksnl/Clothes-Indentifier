@@ -15,5 +15,5 @@ AI kökeni ve `needs_review` korunur. İlk etiketleme bitmiştir; Bora'nın ince
 
 İlk geçiş hedefi fotoğraf başına 30 saniye + zor örnekte en fazla 20 ek saniyeydi.
 Gerçek fotoğraf süreleri ölçülmedi. Bilinmeyen alanlar zorlanmadı.
-Önceki denemeler `data/arsiv/` altında. Tek kullanımlık üretim kodu Git geçmişinde bulunabilir.
+Önceki denemeler ve tek kullanımlık üretim kodu Git geçmişinde bulunabilir.
 Bora değişikliklerini `data/inceleme/bora/` altına kaydeder.

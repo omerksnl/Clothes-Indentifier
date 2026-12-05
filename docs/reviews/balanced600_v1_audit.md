@@ -1,5 +1,8 @@
 # balanced600_v1 incelemesinin ikinci kontrolü — 5 Aralık 2026
 
+Tarihsel rapor: aşağıdaki eski çıktılar kaldırıldı; `2fbb7117` Git sürümünde bulunabilir.
+Güncel çalışma verisi `data/etiketli/omer/` altındadır.
+
 İncelenen teslim: `59fc5256` commit'indeki `ai_review/` klasörü. Ham teslim ve
 reviewer dosyaları değiştirilmedi. Bu kontrol; iki etiket CSV'sinin tam yapısal
 karşılaştırmasını, 103 günlük kaydının uzlaştırılmasını ve değişikliklere ilişkin
@@ -77,7 +80,7 @@ etiketlerdeki bekleyen hata ve eksikler bu işlemle düzeltilmiş sayılmıyor.
 
 Kullanıcının düzeltme talebi üzerine 600 fotoğraf desen ve renk noktaları için
 tarandı; bildirilen bölge hataları ayrıntılı görüntülerden düzeltildi. Güncel
-çıktı artık `data/arsiv/omer_ilk_duzeltme/` altında. Önceki bölümdeki
+çıktı o tarihte `data/arsiv/omer_ilk_duzeltme/` altına kaydedildi. Önceki bölümdeki
 bekleyen işler açıklaması bu uygulamadan önceki durumu anlatır.
 
 599 fotoğrafın 10.592 etiket satırı oluşturuldu; tek belirsiz kıyafet yığını
