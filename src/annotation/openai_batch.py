@@ -16,7 +16,7 @@ from .schema import ROOT, VOCAB, REGIONS, MULTI_FEATURES, prepare_tasks
 from .review import export_bundle, write_json, validate_value, validate_coords, convert_task
 
 MODEL = "gpt-5.4-mini-2026-03-17"
-NOTEBOOK_API_VERSION = 1
+NOTEBOOK_API_VERSION = 2
 HUMAN = ROOT / "data/annotations/submissions/shared/team_20261105"
 RUN = ROOT / ".cache/openai-labeling-v2"
 # USD per million tokens, Batch rates checked 2026-12-04.
@@ -148,11 +148,14 @@ def load_balanced_tasks(tasks_path, root=ROOT):
     return tasks
 
 
-def prepare(run, tasks_path=None, root=ROOT, model=MODEL, rates=None):
+def prepare(run, tasks_path=None, root=ROOT, model=MODEL, rates=None,
+            reasoning_effort='none', excluded_photos=None):
     run, root = Path(run), Path(root)
     if model != MODEL and rates is None:
         raise ValueError('Supply verified Batch token rates when changing the model.')
     rates = dict(rates or RATES)
+    if reasoning_effort not in {'none','low','medium','high','xhigh'}:
+        raise ValueError('Unsupported reasoning effort.')
     if set(rates) != set(RATES) or any(not isinstance(v, (int, float)) or v < 0 for v in rates.values()):
         raise ValueError('Provide input, cached and output USD rates per million tokens.')
     if tasks_path is not None:
@@ -164,41 +167,50 @@ def prepare(run, tasks_path=None, root=ROOT, model=MODEL, rates=None):
         human = root / HUMAN.relative_to(ROOT)
         reviewed = {r['photo_id'] for r in json.loads((human / 'manifest.json').read_text(encoding='utf-8'))['reviews']}
         pending = [t for t in tasks if t['data']['photo_id'] not in reviewed]
+    selected_count = len(pending)
+    excluded = []
+    if excluded_photos is not None:
+        from .schema import read_csv
+        excluded = read_csv(excluded_photos)
+        excluded_ids = {row['photo_id'] for row in excluded}
+        pending = [t for t in pending if t['data']['photo_id'] not in excluded_ids]
+    if not pending:
+        raise ValueError('No usable tasks remain after recorded exclusions.')
     if (run / 'plan.json').exists():
         plan = checked_plan(run)
         if (json.loads((run / 'tasks.json').read_text(encoding='utf-8')) != pending
-                or plan['model'] != model or plan['rates_usd_per_million'] != rates):
+                or plan['model'] != model or plan['rates_usd_per_million'] != rates
+                or plan.get('reasoning_effort','medium') != reasoning_effort):
             raise ValueError('Existing run uses a different snapshot/model/rate table. Use a new run folder.')
         return plan
     if (run / 'state.json').exists():
         raise ValueError('Saved submission has no matching plan; inspect it rather than resubmit.')
     run.mkdir(parents=True, exist_ok=True)
     guide = root / 'docs/data_labeling.md'
-    guide_text = guide.read_text(encoding='utf-8')
-    # Include the actual current annotation rules, not historical migration notes.
-    guide_rules = guide_text.split('## Özellikler nasıl etiketlenir?', 1)[1].split('## 29 Kasım', 1)[0]
-    instructions = INSTRUCTIONS + '\nCURRENT TEAM LABELING RULES:\n' + guide_rules
+    from . import labeling_v2
+    instructions = labeling_v2.INSTRUCTIONS
+    schema = labeling_v2.output_schema()
     write_json(run / 'tasks.json', pending)
     (run / 'instructions.txt').write_text(instructions, encoding='utf-8')
-    write_json(run / 'schema.json', output_schema())
+    write_json(run / 'schema.json', schema)
+    write_json(run / 'excluded_photos.json', excluded)
     requests = []
     for task in pending:
         data = task["data"]
         image = root / data["source_snapshot"]["image_path"]
         encoded = base64.b64encode(image.read_bytes()).decode()
         source = data["source_snapshot"]
-        metadata = {k: v for k, v in source.items() if k.startswith("scraped_") or k == "material_composition"}
-        metadata['target_product_id'] = data['product_id']
+        metadata = {'target_product_id':data['product_id'], 'candidate_type':source['scraped_type']}
         requests.append({
             "custom_id": data["photo_id"], "method": "POST", "url": "/v1/responses",
             "body": {
                 "model": model, "store": False, "instructions": instructions,
-                "reasoning": {"effort": "medium"}, "max_output_tokens": 8000,
+                "reasoning": {"effort": reasoning_effort}, "max_output_tokens": 3500,
                 "input": [{"role": "user", "content": [
                     {"type": "input_text", "text": json.dumps(metadata, ensure_ascii=False)},
                     {"type": "input_image", "image_url": "data:image/jpeg;base64," + encoded, "detail": "high"},
                 ]}],
-                "text": {"format": {"type": "json_schema", "name": "clothing_annotation", "strict": True, "schema": output_schema()}},
+                "text": {"format": {"type": "json_schema", "name": "clothing_annotation_v2", "strict": True, "schema": schema}},
             },
         })
     path = run / "requests.jsonl"
@@ -207,13 +219,16 @@ def prepare(run, tasks_path=None, root=ROOT, model=MODEL, rates=None):
         raise ValueError("Batch file exceeds 200 MB.")
     plan = {
         'model': model, 'human_products_excluded': len(reviewed), 'requests': len(pending),
+        'schema_version': 2, 'reasoning_effort':reasoning_effort,
+        'selected_products':selected_count, 'excluded_products':selected_count-len(pending),
+        'exclusions_sha256':sha(run / 'excluded_photos.json'),
         'class_counts': dict(Counter(t['data']['source_snapshot']['scraped_type'] for t in pending)),
         'input_sha256': sha(path), 'tasks_sha256': sha(run / 'tasks.json'),
         'instructions_sha256': sha(run / 'instructions.txt'), 'schema_sha256': sha(run / 'schema.json'),
         'guide_markdown_sha256': sha(guide), 'guide_png_sha256': sha(root / 'docs/etiketleme_rehberi.png'),
         'rates_usd_per_million': rates, 'rates_checked': '2026-12-04', 'pricing_source': PRICING_SOURCE,
-        'assumption_input_tokens_per_product': 9000, 'assumption_output_tokens_per_product': 2500,
-        'estimated_usd': len(pending) * (9000 * rates['input'] + 2500 * rates['output']) / 1_000_000,
+        'assumption_input_tokens_per_product': 3500, 'assumption_output_tokens_per_product': 1000,
+        'estimated_usd': len(pending) * (3500 * rates['input'] + 1000 * rates['output']) / 1_000_000,
         'estimate_note': 'Assumption-based estimate, not a cost cap. Usage-based calculation includes billed reasoning output and any unusable responses.',
         'request_bytes': path.stat().st_size,
     }
@@ -225,7 +240,8 @@ def checked_plan(run):
     run = Path(run)
     plan = json.loads((run / 'plan.json').read_text(encoding='utf-8'))
     for field, filename in [('input_sha256', 'requests.jsonl'), ('tasks_sha256', 'tasks.json'),
-                            ('instructions_sha256', 'instructions.txt'), ('schema_sha256', 'schema.json')]:
+                            ('instructions_sha256', 'instructions.txt'), ('schema_sha256', 'schema.json'),
+                            ('exclusions_sha256','excluded_photos.json')]:
         # Older historical plans only recorded the request-file hash.
         if field in plan and sha(run / filename) != plan[field]:
             raise ValueError(f'Prepared {filename} changed; do not submit or reinterpret this run.')
@@ -419,6 +435,10 @@ def collect(run, root=ROOT, destination=None):
                 parts = [part["text"] for output in body["output"] for part in output.get("content", []) if part.get("type") == "output_text"]
                 prediction = json.loads("".join(parts))
                 raw_predictions.append({'photo_id': photo, 'model': body.get('model', model), 'prediction': prediction})
+                if plan.get('schema_version') == 2:
+                    from .labeling_v2 import normalize_prediction
+                    prediction, flags = normalize_prediction(prediction, byid[photo]['data']['source_snapshot'])
+                    quality_issues.extend({'photo_id':photo, **flag} for flag in flags)
                 if 'schema_sha256' in plan:
                     validate_prediction(prediction)
                 task = to_task(byid[photo], prediction, model)
@@ -435,6 +455,16 @@ def collect(run, root=ROOT, destination=None):
                         quality_issues.append({'photo_id': photo, 'feature': feature, 'issue': 'known_attribute_without_region'})
                 if prediction['garment_type'] != byid[photo]['data']['source_snapshot']['scraped_type']:
                     quality_issues.append({'photo_id': photo, 'feature': 'garment_type', 'issue': 'type_differs_from_source_selection'})
+                if plan.get('schema_version') == 2:
+                    from .review import sample_rgb
+                    colors = byid[photo]['data']['source_snapshot'].get('scraped_colors','unknown').lower()
+                    light_colors = ('white','cream','ivory','beige','ecru','beyaz','krem','bej','ekru')
+                    if not any(name in colors for name in light_colors):
+                        for point in prediction['color_points']:
+                            rgb = sample_rgb(root / byid[photo]['data']['source_snapshot']['image_path'],
+                                             {'type':'point','point':[point['x'],point['y']]})
+                            if all(channel > 242 for channel in rgb):
+                                quality_issues.append({'photo_id':photo,'feature':'color','issue':'suspicious_background_color_point'})
                 converted.append(task)
             except (ValueError, KeyError, TypeError) as error:
                 failures.append({"photo_id": photo, "reason": str(error)})
@@ -448,6 +478,8 @@ def collect(run, root=ROOT, destination=None):
               'usage_missing_for': missing_usage, 'cost_complete_for_received_responses': not missing_usage,
               'cost_note': 'Calculated from returned token usage and saved Batch rates; includes unusable paid responses. Not an invoice or future price guarantee.',
               'usage_totals': {key: sum(u.get(key, 0) for u in usages) for key in ('input_tokens', 'output_tokens', 'total_tokens')},
+              'reasoning_tokens':sum(u.get('output_tokens_details',{}).get('reasoning_tokens',0) for u in usages),
+              'schema_version':plan.get('schema_version',1), 'reasoning_effort':plan.get('reasoning_effort','medium'),
               "usage": usages, "rates_usd_per_million": rates}
     write_json(run / "cost.json", report)
     destination = Path(destination or root / 'data/annotations/submissions/openai' / run.name)
@@ -480,8 +512,11 @@ def main():
     parser.add_argument("action", choices=["prepare", "submit", "collect"])
     parser.add_argument("--run", type=Path, default=RUN)
     parser.add_argument('--tasks', type=Path, help='Balanced 600-product tasks.json; only used with prepare.')
+    parser.add_argument('--excluded-photos', type=Path)
+    parser.add_argument('--reasoning-effort', default='none', choices=['none','low','medium','high','xhigh'])
     args = parser.parse_args()
-    result = prepare(args.run, tasks_path=args.tasks) if args.action == 'prepare' else {'submit': submit, 'collect': collect}[args.action](args.run)
+    result = prepare(args.run, tasks_path=args.tasks, excluded_photos=args.excluded_photos,
+                     reasoning_effort=args.reasoning_effort) if args.action == 'prepare' else {'submit': submit, 'collect': collect}[args.action](args.run)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

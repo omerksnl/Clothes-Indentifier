@@ -58,9 +58,9 @@ class OpenAIBatchTests(unittest.TestCase):
             for line in f:
                 request = json.loads(line); body = request['body']; count += 1
                 self.assertEqual(body['model'], batch.MODEL)
-                self.assertEqual(body['reasoning']['effort'], 'medium')
+                self.assertEqual(body['reasoning']['effort'], 'none')
                 self.assertIn('LONG VERTICAL REFERENCE BOX', body['instructions'])
-                self.assertIn('Bel tipi', body['instructions'])
+                self.assertIn('Waist closure', body['instructions'])
                 self.assertEqual(body['input'][0]['content'][1]['detail'], 'high')
                 self.assertNotIn('annotations', body['input'][0]['content'][0]['text'])
         self.assertEqual(count, 600)
@@ -114,6 +114,7 @@ class OpenAIBatchTests(unittest.TestCase):
 
     def test_collect_keeps_valid_results_counts_invalid_usage_and_repeats_without_double_cost(self):
         run = self.copy_run('collect')
+        write_json(run / 'plan.json', {**self.plan, 'schema_version':1})
         write_json(run / 'state.json', {'id':'batch_result'})
         chosen = [next(t for t in self.tasks if t['data']['source_snapshot']['scraped_type'] == kind) for kind in self.plan['class_counts']]
         bad_task = self.tasks[1]
@@ -148,6 +149,18 @@ class OpenAIBatchTests(unittest.TestCase):
         with patch.object(batch, 'api') as api:
             with self.assertRaisesRegex(ValueError, 'changed'): batch.submit(run)
             api.assert_not_called()
+
+    def test_recorded_review_exclusions_are_skipped_without_replacing_products(self):
+        run = self.folder / 'review_exclusions'
+        exclusions = ROOT / 'data/annotations/reviews/balanced600_v1/ai_review/excluded_photos.csv'
+        with patch.object(batch, 'api', side_effect=AssertionError('Preparation is offline')):
+            plan = batch.prepare(run, self.snapshot, excluded_photos=exclusions)
+        self.assertEqual(plan['selected_products'], 600)
+        self.assertEqual(plan['excluded_products'], 17)
+        self.assertEqual(plan['requests'], 583)
+        skipped = {r['photo_id'] for r in read_csv(exclusions)}
+        pending = json.loads((run / 'tasks.json').read_text(encoding='utf-8'))
+        self.assertFalse(skipped & {t['data']['photo_id'] for t in pending})
 
     def test_notebook_has_no_outputs_and_all_code_compiles(self):
         nb = json.loads((ROOT / 'notebooks/OpenAI_Labeling_Colab.ipynb').read_text(encoding='utf-8'))

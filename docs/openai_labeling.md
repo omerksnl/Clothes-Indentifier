@@ -11,9 +11,9 @@ in each of six classes, with one selected photo per product. Selection identitie
 image hashes and the task manifest are checked before requests are prepared.
 Human annotations and other gallery photos are not sent to the model.
 
-The prompt includes the current annotation-method section from
-`docs/data_labeling.md`, plus the reference-box and target-garment rules from
-`docs/etiketleme_rehberi.png`. Both guide hashes, the exact prompt, JSON schema,
+The v2 prompt is a compact English implementation of `docs/data_labeling.md`
+and the reference-box/target-garment rules from `docs/etiketleme_rehberi.png`.
+Both guide hashes, the exact prompt, JSON schema,
 task snapshot, model snapshot and request hash are saved with each run.
 
 Sleeves use the team's long reference rectangles; trouser regions show the lower
@@ -29,7 +29,7 @@ are not independent human validation/test references.
 
 ## Model and cost
 
-Default model: `gpt-5.4-mini-2026-03-17`, high-detail image input, medium reasoning,
+Default model: `gpt-5.4-mini-2026-03-17`, high-detail image input, reasoning `none`,
 Responses API with structured outputs and Batch processing. This is a practical
 volume/cost choice, not a measured claim of annotation accuracy on this dataset.
 
@@ -39,8 +39,9 @@ Batch rates recorded on 4 December 2026, USD per million tokens:
 | ---: | ---: | ---: |
 | 0.375 | 0.0375 | 2.25 |
 
-The initial estimate assumes 9,000 input and 2,500 output tokens per product:
-approximately **USD 5.40 for 600 products**. This is not a spending cap or an
+The v2 estimate assumes 3,500 input and 1,000 output tokens per product:
+approximately **USD 2.14 for 600 products**, before exclusions. This is not a measured
+quality/cost result, a spending cap or an
 invoice. Actual cost is calculated from returned input/cached/output token usage
 and the saved rates, including billed reasoning and unusable responses. Reports
 identify completed responses with missing usage instead of silently treating them
@@ -97,7 +98,7 @@ the delivery ZIP excludes credentials and base64 request files.
 For the local background worker, put the API key in the ignored
 `.env.labeling600` file as `OPENAI_API_KEY=...`. Then run
 `python -m src.annotation.run_labeling`. The worker saves its Batch identifier,
-status, cost report and delivery under `.cache/balanced600_openai_background_v1/`.
+status, cost report and delivery under `.cache/balanced600_openai_background_v2/`.
 It polls every 30 seconds and can resume the same Batch after restarting. Do not
 run two workers for the same run; a lock prevents concurrent submission. If a
 process is forcibly terminated, check that its PID is no longer running before
@@ -118,3 +119,25 @@ python -m src.annotation.openai_batch collect --run .cache/balanced600_openai
 
 Only the first command is offline. The next command submits paid requests. The
 local helper uses `OPENAI_API_KEY` from the environment or the ignored `.env`.
+
+## Review-driven v2
+
+The review in `data/annotations/reviews/balanced600_v1/ai_review/` remains separate
+from original results and from human ground truth. Its 17 explicit photo exclusions
+are used by the notebook and background worker; the initial 600-product selection
+therefore produces 583 requests, without filling the missing slots.
+
+`labeling_v2.py` provides a shorter English prompt and feature-specific region
+arrays. Single-label regions inherit their global value; decoration/closure use
+their own vocabularies. Fit/composition are copied locally from source metadata.
+Invalid attributes or regions are masked per feature and logged with
+`validator_flag`, preserving valid unrelated fields and the original raw response.
+Front-only hood absence remains conservative. White-looking color points are only
+warnings when source colors provide no light-color evidence; white garments are
+not automatically rejected.
+
+New runs use schema version 2 and reasoning `none`, with a 3,500 output-token cap.
+Cost reports separately record returned reasoning-token totals. Existing v1 runs
+retain their strict historical conversion and saved prices. Use a fresh run name
+for v2; old snapshots and reviewed label copies are not rewritten or reprocessed.
+No paid comparison or measured quality improvement is implied by these changes.

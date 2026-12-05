@@ -12,7 +12,8 @@ from . import openai_batch as labeling
 from .schema import ROOT
 from .review import write_json
 
-RUN = ROOT / '.cache/balanced600_openai_background_v1'
+RUN = ROOT / '.cache/balanced600_openai_background_v2'
+EXCLUSIONS = ROOT / 'data/annotations/reviews/balanced600_v1/ai_review/excluded_photos.csv'
 
 
 def read_key(path):
@@ -39,7 +40,8 @@ def execute(env_path=ROOT / '.env.labeling600', run=RUN, prepare_only=False,
         write_json(run / 'worker_status.json', record)
         print(json.dumps(record, ensure_ascii=False), flush=True)
     try:
-        plan = labeling.prepare(run, tasks_path=ROOT / 'output/balanced_600_v1/tasks.json')
+        plan = labeling.prepare(run, tasks_path=ROOT / 'output/balanced_600_v1/tasks.json',
+                                excluded_photos=EXCLUSIONS)
         status('prepared', requests=plan['requests'], estimated_usd=plan['estimated_usd'])
         if prepare_only:
             return
