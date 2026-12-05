@@ -1,0 +1,3 @@
+photo_id,product_id,source,selection_type,status,reason
+lcw_w6fk59z8_073b68360b,lcw_w6fk59z8,lcw,sweatpants,excluded,multiple_folded_garments_no_unique_target
+lcw_w6bi89z8_008eb8c593,lcw_w6bi89z8,lcw,sweatshirt,excluded,folded_stack_target_unconfirmed

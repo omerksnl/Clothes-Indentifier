@@ -1,8 +1,9 @@
-Güncel düzeltme: 5 Aralık 2026, ai_repair_v1.
+Güncel sürüm: balanced600_v2 — Codex doğrudan görsel ilk geçişi.
 İlk seçim 600 ürün: kaynak sınıfına göre 6 tür × 100; her türde 50 kadın + 50 erkek.
-599 görevde düzeltilmiş AI tahmini var. Katlı ürün yığını olan tek görev dışlandı.
-Güncel CSV dosyaları ZIP içinde corrected_labels/ altında; repoda data/annotations/current/balanced600_v1/.
-Önceki 151 yerel dönüşüm hatası kurtarıldı. Tahminler insan onayı değil, needs_review durumundadır.
+598 görevde doğrudan görsel AI etiketi var. Hedefi belirsiz iki katlı ürün yığını ayrıldı.
+Güncel CSV dosyaları ZIP içinde corrected_labels/ altında; repoda data/annotations/current/balanced600_v2/.
+API batch çıktısı yerine bu set V2 olarak kullanılır. Tahminler insan onayı değil, needs_review durumundadır.
+Süre bütçesinde netleşmeyen kutular uygulanmadı; proposed_regions_not_applied.json yalnız öneridir.
 Label_Studio_600_Colab.ipynb dosyasını Colab’a yükle. İlk üç kod hücresini sırayla çalıştır.
 İkinci hücre bu ZIP’i ister; Drive’da saklar ve 600 fotoğrafı doğrular.
 Eski zara_pilot_v1 projesinden ayrı balanced_600_v1 çalışma klasörü kullanılır.

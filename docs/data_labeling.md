@@ -3,11 +3,12 @@
 Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
-600'lük Mango/LCW turunun güncel düzeltilmiş etiketleri
-`data/annotations/current/balanced600_v1/` altındadır. Bu turda sonraki incelemeler
-bu kopyayı kullanır; `submissions/openai/balanced600_v1/` eski ham teslimdir.
-`dataset_index.csv` 600 seçimi korur, `labels.csv` dışlanan tek fotoğraf hariç
-599 fotoğrafı içerir. Ayrıntılar güncel klasörün README dosyasındadır.
+600'lük Mango/LCW turunun güncel doğrudan görsel ilk geçiş etiketleri
+`data/annotations/current/balanced600_v2/` altındadır. Sonraki incelemeler
+bu kopyayı kullanır; `balanced600_v1/` önceki düzeltilmiş karşılaştırma kopyası,
+`submissions/openai/` ise API teslimleridir. `dataset_index.csv` 600 seçimi korur;
+`labels.csv` iki hedefi belirsiz yığın hariç 598 fotoğrafı içerir. Süre bütçesinde
+netleşmeyen çizimler uygulanmamış öneriler olarak ayrıdır. İnsan onayı değildir.
 
 ## Tabloların görevleri
 

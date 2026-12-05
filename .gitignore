@@ -157,3 +157,12 @@ coverage/
 !/data/annotations/current/balanced600_v1/*.csv
 !/data/annotations/current/balanced600_v1/*.json
 !/data/annotations/current/balanced600_v1/README.md
+!/data/annotations/current/balanced600_v2/
+!/data/annotations/current/balanced600_v2/*.csv
+!/data/annotations/current/balanced600_v2/*.json
+!/data/annotations/current/balanced600_v2/README.md
+!/data/annotations/submissions/direct_ai/
+!/data/annotations/submissions/direct_ai/balanced600_v2/
+!/data/annotations/submissions/direct_ai/balanced600_v2/*.txt
+!/data/annotations/submissions/direct_ai/balanced600_v2/*.py
+!/data/annotations/submissions/direct_ai/balanced600_v2/*.json

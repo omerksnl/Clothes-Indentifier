@@ -6,10 +6,15 @@ bildirim üretmek. `docs/etiketleme_rehberi.png` ve `docs/data_labeling.md`
 kurallarını birlikte oku. Birbirleriyle çelişen kurallarda karar uydurma; çelişkiyi
 örnekle bildir. Önceki reviewer'ın önerileri de doğrulanması gereken bulgulardır.
 
-600'lük turda başlangıç kopyan `data/annotations/current/balanced600_v1/` olsun.
+600'lük turda başlangıç kopyan `data/annotations/current/balanced600_v2/` olsun.
 Ham eski teslimi karşılaştırma için kullan; sonraki incelemede uygulanmış
 düzeltmeleri eski tahminlerle sıfırlama. Tesliminde kesin hataların gerçekten
 düzeltildiği dosyalar bulunsun; yalnız bulgu raporu hazırlamak yeterli değil.
+
+Güncel V2 doğrudan görsel ilk geçiştir. Eski API batch'i
+`submissions/openai/balanced600_batch_v2/` altında arşivdir. Güncel sette
+`proposed_regions_not_applied.json` içindeki kutular yalnız öneridir; uygulanmış
+etiket sayılmaz. Fotoğraftan doğrulamadan bunları etiket dosyasına geçirme.
 
 1. Ham yanıtları, yerel kontrolden geçen ve reddedilen kayıtları ayrı incele.
    Dönüşümden geçmek görsel doğruluk değildir; reddedilmek bütün alanların yanlış

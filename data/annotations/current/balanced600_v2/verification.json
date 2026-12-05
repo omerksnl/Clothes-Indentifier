@@ -1,0 +1,12 @@
+{
+  "selected": 600,
+  "annotated": 598,
+  "excluded": 2,
+  "decision_records": 600,
+  "label_rows": 10473,
+  "csv_label_studio_roundtrip": "exact",
+  "vocabulary_and_bounds": "passed",
+  "batch_archive_hashes": "unchanged",
+  "api_requests_for_direct_pass": 0,
+  "unverified_proposals_applied": false
+}

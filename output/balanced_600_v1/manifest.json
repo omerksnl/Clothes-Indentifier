@@ -39,16 +39,20 @@
     "mango": 234,
     "lcw": 366
   },
-  "task_sha256": "0881516783fff08662c68e2d55674c065bb8321e0f08889428139c64925215e2",
+  "task_sha256": "47ecfc6c50bdc9e5be63a8e6a1b8c3e572dde73d639bcdaaf02a9a75f96eefa6",
   "notes": [
     "Counts describe the original source-based selection, not forced corrected classes.",
-    "599 corrected AI predictions plus one explicitly rejected ambiguous folded-stack photo.",
-    "AI provenance and needs_review retained; existing human Label Studio sessions not overwritten.",
-    "Immutable original API responses remain under submissions/openai/balanced600_v1.",
-    "All 151 previously rejected responses recovered. Remaining geometry/ambiguity issues are in review_queue.csv."
+    "600 photos received a direct visual first pass; 598 labeled and two ambiguous folded stacks excluded.",
+    "Budget target: 30 seconds initial pass plus at most 20 seconds extra; individual elapsed times not measured.",
+    "Unverified derived geometry is NOT applied; see proposals and review_queue.",
+    "All labels remain AI-origin needs_review; existing human sessions preserved."
   ],
-  "correction_revision": "ai_repair_v1",
-  "usable_photos": 599,
-  "excluded_photos": 1,
-  "corrected_labels": "corrected_labels/"
+  "correction_revision": "codex_visual_20261205",
+  "usable_photos": 598,
+  "excluded_photos": 2,
+  "corrected_labels": "corrected_labels/",
+  "dataset_version": "balanced600_v2",
+  "annotation_method": "direct_visual_first_pass",
+  "current_labels": "data/annotations/current/balanced600_v2/",
+  "batch_archive": "data/annotations/submissions/openai/balanced600_batch_v2/"
 }

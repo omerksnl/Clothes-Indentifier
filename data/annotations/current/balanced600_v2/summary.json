@@ -1,0 +1,48 @@
+{
+  "reviewed_photos": 598,
+  "label_rows": 10473,
+  "source_corrections": 2182,
+  "needs_review_rows": 10473,
+  "needs_review_examples": [
+    "lcw_s5g168z8_1a4aecf4cd/collar_shape",
+    "lcw_s5g168z8_1a4aecf4cd/color",
+    "lcw_s5g168z8_1a4aecf4cd/decoration",
+    "lcw_s5g168z8_1a4aecf4cd/fabric_appearance",
+    "lcw_s5g168z8_1a4aecf4cd/fit",
+    "lcw_s5g168z8_1a4aecf4cd/garment_type",
+    "lcw_s5g168z8_1a4aecf4cd/hood",
+    "lcw_s5g168z8_1a4aecf4cd/image_view",
+    "lcw_s5g168z8_1a4aecf4cd/leg_shape",
+    "lcw_s5g168z8_1a4aecf4cd/material_composition"
+  ],
+  "selected": 600,
+  "excluded": 2,
+  "queue_counts": {
+    "approximate_vertical_reference_boxes_needs_review": 342,
+    "uncertain_in_time_bounded_visual_pass": 136,
+    "known_feature_without_region": 662,
+    "approximate_opening_box_needs_review": 205,
+    "representative_patch_geometry_needs_review": 110,
+    "folded_stack_target_unconfirmed": 1,
+    "approximate_fold_region_needs_review": 6,
+    "multiple_folded_garments_no_unique_target": 1
+  },
+  "class_counts": {
+    "tshirt": 101,
+    "shirt": 94,
+    "unknown": 6,
+    "sweater": 101,
+    "trousers": 99,
+    "sweatpants": 100,
+    "sweatshirt": 97
+  },
+  "pattern_counts": {
+    "solid": 434,
+    "striped": 72,
+    "polka_dot": 3,
+    "patterned_other": 23,
+    "heathered": 47,
+    "checked": 18,
+    "unknown": 1
+  }
+}
