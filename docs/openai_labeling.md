@@ -123,9 +123,17 @@ local helper uses `OPENAI_API_KEY` from the environment or the ignored `.env`.
 ## Review-driven v2
 
 The review in `data/annotations/reviews/balanced600_v1/ai_review/` remains separate
-from original results and from human ground truth. Its 17 explicit photo exclusions
-are used by the notebook and background worker; the initial 600-product selection
-therefore produces 583 requests, without filling the missing slots.
+from original results and from human ground truth. The follow-up
+[audit](reviews/balanced600_v1_audit.md) found that 16 of its 17 exclusions still
+show useful attributes. The notebook and worker use the audited exclusion list
+in `review_audit/excluded_photos.csv`: only the folded stack is excluded, leaving
+599 requests. Close-ups retain visible features; cropped features are not_visible.
+This is request coverage, not a claim of 599 correct or training-ready examples.
+
+Use [the review prompt](annotation_review_prompt.md) for subsequent rounds.
+Compare actual CSV changes with the change log and inspect photo evidence before
+adopting review findings in the pipeline or active labels. An AI review remains
+AI provenance and needs_review. Partial visual checks are not full verification.
 
 `labeling_v2.py` provides a shorter English prompt and feature-specific region
 arrays. Single-label regions inherit their global value; decoration/closure use
@@ -141,3 +149,9 @@ Cost reports separately record returned reasoning-token totals. Existing v1 runs
 retain their strict historical conversion and saved prices. Use a fresh run name
 for v2; old snapshots and reviewed label copies are not rewritten or reprocessed.
 No paid comparison or measured quality improvement is implied by these changes.
+
+The next local run is `balanced600_openai_background_v2_corrected_20261205_r1`.
+It uses the repaired 600-selection snapshot with one recorded exclusion (599
+requests). Visible concrete regional attributes explicitly require boxes, and
+bottom-garment color samples must avoid the central crotch/background gap.
+Corrected labels stay separate from the new model responses for comparison.

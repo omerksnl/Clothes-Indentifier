@@ -1,0 +1,37 @@
+{
+  "reviewed_photos": 599,
+  "label_rows": 10592,
+  "source_corrections": 2045,
+  "needs_review_rows": 10592,
+  "needs_review_examples": [
+    "lcw_s5g168z8_1a4aecf4cd/collar_shape",
+    "lcw_s5g168z8_1a4aecf4cd/color",
+    "lcw_s5g168z8_1a4aecf4cd/decoration",
+    "lcw_s5g168z8_1a4aecf4cd/fabric_appearance",
+    "lcw_s5g168z8_1a4aecf4cd/fit",
+    "lcw_s5g168z8_1a4aecf4cd/garment_type",
+    "lcw_s5g168z8_1a4aecf4cd/hood",
+    "lcw_s5g168z8_1a4aecf4cd/image_view",
+    "lcw_s5g168z8_1a4aecf4cd/leg_shape",
+    "lcw_s5g168z8_1a4aecf4cd/material_composition"
+  ],
+  "selected": 600,
+  "excluded": 1,
+  "recovered_failed_responses": 151,
+  "changes": 868,
+  "change_counts": {
+    "pattern": 469,
+    "hood": 245,
+    "color_points": 107,
+    "sleeve_length": 3,
+    "decoration": 11,
+    "garment_type": 9,
+    "collar_shape": 4,
+    "fabric_appearance": 6,
+    "waist_closure": 6,
+    "photo": 1,
+    "image_view": 3,
+    "neckline_shape": 4
+  },
+  "pending_issues": 379
+}

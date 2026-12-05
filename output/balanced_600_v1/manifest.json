@@ -39,11 +39,16 @@
     "mango": 234,
     "lcw": 366
   },
-  "task_sha256": "cd08015f98302497e76b8d8e76e2efbcc51685eaaf02c6322ac8ccd12dca245d",
+  "task_sha256": "0881516783fff08662c68e2d55674c065bb8321e0f08889428139c64925215e2",
   "notes": [
-    "One selected photo per distinct product; gallery references retained, not annotated.",
-    "Retailer seeds are unreviewed, not AI labels or human ground truth.",
-    "No Zara products, source tables or existing annotation workspaces were changed.",
-    "Human/AI assignment awaits the owner; no API call has been made."
-  ]
+    "Counts describe the original source-based selection, not forced corrected classes.",
+    "599 corrected AI predictions plus one explicitly rejected ambiguous folded-stack photo.",
+    "AI provenance and needs_review retained; existing human Label Studio sessions not overwritten.",
+    "Immutable original API responses remain under submissions/openai/balanced600_v1.",
+    "All 151 previously rejected responses recovered. Remaining geometry/ambiguity issues are in review_queue.csv."
+  ],
+  "correction_revision": "ai_repair_v1",
+  "usable_photos": 599,
+  "excluded_photos": 1,
+  "corrected_labels": "corrected_labels/"
 }

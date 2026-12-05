@@ -145,3 +145,15 @@ coverage/
 !/models/efficientnetv2s_pilot_v1/
 !/models/efficientnetv2s_pilot_v1/best.pt
 !/models/efficientnetv2s_pilot_v1/run.json
+
+# Audited exclusions used by the next labeling run.
+!/data/annotations/reviews/
+!/data/annotations/reviews/balanced600_v1/
+!/data/annotations/reviews/balanced600_v1/review_audit/
+!/data/annotations/reviews/balanced600_v1/review_audit/excluded_photos.csv
+!/data/annotations/reviews/balanced600_v1/review_audit/visual_corrections.json
+!/data/annotations/reviews/balanced600_v1/review_audit/rebuild.py
+!/data/annotations/current/balanced600_v1/
+!/data/annotations/current/balanced600_v1/*.csv
+!/data/annotations/current/balanced600_v1/*.json
+!/data/annotations/current/balanced600_v1/README.md

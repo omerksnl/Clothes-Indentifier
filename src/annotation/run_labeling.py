@@ -12,8 +12,8 @@ from . import openai_batch as labeling
 from .schema import ROOT
 from .review import write_json
 
-RUN = ROOT / '.cache/balanced600_openai_background_v2'
-EXCLUSIONS = ROOT / 'data/annotations/reviews/balanced600_v1/ai_review/excluded_photos.csv'
+RUN = ROOT / '.cache/balanced600_openai_background_v2_corrected_20261205_r1'
+EXCLUSIONS = ROOT / 'data/annotations/reviews/balanced600_v1/review_audit/excluded_photos.csv'
 
 
 def read_key(path):

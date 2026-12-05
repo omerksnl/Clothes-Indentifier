@@ -32,6 +32,9 @@ is tapered. Cropped is trouser length, not loose fit.
 regions is keyed by feature. Single-label boxes INHERIT the global label; never
 repeat labels there. Decoration/waist boxes use their own feature vocabulary and
 may show a subset of global labels. Use separate boxes for separate features.
+Every visible concrete regional attribute needs at least one matching box; draw
+both sleeves/legs separately when both are visible. Do not omit a box merely to
+shorten the response. Hidden/inapplicable/absent features still have no boxes.
 Boxes are [x,y,width,height], percentages 0..100, top-left origin; x+width and
 y+height <=100, positive sizes. Never pixels or 0..1 fractions.
 Sleeves: LONG VERTICAL REFERENCE BOX from shoulder down along garment, potentially
@@ -43,10 +46,14 @@ No box for unknown/not_visible/not_applicable/none/absent/collarless/sleeveless.
 color_points: zero to three clean interior points, ranked by target garment area.
 Never sample gaps between legs, background, skin or a white inner layer. Shadows,
 tiny buttons/logos and highlights do not need extra main colors. Code samples RGB.
+For bottoms, sample inside a visible thigh/leg panel, away from the crotch gap.
 product_only = isolated garment with no visible support; flat_lay = visibly laid
 on a surface; hanger = visible hanger; model = person; mannequin = visible dummy.
-If folded stacks, close-ups or wrong photos prevent identifying the target, set
-usable_image=false and give a short reason. Keep notes short. All labels are AI
+Close-ups are usable for visible attributes: keep those labels and mark cropped
+features not_visible. Missing sleeves/hem/full silhouette is NOT grounds to reject
+the photo. Set usable_image=false only for wrong/corrupt photos or when no single
+target garment can be identified (e.g. a folded stack). Give a short reason.
+Keep notes short. All labels are AI
 needs_review, never human-verified ground truth.
 """
 
