@@ -69,6 +69,11 @@ python -m src.annotation.balanced_batch --name bora
 
 An existing selection is never overwritten. The Bora and Emir selections are already prepared.
 
+Reusable scripts live in `src/`; their checks live in `tests/`. `tmp/` is for
+disposable work. `.cache/` also holds scraper progress, browser profiles and
+annotation backups, so its contents should not be deleted wholesale. Previous
+local delivery packages are kept in `data/arsiv/yerel_paketler/` and ignored by Git.
+
 ## Planned comparison
 
 We will compare:
