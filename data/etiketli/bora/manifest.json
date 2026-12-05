@@ -1,6 +1,6 @@
 {
-  "batch_id": "emir",
-  "status": "etiketlenecek",
+  "batch_id": "bora",
+  "status": "etiketli",
   "seed": 423,
   "products": 600,
   "photos": 600,
@@ -23,7 +23,8 @@
     "sweater/women/mango": 25,
     "sweatpants/men/lcw": 50,
     "sweatpants/women/lcw": 50,
-    "sweatshirt/men/lcw": 50,
+    "sweatshirt/men/lcw": 39,
+    "sweatshirt/men/mango": 11,
     "sweatshirt/women/lcw": 50,
     "trousers/men/lcw": 25,
     "trousers/men/mango": 25,
@@ -35,14 +36,26 @@
     "tshirt/women/mango": 25
   },
   "source_counts": {
-    "mango": 200,
-    "lcw": 400
+    "mango": 211,
+    "lcw": 389
   },
-  "task_sha256": "79507e2a03d5e4ccfdd9c9b3e639b54ed1829bd752396a6b9837d0138aa1719f",
+  "task_sha256": "9943374bb7344dc7514b823faf981d4e9772a539cf4fe2a0b3a1604878b5fec1",
   "notes": [
     "One selected photo per distinct product; gallery references retained, not annotated.",
     "Retailer seeds are unreviewed, not AI labels or human ground truth.",
     "No Zara products, source tables or existing annotation workspaces were changed.",
-    "Assigned to emir; no API call has been made."
-  ]
+    "Assigned to bora; no API call has been made."
+  ],
+  "model": "gemini-4-neon-direct-visual",
+  "annotation_method": "direct_visual_inspection",
+  "labeled_photos": 600,
+  "excluded_photos": 0,
+  "labeled_class_counts": {
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
+  }
 }

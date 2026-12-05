@@ -1,0 +1,8 @@
+photo_id,feature,current_value,reason
+lcw_w6u071z8_4c55136e84,garment_type,unknown,Fermuarli kapusonlu erkek gomlek hibriti (shirt vs sweatshirt); insan karari gerekir.
+mango_37093324_456b3a44af,color,"priority 2 rgb=[255,252,253]",Puantiyeli beyaz tisortte C2 noktasi siyah puantiye yerine beyaz zemine dusmus; yaklasik piksel duzeltmesi insan kontroluyle yapilmali.
+lcw_w5aa21z8_45874cee33,image_view,unknown,"Yakin doku cekimi; gorunen ribbed/solid alanlari korundu, diger alanlar not_visible/unknown kaldi."
+lcw_w5i800z8_33842407b4,image_view,unknown,"Yirtmac/etek ucu yakin cekimi; gorunen smooth/solid korundu, yaka/kol/kapuson not_visible."
+mango_67019237_1aa77bf734,waist_closure,unknown,On bel bandinda kapama (fermuar/dugme vs pull_on) secilemiyor; belirsiz birakildi.
+mango_37044473_3d574d7ed7,waist_closure,unknown,Kemer kapamayi ortuyor; belirsiz birakildi.
+mango_27004451_650dc750c7,waist_closure,unknown,Koyu siyah bel bandinda kapama secilemiyor; belirsiz birakildi.

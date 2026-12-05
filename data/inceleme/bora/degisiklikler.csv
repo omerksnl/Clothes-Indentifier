@@ -1,0 +1,17 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+mango_27037165_6d3619061b,garment_type,unknown,tshirt,"Visual check + guide rule: polo-collar knit/jersey tops belong to tshirt, not shirt/unknown.",bora_ai_review
+mango_37034110_3f1f75b183,garment_type,unknown,tshirt,"Visual check + guide rule: polo-collar knit/jersey tops belong to tshirt, not shirt/unknown.",bora_ai_review
+mango_37052555_003f0388ee,garment_type,unknown,tshirt,"Visual check + guide rule: polo-collar knit/jersey tops belong to tshirt, not shirt/unknown.",bora_ai_review
+mango_47071417_020366144c,garment_type,unknown,tshirt,"Visual check + guide rule: polo-collar knit/jersey tops belong to tshirt, not shirt/unknown.",bora_ai_review
+mango_37095848_382d082a54,pattern,"solid coords={""type"":""rectangle"",""bbox"":[40.0,34.0,6,8]}","solid coords={""type"":""rectangle"",""bbox"":[31.0,42.0,11.0,14.0]}",Visual check: patch box overlapped white gap between legs; moved onto charcoal trouser leg.,bora_ai_review
+mango_37095848_382d082a54,fabric_appearance,"ribbed coords={""type"":""rectangle"",""bbox"":[40.5,35.0,5,6]}","ribbed coords={""type"":""rectangle"",""bbox"":[31.0,42.0,11.0,14.0]}",Visual check: patch box overlapped white gap between legs; moved onto charcoal trouser leg.,bora_ai_review
+mango_37095848_382d082a54,color,"{""priority"":1,""rgb"":[198,216,216]} coords={""type"":""point"",""point"":[43.0,38.0]}","{""priority"":1,""rgb"":[28,32,33]} coords={""type"":""point"",""point"":[37.0,50.0]}",Visual check: C1 point was on white background gap between legs; moved onto charcoal trouser leg.,bora_ai_review
+lcw_s7m945z8_160d962cdb,waist_closure,unknown coords=null,"[""drawstring""] coords={""type"":""rectangle"",""bbox"":[34.0,24.0,34.0,10.0]}",Visual check: drawstring ties clearly visible at center waistband.,bora_ai_review
+lcw_w6ko52z8_9c8d101856,decoration,"[""floral""] coords={""type"":""rectangle"",""bbox"":[15.0,20.0,68.0,60.0]}","[""none""] coords=null","Visual check: all-over camo/abstract knit pattern (patterned_other), not floral decoration.",bora_ai_review
+lcw_w51114z8_3b4b2d8629,collar_shape,"polo_collar coords={""type"":""rectangle"",""bbox"":[35.0,27.0,27.0,10.0]}",collarless coords=null,Visual check: crew-neck striped sweater has no collar.,bora_ai_review
+mango_37042924_2b520df335,garment_type,unknown,sweatshirt,Visual check: velour hooded zip sweatshirt.,bora_ai_review
+mango_37042924_2b520df335,collar_shape,"shirt_collar coords={""type"":""rectangle"",""bbox"":[45.0,22.0,22.0,13.0]}",collarless coords=null,"Visual check: hooded zip sweatshirt has a hood, not a shirt collar.",bora_ai_review
+mango_37042924_2b520df335,hood,not_visible,present,Visual check: hood clearly visible behind neck/shoulders.,bora_ai_review
+lcw_w6gr40z8_3742653221,fabric_appearance,unknown,smooth,Visual check: smooth heathered sweatshirt exterior.,bora_ai_review
+lcw_w66834z8_1327f4bea9,pattern,unknown,solid,"Visual check: single-color cream surface with ribbed texture, no printed/color pattern.",bora_ai_review
+lcw_w66834z8_1327f4bea9,fabric_appearance,unknown,ribbed,Visual check: visible vertical ribbed texture on cream polo sweatshirt.,bora_ai_review

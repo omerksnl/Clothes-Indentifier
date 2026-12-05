@@ -1,0 +1,16 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6lg21z8_41582ffb30,fabric_appearance,"fleece_fuzzy coords={""type"":""rectangle"",""bbox"":[16.0,46.0,62.0,38.0]}","smooth coords={""type"":""rectangle"",""bbox"":[18.0,14.0,40.0,32.0]}","Visual check: turned-up cuff shows inner brushed fleece, whereas main outer surface is smooth.",emir_ai_review
+lcw_w6ja25z8_1460848630,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6jr68z8_4549744ed0,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6hp77z8_5cf2329fb2,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6jk12z8_4feed9549f,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6go06z8_5088ab84a8,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6ie08z8_245b42f55e,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6jq39z8_05e98e81c1,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w5n266z8_2bae52a8a1,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6gu89z8_4b3789bd02,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w58465z8_1ac7ccbb6d,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w5m047z8_6f4f997f9d,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6j477z8_1eee74a9d8,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w6p399z8_0c92f864af,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review
+lcw_w53383z8_4067f5a323,hood,absent,not_visible,Visual check: front-only model view occludes back of neck; per guide do not infer hood=absent from front view alone.,emir_ai_review

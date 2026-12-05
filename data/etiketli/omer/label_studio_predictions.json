@@ -52558,7 +52558,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "tshirt"
               ]
             },
             "to_name": "image"
@@ -54621,7 +54621,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "tshirt"
               ]
             },
             "to_name": "image"
@@ -58699,7 +58699,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "tshirt"
               ]
             },
             "to_name": "image"
@@ -76931,7 +76931,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "tshirt"
               ]
             },
             "to_name": "image"
@@ -106661,95 +106661,6 @@
             "to_name": "image"
           },
           {
-            "id": "r2",
-            "from_name": "box",
-            "type": "rectangle",
-            "value": {
-              "x": 40.5,
-              "y": 35.0,
-              "width": 5,
-              "height": 6
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r2",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "fabric_appearance"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r2",
-            "from_name": "region_fabric_appearance",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "ribbed"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r3",
-            "from_name": "box",
-            "type": "rectangle",
-            "value": {
-              "x": 40.0,
-              "y": 34.0,
-              "width": 6,
-              "height": 8
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r3",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "pattern"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r3",
-            "from_name": "region_pattern",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "solid"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "c1",
-            "from_name": "point",
-            "type": "keypoint",
-            "value": {
-              "x": 43.0,
-              "y": 38.0
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "c1",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "color_1"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
             "from_name": "review_status",
             "type": "choices",
             "value": {
@@ -106778,6 +106689,95 @@
               ]
             },
             "to_name": "image"
+          },
+          {
+            "id": "bora_900",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectangle",
+            "value": {
+              "x": 31.0,
+              "y": 42.0,
+              "width": 11.0,
+              "height": 14.0
+            }
+          },
+          {
+            "id": "bora_900",
+            "from_name": "region_feature",
+            "to_name": "image",
+            "type": "labels",
+            "value": {
+              "labels": [
+                "pattern"
+              ]
+            }
+          },
+          {
+            "id": "bora_900",
+            "from_name": "region_pattern",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "solid"
+              ]
+            }
+          },
+          {
+            "id": "bora_901",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectangle",
+            "value": {
+              "x": 31.0,
+              "y": 42.0,
+              "width": 11.0,
+              "height": 14.0
+            }
+          },
+          {
+            "id": "bora_901",
+            "from_name": "region_feature",
+            "to_name": "image",
+            "type": "labels",
+            "value": {
+              "labels": [
+                "fabric_appearance"
+              ]
+            }
+          },
+          {
+            "id": "bora_901",
+            "from_name": "region_fabric_appearance",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ribbed"
+              ]
+            }
+          },
+          {
+            "id": "bora_902",
+            "from_name": "point",
+            "to_name": "image",
+            "type": "keypoint",
+            "value": {
+              "x": 37.0,
+              "y": 50.0
+            }
+          },
+          {
+            "id": "bora_902",
+            "from_name": "region_feature",
+            "to_name": "image",
+            "type": "labels",
+            "value": {
+              "labels": [
+                "color_1"
+              ]
+            }
           }
         ]
       }
@@ -147033,7 +147033,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "drawstring"
               ]
             },
             "to_name": "image"
@@ -147244,6 +147244,40 @@
               ]
             },
             "to_name": "image"
+          },
+          {
+            "id": "bora_900",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectangle",
+            "value": {
+              "x": 34.0,
+              "y": 24.0,
+              "width": 34.0,
+              "height": 10.0
+            }
+          },
+          {
+            "id": "bora_900",
+            "from_name": "region_feature",
+            "to_name": "image",
+            "type": "labels",
+            "value": {
+              "labels": [
+                "waist_closure"
+              ]
+            }
+          },
+          {
+            "id": "bora_900",
+            "from_name": "region_waist_closure",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "drawstring"
+              ]
+            }
           }
         ]
       }
@@ -227474,7 +227508,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "floral"
+                "none"
               ]
             },
             "to_name": "image"
@@ -227619,40 +227653,6 @@
             "value": {
               "choices": [
                 "knitted"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r1",
-            "from_name": "box",
-            "type": "rectangle",
-            "value": {
-              "x": 15.0,
-              "y": 20.0,
-              "width": 68.0,
-              "height": 60.0
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r1",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "decoration"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r1",
-            "from_name": "region_decoration",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "floral"
               ]
             },
             "to_name": "image"
@@ -263943,7 +263943,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "polo_collar"
+                "collarless"
               ]
             },
             "to_name": "image"
@@ -264084,40 +264084,6 @@
             "value": {
               "text": [
                 "[{\"fiber\": \"viscose\", \"percent\": 55}, {\"fiber\": \"polyester\", \"percent\": 45}]"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "box",
-            "type": "rectangle",
-            "value": {
-              "x": 35.0,
-              "y": 27.0,
-              "width": 27.0,
-              "height": 10.0
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "collar_shape"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "region_collar_shape",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "polo_collar"
               ]
             },
             "to_name": "image"
@@ -266436,7 +266402,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "sweatshirt"
               ]
             },
             "to_name": "image"
@@ -266456,7 +266422,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "shirt_collar"
+                "collarless"
               ]
             },
             "to_name": "image"
@@ -266496,7 +266462,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "present"
               ]
             },
             "to_name": "image"
@@ -266597,40 +266563,6 @@
             "value": {
               "text": [
                 "[{\"fiber\": \"polyester\", \"percent\": 93}, {\"fiber\": \"elastane\", \"percent\": 7}]"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "box",
-            "type": "rectangle",
-            "value": {
-              "x": 45.0,
-              "y": 22.0,
-              "width": 22.0,
-              "height": 13.0
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "region_feature",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "collar_shape"
-              ]
-            },
-            "to_name": "image"
-          },
-          {
-            "id": "r0",
-            "from_name": "region_collar_shape",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "shirt_collar"
               ]
             },
             "to_name": "image"
@@ -308783,7 +308715,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "smooth"
               ]
             },
             "to_name": "image"
@@ -310279,7 +310211,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "solid"
               ]
             },
             "to_name": "image"
@@ -310319,7 +310251,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "ribbed"
               ]
             },
             "to_name": "image"
