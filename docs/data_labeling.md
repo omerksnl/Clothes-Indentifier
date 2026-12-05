@@ -3,12 +3,14 @@
 Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
-Güncel ilk 600 `data/etiketli/omer/` altında: 598 AI etiketli, 2 dışlanmış.
-Yeni seçimler `data/etiketlenecek/bora/` ve `data/etiketlenecek/emir/` altındadır.
-Bora Ömer'in, Emir Bora'nın etiketlerini düzeltir ve ardından kendi yeni 600'ünü etiketler.
-İnceleme kayıtları `data/inceleme/<inceleyen>/` altındadır; kullanılmayan eski denemeler Git geçmişindedir.
-`etiketli` insan onayı değildir; AI kökeni ve belirsizlik durumları korunur.
-Tam talimat: [ekip promptu](annotation_review_prompt.md).
+Güncel ortak çalışma `data/etiketli/` kökündedir: 3.600 farklı ürün,
+2.397 etiketli fotoğraf, 3 dışlama ve 1.200 bekleyen fotoğraf. Her kişiye 1.200 seçim ayrıldı;
+her yeni ekte altı türün her birinden 100 ürün var. Kümülatif kişi dosyaları 1.200 seçim taşır,
+ancak henüz etiketlenmemiş fotoğraflar için sahte etiket satırı oluşturulmaz.
+`labels.csv` mevcut ilk beş sütuna ek `source,product_id,labeler,annotator,model,reviewer` alanlarını korur.
+Kişi klasörleri güncel ortak tablonun görünümleridir; değişiklikten sonra ilgili görünüm eşitlenir.
+İlk AI teslimi `ai_labels.csv` ve Ömer'in ek ilk geçişi `new600_ai_labels.csv` içinde korunur.
+Etiketli olmak insan onayı değildir. Talimat: [ekip promptu](annotation_review_prompt.md).
 
 ## Tabloların görevleri
 

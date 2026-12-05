@@ -1,0 +1,27 @@
+{
+  "batch_id": "bora_new600",
+  "owner": "bora",
+  "products": 600,
+  "status": "unreviewed",
+  "class_counts": {
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
+  },
+  "gender_counts": {
+    "women": 300,
+    "men": 300
+  },
+  "task_sha256": "f60093a1ab703d2fb3b651d4cea3ac058c3e3162f4bacfc7df157a57473abb00",
+  "notes": [
+    "New distinct products; source seeds are not visual labels.",
+    "Gender balance may shift when a category is exhausted; all six types have 100 products."
+  ],
+  "source_counts": {
+    "mango": 122,
+    "lcw": 478
+  }
+}

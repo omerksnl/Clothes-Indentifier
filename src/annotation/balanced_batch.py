@@ -22,7 +22,11 @@ def reserved(root):
     products, hashes = set(), set()
     for status in ('etiketli', 'etiketlenecek'):
         for name in ('dataset_index.csv', 'selection.csv'):
-            for path in (root / 'data' / status).glob('*/' + name):
+            folder = root / 'data' / status
+            paths = list(folder.glob('*/' + name))
+            if (folder / name).exists():
+                paths.append(folder / name)
+            for path in paths:
                 for row in read_csv(path):
                     products.add((row['source'], row['product_id']))
                     if row.get('sha256'):
@@ -68,6 +72,14 @@ def select(root, seed=423):
     rng = random.Random(seed)
     # Existing Zara labels are excluded: this is a new annotation round.
     for kind in KINDS:
+        sizes = {gender: len({item[1][0]['sha256'] for brand in ('mango', 'lcw')
+                              for item in pools[kind, gender, brand]})
+                 for gender in ('women', 'men')}
+        if sum(sizes.values()) < 100:
+            raise ValueError(f'Cannot select 100 distinct {kind} products.')
+        women_quota = min(50, sizes['women'])
+        women_quota = max(women_quota, 100 - sizes['men'])
+        gender_quotas = {'women': women_quota, 'men': 100 - women_quota}
         frequencies = Counter()
         for gender in ('women', 'men'):
             for brand in ('mango', 'lcw'):
@@ -76,7 +88,8 @@ def select(root, seed=423):
                                        if row.get(key) not in (None, '', 'unknown', 'not_applicable'))
         for gender in ('women', 'men'):
             mango_quota = min(25, len(pools[kind, gender, 'mango']))
-            for brand, quota in (('mango', mango_quota), ('lcw', 50 - mango_quota)):
+            mango_quota = min(mango_quota, gender_quotas[gender])
+            for brand, quota in (('mango', mango_quota), ('lcw', gender_quotas[gender] - mango_quota)):
                 available = list(pools[kind, gender, brand])
                 rng.shuffle(available)
                 covered = Counter()
@@ -177,6 +190,7 @@ def build(root=ROOT, destination=None, name=BATCH):
                     class_counts=dict(Counter(r['garment_type'] for r in selection)),
                     counts=dict(sorted(Counter('/'.join((r['garment_type'], r['gender'], r['source'])) for r in selection).items())),
                     source_counts=dict(Counter(r['source'] for r in selection)),
+                    gender_counts=dict(Counter(r['gender'] for r in selection)),
                     task_sha256=digest(destination / 'tasks.json'),
                     notes=['One selected photo per distinct product; gallery references retained, not annotated.',
                            'Retailer seeds are unreviewed, not AI labels or human ground truth.',
@@ -186,7 +200,7 @@ def build(root=ROOT, destination=None, name=BATCH):
     notebook = make_notebook(root, name)
     write_json(destination / 'Label_Studio_600_Colab.ipynb', notebook)
     (destination / 'README.txt').write_text(
-        '600 ürün: 6 tür × 100; her türde 50 kadın + 50 erkek.\n'
+        '600 ürün: 6 tür × 100; cinsiyet dağılımı manifestte kayıtlıdır.\n'
         'Label_Studio_600_Colab.ipynb dosyasını Colab’a yükle. İlk üç kod hücresini sırayla çalıştır.\n'
         'İkinci hücre bu ZIP’i ister; Drive’da saklar ve 600 fotoğrafı doğrular.\n'
         f'Bu seçimin çalışma klasörü: {name}.\n'
@@ -197,14 +211,27 @@ def build(root=ROOT, destination=None, name=BATCH):
         'İnsan ve AI teslimleri ayrı saklanır. Bu paket AI isteği göndermez.\n'
         'İşleyiş: docs/annotation_review_prompt.md. Önce önceki kişinin verisini düzelt, sonra kendi 600’ünü etiketle.\n'
         'Yeni teslimlere eski Zara-only merge komutunu uygulamayın; bu tur ayrı saklanır.\n', encoding='utf-8')
-    archive = destination / f'{name}.zip'
-    with zipfile.ZipFile(archive, 'x', compression=zipfile.ZIP_DEFLATED) as z:
+    archive = package(root, destination)
+    return manifest, archive
+
+
+def package(root, destination):
+    root, destination = Path(root), Path(destination)
+    manifest = json.loads((destination / 'manifest.json').read_text(encoding='utf-8'))
+    selection = read_csv(destination / 'selection.csv')
+    if len(selection) != 600 or digest(destination / 'tasks.json') != manifest['task_sha256']:
+        raise ValueError('Existing package must contain the unchanged 600-task selection.')
+    archive = destination / (manifest['batch_id'] + '.zip')
+    with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         for filename in ('tasks.json', 'selection.csv', 'manifest.json', 'label_config.xml', 'README.txt', 'Label_Studio_600_Colab.ipynb'):
             z.write(destination / filename, filename)
         for row in selection:
-            z.write(root / row['image_path'], row['image_path'])
+            path = (root / row['image_path']).resolve()
+            if not path.is_relative_to((root / 'data/raw/images').resolve()) or digest(path) != row['sha256']:
+                raise ValueError('Selected image is outside the photo folder or has changed.')
+            z.write(path, row['image_path'])
         z.write(root / 'docs/etiketleme_rehberi.png', 'docs/etiketleme_rehberi.png')
-    return manifest, archive
+    return archive
 
 
 def make_notebook(root, name=BATCH):
@@ -223,6 +250,8 @@ def make_notebook(root, name=BATCH):
     replace(10, '## Devam etme\n\nAynı BATCH ve Drive klasörüyle ilk üç kod hücresini çalıştır. Güncel ham JSON indirme hücresi de kalıcı olarak bulunur. İnsan teslimleri ayrı tutulur; AI karşılaştırması yapılacaksa insanlara AI tahminleri gösterilmeden önce insan teslimi dondurulur. Notebook kaydedilmeden önce çıktıları temizle.\n')
     for cell in cells:
         cell['source'] = [line.replace('balanced_600_v1', name)
+                          .replace('6 tür × 100 ürün; her türde 50 kadın + 50 erkek.',
+                                   '6 tür × 100 ürün; cinsiyet dağılımı manifestte kayıtlıdır.')
                           .replace('balanced600_human_', name + '_human_')
                           .replace('data/annotations/submissions/shared/' + name + '/{stamp}/',
                                    'data/inceleme/' + name + '/{stamp}/')
@@ -301,7 +330,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--name', choices=('omer', 'bora', 'emir'), default=BATCH)
+    parser.add_argument('--package-existing', action='store_true')
     args = parser.parse_args()
-    manifest, archive = build(destination=args.output, name=args.name)
+    if args.package_existing:
+        folder = args.output or ROOT / 'data/etiketlenecek' / args.name
+        archive = package(ROOT, folder)
+        manifest = json.loads((folder / 'manifest.json').read_text(encoding='utf-8'))
+    else:
+        manifest, archive = build(destination=args.output, name=args.name)
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     print(archive)

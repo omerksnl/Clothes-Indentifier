@@ -1,54 +1,25 @@
 {
-  "batch_id": "emir",
-  "status": "etiketli",
-  "seed": 423,
-  "products": 600,
-  "photos": 600,
-  "class_counts": {
-    "tshirt": 100,
-    "shirt": 100,
-    "trousers": 100,
-    "sweatpants": 100,
-    "sweater": 100,
-    "sweatshirt": 100
-  },
-  "counts": {
-    "shirt/men/lcw": 25,
-    "shirt/men/mango": 25,
-    "shirt/women/lcw": 25,
-    "shirt/women/mango": 25,
-    "sweater/men/lcw": 25,
-    "sweater/men/mango": 25,
-    "sweater/women/lcw": 25,
-    "sweater/women/mango": 25,
-    "sweatpants/men/lcw": 50,
-    "sweatpants/women/lcw": 50,
-    "sweatshirt/men/lcw": 50,
-    "sweatshirt/women/lcw": 50,
-    "trousers/men/lcw": 25,
-    "trousers/men/mango": 25,
-    "trousers/women/lcw": 25,
-    "trousers/women/mango": 25,
-    "tshirt/men/lcw": 25,
-    "tshirt/men/mango": 25,
-    "tshirt/women/lcw": 25,
-    "tshirt/women/mango": 25
-  },
-  "source_counts": {
-    "mango": 200,
-    "lcw": 400
-  },
-  "task_sha256": "79507e2a03d5e4ccfdd9c9b3e639b54ed1829bd752396a6b9837d0138aa1719f",
-  "notes": [
-    "One selected photo per distinct product; gallery references retained, not annotated.",
-    "Retailer seeds are unreviewed, not AI labels or human ground truth.",
-    "No Zara products, source tables or existing annotation workspaces were changed.",
-    "Assigned to emir; no API call has been made."
-  ],
-  "model": "gemini-4-neon-direct-visual",
-  "annotation_method": "direct_visual_inspection",
+  "schema_version": 2,
+  "owner": "emir",
+  "products": 1200,
+  "photos": 1200,
+  "selected_products": 1200,
   "labeled_photos": 600,
   "excluded_photos": 0,
+  "pending_photos": 600,
+  "status": "partly_unreviewed",
+  "class_counts": {
+    "tshirt": 200,
+    "shirt": 200,
+    "trousers": 200,
+    "sweatpants": 200,
+    "sweater": 200,
+    "sweatshirt": 200
+  },
+  "gender_counts": {
+    "women": 608,
+    "men": 592
+  },
   "labeled_class_counts": {
     "tshirt": 100,
     "shirt": 100,
@@ -56,5 +27,22 @@
     "sweatpants": 100,
     "sweater": 100,
     "sweatshirt": 100
-  }
+  },
+  "models": [
+    "gemini-4-neon-direct-visual"
+  ],
+  "first_delivery_source_commit": "f040556e",
+  "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
+  "current_labels_sha256": "af1be892cda24b97480e6a7ff2d302fc5e7650ab42b2697490d16dbe6bd3eb99",
+  "task_sha256": "325be3c262b5ade20b092136124b3b5c691f29daf8adbc5952402fdb9fce2539",
+  "new_rows_start": 600,
+  "new_rows_count": 600,
+  "new_selection": "data/etiketlenecek/emir/selection.csv",
+  "notes": [
+    "Common root labels are authoritative. Named files are synchronized cumulative views.",
+    "Rows 0-599 are the original selection, 600-1199 are the new addition.",
+    "ai_labels.csv preserves the first delivery; it is not the current 1200-row selection.",
+    "An unreviewed source seed is not a completed visual annotation.",
+    "Current source snapshots are in tasks.json; first-delivery metadata is in Git f040556e."
+  ]
 }

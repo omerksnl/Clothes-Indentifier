@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_commit": "f040556e",
+  "selected_products": 3600,
+  "labeled_photos": 2397,
+  "excluded_photos": 3,
+  "label_rows": 42605,
+  "status": "new_peer_round_pending",
+  "deliveries": {
+    "omer": {
+      "selected": 1200,
+      "labeled": 1197,
+      "excluded": 3,
+      "label_rows": 20787,
+      "pending": 0
+    },
+    "bora": {
+      "selected": 1200,
+      "labeled": 600,
+      "excluded": 0,
+      "label_rows": 10802,
+      "pending": 600
+    },
+    "emir": {
+      "selected": 1200,
+      "labeled": 600,
+      "excluded": 0,
+      "label_rows": 11016,
+      "pending": 600
+    }
+  },
+  "labels_sha256": "4be9d9a6a4bd76ac9801f8555a6cf679db8905be518194150648af276e0c2d84",
+  "notes": [
+    "Shared labels are the current working copy; named files show each cumulative 1200-product allocation.",
+    "Only Omer new photos were visually annotated in this round.",
+    "No previous peer label values, coordinates or status were edited.",
+    "Original first-delivery AI files and direct observations preserve provenance."
+  ],
+  "text_hash_normalization": "UTF-8 text with LF newlines",
+  "pending_photos": 1200,
+  "initial_delivery_sha256": {
+    "data/etiketli/omer/labels.csv": "49c07f1da877f9c2d9b112ac3632715ec2545efdb96894c448b3cd1f457f65f1",
+    "data/etiketli/omer/selection.csv": "e7cb8c8d093befc67500741b4c79097d8eece836fd7c84ce627abbccce4ecbde",
+    "data/etiketli/omer/dataset_index.csv": "f49a3425c2e5c2ecb7c06cf5fbc9732c845c0dbf73351d2e0c290e8e12d14c27",
+    "data/etiketli/omer/excluded_photos.csv": "4f4232be56933a73b619c2b4ea31ddfa5fd27bb9c6e31c7d622186aa672ea9f8",
+    "data/etiketli/omer/manifest.json": "e1feef2d88a17f078682d2295910cdd8df126712fdf959dda6a8fda703dec75b",
+    "data/etiketli/bora/labels.csv": "4c5e9e6cc25bc5af0e58f12cd98600d8153c5020f01525a0f4d8c066496110e2",
+    "data/etiketli/bora/selection.csv": "eda40bec69d807e1fe9e3535a4177b911435fa9425d4d1d4cf0f20b4abf49e94",
+    "data/etiketli/bora/dataset_index.csv": "5dcc5b0367d5609255372ef1a8cc98556cd02560cb10cebda3e7cf2941bb925b",
+    "data/etiketli/bora/excluded_photos.csv": "348942d2f7985ba39df0e7fbe4b577d613d2f3486f7aa364110c0376c9263c4c",
+    "data/etiketli/bora/manifest.json": "96417b95bfc9311363f53b723e9bccdacb15dd2699fef73cf556af5ae1e71b2a",
+    "data/etiketli/emir/labels.csv": "af1be892cda24b97480e6a7ff2d302fc5e7650ab42b2697490d16dbe6bd3eb99",
+    "data/etiketli/emir/selection.csv": "ef52fbb88ef496235e123f1afe43e440174cef4d5c59c6c8a8c08f0acba734b5",
+    "data/etiketli/emir/dataset_index.csv": "229e94ed5a5e46d3c435a8fad6750dff2467caf121063b129668c287616d72b4",
+    "data/etiketli/emir/excluded_photos.csv": "348942d2f7985ba39df0e7fbe4b577d613d2f3486f7aa364110c0376c9263c4c",
+    "data/etiketli/emir/manifest.json": "d5c798adc6c3bc342c6f987584d727b73b5ae4c32bcd790bf78b54a67c99619d"
+  },
+  "input_sha256": {
+    "data/etiketli/omer/labels.csv": "d4f39979414c0aed19396c98814a0e8b1141c94b625901389b170b834580de7f",
+    "data/etiketli/omer/selection.csv": "3d77fd17de9cfe2213ebbea375497c9203abcbc2919409d05bc3855560dc44bb",
+    "data/etiketli/omer/dataset_index.csv": "bb33b1c5a3b2a6d2b3f11be643fc4f78da5117dadab9634dee3e6d9c787c70b8",
+    "data/etiketli/omer/manifest.json": "024bb2747ba0b2b1ec01ef8c5b605e56a6bb4258ef10099874886811ab8ccf7d",
+    "data/etiketli/bora/labels.csv": "4c5e9e6cc25bc5af0e58f12cd98600d8153c5020f01525a0f4d8c066496110e2",
+    "data/etiketli/bora/selection.csv": "b472a5f78999ae25e7cbbbe12cfa2d9eec96368908a2bd3531314ee1e4d69b62",
+    "data/etiketli/bora/dataset_index.csv": "fc1b2cf634171cf584889414048d619008f6a55869025bc03eae85e0a3969c15",
+    "data/etiketli/bora/manifest.json": "b971e4b853caebf93adea3a55e5802c257ed6cccc11d95156ce1f503d977328e",
+    "data/etiketli/emir/labels.csv": "af1be892cda24b97480e6a7ff2d302fc5e7650ab42b2697490d16dbe6bd3eb99",
+    "data/etiketli/emir/selection.csv": "6b2630f393ddc6b257baf703ae4f3a72abdf393665275a5a12b343b7b97e7a60",
+    "data/etiketli/emir/dataset_index.csv": "19e0626c5bd2c7ea1e2b01ed0395269b060628541f7f6ee43e0892c5ffe16106",
+    "data/etiketli/emir/manifest.json": "1752de9e18567dd1e4ae9ffb8d3adaf468806278abf800388d0ad15387594c8d"
+  },
+  "initial_delivery_source_commit": "f040556e"
+}

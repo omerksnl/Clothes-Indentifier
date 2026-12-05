@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** First 600-product visual labeling pass complete (598 labeled, 2 excluded). Bora and Emir each have 600 new reserved products; review and corrections proceed Ömer → Bora → Emir.
+**Status:** 3,600 distinct products allocated, 1,200 per teammate. 2,397 photos have AI labels, 3 are excluded and Bora/Emir each have 600 new photos awaiting annotation.
 
 ## What we are building
 
@@ -47,32 +47,23 @@ See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_
 
 ## Team annotation workflow
 
-We label in 600-product handoffs: Ömer → Bora → Emir. Bora reviews and fixes
-Ömer's labels, then labels his own 600; Emir reviews and fixes Bora's labels,
-then labels his own 600. Each selection has 100 products from each clothing type.
-Review corrections must be applied to the files, with a short change log.
+The shared working set lives directly in `data/etiketli/`: `labels.csv`, `selection.csv`,
+`dataset_index.csv`, `excluded_photos.csv`, `review_queue.csv`, `scrape_corrections.csv`
+and `manifest.json`. It contains 3,600 unique products and preserves the initial
+labeler, AI model and explicitly recorded reviewers. Edit this shared set.
 
-Current labels: `data/etiketli/omer/`. New selections: `data/etiketlenecek/bora/`
-and `data/etiketlenecek/emir/`. The folder name records the initial labeler;
-AI provenance and review status remain in the records.
-See [the handoff prompt](docs/annotation_review_prompt.md) and [data layout](data/README.md).
+The `omer/`, `bora/` and `emir/` subfolders hold 1,200-product cumulative views.
+The shared root is authoritative; synchronize the relevant personal view after
+corrections. First-delivery AI snapshots remain unchanged. The old Zara training tables remain separate.
 
-For optional Label Studio use, each new selection contains its own
-`Label_Studio_600_Colab.ipynb` and portable ZIP. The old Zara notebook remains
-available for the pilot. The new workflow does not run a paid API automatically.
+See [the team correction prompt](docs/annotation_review_prompt.md),
+[the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
+Bora and Emir fix their assigned findings and annotate their newly reserved 600
+photos in `data/etiketlenecek/`. Future selections exclude the whole shared selection.
+Reviewing an existing set does not increase its product count.
 
-Prepare a named selection without reusing reserved products:
-
-```sh
-python -m src.annotation.balanced_batch --name bora
-```
-
-An existing selection is never overwritten. The Bora and Emir selections are already prepared.
-
-Reusable scripts live in `src/`; their checks live in `tests/`. `tmp/` is for
-disposable work. `.cache/` also holds scraper progress, browser profiles and
-annotation backups, so its contents should not be deleted wholesale. Superseded
-600-product API runs and intermediate copies were removed; Git history retains them.
+Reusable scripts live in `src/`; their checks live in `tests/`. `tmp/` is disposable.
+`.cache/` holds scraper progress, browser profiles and annotation backups.
 
 ## Planned comparison
 
@@ -97,8 +88,8 @@ project/
 ├── data/
 │   ├── raw/             # Brand CSVs and tracked Zara pilot photos
 │   ├── interim/         # Working data; ignored
-│   ├── etiketli/        # omer; completed first-pass labels
-│   ├── etiketlenecek/   # bora, emir; reserved new 600-product selections
+│   ├── etiketli/        # Shared current labels and delivery snapshots
+│   ├── etiketlenecek/   # Future reserved selections, when requested
 │   ├── inceleme/       # Corrections and findings by reviewer
 │   ├── annotations/    # Legacy Zara pilot
 │   ├── combined/       # Current Zara pilot training tables

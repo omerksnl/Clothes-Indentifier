@@ -1,10 +1,8 @@
-# Bora incelemesi
+# Bora — inceleme ve yeni etiketleme
 
-İncelenecek veri: `data/etiketli/omer/`.
-Kesin düzeltmeler önceki kişinin `labels.csv` çalışma kopyasına uygulanır.
-İlk AI teslimi ve karar kayıtları değişmez. Label Studio görünümü düzeltilen etiketlerle tutarlı kalır.
-
-Bu klasöre `degisiklikler.csv` (photo_id, feature, old_value, new_value, reason, reviewer),
-`acik_sorunlar.csv` ve kısa `ozet.md` bırak. İncelemeye başlanmadı; bu dosyalar henüz oluşturulmadı.
-Kendi yeni 600'ün `data/etiketlenecek/bora/` altındadır.
-Prompt: `docs/annotation_review_prompt.md`.
+İlk turun `degisiklikler.csv`, `acik_sorunlar.csv`, `ozet.md` kayıtlarını koru.
+`data/inceleme/omer/bulgular.csv` içinde `responsible=bora` kayıtlarını ele al.
+Ardından `docs/annotation_review_prompt.md` içindeki yeni tur sırasını izle.
+Kişisel seçim dosyan 1.200 ürün içeriyor; yeni etiketlenecek 600 `data/etiketlenecek/bora/` altında.
+Yeni düzeltmeler ortak `data/etiketli/labels.csv` dosyasına uygulanır; ilgili kişisel görünüm eşitlenir.
+Yeni kayıtları `degisiklikler_ortak.csv` ve `ozet_ortak.md` dosyalarına yaz.

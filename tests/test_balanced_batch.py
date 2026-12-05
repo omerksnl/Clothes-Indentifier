@@ -11,19 +11,22 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from PIL import Image
-from src.annotation.balanced_batch import BATCH, KINDS, SESSION_CLASS, build
+from src.annotation.balanced_batch import BATCH, KINDS, SESSION_CLASS, build, reserved, package
 from src.annotation.schema import ROOT, label_config, read_csv
-from src.annotation.review import export_bundle
+from src.annotation.review import export_bundle, write_csv
 
 
 class BalancedBatchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         existing = ROOT / 'data/etiketlenecek' / BATCH
+        if not existing.exists():
+            existing = ROOT / 'data/etiketli' / BATCH
         if (existing / 'manifest.json').exists():
             cls.folder = existing
             cls.tasks = json.loads((existing / 'tasks.json').read_text(encoding='utf-8'))
             cls.manifest = json.loads((existing / 'manifest.json').read_text(encoding='utf-8'))
+            package(ROOT, existing)
             return
         temporary = tempfile.TemporaryDirectory(dir=ROOT / '.cache')
         cls.addClassCleanup(temporary.cleanup)
@@ -43,23 +46,35 @@ class BalancedBatchTests(unittest.TestCase):
 
     def test_named_selections_do_not_reuse_previous_products_or_images(self):
         seen_products, seen_hashes = set(), set()
-        for status, person in [('etiketli', 'omer'), ('etiketlenecek', 'bora'), ('etiketlenecek', 'emir')]:
+        for status, person in [('etiketli', 'omer'), ('etiketli', 'bora'), ('etiketli', 'emir')]:
             path = ROOT / 'data' / status / person / 'selection.csv'
+            if not path.exists():
+                path = ROOT / 'data/etiketli' / person / 'selection.csv'
             self.assertTrue(path.exists(), str(path))
             rows = read_csv(path)
             products = {(r['source'], r['product_id']) for r in rows}
             hashes = {r['sha256'] for r in rows}
-            self.assertEqual(len(products), 600)
-            self.assertEqual(len(hashes), 600)
+            self.assertEqual(len(products), 1200)
+            self.assertEqual(len(hashes), 1200)
+            self.assertEqual(Counter(r['garment_type'] for r in rows), {k: 200 for k in KINDS})
             self.assertFalse(seen_products & products)
             self.assertFalse(seen_hashes & hashes)
             seen_products.update(products)
             seen_hashes.update(hashes)
 
+    def test_shared_selection_reserves_all_existing_products(self):
+        with tempfile.TemporaryDirectory(dir=ROOT / '.cache') as temp:
+            root = Path(temp)
+            row = dict(source='lcw', product_id='shared_only', sha256='shared_hash')
+            write_csv(root / 'data/etiketli/selection.csv', list(row), [row])
+            products, hashes = reserved(root)
+            self.assertIn(('lcw', 'shared_only'), products)
+            self.assertIn('shared_hash', hashes)
+
     def test_portable_archive_contains_every_decodable_photo_and_unchanged_form(self):
         self.assertEqual(hashlib.sha256((self.folder / 'tasks.json').read_bytes()).hexdigest(), self.manifest['task_sha256'])
         hashes = set()
-        with zipfile.ZipFile(self.folder / (BATCH + '.zip')) as z:
+        with zipfile.ZipFile(self.folder / (self.manifest['batch_id'] + '.zip')) as z:
             self.assertIsNone(z.testzip())
             self.assertEqual(z.read('label_config.xml').decode('utf-8').replace('\r\n', '\n'), label_config())
             ElementTree.fromstring(z.read('label_config.xml'))

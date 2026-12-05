@@ -1,0 +1,22 @@
+{
+  "selected": 600,
+  "labeled": 599,
+  "excluded": 1,
+  "label_rows": 10314,
+  "class_counts": {
+    "tshirt": 100,
+    "shirt": 97,
+    "unknown": 7,
+    "trousers": 100,
+    "sweatpants": 99,
+    "sweater": 97,
+    "sweatshirt": 99
+  },
+  "review_queue_rows": 1260,
+  "model": "codex-direct-visual",
+  "all_images_viewed": true,
+  "viewing_method": "30 contact sheets of 20 photos; source metadata consulted for ambiguous cases",
+  "elapsed_per_photo_measured": false,
+  "geometry": "Only explicitly recorded rectangles applied; no derived sleeve/pattern/fabric templates.",
+  "paid_api_calls": 0
+}
