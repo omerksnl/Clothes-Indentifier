@@ -3,16 +3,16 @@
 Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
-600'lük Mango/LCW turunun güncel doğrudan görsel ilk geçiş etiketleri
-`data/annotations/current/balanced600_v2/` altındadır. Sonraki incelemeler
-bu kopyayı kullanır; `balanced600_v1/` önceki düzeltilmiş karşılaştırma kopyası,
-`submissions/openai/` ise API teslimleridir. `dataset_index.csv` 600 seçimi korur;
-`labels.csv` iki hedefi belirsiz yığın hariç 598 fotoğrafı içerir. Süre bütçesinde
-netleşmeyen çizimler uygulanmamış öneriler olarak ayrıdır. İnsan onayı değildir.
+Güncel ilk 600 `data/etiketli/omer/` altında: 598 AI etiketli, 2 dışlanmış.
+Yeni seçimler `data/etiketlenecek/bora/` ve `data/etiketlenecek/emir/` altındadır.
+Bora Ömer'in, Emir Bora'nın etiketlerini düzeltir ve ardından kendi yeni 600'ünü etiketler.
+İnceleme kayıtları `data/inceleme/<inceleyen>/`; eski denemeler `data/arsiv/` altındadır.
+`etiketli` insan onayı değildir; AI kökeni ve belirsizlik durumları korunur.
+Tam talimat: [ekip promptu](annotation_review_prompt.md).
 
 ## Tabloların görevleri
 
-Güncel veri `data/combined/` altında. Ürün, fotoğraf, özellik değeri ve çizilen
+Eski Zara pilotunun birleşik veri şeması `data/combined/` altında; yeni 600’lük devirler yukarıdaki klasörlerde tutulur. Ürün, fotoğraf, özellik değeri ve çizilen
 bölge farklı kayıtlar. Aynı ürünün ön ve arka fotoğrafı aynı ürün kimliğine,
 farklı fotoğraf kimliklerine sahip olur.
 

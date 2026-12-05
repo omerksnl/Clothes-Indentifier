@@ -15,7 +15,21 @@ from .schema import ROOT, SOURCE, VOCAB, MULTI_FEATURES, TITLES_TR, VALUES_TR, r
 from .review import write_csv, write_json, validate_value
 
 KINDS = ('tshirt', 'shirt', 'trousers', 'sweatpants', 'sweater', 'sweatshirt')
-BATCH = 'balanced_600_v1'
+BATCH = 'bora'
+
+
+def reserved(root):
+    products, hashes = set(), set()
+    for status in ('etiketli', 'etiketlenecek'):
+        for name in ('dataset_index.csv', 'selection.csv'):
+            for path in (root / 'data' / status).glob('*/' + name):
+                for row in read_csv(path):
+                    products.add((row['source'], row['product_id']))
+                    if row.get('sha256'):
+                        hashes.add(row['sha256'])
+                    elif row.get('image_path') and (root / row['image_path']).is_file():
+                        hashes.add(digest(root / row['image_path']))
+    return products, hashes
 
 
 def digest(path):
@@ -45,7 +59,12 @@ def candidates(root):
 
 def select(root, seed=423):
     pools = candidates(root)
-    selected, used_products, used_hashes = [], set(), set()
+    used_products, used_hashes = reserved(root)
+    for key in pools:
+        pools[key] = [item for item in pools[key]
+                      if (key[2], item[0]['product_id']) not in used_products
+                      and item[1][0].get('sha256') not in used_hashes]
+    selected = []
     rng = random.Random(seed)
     # Existing Zara labels are excluded: this is a new annotation round.
     for kind in KINDS:
@@ -134,14 +153,18 @@ def task_for(product, gallery, metadata, gender):
     return dict(data=data, predictions=[dict(model_version='retailer-seed-unreviewed', result=result)])
 
 
-def build(root=ROOT, destination=None):
+def build(root=ROOT, destination=None, name=BATCH):
     root = Path(root)
-    destination = Path(destination or root / 'output' / BATCH)
+    if name not in ('omer', 'bora', 'emir'):
+        raise ValueError('İsim omer, bora veya emir olmalı.')
+    destination = Path(destination or root / 'data/etiketlenecek' / name)
     if (destination / 'manifest.json').exists():
         raise FileExistsError('Batch already exists; use a new output directory to preserve the snapshot.')
     destination.mkdir(parents=True, exist_ok=True)
     selected = select(root)
     tasks = [task_for(*entry[:4]) for entry in selected]
+    for task in tasks:
+        task['data']['batch_id'] = name
     # Keep snapshot bytes stable across Windows checkout and Colab/Linux.
     (destination / 'tasks.json').write_bytes(json.dumps(tasks, ensure_ascii=False, indent=2).encode('utf-8'))
     (destination / 'label_config.xml').write_text(label_config(), encoding='utf-8')
@@ -150,7 +173,7 @@ def build(root=ROOT, destination=None):
                       product_url=p['product_url'], alternatives=len(gallery))
                  for p, gallery, _, g, sha in selected]
     write_csv(destination / 'selection.csv', list(selection[0]), selection)
-    manifest = dict(batch_id=BATCH, seed=423, products=len(tasks), photos=len(tasks),
+    manifest = dict(batch_id=name, status='etiketlenecek', seed=423, products=len(tasks), photos=len(tasks),
                     class_counts=dict(Counter(r['garment_type'] for r in selection)),
                     counts=dict(sorted(Counter('/'.join((r['garment_type'], r['gender'], r['source'])) for r in selection).items())),
                     source_counts=dict(Counter(r['source'] for r in selection)),
@@ -158,22 +181,23 @@ def build(root=ROOT, destination=None):
                     notes=['One selected photo per distinct product; gallery references retained, not annotated.',
                            'Retailer seeds are unreviewed, not AI labels or human ground truth.',
                            'No Zara products, source tables or existing annotation workspaces were changed.',
-                           'Human/AI assignment awaits the owner; no API call has been made.'])
+                           f'Assigned to {name}; no API call has been made.'])
     write_json(destination / 'manifest.json', manifest)
-    notebook = make_notebook(root)
+    notebook = make_notebook(root, name)
     write_json(destination / 'Label_Studio_600_Colab.ipynb', notebook)
     (destination / 'README.txt').write_text(
         '600 ürün: 6 tür × 100; her türde 50 kadın + 50 erkek.\n'
         'Label_Studio_600_Colab.ipynb dosyasını Colab’a yükle. İlk üç kod hücresini sırayla çalıştır.\n'
         'İkinci hücre bu ZIP’i ister; Drive’da saklar ve 600 fotoğrafı doğrular.\n'
-        'Eski zara_pilot_v1 projesinden ayrı balanced_600_v1 çalışma klasörü kullanılır.\n'
+        f'Bu seçimin çalışma klasörü: {name}.\n'
         'Tek kişi sunucuyu açar; ekip aynı bağlantıda çalışır.\n'
         'Her görev seçilen TEK fotoğrafın etiketidir; diğer galeri fotoğrafları etiketlenmiş sayılmaz.\n'
         'Kaynak önerileri fotoğrafa göre düzeltilmeli; bilinmeyen özellikler tahmin edilmemeli.\n'
         'Rehber: docs/etiketleme_rehberi.png. Label Studio formu değiştirilmedi.\n'
         'İnsan ve AI teslimleri ayrı saklanır. Bu paket AI isteği göndermez.\n'
+        'İşleyiş: docs/annotation_review_prompt.md. Önce önceki kişinin verisini düzelt, sonra kendi 600’ünü etiketle.\n'
         'Yeni teslimlere eski Zara-only merge komutunu uygulamayın; bu tur ayrı saklanır.\n', encoding='utf-8')
-    archive = destination / f'{BATCH}.zip'
+    archive = destination / f'{name}.zip'
     with zipfile.ZipFile(archive, 'x', compression=zipfile.ZIP_DEFLATED) as z:
         for filename in ('tasks.json', 'selection.csv', 'manifest.json', 'label_config.xml', 'README.txt', 'Label_Studio_600_Colab.ipynb'):
             z.write(destination / filename, filename)
@@ -183,7 +207,7 @@ def build(root=ROOT, destination=None):
     return manifest, archive
 
 
-def make_notebook(root):
+def make_notebook(root, name=BATCH):
     notebook = json.loads((root / 'notebooks/Label_Studio_Colab.ipynb').read_text(encoding='utf-8'))
     cells = notebook['cells']
     def replace(i, text):
@@ -198,6 +222,11 @@ def make_notebook(root):
     replace(7, export)
     replace(10, '## Devam etme\n\nAynı BATCH ve Drive klasörüyle ilk üç kod hücresini çalıştır. Güncel ham JSON indirme hücresi de kalıcı olarak bulunur. İnsan teslimleri ayrı tutulur; AI karşılaştırması yapılacaksa insanlara AI tahminleri gösterilmeden önce insan teslimi dondurulur. Notebook kaydedilmeden önce çıktıları temizle.\n')
     for cell in cells:
+        cell['source'] = [line.replace('balanced_600_v1', name)
+                          .replace('balanced600_human_', name + '_human_')
+                          .replace('data/annotations/submissions/shared/' + name + '/{stamp}/',
+                                   'data/inceleme/' + name + '/{stamp}/')
+                          for line in cell['source']]
         if cell['cell_type'] == 'code':
             cell['outputs'] = []
             cell['execution_count'] = None
@@ -271,7 +300,8 @@ class Session(BaseSession):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--name', choices=('omer', 'bora', 'emir'), default=BATCH)
     args = parser.parse_args()
-    manifest, archive = build(destination=args.output)
+    manifest, archive = build(destination=args.output, name=args.name)
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     print(archive)

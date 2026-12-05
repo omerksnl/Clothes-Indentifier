@@ -13,5 +13,5 @@
 *.jpeg binary
 
 # Preserve the exact API review snapshots and their hashes.
-/data/annotations/submissions/openai/balanced600_v1/* -text whitespace=cr-at-eol,-blank-at-eof
-/data/annotations/submissions/openai/balanced600_batch_v2/* -text whitespace=cr-at-eol,-blank-at-eof
+/data/arsiv/omer_api_v1/* -text whitespace=cr-at-eol,-blank-at-eof
+/data/arsiv/omer_api_v2/* -text whitespace=cr-at-eol,-blank-at-eof

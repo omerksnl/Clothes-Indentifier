@@ -1,0 +1,94 @@
+<View><Header value="$identity"/><View style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+<View style="flex:1;min-width:340px;position:sticky;top:0"><Image name="image" value="$image" zoom="true" zoomControl="true"/>
+<Header value="Önce özelliği seç, sonra fotoğrafta bölgeyi çiz. Baskın renk, kıyafette en çok alan kaplayan renktir."/>
+<Labels name="region_feature" toName="image">
+<Label value="Yaka açıklığı" alias="neckline_shape"/>
+<Label value="Yaka tipi" alias="collar_shape"/>
+<Label value="Kol boyu" alias="sleeve_length"/>
+<Label value="Desen" alias="pattern"/>
+<Label value="Baskı ve süsleme" alias="decoration"/>
+<Label value="Kapüşon" alias="hood"/>
+<Label value="Kumaş görünümü" alias="fabric_appearance"/>
+<Label value="Paça tipi" alias="leg_shape"/>
+<Label value="Bel tipi" alias="waist_closure"/>
+<Label value="Ön pile (bel altındaki kumaş katı)" alias="pleats"/>
+<Label value="1. Baskın renk" alias="color_1"/>
+<Label value="2. İkinci renk" alias="color_2"/>
+<Label value="3. Üçüncü renk" alias="color_3"/>
+</Labels><Rectangle name="box" toName="image"/><Polygon name="polygon" toName="image"/><Ellipse name="ellipse" toName="image"/><KeyPoint name="point" toName="image"/>
+<View visibleWhen="region-selected" whenLabelValue="Yaka açıklığı"><Header value="Seçili bölgenin etiketi · Yaka açıklığı (isteğe bağlı)"/>
+<Choices name="region_neckline_shape" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Bisiklet yaka" alias="round_crew"/><Choice value="V yaka" alias="v"/><Choice value="U yaka" alias="scoop_u"/><Choice value="Kare yaka" alias="square"/><Choice value="Kayık yaka" alias="boat"/><Choice value="Yüksek yaka" alias="high_neck"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Yaka tipi"><Header value="Seçili bölgenin etiketi · Yaka tipi (isteğe bağlı)"/>
+<Choices name="region_collar_shape" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Yakasız" alias="collarless"/><Choice value="Gömlek yakası" alias="shirt_collar"/><Choice value="Polo yaka" alias="polo_collar"/><Choice value="Dik yaka" alias="stand_collar"/><Choice value="Balıkçı yaka" alias="turtleneck"/><Choice value="Yarım balıkçı yaka" alias="mock_neck"/><Choice value="Şal yaka" alias="shawl_collar"/><Choice value="Diğer" alias="other"/><Choice value="Düğmeli yaka (button-down)" alias="button_down"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Kol boyu"><Header value="Seçili bölgenin etiketi · Kol boyu (isteğe bağlı)"/>
+<Choices name="region_sleeve_length" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Sıfır kol" alias="sleeveless"/><Choice value="Kısa kol" alias="short"/><Choice value="Dirsek hizası" alias="elbow"/><Choice value="Truvakar kol" alias="three_quarter"/><Choice value="Uzun kol" alias="long"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Desen"><Header value="Seçili bölgenin etiketi · Desen (isteğe bağlı)"/>
+<Choices name="region_pattern" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Düz" alias="solid"/><Choice value="Çizgili" alias="striped"/><Choice value="Kareli" alias="checked"/><Choice value="Puantiyeli" alias="polka_dot"/><Choice value="Diğer desen" alias="patterned_other"/><Choice value="Melanj (kırçıllı)" alias="heathered"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Baskı ve süsleme"><Header value="Seçili bölgenin etiketi · Baskı ve süsleme (isteğe bağlı)"/>
+<Choices name="region_decoration" toName="image" choice="multiple" layout="select" perRegion="true"><Choice value="Yazı" alias="text"/><Choice value="Çiçek" alias="floral"/><Choice value="Geometrik şekil" alias="geometric"/><Choice value="Diğer grafik" alias="graphic_other"/><Choice value="Logo" alias="logo"/><Choice value="Yok" alias="none"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Kapüşon"><Header value="Seçili bölgenin etiketi · Kapüşon (isteğe bağlı)"/>
+<Choices name="region_hood" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Var" alias="present"/><Choice value="Yok" alias="absent"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Kumaş görünümü"><Header value="Seçili bölgenin etiketi · Kumaş görünümü (isteğe bağlı)"/>
+<Choices name="region_fabric_appearance" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Kot görünümlü (denim)" alias="denim"/><Choice value="Belirgin örgülü (triko)" alias="knitted"/><Choice value="Fitilli (ribana)" alias="ribbed"/><Choice value="Tüylü (polar/pelüş)" alias="fleece_fuzzy"/><Choice value="Fitilli kadife görünümü" alias="corduroy"/><Choice value="Kadife görünümlü" alias="velvet_like"/><Choice value="Deri görünümlü" alias="leather_like"/><Choice value="Parlak saten görünümlü" alias="shiny_satin_like"/><Choice value="Düz yüzeyli" alias="smooth"/><Choice value="Havlu dokulu" alias="terry"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Paça tipi"><Header value="Seçili bölgenin etiketi · Paça tipi (isteğe bağlı)"/>
+<Choices name="region_leg_shape" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Düz paça" alias="straight"/><Choice value="Daralan paça" alias="tapered"/><Choice value="Geniş paça" alias="wide"/><Choice value="İspanyol paça" alias="flared"/><Choice value="Balon paça (barrel)" alias="barrel"/><Choice value="Manşetli paça" alias="cuffed"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Bel tipi"><Header value="Seçili bölgenin etiketi · Bel tipi (isteğe bağlı)"/>
+<Choices name="region_waist_closure" toName="image" choice="multiple" layout="select" perRegion="true"><Choice value="Düğmeli / fermuarlı" alias="button_zip"/><Choice value="Bağcıklı" alias="drawstring"/><Choice value="Kapamasız" alias="pull_on"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+<View visibleWhen="region-selected" whenLabelValue="Ön pile (bel altındaki kumaş katı)"><Header value="Seçili bölgenin etiketi · Ön pile (bel altındaki kumaş katı) (isteğe bağlı)"/>
+<Choices name="region_pleats" toName="image" choice="single" layout="select" perRegion="true"><Choice value="Var" alias="present"/><Choice value="Yok" alias="absent"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+</View>
+</View><View style="flex:1;min-width:320px;max-width:600px"><Header value="Mağazadan alınan bilgiler"/>
+<View style="max-height:180px;overflow:auto;font-size:13px"><Text name="source_info" value="$source_info"/></View><Header value="Fotoğrafa göre kontrol edilen özellikler"/>
+<Header size="5" value="Kıyafet türü"/>
+<Choices name="review_garment_type" toName="image" choice="single" layout="select"><Choice value="Tişört" alias="tshirt"/><Choice value="Gömlek" alias="shirt"/><Choice value="Pantolon" alias="trousers"/><Choice value="Eşofman altı" alias="sweatpants"/><Choice value="Kazak" alias="sweater"/><Choice value="Sweatshirt" alias="sweatshirt"/><Choice value="Belirsiz" alias="unknown"/></Choices>
+<Header size="5" value="Yaka açıklığı"/>
+<Choices name="review_neckline_shape" toName="image" choice="single" layout="select"><Choice value="Bisiklet yaka" alias="round_crew"/><Choice value="V yaka" alias="v"/><Choice value="U yaka" alias="scoop_u"/><Choice value="Kare yaka" alias="square"/><Choice value="Kayık yaka" alias="boat"/><Choice value="Yüksek yaka" alias="high_neck"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Yaka tipi"/>
+<Choices name="review_collar_shape" toName="image" choice="single" layout="select"><Choice value="Yakasız" alias="collarless"/><Choice value="Gömlek yakası" alias="shirt_collar"/><Choice value="Polo yaka" alias="polo_collar"/><Choice value="Dik yaka" alias="stand_collar"/><Choice value="Balıkçı yaka" alias="turtleneck"/><Choice value="Yarım balıkçı yaka" alias="mock_neck"/><Choice value="Şal yaka" alias="shawl_collar"/><Choice value="Diğer" alias="other"/><Choice value="Düğmeli yaka (button-down)" alias="button_down"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Kol boyu"/>
+<Choices name="review_sleeve_length" toName="image" choice="single" layout="select"><Choice value="Sıfır kol" alias="sleeveless"/><Choice value="Kısa kol" alias="short"/><Choice value="Dirsek hizası" alias="elbow"/><Choice value="Truvakar kol" alias="three_quarter"/><Choice value="Uzun kol" alias="long"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Desen"/>
+<Choices name="review_pattern" toName="image" choice="single" layout="select"><Choice value="Düz" alias="solid"/><Choice value="Çizgili" alias="striped"/><Choice value="Kareli" alias="checked"/><Choice value="Puantiyeli" alias="polka_dot"/><Choice value="Diğer desen" alias="patterned_other"/><Choice value="Melanj (kırçıllı)" alias="heathered"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Baskı ve süsleme"/>
+<Choices name="review_decoration" toName="image" choice="multiple" layout="select"><Choice value="Yazı" alias="text"/><Choice value="Çiçek" alias="floral"/><Choice value="Geometrik şekil" alias="geometric"/><Choice value="Diğer grafik" alias="graphic_other"/><Choice value="Logo" alias="logo"/><Choice value="Yok" alias="none"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Kapüşon"/>
+<Choices name="review_hood" toName="image" choice="single" layout="select"><Choice value="Var" alias="present"/><Choice value="Yok" alias="absent"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Kalıp"/>
+<Choices name="review_fit" toName="image" choice="single" layout="select"><Choice value="Normal" alias="regular"/><Choice value="Dar (slim)" alias="slim"/><Choice value="Rahat (relaxed)" alias="relaxed"/><Choice value="Oversize" alias="oversized"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Bol (loose)" alias="loose"/></Choices>
+<Header size="5" value="Kumaş görünümü"/>
+<Choices name="review_fabric_appearance" toName="image" choice="single" layout="select"><Choice value="Kot görünümlü (denim)" alias="denim"/><Choice value="Belirgin örgülü (triko)" alias="knitted"/><Choice value="Fitilli (ribana)" alias="ribbed"/><Choice value="Tüylü (polar/pelüş)" alias="fleece_fuzzy"/><Choice value="Fitilli kadife görünümü" alias="corduroy"/><Choice value="Kadife görünümlü" alias="velvet_like"/><Choice value="Deri görünümlü" alias="leather_like"/><Choice value="Parlak saten görünümlü" alias="shiny_satin_like"/><Choice value="Düz yüzeyli" alias="smooth"/><Choice value="Havlu dokulu" alias="terry"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Paça tipi"/>
+<Choices name="review_leg_shape" toName="image" choice="single" layout="select"><Choice value="Düz paça" alias="straight"/><Choice value="Daralan paça" alias="tapered"/><Choice value="Geniş paça" alias="wide"/><Choice value="İspanyol paça" alias="flared"/><Choice value="Balon paça (barrel)" alias="barrel"/><Choice value="Manşetli paça" alias="cuffed"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Fotoğraf açısı"/>
+<Choices name="review_image_view" toName="image" choice="single" layout="select"><Choice value="Ön" alias="front"/><Choice value="Arka" alias="back"/><Choice value="Yan" alias="side"/><Choice value="Belirsiz" alias="unknown"/></Choices>
+<Header size="5" value="Kıyafet nasıl gösterilmiş?"/>
+<Choices name="review_presentation" toName="image" choice="single" layout="select"><Choice value="Tek ürün görseli" alias="product_only"/><Choice value="Serili (flat lay)" alias="flat_lay"/><Choice value="Askıda" alias="hanger"/><Choice value="Kişi üzerinde" alias="model"/><Choice value="Cansız manken üzerinde" alias="mannequin"/><Choice value="Belirsiz" alias="unknown"/></Choices>
+<Header size="5" value="Pantolon boyu"/>
+<Choices name="review_trouser_length" toName="image" choice="single" layout="select"><Choice value="Tam boy" alias="full_length"/><Choice value="Kısa boy (crop)" alias="cropped"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Ön pile (bel altındaki kumaş katı)"/>
+<Choices name="review_pleats" toName="image" choice="single" layout="select"><Choice value="Var" alias="present"/><Choice value="Yok" alias="absent"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header size="5" value="Bel tipi"/>
+<Choices name="review_waist_closure" toName="image" choice="multiple" layout="select"><Choice value="Düğmeli / fermuarlı" alias="button_zip"/><Choice value="Bağcıklı" alias="drawstring"/><Choice value="Kapamasız" alias="pull_on"/><Choice value="Diğer" alias="other"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/><Choice value="Bu kıyafete uygulanmaz" alias="not_applicable"/></Choices>
+<Header value="Pantolonlarda bölge çizmek için Paça tipi seç. Bileğe doğru daralan carrot kesimde Daralan paça kullan."/>
+<Header value="Ön pile bel bandının altındaki kumaş katıdır. Ütü çizgisi tek başına pile sayılmaz. Kumaş görünümünü ana yüzeye göre seç."/>
+<Header value="Mağazanın belirttiği renkler (JSON biçiminde veya unknown)"/>
+<TextArea name="review_source_colors" toName="image" value="$seed_source_colors" editable="true" transcription="true" rows="2" maxSubmissions="1"/>
+<Header value="Kumaş içeriği (JSON biçiminde veya unknown)"/>
+<TextArea name="review_material_composition" toName="image" value="$seed_material_composition" editable="true" transcription="true" rows="2" maxSubmissions="1"/>
+<Header value="Kıyafet renklerini kapladıkları alana göre sırala. Arka planı dahil etme. Nokta bir pikseli, alan ise bölgenin ortanca RGB değerini alır."/>
+<Header value="Renk işaretleme durumu"/>
+<Choices name="review_color_state" toName="image" choice="single-radio" layout="inline" required="true"><Choice value="Renk işaretlendi" alias="annotated"/><Choice value="Belirsiz" alias="unknown"/><Choice value="Fotoğrafta görünmüyor" alias="not_visible"/></Choices>
+<Header value="İnceleme durumu"/>
+<Choices name="review_status" toName="image" choice="single-radio" layout="inline" required="true"><Choice value="Onaylandı" alias="verified"/><Choice value="Tekrar bakılmalı" alias="needs_review"/><Choice value="Reddedildi" alias="rejected"/></Choices>
+<Header value="İnceleme notu"/>
+<TextArea name="review_notes" toName="image" placeholder="Belirsizliği veya reddetme nedenini yaz" rows="2" editable="true"/>
+</View></View></View>

@@ -77,7 +77,7 @@ etiketlerdeki bekleyen hata ve eksikler bu işlemle düzeltilmiş sayılmıyor.
 
 Kullanıcının düzeltme talebi üzerine 600 fotoğraf desen ve renk noktaları için
 tarandı; bildirilen bölge hataları ayrıntılı görüntülerden düzeltildi. Güncel
-çıktı artık `data/annotations/current/balanced600_v1/` altında. Önceki bölümdeki
+çıktı artık `data/arsiv/omer_ilk_duzeltme/` altında. Önceki bölümdeki
 bekleyen işler açıklaması bu uygulamadan önceki durumu anlatır.
 
 599 fotoğrafın 10.592 etiket satırı oluşturuldu; tek belirsiz kıyafet yığını

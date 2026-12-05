@@ -146,23 +146,7 @@ coverage/
 !/models/efficientnetv2s_pilot_v1/best.pt
 !/models/efficientnetv2s_pilot_v1/run.json
 
-# Audited exclusions used by the next labeling run.
-!/data/annotations/reviews/
-!/data/annotations/reviews/balanced600_v1/
-!/data/annotations/reviews/balanced600_v1/review_audit/
-!/data/annotations/reviews/balanced600_v1/review_audit/excluded_photos.csv
-!/data/annotations/reviews/balanced600_v1/review_audit/visual_corrections.json
-!/data/annotations/reviews/balanced600_v1/review_audit/rebuild.py
-!/data/annotations/current/balanced600_v1/
-!/data/annotations/current/balanced600_v1/*.csv
-!/data/annotations/current/balanced600_v1/*.json
-!/data/annotations/current/balanced600_v1/README.md
-!/data/annotations/current/balanced600_v2/
-!/data/annotations/current/balanced600_v2/*.csv
-!/data/annotations/current/balanced600_v2/*.json
-!/data/annotations/current/balanced600_v2/README.md
-!/data/annotations/submissions/direct_ai/
-!/data/annotations/submissions/direct_ai/balanced600_v2/
-!/data/annotations/submissions/direct_ai/balanced600_v2/*.txt
-!/data/annotations/submissions/direct_ai/balanced600_v2/*.py
-!/data/annotations/submissions/direct_ai/balanced600_v2/*.json
+# Current named annotation handoffs and historical snapshots.
+!/data/annotations/README.md
+/data/etiketlenecek/*/*.zip
+/data/etiketli/*/*.zip

@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** Zara pilot collection and source-label prefilling are implemented. Manual region annotation, training, evaluation, and the web demo are next.
+**Status:** First 600-product visual labeling pass complete (598 labeled, 2 excluded). Bora and Emir each have 600 new reserved products; review and corrections proceed Ömer → Bora → Emir.
 
 ## What we are building
 
@@ -45,18 +45,29 @@ The label table uses `photo_id, feature, label, coords, status`. Scraped values 
 
 See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_template.xlsx) for field definitions, examples, and the collection-to-annotation mapping. The workbook contains fictional examples, not collected data.
 
-## Team annotation notebook
+## Team annotation workflow
 
-For automated annotation of the fixed six-class, 600-product round, use
-[OpenAI Labeling in Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/OpenAI_Labeling_Colab.ipynb).
-It uses the current team rules, keeps AI deliveries separate, resumes saved Batch
-jobs from Drive, and reports token usage and derived cost. See
-[the OpenAI annotation guide](docs/openai_labeling.md). Preparation is offline;
-the notebook's submission cell starts the paid API work.
+We label in 600-product handoffs: Ömer → Bora → Emir. Bora reviews and fixes
+Ömer's labels, then labels his own 600; Emir reviews and fixes Bora's labels,
+then labels his own 600. Each selection has 100 products from each clothing type.
+Review corrections must be applied to the files, with a short change log.
 
-[Open Label Studio in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb). Works in a browser on macOS and Windows; a CPU runtime is enough. For the private repository, add a Colab Secret named `GITHUB_TOKEN` with repository read access, or use the hidden prompt in the first cell. One person starts the notebook; the team joins the same Label Studio instance and reviews all products in a shared project. Review scraped suggestions, draw feature/color regions, and export a handoff ZIP. Progress is backed up to private Drive every minute. A temporary shared-login password is generated on every server launch, so no personal password needs to be shared. A free ngrok account/token is needed for the Colab labeling page.
+Current labels: `data/etiketli/omer/`. New selections: `data/etiketlenecek/bora/`
+and `data/etiketlenecek/emir/`. The folder name records the initial labeler;
+AI provenance and review status remain in the records.
+See [the handoff prompt](docs/annotation_review_prompt.md) and [data layout](data/README.md).
 
-Upload the extracted `labels.csv`, `scrape_corrections.csv` and `manifest.json` into `data/annotations/submissions/shared/<handoff>/`. The source CSV stays unchanged until the owner applies verified corrections with `python -m src.annotation.merge <handoff-folder> --apply` (omit `--apply` for a dry run). See [the annotation guide](docs/annotation.md) for the full workflow.
+For optional Label Studio use, each new selection contains its own
+`Label_Studio_600_Colab.ipynb` and portable ZIP. The old Zara notebook remains
+available for the pilot. The new workflow does not run a paid API automatically.
+
+Prepare a named selection without reusing reserved products:
+
+```sh
+python -m src.annotation.balanced_batch --name bora
+```
+
+An existing selection is never overwritten. The Bora and Emir selections are already prepared.
 
 ## Planned comparison
 
@@ -81,7 +92,11 @@ project/
 ├── data/
 │   ├── raw/             # Brand CSVs and tracked Zara pilot photos
 │   ├── interim/         # Working data; ignored
-│   ├── annotations/     # Tracked labels.csv; other exports ignored
+│   ├── etiketli/        # omer; completed first-pass labels
+│   ├── etiketlenecek/   # bora, emir; reserved new 600-product selections
+│   ├── inceleme/       # Corrections and findings by reviewer
+│   ├── arsiv/          # Previous attempts
+│   ├── annotations/    # Legacy Zara pilot
 │   ├── processed/       # Training-ready data; ignored
 │   └── manifests/       # Split and data manifests; ignored
 ├── models/              # Weights and checkpoints; ignored

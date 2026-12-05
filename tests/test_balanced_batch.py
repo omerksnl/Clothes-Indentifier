@@ -12,13 +12,19 @@ from xml.etree import ElementTree
 
 from PIL import Image
 from src.annotation.balanced_batch import BATCH, KINDS, SESSION_CLASS, build
-from src.annotation.schema import ROOT, label_config
+from src.annotation.schema import ROOT, label_config, read_csv
 from src.annotation.review import export_bundle
 
 
 class BalancedBatchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        existing = ROOT / 'data/etiketlenecek' / BATCH
+        if (existing / 'manifest.json').exists():
+            cls.folder = existing
+            cls.tasks = json.loads((existing / 'tasks.json').read_text(encoding='utf-8'))
+            cls.manifest = json.loads((existing / 'manifest.json').read_text(encoding='utf-8'))
+            return
         temporary = tempfile.TemporaryDirectory(dir=ROOT / '.cache')
         cls.addClassCleanup(temporary.cleanup)
         cls.folder = Path(temporary.name)
@@ -34,6 +40,21 @@ class BalancedBatchTests(unittest.TestCase):
         self.assertEqual(len({(t['data']['source'], t['data']['product_id']) for t in tasks}), 600)
         self.assertEqual(len({t['data']['photo_id'] for t in tasks}), 600)
         self.assertTrue(all(t['data']['source'] in ('mango', 'lcw') for t in tasks))
+
+    def test_named_selections_do_not_reuse_previous_products_or_images(self):
+        seen_products, seen_hashes = set(), set()
+        for status, person in [('etiketli', 'omer'), ('etiketlenecek', 'bora'), ('etiketlenecek', 'emir')]:
+            path = ROOT / 'data' / status / person / 'selection.csv'
+            self.assertTrue(path.exists(), str(path))
+            rows = read_csv(path)
+            products = {(r['source'], r['product_id']) for r in rows}
+            hashes = {r['sha256'] for r in rows}
+            self.assertEqual(len(products), 600)
+            self.assertEqual(len(hashes), 600)
+            self.assertFalse(seen_products & products)
+            self.assertFalse(seen_hashes & hashes)
+            seen_products.update(products)
+            seen_hashes.update(hashes)
 
     def test_portable_archive_contains_every_decodable_photo_and_unchanged_form(self):
         self.assertEqual(hashlib.sha256((self.folder / 'tasks.json').read_bytes()).hexdigest(), self.manifest['task_sha256'])
