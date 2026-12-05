@@ -1,0 +1,78 @@
+{
+  "round": "balanced600_v2",
+  "batch_id": "batch_6b13dd4b5bb08190834ad739b3a73778",
+  "files": {
+    "ai_labels.csv": {
+      "bytes": 1859219,
+      "sha256": "ca2831799eb610a30cf640e632fa1af36af0700204a675088c0ab0374cd0a42a"
+    },
+    "batch_state.json": {
+      "bytes": 996,
+      "sha256": "003ff20b2026a3552ea254a6a181e90cddc6105b69c9e92f1abe0dbb688a6ede"
+    },
+    "cost.json": {
+      "bytes": 433398,
+      "sha256": "0522d1d406eafe936cae3250328aead92d9a2591e0ace57d1f4387ac9e8b4c7e"
+    },
+    "excluded_photos.json": {
+      "bytes": 325,
+      "sha256": "95dd9b5ce91b12f14f5e4eea7e2ec3a167b835d9f54c87c15443fdb6b7687387"
+    },
+    "failures.csv": {
+      "bytes": 17,
+      "sha256": "f1153a69887b214fe2dbda9788defc7ed94eaaebc8bb815ede256f7c0dbfad5b"
+    },
+    "instructions.txt": {
+      "bytes": 3545,
+      "sha256": "0f7d4d99d76e0ef3da141e8de6a238ab855ab7443c7e7abb96c28253ff7c94bd"
+    },
+    "label_studio_predictions.json": {
+      "bytes": 10585287,
+      "sha256": "ac2736e516155f6f91e15f694577750a9bd2b181bfd648a0a42e79d2d2ed309b"
+    },
+    "labels.csv": {
+      "bytes": 1070956,
+      "sha256": "e12b17ed37ec1fb3e3a9e57df8dd71d1e5c875ca68c3ac662a25a81a537b0a22"
+    },
+    "manifest.json": {
+      "bytes": 2398275,
+      "sha256": "a0185df295c57fbc6243d1f656b8ee3e1ff8245b805cd0e420a183ba5744aada"
+    },
+    "model_predictions.json": {
+      "bytes": 1323401,
+      "sha256": "afc7f9dd3c3f513a38aec6580b35be2b768d7164b8796f2d447d9e3e01b0a6e1"
+    },
+    "plan.json": {
+      "bytes": 1524,
+      "sha256": "9303496fc22087fea48ffb5b598f4a1a83d896c3310550736a9a10ae1e89307f"
+    },
+    "raw_responses.jsonl": {
+      "bytes": 7603662,
+      "sha256": "1fca2e26568f142d8cf9828b92937499b4932277550928fce0346edf74617e9b"
+    },
+    "README.md": {
+      "bytes": 2260,
+      "sha256": "35d3b93b792b2e9d01dce1d68af60459a9fac657488322290ddfc5ad176bcee1"
+    },
+    "review_queue.csv": {
+      "bytes": 97623,
+      "sha256": "44346816da8b9a7a4af142b6223fdafd62edd16091894415a02c1df908b4dbca"
+    },
+    "schema.json": {
+      "bytes": 12161,
+      "sha256": "225ef208c09bcccce2bccd5a78b64acc78234a00da2f84e59803f2b402c7ac54"
+    },
+    "scrape_corrections.csv": {
+      "bytes": 112081,
+      "sha256": "26f596ddccc37775ef875cda8b9a3811fd30bead74a8481d7fe361230b0ae34f"
+    },
+    "task_snapshot.json": {
+      "bytes": 9987790,
+      "sha256": "05339beb8c0dfd1a07015eb7861117ac2bdf0bde70862c527513b05bc3319a63"
+    },
+    "worker_status.json": {
+      "bytes": 543,
+      "sha256": "d4d3ba66e6fadd5da88fbe627c351e2809b184723d1863b7fe58907b01a4438e"
+    }
+  }
+}
