@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "review_type": "team_ai_cross_review",
+  "confirmation": "User confirmed that the team AI peer-review cycle is complete for this dataset.",
+  "confirmed_on": "2026-12-06",
+  "scope": "All currently labeled photos in the shared dataset",
+  "labeled_photos": 3595,
+  "data_source_commit": "2759d3ce",
+  "files": {
+    "selection.csv": "ce1ccd7e044128fa5061522ee20680a6eef9285f81fff5cb2088605806de8c6c",
+    "labels.csv": "510237085794c91b1638726edf07927bfe1326086b297d07217d08d85fa39c58"
+  },
+  "note": "AI peer review is accepted by the training protocol. This does not claim human verification or change original annotation provenance."
+}

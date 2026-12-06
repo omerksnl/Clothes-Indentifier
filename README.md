@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 3,600 distinct products allocated, 1,200 per teammate. 2,397 photos have AI labels, 3 are excluded and Bora/Emir each have 600 new photos awaiting annotation.
+**Status:** 3,600 distinct products allocated, 1,200 per teammate. 3,595 photos have AI labels and 5 are excluded. The user confirmed that team AI peer review is complete for this delivery; training accepts it by default.
 
 ## What we are building
 
@@ -58,8 +58,8 @@ corrections. First-delivery AI snapshots remain unchanged. The old Zara training
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-Bora and Emir fix their assigned findings and annotate their newly reserved 600
-photos in `data/etiketlenecek/`. Future selections exclude the whole shared selection.
+Bora and Emir have delivered their additional 600-photo annotations and assigned corrections.
+Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 
 Reusable scripts live in `src/`; their checks live in `tests/`. `tmp/` is disposable.
@@ -72,9 +72,15 @@ We will compare:
 1. Classical image features with conventional classifiers.
 2. A frozen pretrained image encoder with trained attribute heads.
 3. A fine-tuned image model with attribute-specific heads.
-4. An open-weight vision-language model, with [Qwen3-VL-32B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct) as the current candidate.
+4. A commercial GPT API image-only zero-shot baseline, using the fixed `gpt-5.4-mini-2026-03-17` snapshot as proposed in both course submissions.
 
-Validation data will guide model and prompt selection. Final evaluation will use held-out test photos with verified reference labels. Metrics will include per-attribute macro-F1 and accuracy, failure analysis, inference time, and computational requirements. Stochastic training runs will report variability where feasible.
+Use [Training_Colab.ipynb](notebooks/Training_Colab.ipynb) and the
+[training protocol](docs/training.md) for the current Mango/LCW data.
+The fixed evaluation set has 300 validation and 300 test products: 50 of each
+garment type in each split. The initial training pool has 2,995 products;
+later 6k/9k runs preserve the same evaluation IDs. Paid API execution is off by default.
+
+Validation data will guide model and prompt selection. Final evaluation uses held-out photos with team AI peer-reviewed reference labels, recorded as `team_ai_reviewed`. The snapshot-bound review record is `data/etiketli/review_status.json`; original annotation provenance is retained. Metrics include per-attribute macro-F1 and accuracy, failure analysis, inference time, and computational requirements. Stochastic training runs report variability where feasible.
 
 The main full-image comparison will give both the classifier and VLM the same photos. Experiments using manually supplied test regions will be reported separately. Product descriptions and reference labels will not be given to the VLM during testing.
 

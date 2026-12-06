@@ -1,0 +1,123 @@
+# Dört yaklaşımın Colab deneyleri
+
+## Tasarım ve uygulama planı
+
+Onaylanan yaklaşımlar: HSV/HOG/LBP + LinearSVC, dondurulmuş ResNet-50,
+aynı ResNet-50'nin fine-tune sürümü ve sabit GPT-5.4 mini zero-shot değerlendirmesi.
+EfficientNet/DINOv2 alternatifleri ana karşılaştırmaya eklenmedi; aynı encoder
+kullanmak fine-tuning etkisini ayırır. Eski Zara pilotu bu deneylere karıştırılmaz.
+
+- [x] Güncel CSV'lerden maskeli hedefler ve kalıcı, gruplu veri bölünmesi.
+- [x] Üç yerel yaklaşım, ortak metrikler, GPU profilleri ve devam checkpoint'i.
+- [x] Varsayılan kapalı API; ön maliyet hesabı, kalıcı harcama defteri ve cache.
+- [x] Colab notebook'u, kısa kullanım ve sınırlı yerel doğrulama.
+
+Her ölçekte eğitim 3.000/6.000/9.000 **ayrı üründür**. İlk deneyde kullanıcının
+onayıyla en fazla 5 ürün eksik kabul edilir: 2.995 eğitim + 600 değerlendirme. Doğrulama 300,
+test 300 sabit ürün içerir. Mevcut 3.595 fotoğrafın benzer kopyaları elenince yeterli ürün kalmazsa eğitim durur; izin verilen
+5 ürün dışında sayıyı sessizce azaltmaz. Türü belirsiz ürünler yalnız eğitimde
+diğer geçerli özellikleri için kullanılabilir. Değerlendirmede her türden tam
+100 ürün vardır: 50 doğrulama + 50 test.
+Aynı ürün kimliği, doğrulanmış aile veya aynı SHA256 için bir temsilci kullanılır;
+ek görseller yeni eğitim ürünü sayılmaz. Yakın pHash benzerliği yalnız split'i
+birlikte tutar; farklı kimlikli ürünleri otomatik olarak veri dışına çıkarmaz.
+İlk değerlendirme kümesi yalnız benzerlik grubu tekil ürünlerden seçilir.
+Sonradan değerlendirmedeki bir ürüne benzeyen yeni ürün eğitimden ayrı tutulur.
+İlk split dosyası Drive'da saklanır; yeni teslimlerde aynı dosya genişletilir.
+
+Gruplama: kaynak + ürün kimliği, görsel SHA256, 64-bit pHash uzaklığı <= 2.
+Bu son kontrol muhafazakârdır ve benzer düz ürünleri de birleştirebilir.
+Bilinen farklı kimlikli aynı ürün aileleri için isteğe bağlı
+`data/etiketli/group_overrides.csv` (`photo_id,group_id`) kullanılır.
+Bu kontroller tüm semantik kopyaların bulunduğunu garanti etmez.
+Yeni teslim mevcut değerlendirme gruplarını veya eğitim/değerlendirme gruplarını
+birleştiriyorsa kod durur; split değiştirmez. Eğitim içindeki gruplar birleşebilir.
+
+Sıralama gerçek kıyafet türünü dengeler; tür içinde kaynak/cinsiyet/etiketleyici/
+sunum oranlarını korumaya çalışır. Tüm özelliklerin dağılımı ayrıca CSV'ye yazılır.
+Nadir sınıflar birleştirilmez veya değerlendirmeden gizlenmez.
+
+Girdi yalnızca tam fotoğraftır; etiket koordinatlarıyla kırpma, ürün metni,
+URL, kaynak adı, bilinen tür veya materyal bilgisi modele verilmez.
+`fit`, fiber içeriği ve mağaza renk adları görsel hedef değildir.
+Unknown/not_visible ve çelişen bölgesel etiketler maskelenir.
+Not_applicable ayrı applicability hedefidir; eksik değerle birleştirilmez.
+Çok etiketli alanlarda geçerli bölgelerin birleşimi kullanılır; belirsiz bölge
+varsa alan maskelenir. Renkler sıra/presence maskesiyle öğrenilir.
+
+İki ResNet aynı ImageNet1K_V2 başlangıcını, başlıkları ve 384 letterbox girdiyi
+kullanır. Yalnız yatay çevirme uygulanır; renk hedefini bozan jitter kullanılmaz.
+Etkin batch 32; T4=8x4 FP16, L4=16x2 BF16, A100=32x1 BF16 başlangıç ayarıdır.
+Gerçek VRAM ölçülmeden sığma/süre garantisi yoktur. İsteğe bağlı mikro batch
+değişebilir; etkin batch ve model değişmez. Encoder BN istatistikleri sabittir.
+Fine-tune: 2 epoch başlık, sonraki 3 epoch layer4, sonra tüm encoder.
+AdamW, head LR=1e-3, encoder LR=1e-5, weight decay=1e-4; en çok 25 epoch,
+5 epoch sabır. Eğitim sınıf ağırlıkları sqrt(inverse frequency), üst sınır 3.
+Çok etiketli alanlarda pozitif ağırlıkları eğitimden hesaplanır ve aynı sınırla kısılır.
+En iyi checkpoint yalnız doğrulama macro-F1 ile seçilir; test ayrı komuttur.
+
+Ekibin karşılıklı AI incelemesi tamamlanmış review olarak kabul edilir.
+Kullanıcı 6 Aralık 2026'da mevcut etiketli teslimlerin tamamının bu süreçten
+geçtiğini onayladı. `data/etiketli/review_status.json`, bu onayı selection/labels
+dosyalarının LF-normalize SHA256 değerlerine bağlar. Mevcut 3.595 fotoğraf
+varsayılan ayarlarla kullanılabilir; ayrıca insan onayı şartı yoktur.
+Sonuçların inceleme türü `team_ai_reviewed` olarak kaydedilir. İnsan doğrulaması
+ayrıca mevcutsa `human_verified` olarak ayrılır; ham etiket kökeni değiştirilmez.
+Yeni/değişmiş teslimin incelemesi tamamlandığında review kaydı o teslimin
+hash'leriyle güncellenir. İncelemesiz veri yalnız açık `--allow-unreviewed-eval`
+seçeneğiyle geçici çalıştırılır; sonuçları `unreviewed_provisional` olur.
+
+API: sabit `gpt-5.4-mini-2026-03-17`, reasoning=none, 384 tam görüntü,
+high detail, strict JSON, en çok 1.024 çıktı tokenı. Varsayılan yalnız maliyet
+önizlemesi. Ücretli çalıştırma ayrı `--execute` gerektirir; SDK tekrarları kapalı.
+Her istekten önce üst sınır harcama rezerve edilir. Timeout/kesinti sonrası
+sonucu bilinmeyen istek otomatik tekrarlanmaz; rezervasyon harcanmış sayılır.
+Aynı çalışma klasöründe tek süreç kilidi vardır. Cache; model/prompt/schema/
+görsel/ayarlarla anahtarlanır, GT veya eğitim büyüklüğüyle değil.
+Sabit test cevapları 3k/6k/9k için yeniden ücret ödenmeden kullanılır.
+Defter aynı klasördeki önceki harcamaları da bütçeye dahil eder.
+Fiyat varsayımı 6 Aralık 2026: input $0.75/M, output $4.50/M; cache indirimi
+hesaba katılmaz. Önizleme muhafazakâr token üst sınırıdır; fatura garantisi
+değildir. Fiyat değişirse kodun ücret sabitleri yeniden kontrol edilmelidir.
+
+Kaynaklar: [ResNet-50](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html),
+[GPT modeli/fiyat](https://developers.openai.com/api/docs/models/gpt-5.4-mini),
+[görsel token hesabı](https://developers.openai.com/api/docs/guides/images-vision).
+
+## Çalıştırma
+
+`notebooks/Training_Colab.ipynb` ana giriş noktasıdır. Çıktıları Drive'a yazın.
+İlk hücre mevcut Colab repo klasörünü de origin/main'den günceller;
+yerel takipli dosya değişikliği varsa bunları ezmeden durur.
+CLI eşdeğeri repo kökünden:
+
+```bash
+python -m src.training.experiment prepare --output /path/to/Drive/clothing
+python -m src.training.experiment train --output /path/to/Drive/clothing --method classical --train-size 3000
+python -m src.training.experiment train --output /path/to/Drive/clothing --method frozen --train-size 3000
+python -m src.training.experiment train --output /path/to/Drive/clothing --method finetune --train-size 3000
+python -m src.training.experiment test --output /path/to/Drive/clothing --method frozen --train-size 3000
+python -m src.training.experiment api --output /path/to/Drive/clothing --split test
+```
+
+Son komut ücretsiz önizlemedir. Ücretli örnek: aynı komuta
+`--execute --max-usd 1 --limit 20` eklemek en fazla 20 fotoğraflık pilotu açar.
+Prompt/maliyet pilotunu `--split validation` ile yapın; son testten önce ayarları dondurun.
+Tam karşılaştırmada tüm modeller aynı test fotoğraflarında ölçülür; kısmi API
+çalışmasının metrikleri tüm test sonucu gibi sunulmaz.
+API anahtarı yalnız `OPENAI_API_KEY` ortam değişkeninden okunur.
+Notebook'ta ücretli çalışma varsayılan kapalıdır; Run all API çağrısı yapmaz.
+
+Varsayılan seed 423; tekrarlar için 466 ve 2026 kullanılabilir. Split seed'i
+değiştirilmez. `run.json`, train/validation dağılımları, epoch geçmişi,
+checkpoint, ham tahminler ve metrikler çıktı klasöründe saklanır.
+Test metrikleri sınıf desteği, macro/micro F1, confusion, applicability,
+tüm bilinen alanlarda tam eşleşme, RGB MAE ve kaynak/sunum kırılımını içerir.
+
+## Yerel kontrol
+
+Güncel veriyle hazırlık: 2.995 eğitim, 300 doğrulama, 300 test; her türden
+50 doğrulama + 50 test. Üç küçük güvenlik testi; sentetik girdide iki ResNet
+yolunun ileri/geri adımı, klasik özellik/öngörü ve tek epoch başlık eğitimi /
+checkpoint devamı kontrol edildi. Gerçek veriyle tam eğitim yapılmadı.
+20 istek için muhafazakâr API üst hesabı $0,1839; API çağrısı yapılmadı.
