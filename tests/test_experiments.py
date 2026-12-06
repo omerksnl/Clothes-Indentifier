@@ -7,6 +7,44 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_classical_feature_cache_reuses_images_and_preserves_order(self):
+        import numpy as np
+        from unittest.mock import patch
+        from src.training.experiment_models import classical_features
+        calls = []
+
+        def extract(path):
+            calls.append(path.name)
+            return np.array([ord(path.name[0]), 1.], dtype='float32')
+
+        records = [{'image_path': 'a.png', 'sha256': 'a'}, {'image_path': 'b.png', 'sha256': 'b'}]
+        with tempfile.TemporaryDirectory() as directory:
+            with patch('src.training.experiment_models.classical_image_features', new=extract):
+                first = classical_features(records, Path(directory), Path(directory))
+                second = classical_features(records[::-1], Path(directory), Path(directory))
+            self.assertEqual(calls, ['a.png', 'b.png'])
+            np.testing.assert_array_equal(second, first[::-1])
+
+    def test_fast_classical_solver_resumes_completed_heads(self):
+        import numpy as np
+        from sklearn.linear_model import SGDClassifier
+        from src.training.experiment_models import fit_classical
+        from unittest.mock import patch
+        x = np.random.default_rng(423).normal(size=(40, 12)).astype('float32')
+        records = [{'targets': encode_targets([
+            {'feature': 'garment_type', 'label': 'shirt' if i % 2 else 'tshirt', 'status': 'needs_review'},
+            {'feature': 'color', 'label': '{"priority":1,"rgb":[20,40,60]}', 'status': 'needs_review'},
+        ])} for i in range(len(x))]
+        with tempfile.TemporaryDirectory() as directory:
+            checkpoint = Path(directory) / 'heads.joblib'
+            models = fit_classical(x, records, 1e-4, checkpoint=checkpoint)
+            self.assertIsInstance(models['garment_type'], SGDClassifier)
+            self.assertLessEqual(models['garment_type'].n_iter_, 100)
+            self.assertEqual(models[('rgb', 0)].solver, 'lsqr')
+            with patch.object(SGDClassifier, 'fit', side_effect=AssertionError('Completed head retrained')):
+                resumed = fit_classical(x, records, 1e-4, checkpoint=checkpoint)
+            np.testing.assert_array_equal(models['garment_type'].predict(x), resumed['garment_type'].predict(x))
+
     def test_team_review_applies_only_to_confirmed_dataset_snapshot(self):
         import json
         with tempfile.TemporaryDirectory() as directory:

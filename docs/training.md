@@ -2,7 +2,7 @@
 
 ## Tasarım ve uygulama planı
 
-Onaylanan yaklaşımlar: HSV/HOG/LBP + LinearSVC, dondurulmuş ResNet-50,
+Onaylanan yaklaşımlar: HSV/HOG/LBP + doğrusal SVM (SGD), dondurulmuş ResNet-50,
 aynı ResNet-50'nin fine-tune sürümü ve sabit GPT-5.4 mini zero-shot değerlendirmesi.
 EfficientNet/DINOv2 alternatifleri ana karşılaştırmaya eklenmedi; aynı encoder
 kullanmak fine-tuning etkisini ayırır. Eski Zara pilotu bu deneylere karıştırılmaz.
@@ -114,7 +114,45 @@ checkpoint, ham tahminler ve metrikler çıktı klasöründe saklanır.
 Test metrikleri sınıf desteği, macro/micro F1, confusion, applicability,
 tüm bilinen alanlarda tam eşleşme, RGB MAE ve kaynak/sunum kırılımını içerir.
 
-## Yerel kontrol
+## 7 Aralık 2026 — klasik eğitim hız düzeltmesi
+
+**Gözlem:** Kullanıcı Colab L4 oturumunda klasik yaklaşımın yaklaşık 70 dakika
+eğitim çıktısı görünmeden sürdüğünü bildirdi ve çalışmayı durdurdu. Bu koşunun
+tamamlanması veya başarı metriği doğrulanmadı; final deney sonuçlarına katılmaz.
+Önceki 10–30 dakika tahmini ölçüme dayanmıyordu ve bu koşuda tutmadı.
+
+**Eski uygulama:** Her özellik için LinearSVC, en çok 5.000 iterasyon ve üç C
+değeriyle tekrar eğitim; aynı RGB Ridge regresyonlarının her C turunda tekrar
+çözülmesi. Küçük/seyrek sınıflarda dual SVM, büyük yoğun matrislerde Ridge'in
+varsayılan çözücüsü ve fazla BLAS thread'i CPU maliyetini artırabilir.
+Özellik çıkarımında cache, sınıflandırıcı bazında checkpoint veya ara ilerleme
+yoktu. Notebook alt sürecin çıktısını açıkça hücreye aktarmıyordu.
+Colab süreç profili alınmadığı için 70 dakikanın hangi adımda harcandığı kesin
+olarak bilinmiyor. L4 bu CPU uygulamasını hızlandırmaz.
+
+**Yeni uygulama:** Aynı HSV/HOG/LBP girdileriyle SGD üzerinden doğrusal SVM,
+hinge loss, ortalamalı ağırlıklar, en çok 100 epoch; yalnız doğrulamada
+alpha=1e-4/1e-3 seçimi. Bu, eski LinearSVC ağırlıklarıyla birebir eşdeğer bir
+eğitim değildir; yöntem ailesi klasik doğrusal SVM olarak kalır.
+RGB Ridge LSQR ile en çok 100 iterasyonda çözülür, iki alpha arasında yeniden
+kullanılır. Ağır sayısal işlemler iki CPU thread'iyle sınırlandırılır.
+Görsel özellikler SHA256 + çıkarıcı sürümüyle cache'lenir; her 500 yeni görselde
+kaydedilir. Tamamlanan her çıkış modeli atomik checkpoint'e yazılır.
+İlerleme her 100 görselde ve her modelden önce/sonra görünür; notebook çıktıyı
+satır satır aktarır. Hücre kesilince alt süreç sonlandırılır.
+
+Yeni notebook `TAG='fast_v2'` kullanır; eski başarısız koşu ayarlarıyla karışmaz.
+Sabit 600 değerlendirme fotoğrafı, eğitim verisi ve diğer üç yaklaşım korunur.
+Performans kontrolü sentetik 2.995 x 1.982 özellik matrisi üzerinde, iki CPU
+thread'iyle yapılır. Bu kontrol Colab uçtan uca süresini veya gerçek veri
+başarısını ölçmez. İki alpha denemesi sırasıyla 24,816 ve 31,959 saniye;
+toplam 56,795 saniye sürdü. Görsel çıkarımı, Drive I/O ve checkpoint yazımı
+bu sentetik çözücü ölçümüne dahil değildir. Colab uçtan uca süresi henüz ölçülmedi.
+
+Kaynak: [SGDClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.SGDClassifier.html),
+[Ridge / LSQR](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html).
+
+### Önceki kısa kontroller
 
 Güncel veriyle hazırlık: 2.995 eğitim, 300 doğrulama, 300 test; her türden
 50 doğrulama + 50 test. Üç küçük güvenlik testi; sentetik girdide iki ResNet

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+import hashlib
 import inspect
 import random
 import time
@@ -292,28 +293,75 @@ def train_neural(records, root, output, run, config):
                'peak_vram_gib': torch.cuda.max_memory_allocated() / 2**30 if amp else None})
 
 
-def classical_features(records, root):
+def classical_image_features(path):
     from skimage.color import rgb2gray, rgb2hsv
     from skimage.feature import hog, local_binary_pattern
+    image = np.asarray(full_image(path, 128))
+    hsv, gray = rgb2hsv(image), rgb2gray(image)
+    hist = np.histogramdd(hsv.reshape(-1, 3), bins=(12, 4, 4), range=((0, 1), (0, 1), (0, 1)))[0].flatten()
+    hist /= hist.sum()
+    shape = hog(gray, orientations=9, pixels_per_cell=(16, 16), cells_per_block=(2, 2))
+    lbp = local_binary_pattern((gray * 255).astype('uint8'), 24, 3, method='uniform')
+    texture = np.histogram(lbp, bins=np.arange(27), density=True)[0]
+    return np.concatenate((hist, shape, texture)).astype(np.float32)
+
+
+def save_joblib(path, value):
+    import joblib
+    temporary = Path(path).with_suffix('.tmp')
+    joblib.dump(value, temporary)
+    temporary.replace(path)
+
+
+def classical_features(records, root, cache_dir=None):
+    import joblib
+    signature = digest({'extractor': inspect.getsource(classical_image_features),
+                        'image': inspect.getsource(full_image)})[:16]
+    path = Path(cache_dir) / f'classical_features_{signature}.joblib' if cache_dir else None
+    cache = joblib.load(path) if path and path.exists() else {}
+    started, added, hits = time.perf_counter(), 0, 0
     result = []
-    for r in records:
-        image = np.asarray(full_image(Path(root) / r['image_path'], 128))
-        hsv, gray = rgb2hsv(image), rgb2gray(image)
-        hist = np.histogramdd(hsv.reshape(-1, 3), bins=(12, 4, 4), range=((0, 1), (0, 1), (0, 1)))[0].flatten()
-        hist /= hist.sum()
-        shape = hog(gray, orientations=9, pixels_per_cell=(16, 16), cells_per_block=(2, 2))
-        lbp = local_binary_pattern((gray * 255).astype('uint8'), 24, 3, method='uniform')
-        texture = np.histogram(lbp, bins=np.arange(27), density=True)[0]
-        result.append(np.concatenate((hist, shape, texture)))
+    print(f'Classical features: {len(records)} images', flush=True)
+    for i, r in enumerate(records, 1):
+        key = r.get('sha256') or hashlib.sha256((Path(root) / r['image_path']).read_bytes()).hexdigest()
+        if key not in cache:
+            cache[key] = classical_image_features(Path(root) / r['image_path'])
+            added += 1
+            if path and added % 500 == 0:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                save_joblib(path, cache)
+        else:
+            hits += 1
+        result.append(cache[key])
+        if i % 100 == 0 or i == len(records):
+            print(f'  features {i}/{len(records)}, cached={hits}, elapsed={time.perf_counter()-started:.1f}s', flush=True)
+    if path and added:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        save_joblib(path, cache)
     return np.asarray(result, dtype=np.float32)
 
 
-def fit_classical(x, records, c):
-    from sklearn.svm import LinearSVC
-    from sklearn.linear_model import Ridge
+def fit_classical(x, records, alpha, checkpoint=None, shared=None):
+    import joblib
+    from sklearn.linear_model import SGDClassifier, Ridge
+    from threadpoolctl import threadpool_limits
+    signature = digest({'x': hashlib.sha256(x.tobytes()).hexdigest(), 'targets': [r['targets'] for r in records],
+                        'alpha': alpha, 'solver': 'sgd-hinge-100-lsqr-100-v1'})
     models = {}
+    if checkpoint and Path(checkpoint).exists():
+        state = joblib.load(checkpoint)
+        if state['signature'] != signature:
+            raise ValueError('Classical checkpoint input changed; choose a new run tag.')
+        models = state['models']
+        print(f'Resumed {len(models)} completed heads (alpha={alpha})', flush=True)
+
+    def persist():
+        if checkpoint:
+            save_joblib(checkpoint, {'signature': signature, 'models': models})
 
     def classifier(key, indices, y):
+        if key in models:
+            return
         if not indices:
             models[key] = -1
         elif len(set(y)) == 1:
@@ -322,7 +370,14 @@ def fit_classical(x, records, c):
             y = np.asarray(y)
             _, counts = np.unique(y, return_counts=True)
             weights = {v: float(np.clip(np.sqrt(len(y) / (len(counts) * (y == v).sum())), .3, 3)) for v in set(y)}
-            models[key] = LinearSVC(C=c, class_weight=weights, dual='auto', max_iter=5000, random_state=423).fit(x[indices], y)
+            started = time.perf_counter()
+            print(f'  fit {key}: n={len(indices)}, classes={len(counts)}', flush=True)
+            with threadpool_limits(limits=2):
+                models[key] = SGDClassifier(loss='hinge', alpha=alpha, class_weight=weights, max_iter=100,
+                                             tol=1e-3, n_iter_no_change=5, average=True,
+                                             random_state=423).fit(x[indices], y)
+            print(f'  done {key}: {models[key].n_iter_} epochs, {time.perf_counter()-started:.1f}s', flush=True)
+        persist()
 
     for f in CATEGORIES:
         ii = [i for i, r in enumerate(records) if r['targets']['categorical'][f] is not None]
@@ -337,8 +392,18 @@ def fit_classical(x, records, c):
     ii = [i for i, r in enumerate(records) if r['targets']['color_known']]
     for j in range(3):
         classifier(('present', j), ii, [records[i]['targets']['present'][j] for i in ii])
-        jj = [i for i in ii if records[i]['targets']['present'][j]]
-        models[('rgb', j)] = Ridge(alpha=10.).fit(x[jj], [records[i]['targets']['rgb'][j] for i in jj]) if jj else None
+        key = ('rgb', j)
+        if key in models:
+            continue
+        if shared is not None and key in shared:
+            models[key] = shared[key]
+        else:
+            jj = [i for i in ii if records[i]['targets']['present'][j]]
+            print(f'  fit RGB rank {j+1}: n={len(jj)}', flush=True)
+            with threadpool_limits(limits=2):
+                models[key] = Ridge(alpha=10., solver='lsqr', max_iter=100, tol=1e-3).fit(
+                    x[jj], [records[i]['targets']['rgb'][j] for i in jj]) if jj else None
+        persist()
     return models
 
 
@@ -370,25 +435,29 @@ def predict_classical(models, x):
 
 
 def train_classical(records, root, run):
-    import joblib
     from sklearn.preprocessing import StandardScaler
+    from threadpoolctl import threadpool_limits
     started = time.perf_counter()
     scaler = StandardScaler()
-    x = scaler.fit_transform(classical_features(records['train'], root))
-    xv = scaler.transform(classical_features(records['validation'], root))
+    x = scaler.fit_transform(classical_features(records['train'], root, run.parent))
+    xv = scaler.transform(classical_features(records['validation'], root, run.parent))
     best, trials = -1., []
-    for c in (.1, 1., 10.):
-        models = fit_classical(x, records['train'], c)
-        metrics = score(records['validation'], predict_classical(models, xv), breakdown=False)
+    shared = None
+    for alpha in (1e-4, 1e-3):
+        print(f'Classical SVM/SGD: alpha={alpha}, max_epochs=100', flush=True)
+        models = fit_classical(x, records['train'], alpha, checkpoint=run / f'heads_alpha{alpha}.joblib', shared=shared)
+        shared = models
+        with threadpool_limits(limits=2):
+            metrics = score(records['validation'], predict_classical(models, xv), breakdown=False)
         value = metrics['selection_macro_f1']
         if value is None:
             raise ValueError('Validation has no supported classification metrics.')
-        trials.append({'C': c, 'validation_macro_f1': value})
+        trials.append({'alpha': alpha, 'validation_macro_f1': value})
         if value > best:
             best = value
-            temporary = run / 'classical.tmp'
-            joblib.dump({'scaler': scaler, 'models': models, 'C': c}, temporary)
-            temporary.replace(run / 'classical.joblib')
-        print(f'C={c} validation_macro_f1={value:.4f}', flush=True)
-    write_json(run / 'training_summary.json', {'trials': trials, 'best_validation_macro_f1': best,
+            save_joblib(run / 'classical.joblib', {'scaler': scaler, 'models': models, 'alpha': alpha,
+                                                   'solver': 'SGDClassifier_hinge'})
+        write_json(run / 'classical_trials.json', trials)
+        print(f'alpha={alpha} validation_macro_f1={value:.4f}', flush=True)
+    write_json(run / 'training_summary.json', {'solver': 'SGDClassifier_hinge', 'trials': trials, 'best_validation_macro_f1': best,
                                                'seconds_this_session': time.perf_counter() - started})

@@ -92,7 +92,7 @@ def test(args):
     if args.method == 'classical':
         import joblib
         state = joblib.load(run / 'classical.joblib')
-        x = state['scaler'].transform(classical_features(records['test'], args.root))
+        x = state['scaler'].transform(classical_features(records['test'], args.root, args.output))
         predictions = predict_classical(state['models'], x)
     else:
         frozen = args.method == 'frozen'
