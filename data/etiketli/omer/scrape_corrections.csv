@@ -403,7 +403,7 @@ mango_37024073_56cd5251b3,scraped_neckline,round_crew,other
 mango_37024073_56cd5251b3,scraped_collar,unknown,collarless
 mango_37024073_56cd5251b3,scraped_decoration,unknown,"[""none""]"
 mango_37024073_56cd5251b3,scraped_fabric,unknown,smooth
-mango_27037165_6d3619061b,scraped_type,shirt,unknown
+mango_27037165_6d3619061b,scraped_type,shirt,tshirt
 mango_27037165_6d3619061b,scraped_neckline,unknown,v
 mango_27037165_6d3619061b,scraped_collar,unknown,polo_collar
 mango_27037165_6d3619061b,scraped_sleeve,unknown,short
@@ -424,7 +424,7 @@ mango_87057165_eebf72fe59,scraped_collar,unknown,shirt_collar
 mango_87057165_eebf72fe59,scraped_sleeve,unknown,short
 mango_87057165_eebf72fe59,scraped_decoration,unknown,"[""floral""]"
 mango_87057165_eebf72fe59,scraped_fabric,unknown,smooth
-mango_37034110_3f1f75b183,scraped_type,shirt,unknown
+mango_37034110_3f1f75b183,scraped_type,shirt,tshirt
 mango_37034110_3f1f75b183,scraped_neckline,unknown,other
 mango_37034110_3f1f75b183,scraped_collar,unknown,polo_collar
 mango_37034110_3f1f75b183,scraped_sleeve,unknown,short
@@ -461,7 +461,7 @@ mango_37061481_77654af04f,scraped_neckline,unknown,high_neck
 mango_37061481_77654af04f,scraped_collar,unknown,stand_collar
 mango_37061481_77654af04f,scraped_decoration,unknown,"[""none""]"
 mango_37061481_77654af04f,scraped_fabric,unknown,smooth
-mango_37052555_003f0388ee,scraped_type,shirt,unknown
+mango_37052555_003f0388ee,scraped_type,shirt,tshirt
 mango_37052555_003f0388ee,scraped_neckline,unknown,other
 mango_37052555_003f0388ee,scraped_collar,unknown,polo_collar
 mango_37052555_003f0388ee,scraped_sleeve,unknown,short
@@ -611,7 +611,7 @@ lcw_w4js18z8_2bbc8b48bb,scraped_neckline,unknown,other
 lcw_w4js18z8_2bbc8b48bb,scraped_pattern,unknown,solid
 lcw_w4js18z8_2bbc8b48bb,scraped_decoration,unknown,"[""none""]"
 lcw_w4js18z8_2bbc8b48bb,scraped_fabric,unknown,smooth
-mango_47071417_020366144c,scraped_type,shirt,unknown
+mango_47071417_020366144c,scraped_type,shirt,tshirt
 mango_47071417_020366144c,scraped_neckline,unknown,other
 mango_47071417_020366144c,scraped_collar,unknown,polo_collar
 mango_47071417_020366144c,scraped_sleeve,long,three_quarter
@@ -1513,7 +1513,7 @@ mango_37071380_26c7ba3753,scraped_fabric,unknown,knitted
 mango_37009135_27efe86272,scraped_collar,unknown,collarless
 mango_37009135_27efe86272,scraped_decoration,unknown,"[""none""]"
 lcw_w6ko52z8_9c8d101856,scraped_pattern,unknown,patterned_other
-lcw_w6ko52z8_9c8d101856,scraped_decoration,unknown,"[""floral""]"
+lcw_w6ko52z8_9c8d101856,scraped_decoration,unknown,"[""none""]"
 lcw_w5o742z8_01928bf26f,scraped_neckline,unknown,other
 lcw_w5o742z8_01928bf26f,scraped_pattern,unknown,solid
 lcw_w5o742z8_01928bf26f,scraped_decoration,unknown,"[""none""]"
@@ -1757,7 +1757,7 @@ lcw_w6i433z8_3e72f349a0,scraped_neckline,unknown,other
 lcw_w6i433z8_3e72f349a0,scraped_pattern,unknown,heathered
 lcw_w6i433z8_3e72f349a0,scraped_decoration,unknown,"[""none""]"
 lcw_w51114z8_3b4b2d8629,scraped_neckline,round_crew,other
-lcw_w51114z8_3b4b2d8629,scraped_collar,unknown,polo_collar
+lcw_w51114z8_3b4b2d8629,scraped_collar,unknown,collarless
 lcw_w51114z8_3b4b2d8629,scraped_decoration,unknown,"[""none""]"
 lcw_w52464z8_068df3cf3f,scraped_collar,unknown,collarless
 lcw_w52464z8_068df3cf3f,scraped_sleeve,unknown,long
@@ -1774,12 +1774,12 @@ mango_37094074_3dbc94fa53,scraped_collar,turtleneck,stand_collar
 mango_37094074_3dbc94fa53,scraped_pattern,unknown,solid
 mango_37094074_3dbc94fa53,scraped_decoration,unknown,"[""none""]"
 mango_37094074_3dbc94fa53,scraped_fabric,unknown,smooth
-mango_37042924_2b520df335,scraped_type,sweatshirt,unknown
 mango_37042924_2b520df335,scraped_neckline,unknown,other
-mango_37042924_2b520df335,scraped_collar,unknown,shirt_collar
+mango_37042924_2b520df335,scraped_collar,unknown,collarless
 mango_37042924_2b520df335,scraped_sleeve,unknown,long
 mango_37042924_2b520df335,scraped_pattern,unknown,solid
 mango_37042924_2b520df335,scraped_decoration,unknown,"[""none""]"
+mango_37042924_2b520df335,scraped_hood,unknown,present
 mango_87053281_044de74103,scraped_collar,unknown,collarless
 mango_87053281_044de74103,scraped_pattern,unknown,solid
 mango_87053281_044de74103,scraped_decoration,unknown,"[""none""]"
@@ -2111,6 +2111,7 @@ lcw_w55219z8_9f6a06466b,scraped_decoration,unknown,"[""none""]"
 lcw_w55219z8_9f6a06466b,scraped_fabric,unknown,smooth
 lcw_w6gr40z8_3742653221,scraped_pattern,unknown,heathered
 lcw_w6gr40z8_3742653221,scraped_decoration,unknown,"[""none""]"
+lcw_w6gr40z8_3742653221,scraped_fabric,unknown,smooth
 lcw_w6fa04z8_5488903410,scraped_collar,unknown,collarless
 lcw_w6fa04z8_5488903410,scraped_pattern,unknown,solid
 lcw_w6fa04z8_5488903410,scraped_fabric,unknown,smooth
@@ -2119,8 +2120,9 @@ lcw_w6kp11z8_0faae2b65f,scraped_decoration,unknown,"[""none""]"
 lcw_w6kp11z8_0faae2b65f,scraped_hood,unknown,absent
 lcw_w6kp11z8_0faae2b65f,scraped_fabric,unknown,smooth
 lcw_w66834z8_1327f4bea9,scraped_neckline,unknown,other
-lcw_w66834z8_1327f4bea9,scraped_pattern,striped,unknown
+lcw_w66834z8_1327f4bea9,scraped_pattern,striped,solid
 lcw_w66834z8_1327f4bea9,scraped_decoration,unknown,"[""none""]"
+lcw_w66834z8_1327f4bea9,scraped_fabric,unknown,ribbed
 lcw_w6ic10z8_02579f47fd,scraped_neckline,unknown,other
 lcw_w6ic10z8_02579f47fd,scraped_collar,unknown,collarless
 lcw_w6ic10z8_02579f47fd,scraped_sleeve,unknown,long
@@ -2507,10 +2509,8 @@ mango_37052912_6dcb834f9b,scraped_pattern,unknown,solid
 mango_37052912_6dcb834f9b,scraped_decoration,unknown,"[""text""]"
 mango_37052912_6dcb834f9b,scraped_hood,unknown,absent
 mango_37052912_6dcb834f9b,scraped_fabric,unknown,smooth
-lcw_w6by37z8_068a00b6fc,scraped_type,tshirt,shirt
 lcw_w6by37z8_068a00b6fc,scraped_neckline,unknown,v
 lcw_w6by37z8_068a00b6fc,scraped_decoration,unknown,"[""none""]"
-lcw_w6by37z8_068a00b6fc,scraped_fabric,ribbed,smooth
 lcw_s6a690z8_0b9b9b137c,scraped_collar,unknown,collarless
 lcw_s6a690z8_0b9b9b137c,scraped_pattern,unknown,solid
 lcw_s6a690z8_0b9b9b137c,scraped_decoration,unknown,"[""text"",""logo""]"
@@ -3045,7 +3045,6 @@ lcw_w55142z8_3bcd8ef7fd,scraped_fabric,unknown,smooth
 lcw_w6y197z8_20acb9dd1d,scraped_neckline,unknown,v
 lcw_w6y197z8_20acb9dd1d,scraped_collar,unknown,shirt_collar
 lcw_w6y197z8_20acb9dd1d,scraped_sleeve,long,three_quarter
-lcw_w6y197z8_20acb9dd1d,scraped_pattern,striped,solid
 lcw_w6y197z8_20acb9dd1d,scraped_decoration,unknown,"[""none""]"
 lcw_w6y197z8_20acb9dd1d,scraped_fabric,unknown,smooth
 lcw_w6lg11z8_0b7c330a98,scraped_collar,unknown,shirt_collar
@@ -3725,7 +3724,7 @@ lcw_w6je82z8_2929eafc95,scraped_pattern,unknown,solid
 lcw_w6je82z8_2929eafc95,scraped_decoration,unknown,"[""none""]"
 lcw_w6je82z8_2929eafc95,scraped_leg_shape,unknown,straight
 lcw_w6cs88z8_06cffcdd48,scraped_pattern,unknown,solid
-lcw_w6cs88z8_06cffcdd48,scraped_decoration,unknown,"[""graphic_other""]"
+lcw_w6cs88z8_06cffcdd48,scraped_decoration,unknown,"[""logo""]"
 lcw_w6cs88z8_06cffcdd48,scraped_fabric,unknown,smooth
 lcw_w6y292z8_22d786956c,scraped_pattern,unknown,solid
 lcw_w6y292z8_22d786956c,scraped_decoration,unknown,"[""logo""]"
@@ -4339,7 +4338,7 @@ lcw_w6bm78z8_516e976a74,scraped_fabric,unknown,smooth
 lcw_w6jg01z8_00cf4bcbca,scraped_collar,unknown,collarless
 lcw_w6jg01z8_00cf4bcbca,scraped_sleeve,unknown,long
 lcw_w6jg01z8_00cf4bcbca,scraped_pattern,unknown,patterned_other
-lcw_w6jg01z8_00cf4bcbca,scraped_decoration,unknown,"[""text""]"
+lcw_w6jg01z8_00cf4bcbca,scraped_decoration,unknown,"[""text"",""logo""]"
 lcw_w6jg01z8_00cf4bcbca,scraped_hood,unknown,absent
 lcw_w6jg01z8_00cf4bcbca,scraped_fabric,unknown,smooth
 lcw_w65985z8_5162b25a80,scraped_neckline,high_neck,v

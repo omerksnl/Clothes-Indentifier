@@ -1,7 +1,7 @@
 # Güncel ortak veri
 
 3.600 benzersiz ürün: Ömer, Bora ve Emir'in her birine 1.200 seçim.
-2.397 fotoğraf etiketli, 3 dışlanmış, 1.200 fotoğraf etiketlenecek durumda.
+2.997 fotoğraf etiketli, 3 dışlanmış, 600 fotoğraf etiketlenecek durumda.
 Çalışma dosyaları bu klasörün kökündedir; `data/README.md` dosyaları açıklar.
 Kişi alt klasörleri 1.200'er kayıtlık güncel seçim/görev görünümünü tutar;
 `labels.csv` henüz etiketlenmemiş görseller için sahte satır içermez.

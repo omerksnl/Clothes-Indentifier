@@ -4923,7 +4923,7 @@ lcw_s7m945z8_160d962cdb,image_view,front,null,needs_review
 lcw_s7m945z8_160d962cdb,presentation,product_only,null,needs_review
 lcw_s7m945z8_160d962cdb,trouser_length,full_length,null,needs_review
 lcw_s7m945z8_160d962cdb,pleats,absent,null,needs_review
-lcw_s7m945z8_160d962cdb,waist_closure,"[""drawstring""]","{""type"":""rectangle"",""bbox"":[34.0,24.0,34.0,10.0]}",needs_review
+lcw_s7m945z8_160d962cdb,waist_closure,"[""drawstring""]","{""type"":""rectangle"",""bbox"":[29.0,9.0,42.0,19.0]}",needs_review
 lcw_s7m945z8_160d962cdb,material_composition,"[{""fiber"": ""polyester"", ""percent"": 80}, {""fiber"": ""viscose"", ""percent"": 16}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review
 lcw_s7m945z8_160d962cdb,color,"{""priority"":1,""rgb"":[234,235,230]}","{""type"":""point"",""point"":[40.0,45.0]}",needs_review
 lcw_w6dh00z8_015b1fba03,garment_type,trousers,null,needs_review
@@ -10174,7 +10174,7 @@ lcw_w6gr40z8_3742653221,pattern,heathered,"{""type"":""rectangle"",""bbox"":[48.
 lcw_w6gr40z8_3742653221,decoration,"[""none""]",null,needs_review
 lcw_w6gr40z8_3742653221,hood,not_visible,null,needs_review
 lcw_w6gr40z8_3742653221,fit,regular,null,needs_review
-lcw_w6gr40z8_3742653221,fabric_appearance,smooth,null,needs_review
+lcw_w6gr40z8_3742653221,fabric_appearance,smooth,"{""type"":""rectangle"",""bbox"":[45.0,44.0,12.0,14.0]}",needs_review
 lcw_w6gr40z8_3742653221,leg_shape,not_applicable,null,needs_review
 lcw_w6gr40z8_3742653221,image_view,front,null,needs_review
 lcw_w6gr40z8_3742653221,presentation,product_only,null,needs_review
@@ -10221,11 +10221,11 @@ lcw_w66834z8_1327f4bea9,garment_type,sweatshirt,null,needs_review
 lcw_w66834z8_1327f4bea9,neckline_shape,other,null,needs_review
 lcw_w66834z8_1327f4bea9,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[34.0,27.0,31.0,17.0]}",needs_review
 lcw_w66834z8_1327f4bea9,sleeve_length,long,null,needs_review
-lcw_w66834z8_1327f4bea9,pattern,solid,null,needs_review
+lcw_w66834z8_1327f4bea9,pattern,solid,"{""type"":""rectangle"",""bbox"":[42.0,48.0,14.0,16.0]}",needs_review
 lcw_w66834z8_1327f4bea9,decoration,"[""none""]",null,needs_review
 lcw_w66834z8_1327f4bea9,hood,not_visible,null,needs_review
 lcw_w66834z8_1327f4bea9,fit,regular,null,needs_review
-lcw_w66834z8_1327f4bea9,fabric_appearance,ribbed,null,needs_review
+lcw_w66834z8_1327f4bea9,fabric_appearance,ribbed,"{""type"":""rectangle"",""bbox"":[42.0,48.0,14.0,16.0]}",needs_review
 lcw_w66834z8_1327f4bea9,leg_shape,not_applicable,null,needs_review
 lcw_w66834z8_1327f4bea9,image_view,front,null,needs_review
 lcw_w66834z8_1327f4bea9,presentation,model,null,needs_review
@@ -10557,8 +10557,8 @@ mango_37056011_9041eb7050,pleats,not_applicable,null,needs_review
 mango_37056011_9041eb7050,waist_closure,not_applicable,null,needs_review
 mango_37056011_9041eb7050,material_composition,"[{""fiber"": ""cotton"", ""percent"": 95}, {""fiber"": ""elastane"", ""percent"": 5}]",null,needs_review
 mango_37056011_9041eb7050,color,"{""priority"":1,""rgb"":[3,12,29]}","{""type"":""point"",""point"":[50.0,49.0]}",needs_review
-mango_37056011_9041eb7050,color,"{""priority"":2,""rgb"":[224,226,225]}","{""type"":""point"",""point"":[29.0,35.0]}",needs_review
-mango_37056011_9041eb7050,color,"{""priority"":3,""rgb"":[1,50,80]}","{""type"":""point"",""point"":[34.0,46.0]}",needs_review
+mango_37056011_9041eb7050,color,"{""priority"":2,""rgb"":[241,249,252]}","{""type"":""point"",""point"":[32.8,40.0]}",needs_review
+mango_37056011_9041eb7050,color,"{""priority"":3,""rgb"":[103,83,82]}","{""type"":""point"",""point"":[30.9,46.9]}",needs_review
 mango_37047811_69b2222458,garment_type,tshirt,null,needs_review
 mango_37047811_69b2222458,neckline_shape,not_visible,null,needs_review
 mango_37047811_69b2222458,collar_shape,not_visible,null,needs_review
@@ -10610,8 +10610,7 @@ mango_87074077_ab6486351d,pleats,not_applicable,null,needs_review
 mango_87074077_ab6486351d,waist_closure,not_applicable,null,needs_review
 mango_87074077_ab6486351d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
 mango_87074077_ab6486351d,color,"{""priority"":1,""rgb"":[237,228,221]}","{""type"":""point"",""point"":[42.0,43.0]}",needs_review
-mango_87074077_ab6486351d,color,"{""priority"":2,""rgb"":[235,227,216]}","{""type"":""point"",""point"":[40.0,46.0]}",needs_review
-mango_87074077_ab6486351d,color,"{""priority"":3,""rgb"":[168,162,162]}","{""type"":""point"",""point"":[48.0,21.0]}",needs_review
+mango_87074077_ab6486351d,color,"{""priority"":2,""rgb"":[10,1,0]}","{""type"":""point"",""point"":[49.2,43.9]}",needs_review
 mango_37041496_4e8bf34ab5,garment_type,tshirt,null,needs_review
 mango_37041496_4e8bf34ab5,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[39.0,23.0,27.0,8.0]}",needs_review
 mango_37041496_4e8bf34ab5,collar_shape,collarless,null,needs_review
@@ -10735,7 +10734,7 @@ mango_17086736_8748fa34a1,pleats,not_applicable,null,needs_review
 mango_17086736_8748fa34a1,waist_closure,not_applicable,null,needs_review
 mango_17086736_8748fa34a1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
 mango_17086736_8748fa34a1,color,"{""priority"":1,""rgb"":[240,239,234]}","{""type"":""point"",""point"":[36.0,46.0]}",needs_review
-mango_17086736_8748fa34a1,color,"{""priority"":2,""rgb"":[236,235,231]}","{""type"":""point"",""point"":[47.0,40.0]}",needs_review
+mango_17086736_8748fa34a1,color,"{""priority"":2,""rgb"":[15,14,10]}","{""type"":""point"",""point"":[53.3,45.9]}",needs_review
 mango_17086737_4ec72168f0,garment_type,tshirt,null,needs_review
 mango_17086737_4ec72168f0,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
 mango_17086737_4ec72168f0,collar_shape,collarless,null,needs_review
@@ -11271,7 +11270,7 @@ lcw_s73659z8_32cf15b402,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_s73659z8_32cf15b402,color,"{""priority"":1,""rgb"":[156,123,92]}","{""type"":""point"",""point"":[47.0,50.0]}",needs_review
 lcw_s73659z8_32cf15b402,color,"{""priority"":2,""rgb"":[242,232,223]}","{""type"":""point"",""point"":[48.0,54.0]}",needs_review
 lcw_w6gm47z8_22b1e5f06b,garment_type,tshirt,null,needs_review
-lcw_w6gm47z8_22b1e5f06b,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[37.0,13.0,26.0,13.0]}",needs_review
+lcw_w6gm47z8_22b1e5f06b,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[36.0,22.0,28.0,10.0]}",needs_review
 lcw_w6gm47z8_22b1e5f06b,collar_shape,collarless,null,needs_review
 lcw_w6gm47z8_22b1e5f06b,sleeve_length,short,null,needs_review
 lcw_w6gm47z8_22b1e5f06b,pattern,solid,null,needs_review
@@ -11510,7 +11509,7 @@ mango_47091350_08b7f0f6c9,waist_closure,not_applicable,null,needs_review
 mango_47091350_08b7f0f6c9,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
 mango_47091350_08b7f0f6c9,color,"{""priority"":1,""rgb"":[239,238,236]}","{""type"":""point"",""point"":[49.0,35.0]}",needs_review
 mango_37034471_45a9386f00,garment_type,tshirt,null,needs_review
-mango_37034471_45a9386f00,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,8.0]}",needs_review
+mango_37034471_45a9386f00,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[39.0,17.0,22.0,8.0]}",needs_review
 mango_37034471_45a9386f00,collar_shape,collarless,null,needs_review
 mango_37034471_45a9386f00,sleeve_length,long,null,needs_review
 mango_37034471_45a9386f00,pattern,solid,null,needs_review
@@ -11595,7 +11594,7 @@ mango_37062910_126e48a42d,waist_closure,not_applicable,null,needs_review
 mango_37062910_126e48a42d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
 mango_37062910_126e48a42d,color,"{""priority"":1,""rgb"":[236,236,234]}","{""type"":""point"",""point"":[50.0,34.0]}",needs_review
 mango_37054468_4ba028ce87,garment_type,tshirt,null,needs_review
-mango_37054468_4ba028ce87,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[37.0,11.0,26.0,9.0]}",needs_review
+mango_37054468_4ba028ce87,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,18.0,24.0,8.0]}",needs_review
 mango_37054468_4ba028ce87,collar_shape,collarless,null,needs_review
 mango_37054468_4ba028ce87,sleeve_length,short,null,needs_review
 mango_37054468_4ba028ce87,pattern,solid,null,needs_review
@@ -11662,7 +11661,7 @@ mango_37052912_6dcb834f9b,pleats,not_applicable,null,needs_review
 mango_37052912_6dcb834f9b,waist_closure,not_applicable,null,needs_review
 mango_37052912_6dcb834f9b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
 mango_37052912_6dcb834f9b,color,"{""priority"":1,""rgb"":[245,246,241]}","{""type"":""point"",""point"":[39.0,46.0]}",needs_review
-lcw_w6by37z8_068a00b6fc,garment_type,shirt,null,needs_review
+lcw_w6by37z8_068a00b6fc,garment_type,tshirt,null,needs_review
 lcw_w6by37z8_068a00b6fc,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[39.0,25.0,20.0,13.0]}",needs_review
 lcw_w6by37z8_068a00b6fc,collar_shape,stand_collar,"{""type"":""rectangle"",""bbox"":[39.0,25.0,20.0,8.0]}",needs_review
 lcw_w6by37z8_068a00b6fc,sleeve_length,short,null,needs_review
@@ -11670,7 +11669,7 @@ lcw_w6by37z8_068a00b6fc,pattern,striped,null,needs_review
 lcw_w6by37z8_068a00b6fc,decoration,"[""none""]",null,needs_review
 lcw_w6by37z8_068a00b6fc,hood,not_visible,null,needs_review
 lcw_w6by37z8_068a00b6fc,fit,slim,null,needs_review
-lcw_w6by37z8_068a00b6fc,fabric_appearance,smooth,null,needs_review
+lcw_w6by37z8_068a00b6fc,fabric_appearance,ribbed,null,needs_review
 lcw_w6by37z8_068a00b6fc,leg_shape,not_applicable,null,needs_review
 lcw_w6by37z8_068a00b6fc,image_view,front,null,needs_review
 lcw_w6by37z8_068a00b6fc,presentation,model,null,needs_review
@@ -11678,8 +11677,8 @@ lcw_w6by37z8_068a00b6fc,trouser_length,not_applicable,null,needs_review
 lcw_w6by37z8_068a00b6fc,pleats,not_applicable,null,needs_review
 lcw_w6by37z8_068a00b6fc,waist_closure,not_applicable,null,needs_review
 lcw_w6by37z8_068a00b6fc,material_composition,"[{""fiber"": ""cotton"", ""percent"": 73}, {""fiber"": ""polyester"", ""percent"": 24}, {""fiber"": ""elastane"", ""percent"": 3}]",null,needs_review
-lcw_w6by37z8_068a00b6fc,color,"{""priority"":1,""rgb"":[210,210,210]}","{""type"":""point"",""point"":[50.0,43.0]}",needs_review
-lcw_w6by37z8_068a00b6fc,color,"{""priority"":2,""rgb"":[229,229,229]}","{""type"":""point"",""point"":[52.0,45.0]}",needs_review
+lcw_w6by37z8_068a00b6fc,color,"{""priority"":1,""rgb"":[255,255,255]}","{""type"":""point"",""point"":[45.8,45.5]}",needs_review
+lcw_w6by37z8_068a00b6fc,color,"{""priority"":2,""rgb"":[110,108,109]}","{""type"":""point"",""point"":[55.7,46.9]}",needs_review
 lcw_s6a690z8_0b9b9b137c,garment_type,tshirt,null,needs_review
 lcw_s6a690z8_0b9b9b137c,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[40.0,27.0,24.0,8.0]}",needs_review
 lcw_s6a690z8_0b9b9b137c,collar_shape,collarless,null,needs_review
@@ -12064,8 +12063,7 @@ lcw_s5q975z8_524489b6e9,pleats,not_applicable,null,needs_review
 lcw_s5q975z8_524489b6e9,waist_closure,not_applicable,null,needs_review
 lcw_s5q975z8_524489b6e9,material_composition,"[{""fiber"": ""cotton"", ""percent"": 88}, {""fiber"": ""polyester"", ""percent"": 8}, {""fiber"": ""viscose"", ""percent"": 4}]",null,needs_review
 lcw_s5q975z8_524489b6e9,color,"{""priority"":1,""rgb"":[223,222,218]}","{""type"":""point"",""point"":[42.0,77.0]}",needs_review
-lcw_s5q975z8_524489b6e9,color,"{""priority"":2,""rgb"":[227,228,223]}","{""type"":""point"",""point"":[43.0,73.0]}",needs_review
-lcw_s5q975z8_524489b6e9,color,"{""priority"":3,""rgb"":[160,118,93]}","{""type"":""point"",""point"":[23.0,45.0]}",needs_review
+lcw_s5q975z8_524489b6e9,color,"{""priority"":2,""rgb"":[80,85,91]}","{""type"":""point"",""point"":[41.7,80.9]}",needs_review
 lcw_s6qn29z8_5bd93fe233,garment_type,tshirt,null,needs_review
 lcw_s6qn29z8_5bd93fe233,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[41.0,23.0,22.0,10.0]}",needs_review
 lcw_s6qn29z8_5bd93fe233,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[38.0,23.0,27.0,10.0]}",needs_review
@@ -12170,7 +12168,7 @@ lcw_s59330z8_5edf1c3e30,pleats,not_applicable,null,needs_review
 lcw_s59330z8_5edf1c3e30,waist_closure,not_applicable,null,needs_review
 lcw_s59330z8_5edf1c3e30,material_composition,"[{""fiber"": ""cotton"", ""percent"": 74}, {""fiber"": ""polyester"", ""percent"": 22}, {""fiber"": ""viscose"", ""percent"": 4}]",null,needs_review
 lcw_s59330z8_5edf1c3e30,color,"{""priority"":1,""rgb"":[237,233,230]}","{""type"":""point"",""point"":[50.0,48.0]}",needs_review
-lcw_s59330z8_5edf1c3e30,color,"{""priority"":2,""rgb"":[241,240,235]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review
+lcw_s59330z8_5edf1c3e30,color,"{""priority"":2,""rgb"":[190,190,188]}","{""type"":""point"",""point"":[49.7,48.8]}",needs_review
 lcw_s6mp13z8_6b81a4bc33,garment_type,tshirt,null,needs_review
 lcw_s6mp13z8_6b81a4bc33,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[36.0,13.0,28.0,16.0]}",needs_review
 lcw_s6mp13z8_6b81a4bc33,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[30.0,11.0,41.0,20.0]}",needs_review
@@ -12293,7 +12291,6 @@ mango_87094093_7a67428f87,waist_closure,not_applicable,null,needs_review
 mango_87094093_7a67428f87,material_composition,"[{""fiber"": ""polyester"", ""percent"": 100}]",null,needs_review
 mango_87094093_7a67428f87,color,"{""priority"":1,""rgb"":[43,37,37]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review
 mango_87094093_7a67428f87,color,"{""priority"":2,""rgb"":[200,131,136]}","{""type"":""point"",""point"":[52.0,40.0]}",needs_review
-mango_87094093_7a67428f87,color,"{""priority"":3,""rgb"":[38,36,41]}","{""type"":""point"",""point"":[38.0,47.0]}",needs_review
 mango_37044466_7277753981,garment_type,shirt,null,needs_review
 mango_37044466_7277753981,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[43.0,65.0,17.0,9.0]}",needs_review
 mango_37044466_7277753981,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[39.0,64.0,25.0,10.0]}",needs_review
@@ -12447,8 +12444,8 @@ mango_87067163_99f5aeb0c0,trouser_length,not_applicable,null,needs_review
 mango_87067163_99f5aeb0c0,pleats,not_applicable,null,needs_review
 mango_87067163_99f5aeb0c0,waist_closure,not_applicable,null,needs_review
 mango_87067163_99f5aeb0c0,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
-mango_87067163_99f5aeb0c0,color,"{""priority"":1,""rgb"":[211,179,154]}","{""type"":""point"",""point"":[49.0,46.0]}",needs_review
-mango_87067163_99f5aeb0c0,color,"{""priority"":2,""rgb"":[202,177,155]}","{""type"":""point"",""point"":[52.0,46.0]}",needs_review
+mango_87067163_99f5aeb0c0,color,"{""priority"":1,""rgb"":[157,136,119]}","{""type"":""point"",""point"":[52.7,51.4]}",needs_review
+mango_87067163_99f5aeb0c0,color,"{""priority"":2,""rgb"":[226,202,192]}","{""type"":""point"",""point"":[55.7,48.2]}",needs_review
 mango_17041151_275c58fb20,garment_type,shirt,null,needs_review
 mango_17041151_275c58fb20,neckline_shape,not_visible,null,needs_review
 mango_17041151_275c58fb20,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[32.0,11.0,37.0,21.0]}",needs_review
@@ -12793,8 +12790,8 @@ lcw_w6u404z8_318511c7f5,trouser_length,not_applicable,null,needs_review
 lcw_w6u404z8_318511c7f5,pleats,not_applicable,null,needs_review
 lcw_w6u404z8_318511c7f5,waist_closure,not_applicable,null,needs_review
 lcw_w6u404z8_318511c7f5,material_composition,"[{""fiber"": ""ramie"", ""percent"": 100}]",null,needs_review
-lcw_w6u404z8_318511c7f5,color,"{""priority"":1,""rgb"":[187,187,211]}","{""type"":""point"",""point"":[49.0,48.0]}",needs_review
-lcw_w6u404z8_318511c7f5,color,"{""priority"":2,""rgb"":[174,184,211]}","{""type"":""point"",""point"":[57.0,50.0]}",needs_review
+lcw_w6u404z8_318511c7f5,color,"{""priority"":1,""rgb"":[10,11,39]}","{""type"":""point"",""point"":[43.8,65.4]}",needs_review
+lcw_w6u404z8_318511c7f5,color,"{""priority"":2,""rgb"":[251,253,255]}","{""type"":""point"",""point"":[52.1,61.7]}",needs_review
 lcw_w6ed89z8_099c4ee655,garment_type,shirt,null,needs_review
 lcw_w6ed89z8_099c4ee655,neckline_shape,not_visible,null,needs_review
 lcw_w6ed89z8_099c4ee655,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[38.0,23.0,24.0,12.0]}",needs_review
@@ -12914,8 +12911,8 @@ lcw_w5fg29z8_24148cee83,trouser_length,not_applicable,null,needs_review
 lcw_w5fg29z8_24148cee83,pleats,not_applicable,null,needs_review
 lcw_w5fg29z8_24148cee83,waist_closure,not_applicable,null,needs_review
 lcw_w5fg29z8_24148cee83,material_composition,"[{""fiber"": ""viscose"", ""percent"": 81}, {""fiber"": ""polyamide"", ""percent"": 19}]",null,needs_review
-lcw_w5fg29z8_24148cee83,color,"{""priority"":1,""rgb"":[205,204,209]}","{""type"":""point"",""point"":[48.0,35.0]}",needs_review
-lcw_w5fg29z8_24148cee83,color,"{""priority"":2,""rgb"":[205,203,208]}","{""type"":""point"",""point"":[50.0,35.0]}",needs_review
+lcw_w5fg29z8_24148cee83,color,"{""priority"":1,""rgb"":[243,242,255]}","{""type"":""point"",""point"":[55.7,40.6]}",needs_review
+lcw_w5fg29z8_24148cee83,color,"{""priority"":2,""rgb"":[128,126,140]}","{""type"":""point"",""point"":[46.9,41.2]}",needs_review
 lcw_s6os21z8_661f6e44b4,garment_type,shirt,null,needs_review
 lcw_s6os21z8_661f6e44b4,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[42.0,20.0,19.0,13.0]}",needs_review
 lcw_s6os21z8_661f6e44b4,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[37.0,19.0,29.0,11.0]}",needs_review
@@ -12966,8 +12963,8 @@ lcw_w6fl14z8_4a4d33ff02,trouser_length,not_applicable,null,needs_review
 lcw_w6fl14z8_4a4d33ff02,pleats,not_applicable,null,needs_review
 lcw_w6fl14z8_4a4d33ff02,waist_closure,not_applicable,null,needs_review
 lcw_w6fl14z8_4a4d33ff02,material_composition,"[{""fiber"": ""viscose"", ""percent"": 81}, {""fiber"": ""polyester"", ""percent"": 19}]",null,needs_review
-lcw_w6fl14z8_4a4d33ff02,color,"{""priority"":1,""rgb"":[86,98,138]}","{""type"":""point"",""point"":[48.0,72.0]}",needs_review
-lcw_w6fl14z8_4a4d33ff02,color,"{""priority"":2,""rgb"":[92,105,140]}","{""type"":""point"",""point"":[49.0,72.0]}",needs_review
+lcw_w6fl14z8_4a4d33ff02,color,"{""priority"":1,""rgb"":[57,67,102]}","{""type"":""point"",""point"":[57.8,74.8]}",needs_review
+lcw_w6fl14z8_4a4d33ff02,color,"{""priority"":2,""rgb"":[182,196,235]}","{""type"":""point"",""point"":[46.9,66.4]}",needs_review
 lcw_s7gv40z8_00a9d180f9,garment_type,shirt,null,needs_review
 lcw_s7gv40z8_00a9d180f9,neckline_shape,not_visible,null,needs_review
 lcw_s7gv40z8_00a9d180f9,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.0,11.0,33.0,20.0]}",needs_review
@@ -13001,8 +12998,8 @@ lcw_w6q946z8_330d9d4a6c,trouser_length,not_applicable,null,needs_review
 lcw_w6q946z8_330d9d4a6c,pleats,not_applicable,null,needs_review
 lcw_w6q946z8_330d9d4a6c,waist_closure,not_applicable,null,needs_review
 lcw_w6q946z8_330d9d4a6c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 58}, {""fiber"": ""polyamide"", ""percent"": 23}, {""fiber"": ""polyester"", ""percent"": 19}]",null,needs_review
-lcw_w6q946z8_330d9d4a6c,color,"{""priority"":1,""rgb"":[193,179,176]}","{""type"":""point"",""point"":[44.0,72.0]}",needs_review
-lcw_w6q946z8_330d9d4a6c,color,"{""priority"":2,""rgb"":[195,184,180]}","{""type"":""point"",""point"":[46.0,72.0]}",needs_review
+lcw_w6q946z8_330d9d4a6c,color,"{""priority"":1,""rgb"":[66,48,44]}","{""type"":""point"",""point"":[44.0,76.8]}",needs_review
+lcw_w6q946z8_330d9d4a6c,color,"{""priority"":2,""rgb"":[218,208,206]}","{""type"":""point"",""point"":[51.6,68.0]}",needs_review
 lcw_w6ht63z8_0064ea6e39,garment_type,shirt,null,needs_review
 lcw_w6ht63z8_0064ea6e39,neckline_shape,not_visible,null,needs_review
 lcw_w6ht63z8_0064ea6e39,collar_shape,not_visible,null,needs_review
@@ -13106,8 +13103,8 @@ mango_37064417_857f63d0be,trouser_length,not_applicable,null,needs_review
 mango_37064417_857f63d0be,pleats,not_applicable,null,needs_review
 mango_37064417_857f63d0be,waist_closure,not_applicable,null,needs_review
 mango_37064417_857f63d0be,material_composition,"[{""fiber"": ""cotton"", ""percent"": 99}, {""fiber"": ""polyester"", ""percent"": 1}]",null,needs_review
-mango_37064417_857f63d0be,color,"{""priority"":1,""rgb"":[189,201,215]}","{""type"":""point"",""point"":[46.0,46.0]}",needs_review
-mango_37064417_857f63d0be,color,"{""priority"":2,""rgb"":[195,207,219]}","{""type"":""point"",""point"":[52.0,46.0]}",needs_review
+mango_37064417_857f63d0be,color,"{""priority"":1,""rgb"":[150,162,176]}","{""type"":""point"",""point"":[47.8,42.6]}",needs_review
+mango_37064417_857f63d0be,color,"{""priority"":2,""rgb"":[227,239,251]}","{""type"":""point"",""point"":[49.7,46.7]}",needs_review
 mango_37968267_189651c3f8,garment_type,shirt,null,needs_review
 mango_37968267_189651c3f8,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[38.0,31.0,24.0,19.0]}",needs_review
 mango_37968267_189651c3f8,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[33.0,28.0,35.0,17.0]}",needs_review
@@ -13468,8 +13465,8 @@ mango_37041459_03f84753a4,trouser_length,not_applicable,null,needs_review
 mango_37041459_03f84753a4,pleats,not_applicable,null,needs_review
 mango_37041459_03f84753a4,waist_closure,not_applicable,null,needs_review
 mango_37041459_03f84753a4,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
-mango_37041459_03f84753a4,color,"{""priority"":1,""rgb"":[168,178,177]}","{""type"":""point"",""point"":[46.0,45.0]}",needs_review
-mango_37041459_03f84753a4,color,"{""priority"":2,""rgb"":[165,180,175]}","{""type"":""point"",""point"":[51.0,45.0]}",needs_review
+mango_37041459_03f84753a4,color,"{""priority"":1,""rgb"":[121,132,124]}","{""type"":""point"",""point"":[55.2,49.2]}",needs_review
+mango_37041459_03f84753a4,color,"{""priority"":2,""rgb"":[227,239,235]}","{""type"":""point"",""point"":[47.8,42.4]}",needs_review
 mango_37021406_908dd4fc2e,garment_type,shirt,null,needs_review
 mango_37021406_908dd4fc2e,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[39.0,28.0,23.0,14.0]}",needs_review
 mango_37021406_908dd4fc2e,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.0,27.0,34.0,16.0]}",needs_review
@@ -13538,8 +13535,7 @@ lcw_s63574z8_3238584fb6,trouser_length,not_applicable,null,needs_review
 lcw_s63574z8_3238584fb6,pleats,not_applicable,null,needs_review
 lcw_s63574z8_3238584fb6,waist_closure,not_applicable,null,needs_review
 lcw_s63574z8_3238584fb6,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 84}, {""fiber"": ""other_fiber"", ""percent"": 8}, {""fiber"": ""polyester"", ""percent"": 8}]",null,needs_review
-lcw_s63574z8_3238584fb6,color,"{""priority"":1,""rgb"":[216,212,201]}","{""type"":""point"",""point"":[40.0,38.0]}",needs_review
-lcw_s63574z8_3238584fb6,color,"{""priority"":2,""rgb"":[218,208,198]}","{""type"":""point"",""point"":[42.0,38.0]}",needs_review
+lcw_s63574z8_3238584fb6,color,"{""priority"":1,""rgb"":[217,213,204]}","{""type"":""point"",""point"":[40.0,42.0]}",needs_review
 lcw_w6ag41z8_a466c8273f,garment_type,shirt,null,needs_review
 lcw_w6ag41z8_a466c8273f,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[40.0,20.0,22.0,13.0]}",needs_review
 lcw_w6ag41z8_a466c8273f,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[36.0,19.0,30.0,14.0]}",needs_review
@@ -13607,8 +13603,8 @@ lcw_s7k169z8_055c8224de,trouser_length,not_applicable,null,needs_review
 lcw_s7k169z8_055c8224de,pleats,not_applicable,null,needs_review
 lcw_s7k169z8_055c8224de,waist_closure,not_applicable,null,needs_review
 lcw_s7k169z8_055c8224de,material_composition,"[{""fiber"": ""viscose"", ""percent"": 61}, {""fiber"": ""cotton"", ""percent"": 30}, {""fiber"": ""linen"", ""percent"": 9}]",null,needs_review
-lcw_s7k169z8_055c8224de,color,"{""priority"":1,""rgb"":[58,55,74]}","{""type"":""point"",""point"":[50.0,76.0]}",needs_review
-lcw_s7k169z8_055c8224de,color,"{""priority"":2,""rgb"":[50,47,66]}","{""type"":""point"",""point"":[54.0,76.0]}",needs_review
+lcw_s7k169z8_055c8224de,color,"{""priority"":1,""rgb"":[35,32,49]}","{""type"":""point"",""point"":[56.8,80.3]}",needs_review
+lcw_s7k169z8_055c8224de,color,"{""priority"":2,""rgb"":[95,94,110]}","{""type"":""point"",""point"":[49.2,78.5]}",needs_review
 lcw_w6bg56z8_7bd60ba8e1,garment_type,shirt,null,needs_review
 lcw_w6bg56z8_7bd60ba8e1,neckline_shape,not_visible,null,needs_review
 lcw_w6bg56z8_7bd60ba8e1,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.0,11.0,33.0,20.0]}",needs_review
@@ -13698,7 +13694,7 @@ lcw_w5kt89z8_143331a93a,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_w5kt89z8_143331a93a,color,"{""priority"":1,""rgb"":[234,235,239]}","{""type"":""point"",""point"":[46.0,45.0]}",needs_review
 lcw_w55142z8_3bcd8ef7fd,garment_type,shirt,null,needs_review
 lcw_w55142z8_3bcd8ef7fd,neckline_shape,not_visible,null,needs_review
-lcw_w55142z8_3bcd8ef7fd,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.0,11.0,33.0,20.0]}",needs_review
+lcw_w55142z8_3bcd8ef7fd,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.0,22.0,32.0,12.0]}",needs_review
 lcw_w55142z8_3bcd8ef7fd,sleeve_length,long,null,needs_review
 lcw_w55142z8_3bcd8ef7fd,pattern,solid,null,needs_review
 lcw_w55142z8_3bcd8ef7fd,decoration,"[""none""]",null,needs_review
@@ -13717,7 +13713,7 @@ lcw_w6y197z8_20acb9dd1d,garment_type,shirt,null,needs_review
 lcw_w6y197z8_20acb9dd1d,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[41.0,20.0,20.0,12.0]}",needs_review
 lcw_w6y197z8_20acb9dd1d,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[37.0,19.0,28.0,12.0]}",needs_review
 lcw_w6y197z8_20acb9dd1d,sleeve_length,three_quarter,null,needs_review
-lcw_w6y197z8_20acb9dd1d,pattern,solid,null,needs_review
+lcw_w6y197z8_20acb9dd1d,pattern,striped,null,needs_review
 lcw_w6y197z8_20acb9dd1d,decoration,"[""none""]",null,needs_review
 lcw_w6y197z8_20acb9dd1d,hood,not_visible,null,needs_review
 lcw_w6y197z8_20acb9dd1d,fit,regular,null,needs_review
@@ -13729,7 +13725,7 @@ lcw_w6y197z8_20acb9dd1d,trouser_length,not_applicable,null,needs_review
 lcw_w6y197z8_20acb9dd1d,pleats,not_applicable,null,needs_review
 lcw_w6y197z8_20acb9dd1d,waist_closure,not_applicable,null,needs_review
 lcw_w6y197z8_20acb9dd1d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 66}, {""fiber"": ""linen"", ""percent"": 34}]",null,needs_review
-lcw_w6y197z8_20acb9dd1d,color,"{""priority"":1,""rgb"":[237,234,227]}","{""type"":""point"",""point"":[48.0,34.0]}",needs_review
+lcw_w6y197z8_20acb9dd1d,color,"{""priority"":1,""rgb"":[169,159,150]}","{""type"":""point"",""point"":[39.3,37.1]}",needs_review
 lcw_w6lg11z8_0b7c330a98,garment_type,shirt,null,needs_review
 lcw_w6lg11z8_0b7c330a98,neckline_shape,not_visible,null,needs_review
 lcw_w6lg11z8_0b7c330a98,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[6.0,20.0,80.0,24.0]}",needs_review
@@ -14010,7 +14006,6 @@ mango_77087715_0466b6a5bc,pleats,absent,null,needs_review
 mango_77087715_0466b6a5bc,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[22.0,12.0,55.0,13.0]}",needs_review
 mango_77087715_0466b6a5bc,material_composition,"[{""fiber"": ""polyester"", ""percent"": 64}, {""fiber"": ""viscose"", ""percent"": 34}, {""fiber"": ""elastane"", ""percent"": 2}]",null,needs_review
 mango_77087715_0466b6a5bc,color,"{""priority"":1,""rgb"":[109,84,64]}","{""type"":""point"",""point"":[37.0,47.0]}",needs_review
-mango_77087715_0466b6a5bc,color,"{""priority"":2,""rgb"":[108,80,58]}","{""type"":""point"",""point"":[39.0,47.0]}",needs_review
 mango_17064144_864e647b05,garment_type,trousers,null,needs_review
 mango_17064144_864e647b05,neckline_shape,not_applicable,null,needs_review
 mango_17064144_864e647b05,collar_shape,not_applicable,null,needs_review
@@ -14037,7 +14032,7 @@ mango_37017818_143b095b78,pattern,solid,null,needs_review
 mango_37017818_143b095b78,decoration,"[""none""]",null,needs_review
 mango_37017818_143b095b78,hood,not_applicable,null,needs_review
 mango_37017818_143b095b78,fit,slim,null,needs_review
-mango_37017818_143b095b78,fabric_appearance,unknown,null,needs_review
+mango_37017818_143b095b78,fabric_appearance,denim,null,needs_review
 mango_37017818_143b095b78,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[26.0,66.0,19.0,16.0]}",needs_review
 mango_37017818_143b095b78,image_view,front,null,needs_review
 mango_37017818_143b095b78,presentation,model,null,needs_review
@@ -14045,7 +14040,7 @@ mango_37017818_143b095b78,trouser_length,not_visible,null,needs_review
 mango_37017818_143b095b78,pleats,not_visible,null,needs_review
 mango_37017818_143b095b78,waist_closure,not_visible,null,needs_review
 mango_37017818_143b095b78,material_composition,"[{""fiber"": ""elastane"", ""percent"": 1}, {""fiber"": ""polyester"", ""percent"": 17}, {""fiber"": ""cotton"", ""percent"": 82}]",null,needs_review
-mango_37017818_143b095b78,color,"{""priority"":1,""rgb"":[239,243,242]}","{""type"":""point"",""point"":[51.0,66.0]}",needs_review
+mango_37017818_143b095b78,color,"{""priority"":1,""rgb"":[25,25,25]}","{""type"":""point"",""point"":[38.0,62.0]}",needs_review
 mango_87076360_5e9d71ad20,garment_type,trousers,null,needs_review
 mango_87076360_5e9d71ad20,neckline_shape,not_applicable,null,needs_review
 mango_87076360_5e9d71ad20,collar_shape,not_applicable,null,needs_review
@@ -14079,7 +14074,7 @@ mango_47071460_99a2097a0e,trouser_length,full_length,null,needs_review
 mango_47071460_99a2097a0e,pleats,absent,null,needs_review
 mango_47071460_99a2097a0e,waist_closure,not_visible,null,needs_review
 mango_47071460_99a2097a0e,material_composition,"[{""fiber"": ""viscose"", ""percent"": 66}, {""fiber"": ""polyamide"", ""percent"": 30}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review
-mango_47071460_99a2097a0e,color,"{""priority"":1,""rgb"":[226,230,231]}","{""type"":""point"",""point"":[37.0,52.0]}",needs_review
+mango_47071460_99a2097a0e,color,"{""priority"":1,""rgb"":[58,49,42]}","{""type"":""point"",""point"":[43.0,55.0]}",needs_review
 mango_17073328_fd06040367,garment_type,trousers,null,needs_review
 mango_17073328_fd06040367,neckline_shape,not_applicable,null,needs_review
 mango_17073328_fd06040367,collar_shape,not_applicable,null,needs_review
@@ -14145,7 +14140,7 @@ mango_27111574_166caeaa24,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[
 mango_27111574_166caeaa24,image_view,front,null,needs_review
 mango_27111574_166caeaa24,presentation,product_only,null,needs_review
 mango_27111574_166caeaa24,trouser_length,full_length,null,needs_review
-mango_27111574_166caeaa24,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0,20.0,46.0,17.0]}",needs_review
+mango_27111574_166caeaa24,pleats,absent,null,needs_review
 mango_27111574_166caeaa24,waist_closure,"[""pull_on""]","{""type"":""rectangle"",""bbox"":[23.0,11.0,53.0,14.0]}",needs_review
 mango_27111574_166caeaa24,material_composition,"[{""fiber"": ""polyester"", ""percent"": 93}, {""fiber"": ""viscose"", ""percent"": 5}, {""fiber"": ""elastane"", ""percent"": 2}]",null,needs_review
 mango_27111574_166caeaa24,color,"{""priority"":1,""rgb"":[73,63,51]}","{""type"":""point"",""point"":[39.0,48.0]}",needs_review
@@ -14332,7 +14327,7 @@ mango_27029064_a07fcdd3c8,leg_shape,wide,"{""type"":""rectangle"",""bbox"":[23.0
 mango_27029064_a07fcdd3c8,image_view,front,null,needs_review
 mango_27029064_a07fcdd3c8,presentation,product_only,null,needs_review
 mango_27029064_a07fcdd3c8,trouser_length,full_length,null,needs_review
-mango_27029064_a07fcdd3c8,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0,20.0,46.0,18.0]}",needs_review
+mango_27029064_a07fcdd3c8,pleats,absent,null,needs_review
 mango_27029064_a07fcdd3c8,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[23.0,11.0,53.0,14.0]}",needs_review
 mango_27029064_a07fcdd3c8,material_composition,"[{""fiber"": ""polyamide"", ""percent"": 6}, {""fiber"": ""lyocell"", ""percent"": 94}]",null,needs_review
 mango_27029064_a07fcdd3c8,color,"{""priority"":1,""rgb"":[175,41,68]}","{""type"":""point"",""point"":[38.0,48.0]}",needs_review
@@ -14353,7 +14348,6 @@ mango_37077899_92c1cc1b96,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0
 mango_37077899_92c1cc1b96,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[23.0,11.0,53.0,14.0]}",needs_review
 mango_37077899_92c1cc1b96,material_composition,"[{""fiber"": ""elastane"", ""percent"": 6}, {""fiber"": ""polyester"", ""percent"": 66}, {""fiber"": ""viscose"", ""percent"": 28}]",null,needs_review
 mango_37077899_92c1cc1b96,color,"{""priority"":1,""rgb"":[105,88,78]}","{""type"":""point"",""point"":[38.0,48.0]}",needs_review
-mango_37077899_92c1cc1b96,color,"{""priority"":2,""rgb"":[107,91,78]}","{""type"":""point"",""point"":[39.0,49.0]}",needs_review
 mango_17021270_3540641d49,garment_type,trousers,null,needs_review
 mango_17021270_3540641d49,neckline_shape,not_applicable,null,needs_review
 mango_17021270_3540641d49,collar_shape,not_applicable,null,needs_review
@@ -14401,7 +14395,7 @@ lcw_s6s952z8_24ed52d0c3,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[37
 lcw_s6s952z8_24ed52d0c3,image_view,side,null,needs_review
 lcw_s6s952z8_24ed52d0c3,presentation,model,null,needs_review
 lcw_s6s952z8_24ed52d0c3,trouser_length,cropped,null,needs_review
-lcw_s6s952z8_24ed52d0c3,pleats,present,null,needs_review
+lcw_s6s952z8_24ed52d0c3,pleats,not_visible,null,needs_review
 lcw_s6s952z8_24ed52d0c3,waist_closure,not_visible,null,needs_review
 lcw_s6s952z8_24ed52d0c3,material_composition,"[{""fiber"": ""viscose"", ""percent"": 77}, {""fiber"": ""linen"", ""percent"": 14}, {""fiber"": ""polyester"", ""percent"": 9}]",null,needs_review
 lcw_s6s952z8_24ed52d0c3,color,"{""priority"":1,""rgb"":[177,159,137]}","{""type"":""point"",""point"":[46.0,64.0]}",needs_review
@@ -14554,7 +14548,7 @@ lcw_s6r942z8_0995fe414a,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[23.
 lcw_s6r942z8_0995fe414a,image_view,front,null,needs_review
 lcw_s6r942z8_0995fe414a,presentation,product_only,null,needs_review
 lcw_s6r942z8_0995fe414a,trouser_length,cropped,null,needs_review
-lcw_s6r942z8_0995fe414a,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0,21.0,46.0,24.0]}",needs_review
+lcw_s6r942z8_0995fe414a,pleats,absent,null,needs_review
 lcw_s6r942z8_0995fe414a,waist_closure,"[""pull_on""]","{""type"":""rectangle"",""bbox"":[23.0,11.0,53.0,14.0]}",needs_review
 lcw_s6r942z8_0995fe414a,material_composition,"[{""fiber"": ""viscose"", ""percent"": 86}, {""fiber"": ""polyester"", ""percent"": 14}]",null,needs_review
 lcw_s6r942z8_0995fe414a,color,"{""priority"":1,""rgb"":[80,69,65]}","{""type"":""point"",""point"":[39.0,48.0]}",needs_review
@@ -14847,7 +14841,7 @@ mango_37032890_10f4b0bcb2,trouser_length,cropped,null,needs_review
 mango_37032890_10f4b0bcb2,pleats,absent,null,needs_review
 mango_37032890_10f4b0bcb2,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[38.0,40.0,28.0,12.0]}",needs_review
 mango_37032890_10f4b0bcb2,material_composition,"[{""fiber"": ""cotton"", ""percent"": 55}, {""fiber"": ""lyocell"", ""percent"": 45}]",null,needs_review
-mango_37032890_10f4b0bcb2,color,"{""priority"":1,""rgb"":[229,220,213]}","{""type"":""point"",""point"":[48.0,66.0]}",needs_review
+mango_37032890_10f4b0bcb2,color,"{""priority"":1,""rgb"":[202,184,160]}","{""type"":""point"",""point"":[41.0,58.0]}",needs_review
 mango_37081357_4151e0d662,garment_type,trousers,null,needs_review
 mango_37081357_4151e0d662,neckline_shape,not_applicable,null,needs_review
 mango_37081357_4151e0d662,collar_shape,not_applicable,null,needs_review
@@ -14946,7 +14940,7 @@ mango_87087886_312e945292,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[
 mango_87087886_312e945292,image_view,front,null,needs_review
 mango_87087886_312e945292,presentation,product_only,null,needs_review
 mango_87087886_312e945292,trouser_length,full_length,null,needs_review
-mango_87087886_312e945292,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0,20.0,46.0,18.0]}",needs_review
+mango_87087886_312e945292,pleats,absent,null,needs_review
 mango_87087886_312e945292,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[23.0,11.0,53.0,14.0]}",needs_review
 mango_87087886_312e945292,material_composition,"[{""fiber"": ""linen"", ""percent"": 100}]",null,needs_review
 mango_87087886_312e945292,color,"{""priority"":1,""rgb"":[26,35,64]}","{""type"":""point"",""point"":[39.0,48.0]}",needs_review
@@ -15119,7 +15113,7 @@ mango_37065976_4d754bb87c,trouser_length,full_length,null,needs_review
 mango_37065976_4d754bb87c,pleats,absent,null,needs_review
 mango_37065976_4d754bb87c,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[38.0,41.0,28.0,11.0]}",needs_review
 mango_37065976_4d754bb87c,material_composition,"[{""fiber"": ""polyester"", ""percent"": 70}, {""fiber"": ""wool"", ""percent"": 30}]",null,needs_review
-mango_37065976_4d754bb87c,color,"{""priority"":1,""rgb"":[230,222,220]}","{""type"":""point"",""point"":[48.0,66.0]}",needs_review
+mango_37065976_4d754bb87c,color,"{""priority"":1,""rgb"":[87,77,75]}","{""type"":""point"",""point"":[42.0,60.0]}",needs_review
 mango_17031233_c5ef43ef4c,garment_type,trousers,null,needs_review
 mango_17031233_c5ef43ef4c,neckline_shape,not_applicable,null,needs_review
 mango_17031233_c5ef43ef4c,collar_shape,not_applicable,null,needs_review
@@ -15153,7 +15147,7 @@ mango_37047885_12b8494047,trouser_length,full_length,null,needs_review
 mango_37047885_12b8494047,pleats,not_visible,null,needs_review
 mango_37047885_12b8494047,waist_closure,not_visible,null,needs_review
 mango_37047885_12b8494047,material_composition,"[{""fiber"": ""polyester"", ""percent"": 72}, {""fiber"": ""viscose"", ""percent"": 27}, {""fiber"": ""elastane"", ""percent"": 1}]",null,needs_review
-mango_37047885_12b8494047,color,"{""priority"":1,""rgb"":[241,241,243]}","{""type"":""point"",""point"":[48.0,67.0]}",needs_review
+mango_37047885_12b8494047,color,"{""priority"":1,""rgb"":[58,59,64]}","{""type"":""point"",""point"":[41.0,62.0]}",needs_review
 mango_37014410_42a4212b1d,garment_type,trousers,null,needs_review
 mango_37014410_42a4212b1d,neckline_shape,not_applicable,null,needs_review
 mango_37014410_42a4212b1d,collar_shape,not_applicable,null,needs_review
@@ -15187,7 +15181,7 @@ mango_37015979_83b1418cb0,trouser_length,full_length,null,needs_review
 mango_37015979_83b1418cb0,pleats,absent,null,needs_review
 mango_37015979_83b1418cb0,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[38.0,41.0,27.0,10.0]}",needs_review
 mango_37015979_83b1418cb0,material_composition,"[{""fiber"": ""elastane"", ""percent"": 2}, {""fiber"": ""cotton"", ""percent"": 98}]",null,needs_review
-mango_37015979_83b1418cb0,color,"{""priority"":1,""rgb"":[219,223,226]}","{""type"":""point"",""point"":[48.0,65.0]}",needs_review
+mango_37015979_83b1418cb0,color,"{""priority"":1,""rgb"":[59,86,105]}","{""type"":""point"",""point"":[41.0,60.0]}",needs_review
 mango_87020583_9d29c8dc70,garment_type,trousers,null,needs_review
 mango_87020583_9d29c8dc70,neckline_shape,not_applicable,null,needs_review
 mango_87020583_9d29c8dc70,collar_shape,not_applicable,null,needs_review
@@ -15221,7 +15215,7 @@ mango_37025158_4a2f84d3bd,trouser_length,full_length,null,needs_review
 mango_37025158_4a2f84d3bd,pleats,not_visible,null,needs_review
 mango_37025158_4a2f84d3bd,waist_closure,not_visible,null,needs_review
 mango_37025158_4a2f84d3bd,material_composition,"[{""fiber"": ""elastane"", ""percent"": 3}, {""fiber"": ""polyester"", ""percent"": 68}, {""fiber"": ""viscose"", ""percent"": 29}]",null,needs_review
-mango_37025158_4a2f84d3bd,color,"{""priority"":1,""rgb"":[193,192,187]}","{""type"":""point"",""point"":[48.0,66.0]}",needs_review
+mango_37025158_4a2f84d3bd,color,"{""priority"":1,""rgb"":[97,86,80]}","{""type"":""point"",""point"":[41.0,60.0]}",needs_review
 lcw_s61886z8_2a6e9fa30f,garment_type,trousers,null,needs_review
 lcw_s61886z8_2a6e9fa30f,neckline_shape,not_applicable,null,needs_review
 lcw_s61886z8_2a6e9fa30f,collar_shape,not_applicable,null,needs_review
@@ -15269,7 +15263,7 @@ lcw_w5lq35z8_0d72f56b95,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[24.
 lcw_w5lq35z8_0d72f56b95,image_view,front,null,needs_review
 lcw_w5lq35z8_0d72f56b95,presentation,model,null,needs_review
 lcw_w5lq35z8_0d72f56b95,trouser_length,cropped,null,needs_review
-lcw_w5lq35z8_0d72f56b95,pleats,present,"{""type"":""rectangle"",""bbox"":[24.0,10.0,51.0,20.0]}",needs_review
+lcw_w5lq35z8_0d72f56b95,pleats,absent,null,needs_review
 lcw_w5lq35z8_0d72f56b95,waist_closure,not_visible,null,needs_review
 lcw_w5lq35z8_0d72f56b95,material_composition,"[{""fiber"": ""polyester"", ""percent"": 60}, {""fiber"": ""viscose"", ""percent"": 36}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review
 lcw_w5lq35z8_0d72f56b95,color,"{""priority"":1,""rgb"":[128,129,133]}","{""type"":""point"",""point"":[38.0,44.0]}",needs_review
@@ -15299,14 +15293,14 @@ lcw_s6dk15z8_1b5f55c628,decoration,"[""none""]",null,needs_review
 lcw_s6dk15z8_1b5f55c628,hood,not_applicable,null,needs_review
 lcw_s6dk15z8_1b5f55c628,fit,regular,null,needs_review
 lcw_s6dk15z8_1b5f55c628,fabric_appearance,smooth,null,needs_review
-lcw_s6dk15z8_1b5f55c628,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[34.0,66.0,23.0,23.0]}",needs_review
+lcw_s6dk15z8_1b5f55c628,leg_shape,straight,"{""type"":""rectangle"",""bbox"":[35.0,62.0,16.0,21.0]}",needs_review
 lcw_s6dk15z8_1b5f55c628,image_view,back,null,needs_review
 lcw_s6dk15z8_1b5f55c628,presentation,model,null,needs_review
 lcw_s6dk15z8_1b5f55c628,trouser_length,full_length,null,needs_review
 lcw_s6dk15z8_1b5f55c628,pleats,not_visible,null,needs_review
 lcw_s6dk15z8_1b5f55c628,waist_closure,not_visible,null,needs_review
 lcw_s6dk15z8_1b5f55c628,material_composition,"[{""fiber"": ""viscose"", ""percent"": 85}, {""fiber"": ""linen"", ""percent"": 15}]",null,needs_review
-lcw_s6dk15z8_1b5f55c628,color,"{""priority"":1,""rgb"":[236,236,236]}","{""type"":""point"",""point"":[51.0,52.0]}",needs_review
+lcw_s6dk15z8_1b5f55c628,color,"{""priority"":1,""rgb"":[14,12,17]}","{""type"":""point"",""point"":[42.0,52.0]}",needs_review
 lcw_s6b467z8_3aeb8025ff,garment_type,trousers,null,needs_review
 lcw_s6b467z8_3aeb8025ff,neckline_shape,not_applicable,null,needs_review
 lcw_s6b467z8_3aeb8025ff,collar_shape,not_applicable,null,needs_review
@@ -15316,7 +15310,7 @@ lcw_s6b467z8_3aeb8025ff,decoration,"[""none""]",null,needs_review
 lcw_s6b467z8_3aeb8025ff,hood,not_applicable,null,needs_review
 lcw_s6b467z8_3aeb8025ff,fit,slim,null,needs_review
 lcw_s6b467z8_3aeb8025ff,fabric_appearance,smooth,null,needs_review
-lcw_s6b467z8_3aeb8025ff,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[25.0,60.0,19.0,20.0]}",needs_review
+lcw_s6b467z8_3aeb8025ff,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[35.0,56.0,15.0,27.0]}",needs_review
 lcw_s6b467z8_3aeb8025ff,image_view,front,null,needs_review
 lcw_s6b467z8_3aeb8025ff,presentation,model,null,needs_review
 lcw_s6b467z8_3aeb8025ff,trouser_length,cropped,null,needs_review
@@ -15391,7 +15385,7 @@ lcw_w6t585z8_20e0faa0b2,trouser_length,cropped,null,needs_review
 lcw_w6t585z8_20e0faa0b2,pleats,not_visible,null,needs_review
 lcw_w6t585z8_20e0faa0b2,waist_closure,not_visible,null,needs_review
 lcw_w6t585z8_20e0faa0b2,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 34}, {""fiber"": ""elastane"", ""percent"": 1}]",null,needs_review
-lcw_w6t585z8_20e0faa0b2,color,"{""priority"":1,""rgb"":[243,243,245]}","{""type"":""point"",""point"":[48.0,65.0]}",needs_review
+lcw_w6t585z8_20e0faa0b2,color,"{""priority"":1,""rgb"":[36,31,37]}","{""type"":""point"",""point"":[41.0,60.0]}",needs_review
 lcw_w6jf33z8_0a844628bf,garment_type,trousers,null,needs_review
 lcw_w6jf33z8_0a844628bf,neckline_shape,not_applicable,null,needs_review
 lcw_w6jf33z8_0a844628bf,collar_shape,not_applicable,null,needs_review
@@ -15439,7 +15433,7 @@ lcw_w6du57z8_7ae6a388a5,leg_shape,not_visible,null,needs_review
 lcw_w6du57z8_7ae6a388a5,image_view,front,null,needs_review
 lcw_w6du57z8_7ae6a388a5,presentation,model,null,needs_review
 lcw_w6du57z8_7ae6a388a5,trouser_length,not_visible,null,needs_review
-lcw_w6du57z8_7ae6a388a5,pleats,present,"{""type"":""rectangle"",""bbox"":[24.0,64.0,34.0,23.0]}",needs_review
+lcw_w6du57z8_7ae6a388a5,pleats,absent,null,needs_review
 lcw_w6du57z8_7ae6a388a5,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[13.0,49.0,58.0,17.0]}",needs_review
 lcw_w6du57z8_7ae6a388a5,material_composition,"[{""fiber"": ""polyester"", ""percent"": 72}, {""fiber"": ""viscose"", ""percent"": 21}, {""fiber"": ""elastane"", ""percent"": 7}]",null,needs_review
 lcw_w6du57z8_7ae6a388a5,color,"{""priority"":1,""rgb"":[36,38,53]}","{""type"":""point"",""point"":[34.0,73.0]}",needs_review
@@ -15476,7 +15470,7 @@ lcw_w6u529z8_38cf08003a,trouser_length,full_length,null,needs_review
 lcw_w6u529z8_38cf08003a,pleats,not_visible,null,needs_review
 lcw_w6u529z8_38cf08003a,waist_closure,not_visible,null,needs_review
 lcw_w6u529z8_38cf08003a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 76}, {""fiber"": ""polyester"", ""percent"": 24}]",null,needs_review
-lcw_w6u529z8_38cf08003a,color,"{""priority"":1,""rgb"":[198,198,198]}","{""type"":""point"",""point"":[46.0,67.0]}",needs_review
+lcw_w6u529z8_38cf08003a,color,"{""priority"":1,""rgb"":[33,33,33]}","{""type"":""point"",""point"":[39.0,62.0]}",needs_review
 lcw_w6cb26z8_05a113293d,garment_type,trousers,null,needs_review
 lcw_w6cb26z8_05a113293d,neckline_shape,not_applicable,null,needs_review
 lcw_w6cb26z8_05a113293d,collar_shape,not_applicable,null,needs_review
@@ -15797,7 +15791,7 @@ lcw_w6in12z8_75b86419d5,image_view,front,null,needs_review
 lcw_w6in12z8_75b86419d5,presentation,model,null,needs_review
 lcw_w6in12z8_75b86419d5,trouser_length,full_length,null,needs_review
 lcw_w6in12z8_75b86419d5,pleats,present,"{""type"":""rectangle"",""bbox"":[27.0,20.0,47.0,21.0]}",needs_review
-lcw_w6in12z8_75b86419d5,waist_closure,"[""button_zip""]","{""type"":""rectangle"",""bbox"":[25.0,9.0,51.0,15.0]}",needs_review
+lcw_w6in12z8_75b86419d5,waist_closure,"[""pull_on""]","{""type"":""rectangle"",""bbox"":[25.0,9.0,51.0,12.0]}",needs_review
 lcw_w6in12z8_75b86419d5,material_composition,"[{""fiber"": ""modal"", ""percent"": 79}, {""fiber"": ""polyester"", ""percent"": 21}]",null,needs_review
 lcw_w6in12z8_75b86419d5,color,"{""priority"":1,""rgb"":[36,34,37]}","{""type"":""point"",""point"":[35.0,48.0]}",needs_review
 lcw_w5lr95z8_2b71598ea3,garment_type,sweatpants,null,needs_review
@@ -15867,8 +15861,8 @@ lcw_w6gk35z8_23a6eb76bf,trouser_length,not_visible,null,needs_review
 lcw_w6gk35z8_23a6eb76bf,pleats,absent,null,needs_review
 lcw_w6gk35z8_23a6eb76bf,waist_closure,"[""drawstring""]","{""type"":""rectangle"",""bbox"":[14.0,16.0,70.0,25.0]}",needs_review
 lcw_w6gk35z8_23a6eb76bf,material_composition,"[{""fiber"": ""cotton"", ""percent"": 66}, {""fiber"": ""polyester"", ""percent"": 34}]",null,needs_review
-lcw_w6gk35z8_23a6eb76bf,color,"{""priority"":1,""rgb"":[51,15,27]}","{""type"":""point"",""point"":[44.0,71.0]}",needs_review
-lcw_w6gk35z8_23a6eb76bf,color,"{""priority"":2,""rgb"":[93,40,56]}","{""type"":""point"",""point"":[82.0,74.0]}",needs_review
+lcw_w6gk35z8_23a6eb76bf,color,"{""priority"":1,""rgb"":[65,21,36]}","{""type"":""point"",""point"":[40.0,68.0]}",needs_review
+lcw_w6gk35z8_23a6eb76bf,color,"{""priority"":2,""rgb"":[231,186,183]}","{""type"":""point"",""point"":[82.3,34.2]}",needs_review
 lcw_w6jt05z8_39b312d0b9,garment_type,sweatpants,null,needs_review
 lcw_w6jt05z8_39b312d0b9,neckline_shape,not_applicable,null,needs_review
 lcw_w6jt05z8_39b312d0b9,collar_shape,not_applicable,null,needs_review
@@ -15968,9 +15962,9 @@ lcw_w5jn32z8_082205f750,image_view,front,null,needs_review
 lcw_w5jn32z8_082205f750,presentation,model,null,needs_review
 lcw_w5jn32z8_082205f750,trouser_length,full_length,null,needs_review
 lcw_w5jn32z8_082205f750,pleats,absent,null,needs_review
-lcw_w5jn32z8_082205f750,waist_closure,"[""pull_on""]","{""type"":""rectangle"",""bbox"":[35.0,41.0,33.0,11.0]}",needs_review
+lcw_w5jn32z8_082205f750,waist_closure,not_visible,null,needs_review
 lcw_w5jn32z8_082205f750,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review
-lcw_w5jn32z8_082205f750,color,"{""priority"":1,""rgb"":[232,233,235]}","{""type"":""point"",""point"":[48.0,65.0]}",needs_review
+lcw_w5jn32z8_082205f750,color,"{""priority"":1,""rgb"":[219,209,200]}","{""type"":""point"",""point"":[40.0,62.0]}",needs_review
 lcw_w6jr44z8_3bf3e6e5f2,garment_type,sweatpants,null,needs_review
 lcw_w6jr44z8_3bf3e6e5f2,neckline_shape,not_applicable,null,needs_review
 lcw_w6jr44z8_3bf3e6e5f2,collar_shape,not_applicable,null,needs_review
@@ -16032,11 +16026,11 @@ lcw_w6jr81z8_247aa25c63,hood,not_applicable,null,needs_review
 lcw_w6jr81z8_247aa25c63,fit,regular,null,needs_review
 lcw_w6jr81z8_247aa25c63,fabric_appearance,smooth,null,needs_review
 lcw_w6jr81z8_247aa25c63,leg_shape,wide,"{""type"":""rectangle"",""bbox"":[24.0,64.0,22.0,26.0]}",needs_review
-lcw_w6jr81z8_247aa25c63,image_view,front,null,needs_review
+lcw_w6jr81z8_247aa25c63,image_view,back,null,needs_review
 lcw_w6jr81z8_247aa25c63,presentation,model,null,needs_review
 lcw_w6jr81z8_247aa25c63,trouser_length,full_length,null,needs_review
 lcw_w6jr81z8_247aa25c63,pleats,absent,null,needs_review
-lcw_w6jr81z8_247aa25c63,waist_closure,"[""pull_on""]","{""type"":""rectangle"",""bbox"":[24.0,7.0,53.0,16.0]}",needs_review
+lcw_w6jr81z8_247aa25c63,waist_closure,not_visible,null,needs_review
 lcw_w6jr81z8_247aa25c63,material_composition,"[{""fiber"": ""cotton"", ""percent"": 64}, {""fiber"": ""polyester"", ""percent"": 36}]",null,needs_review
 lcw_w6jr81z8_247aa25c63,color,"{""priority"":1,""rgb"":[48,19,37]}","{""type"":""point"",""point"":[39.0,48.0]}",needs_review
 lcw_w6gh49z8_15b26de494,garment_type,sweatpants,null,needs_review
@@ -16174,7 +16168,7 @@ lcw_w6ir90z8_24596a7a14,trouser_length,full_length,null,needs_review
 lcw_w6ir90z8_24596a7a14,pleats,not_visible,null,needs_review
 lcw_w6ir90z8_24596a7a14,waist_closure,not_visible,null,needs_review
 lcw_w6ir90z8_24596a7a14,material_composition,"[{""fiber"": ""polyester"", ""percent"": 58}, {""fiber"": ""cotton"", ""percent"": 42}]",null,needs_review
-lcw_w6ir90z8_24596a7a14,color,"{""priority"":1,""rgb"":[123,109,106]}","{""type"":""point"",""point"":[47.0,70.0]}",needs_review
+lcw_w6ir90z8_24596a7a14,color,"{""priority"":1,""rgb"":[80,55,50]}","{""type"":""point"",""point"":[40.0,72.0]}",needs_review
 lcw_w5oq21z8_4f0be812c4,garment_type,sweatpants,null,needs_review
 lcw_w5oq21z8_4f0be812c4,neckline_shape,not_applicable,null,needs_review
 lcw_w5oq21z8_4f0be812c4,collar_shape,not_applicable,null,needs_review
@@ -16208,7 +16202,7 @@ lcw_w6js76z8_04a0bc9f6b,trouser_length,full_length,null,needs_review
 lcw_w6js76z8_04a0bc9f6b,pleats,not_visible,null,needs_review
 lcw_w6js76z8_04a0bc9f6b,waist_closure,not_visible,null,needs_review
 lcw_w6js76z8_04a0bc9f6b,material_composition,"[{""fiber"": ""polyester"", ""percent"": 79}, {""fiber"": ""viscose"", ""percent"": 15}, {""fiber"": ""elastane"", ""percent"": 6}]",null,needs_review
-lcw_w6js76z8_04a0bc9f6b,color,"{""priority"":1,""rgb"":[234,234,234]}","{""type"":""point"",""point"":[49.0,69.0]}",needs_review
+lcw_w6js76z8_04a0bc9f6b,color,"{""priority"":1,""rgb"":[212,210,215]}","{""type"":""point"",""point"":[41.0,66.0]}",needs_review
 lcw_w6cv35z8_3bc9e16e96,garment_type,sweatpants,null,needs_review
 lcw_w6cv35z8_3bc9e16e96,neckline_shape,not_applicable,null,needs_review
 lcw_w6cv35z8_3bc9e16e96,collar_shape,not_applicable,null,needs_review
@@ -16452,7 +16446,7 @@ lcw_w6g666z8_5b1d65179d,neckline_shape,not_applicable,null,needs_review
 lcw_w6g666z8_5b1d65179d,collar_shape,not_applicable,null,needs_review
 lcw_w6g666z8_5b1d65179d,sleeve_length,not_applicable,null,needs_review
 lcw_w6g666z8_5b1d65179d,pattern,heathered,null,needs_review
-lcw_w6g666z8_5b1d65179d,decoration,"[""text""]","{""type"":""rectangle"",""bbox"":[46.0,31.0,15.0,9.0]}",needs_review
+lcw_w6g666z8_5b1d65179d,decoration,"[""text""]","{""type"":""rectangle"",""bbox"":[44.0,31.0,8.0,7.0]}",needs_review
 lcw_w6g666z8_5b1d65179d,hood,not_applicable,null,needs_review
 lcw_w6g666z8_5b1d65179d,fit,relaxed,null,needs_review
 lcw_w6g666z8_5b1d65179d,fabric_appearance,smooth,null,needs_review
@@ -16463,7 +16457,7 @@ lcw_w6g666z8_5b1d65179d,trouser_length,full_length,null,needs_review
 lcw_w6g666z8_5b1d65179d,pleats,absent,null,needs_review
 lcw_w6g666z8_5b1d65179d,waist_closure,"[""pull_on""]",null,needs_review
 lcw_w6g666z8_5b1d65179d,material_composition,"[{""fiber"": ""polyester"", ""percent"": 56}, {""fiber"": ""cotton"", ""percent"": 44}]",null,needs_review
-lcw_w6g666z8_5b1d65179d,color,"{""priority"":1,""rgb"":[229,230,225]}","{""type"":""point"",""point"":[47.0,65.0]}",needs_review
+lcw_w6g666z8_5b1d65179d,color,"{""priority"":1,""rgb"":[147,144,139]}","{""type"":""point"",""point"":[37.0,58.0]}",needs_review
 lcw_w6en34z8_6e260a7ed5,garment_type,sweatpants,null,needs_review
 lcw_w6en34z8_6e260a7ed5,neckline_shape,not_applicable,null,needs_review
 lcw_w6en34z8_6e260a7ed5,collar_shape,not_applicable,null,needs_review
@@ -16599,7 +16593,7 @@ lcw_w6km31z8_1858c9e2d5,trouser_length,cropped,null,needs_review
 lcw_w6km31z8_1858c9e2d5,pleats,absent,null,needs_review
 lcw_w6km31z8_1858c9e2d5,waist_closure,"[""drawstring""]","{""type"":""rectangle"",""bbox"":[35.0,41.0,33.0,10.0]}",needs_review
 lcw_w6km31z8_1858c9e2d5,material_composition,"[{""fiber"": ""cotton"", ""percent"": 78}, {""fiber"": ""polyester"", ""percent"": 22}]",null,needs_review
-lcw_w6km31z8_1858c9e2d5,color,"{""priority"":1,""rgb"":[232,232,232]}","{""type"":""point"",""point"":[47.0,66.0]}",needs_review
+lcw_w6km31z8_1858c9e2d5,color,"{""priority"":1,""rgb"":[76,67,68]}","{""type"":""point"",""point"":[40.0,62.0]}",needs_review
 lcw_w6lp90z8_1ead176d8c,garment_type,sweatpants,null,needs_review
 lcw_w6lp90z8_1ead176d8c,neckline_shape,not_applicable,null,needs_review
 lcw_w6lp90z8_1ead176d8c,collar_shape,not_applicable,null,needs_review
@@ -16719,7 +16713,7 @@ lcw_w61283z8_4787d2d06f,trouser_length,cropped,null,needs_review
 lcw_w61283z8_4787d2d06f,pleats,not_visible,null,needs_review
 lcw_w61283z8_4787d2d06f,waist_closure,not_visible,null,needs_review
 lcw_w61283z8_4787d2d06f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review
-lcw_w61283z8_4787d2d06f,color,"{""priority"":1,""rgb"":[182,183,169]}","{""type"":""point"",""point"":[43.0,64.0]}",needs_review
+lcw_w61283z8_4787d2d06f,color,"{""priority"":1,""rgb"":[230,231,233]}","{""type"":""point"",""point"":[38.0,56.0]}",needs_review
 lcw_w6kk05z8_0d404167a7,garment_type,sweatpants,null,needs_review
 lcw_w6kk05z8_0d404167a7,neckline_shape,not_applicable,null,needs_review
 lcw_w6kk05z8_0d404167a7,collar_shape,not_applicable,null,needs_review
@@ -16912,7 +16906,7 @@ lcw_w5fs99z8_255cbebf0e,neckline_shape,not_applicable,null,needs_review
 lcw_w5fs99z8_255cbebf0e,collar_shape,not_applicable,null,needs_review
 lcw_w5fs99z8_255cbebf0e,sleeve_length,not_applicable,null,needs_review
 lcw_w5fs99z8_255cbebf0e,pattern,heathered,null,needs_review
-lcw_w5fs99z8_255cbebf0e,decoration,"[""graphic_other""]","{""type"":""rectangle"",""bbox"":[62.0,58.0,9.0,7.0]}",needs_review
+lcw_w5fs99z8_255cbebf0e,decoration,"[""graphic_other""]","{""type"":""rectangle"",""bbox"":[52.0,58.0,6.0,6.0]}",needs_review
 lcw_w5fs99z8_255cbebf0e,hood,not_applicable,null,needs_review
 lcw_w5fs99z8_255cbebf0e,fit,regular,null,needs_review
 lcw_w5fs99z8_255cbebf0e,fabric_appearance,smooth,null,needs_review
@@ -17252,18 +17246,18 @@ lcw_w6cs88z8_06cffcdd48,neckline_shape,not_applicable,null,needs_review
 lcw_w6cs88z8_06cffcdd48,collar_shape,not_applicable,null,needs_review
 lcw_w6cs88z8_06cffcdd48,sleeve_length,not_applicable,null,needs_review
 lcw_w6cs88z8_06cffcdd48,pattern,solid,null,needs_review
-lcw_w6cs88z8_06cffcdd48,decoration,"[""graphic_other""]","{""type"":""rectangle"",""bbox"":[51.0,47.0,11.0,9.0]}",needs_review
+lcw_w6cs88z8_06cffcdd48,decoration,"[""logo""]","{""type"":""rectangle"",""bbox"":[65.5,56.0,6.5,7.0]}",needs_review
 lcw_w6cs88z8_06cffcdd48,hood,not_applicable,null,needs_review
 lcw_w6cs88z8_06cffcdd48,fit,loose,null,needs_review
 lcw_w6cs88z8_06cffcdd48,fabric_appearance,smooth,null,needs_review
-lcw_w6cs88z8_06cffcdd48,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[29.0,65.0,17.0,20.0]}",needs_review
+lcw_w6cs88z8_06cffcdd48,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[54.0,62.0,12.0,22.0]}",needs_review
 lcw_w6cs88z8_06cffcdd48,image_view,front,null,needs_review
 lcw_w6cs88z8_06cffcdd48,presentation,model,null,needs_review
 lcw_w6cs88z8_06cffcdd48,trouser_length,full_length,null,needs_review
 lcw_w6cs88z8_06cffcdd48,pleats,not_visible,null,needs_review
 lcw_w6cs88z8_06cffcdd48,waist_closure,not_visible,null,needs_review
 lcw_w6cs88z8_06cffcdd48,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review
-lcw_w6cs88z8_06cffcdd48,color,"{""priority"":1,""rgb"":[224,196,193]}","{""type"":""point"",""point"":[40.0,66.0]}",needs_review
+lcw_w6cs88z8_06cffcdd48,color,"{""priority"":1,""rgb"":[11,21,30]}","{""type"":""point"",""point"":[61.0,64.0]}",needs_review
 lcw_w6y292z8_22d786956c,garment_type,sweatpants,null,needs_review
 lcw_w6y292z8_22d786956c,neckline_shape,not_applicable,null,needs_review
 lcw_w6y292z8_22d786956c,collar_shape,not_applicable,null,needs_review
@@ -17678,7 +17672,7 @@ mango_37081372_07f2becf59,trouser_length,not_applicable,null,needs_review
 mango_37081372_07f2becf59,pleats,not_applicable,null,needs_review
 mango_37081372_07f2becf59,waist_closure,not_applicable,null,needs_review
 mango_37081372_07f2becf59,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,needs_review
-mango_37081372_07f2becf59,color,"{""priority"":1,""rgb"":[212,209,202]}","{""type"":""point"",""point"":[46.0,32.0]}",needs_review
+mango_37081372_07f2becf59,color,"{""priority"":1,""rgb"":[196,159,130]}","{""type"":""point"",""point"":[60.0,36.0]}",needs_review
 mango_37055851_4375f8c3b4,garment_type,sweater,null,needs_review
 mango_37055851_4375f8c3b4,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[41.0,19.0,20.0,12.0]}",needs_review
 mango_37055851_4375f8c3b4,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[37.0,18.0,28.0,13.0]}",needs_review
@@ -17853,7 +17847,7 @@ lcw_w6jf42z8_30778d0865,waist_closure,not_applicable,null,needs_review
 lcw_w6jf42z8_30778d0865,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 69}, {""fiber"": ""polyester"", ""percent"": 30}, {""fiber"": ""elastane"", ""percent"": 1}]",null,needs_review
 lcw_w6jf42z8_30778d0865,color,"{""priority"":1,""rgb"":[71,60,28]}","{""type"":""point"",""point"":[49.0,48.0]}",needs_review
 lcw_w6bl70z8_4c7f00d649,garment_type,sweater,null,needs_review
-lcw_w6bl70z8_4c7f00d649,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6bl70z8_4c7f00d649,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[37.0,16.0,26.0,10.0]}",needs_review
 lcw_w6bl70z8_4c7f00d649,collar_shape,collarless,null,needs_review
 lcw_w6bl70z8_4c7f00d649,sleeve_length,short,null,needs_review
 lcw_w6bl70z8_4c7f00d649,pattern,striped,null,needs_review
@@ -17868,8 +17862,8 @@ lcw_w6bl70z8_4c7f00d649,trouser_length,not_applicable,null,needs_review
 lcw_w6bl70z8_4c7f00d649,pleats,not_applicable,null,needs_review
 lcw_w6bl70z8_4c7f00d649,waist_closure,not_applicable,null,needs_review
 lcw_w6bl70z8_4c7f00d649,material_composition,"[{""fiber"": ""viscose"", ""percent"": 79}, {""fiber"": ""polyester"", ""percent"": 21}]",null,needs_review
-lcw_w6bl70z8_4c7f00d649,color,"{""priority"":1,""rgb"":[53,53,61]}","{""type"":""point"",""point"":[45.0,43.0]}",needs_review
-lcw_w6bl70z8_4c7f00d649,color,"{""priority"":2,""rgb"":[89,89,97]}","{""type"":""point"",""point"":[50.0,43.0]}",needs_review
+lcw_w6bl70z8_4c7f00d649,color,"{""priority"":1,""rgb"":[25,27,39]}","{""type"":""point"",""point"":[45.0,34.0]}",needs_review
+lcw_w6bl70z8_4c7f00d649,color,"{""priority"":2,""rgb"":[224,227,232]}","{""type"":""point"",""point"":[54.2,47.9]}",needs_review
 lcw_w6en58z8_7633999676,garment_type,sweater,null,needs_review
 lcw_w6en58z8_7633999676,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[44.0,18.0,18.0,6.0]}",needs_review
 lcw_w6en58z8_7633999676,collar_shape,collarless,null,needs_review
@@ -17973,7 +17967,7 @@ lcw_w5my90z8_1560124156,waist_closure,not_applicable,null,needs_review
 lcw_w5my90z8_1560124156,material_composition,"[{""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""acrylic"", ""percent"": 36}, {""fiber"": ""polyamide"", ""percent"": 11}, {""fiber"": ""wool"", ""percent"": 5}, {""fiber"": ""elastane"", ""percent"": 3}]",null,needs_review
 lcw_w5my90z8_1560124156,color,"{""priority"":1,""rgb"":[183,185,184]}","{""type"":""point"",""point"":[49.0,48.0]}",needs_review
 lcw_w6jp64z8_4c3fccf233,garment_type,sweater,null,needs_review
-lcw_w6jp64z8_4c3fccf233,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6jp64z8_4c3fccf233,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,16.0,24.0,10.0]}",needs_review
 lcw_w6jp64z8_4c3fccf233,collar_shape,collarless,null,needs_review
 lcw_w6jp64z8_4c3fccf233,sleeve_length,short,null,needs_review
 lcw_w6jp64z8_4c3fccf233,pattern,solid,null,needs_review
@@ -18108,7 +18102,7 @@ lcw_w6jf53z8_148ebe7d72,pleats,not_applicable,null,needs_review
 lcw_w6jf53z8_148ebe7d72,waist_closure,not_applicable,null,needs_review
 lcw_w6jf53z8_148ebe7d72,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 74}, {""fiber"": ""polyester"", ""percent"": 20}, {""fiber"": ""metallic_fiber"", ""percent"": 6}]",null,needs_review
 lcw_w6jf53z8_148ebe7d72,color,"{""priority"":1,""rgb"":[76,71,75]}","{""type"":""point"",""point"":[49.0,45.0]}",needs_review
-lcw_w6jf53z8_148ebe7d72,color,"{""priority"":2,""rgb"":[79,75,76]}","{""type"":""point"",""point"":[41.0,37.0]}",needs_review
+lcw_w6jf53z8_148ebe7d72,color,"{""priority"":2,""rgb"":[168,162,166]}","{""type"":""point"",""point"":[51.6,48.8]}",needs_review
 lcw_w6cv47z8_0501a6ba9f,garment_type,sweater,null,needs_review
 lcw_w6cv47z8_0501a6ba9f,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[43.0,18.0,19.0,7.0]}",needs_review
 lcw_w6cv47z8_0501a6ba9f,collar_shape,collarless,null,needs_review
@@ -18418,7 +18412,6 @@ lcw_w5fu55z8_7772e6d540,pleats,not_applicable,null,needs_review
 lcw_w5fu55z8_7772e6d540,waist_closure,not_applicable,null,needs_review
 lcw_w5fu55z8_7772e6d540,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 100}]",null,needs_review
 lcw_w5fu55z8_7772e6d540,color,"{""priority"":1,""rgb"":[162,161,159]}","{""type"":""point"",""point"":[45.0,67.0]}",needs_review
-lcw_w5fu55z8_7772e6d540,color,"{""priority"":2,""rgb"":[168,167,165]}","{""type"":""point"",""point"":[49.0,67.0]}",needs_review
 lcw_w7i734z8_38cf2a135a,garment_type,sweater,null,needs_review
 lcw_w7i734z8_38cf2a135a,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[41.0,16.0,22.0,12.0]}",needs_review
 lcw_w7i734z8_38cf2a135a,collar_shape,collarless,null,needs_review
@@ -18712,7 +18705,7 @@ lcw_w6q440z8_492625919f,pleats,not_applicable,null,needs_review
 lcw_w6q440z8_492625919f,waist_closure,not_applicable,null,needs_review
 lcw_w6q440z8_492625919f,material_composition,"[{""fiber"": ""viscose"", ""percent"": 58}, {""fiber"": ""polyester"", ""percent"": 42}]",null,needs_review
 lcw_w6q440z8_492625919f,color,"{""priority"":1,""rgb"":[21,23,38]}","{""type"":""point"",""point"":[45.0,45.0]}",needs_review
-lcw_w6q440z8_492625919f,color,"{""priority"":2,""rgb"":[24,22,43]}","{""type"":""point"",""point"":[49.0,45.0]}",needs_review
+lcw_w6q440z8_492625919f,color,"{""priority"":2,""rgb"":[243,243,255]}","{""type"":""point"",""point"":[41.7,54.9]}",needs_review
 lcw_w66418z8_23f31ac61d,garment_type,sweater,null,needs_review
 lcw_w66418z8_23f31ac61d,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[39.0,27.0,26.0,16.0]}",needs_review
 lcw_w66418z8_23f31ac61d,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[30.0,24.0,41.0,18.0]}",needs_review
@@ -18730,7 +18723,7 @@ lcw_w66418z8_23f31ac61d,pleats,not_applicable,null,needs_review
 lcw_w66418z8_23f31ac61d,waist_closure,not_applicable,null,needs_review
 lcw_w66418z8_23f31ac61d,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 79}, {""fiber"": ""polyester"", ""percent"": 21}]",null,needs_review
 lcw_w66418z8_23f31ac61d,color,"{""priority"":1,""rgb"":[42,40,53]}","{""type"":""point"",""point"":[43.0,68.0]}",needs_review
-lcw_w66418z8_23f31ac61d,color,"{""priority"":2,""rgb"":[46,44,57]}","{""type"":""point"",""point"":[45.0,38.0]}",needs_review
+lcw_w66418z8_23f31ac61d,color,"{""priority"":2,""rgb"":[184,181,188]}","{""type"":""point"",""point"":[44.0,49.0]}",needs_review
 lcw_w7i739z8_3841f56db7,garment_type,sweater,null,needs_review
 lcw_w7i739z8_3841f56db7,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[42.0,19.0,21.0,7.0]}",needs_review
 lcw_w7i739z8_3841f56db7,collar_shape,collarless,null,needs_review
@@ -18834,7 +18827,7 @@ lcw_w51128z8_021e06d4ce,pleats,not_applicable,null,needs_review
 lcw_w51128z8_021e06d4ce,waist_closure,not_applicable,null,needs_review
 lcw_w51128z8_021e06d4ce,material_composition,"[{""fiber"": ""viscose"", ""percent"": 71}, {""fiber"": ""polyester"", ""percent"": 29}]",null,needs_review
 lcw_w51128z8_021e06d4ce,color,"{""priority"":1,""rgb"":[252,252,254]}","{""type"":""point"",""point"":[49.0,34.0]}",needs_review
-lcw_w51128z8_021e06d4ce,color,"{""priority"":2,""rgb"":[226,225,223]}","{""type"":""point"",""point"":[50.0,36.0]}",needs_review
+lcw_w51128z8_021e06d4ce,color,"{""priority"":2,""rgb"":[24,22,23]}","{""type"":""point"",""point"":[54.4,41.6]}",needs_review
 lcw_w63367z8_0ed78dabe0,garment_type,sweater,null,needs_review
 lcw_w63367z8_0ed78dabe0,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[13.0,8.0,74.0,20.0]}",needs_review
 lcw_w63367z8_0ed78dabe0,collar_shape,collarless,null,needs_review
@@ -18868,9 +18861,9 @@ lcw_w7j498z8_319ac7f891,trouser_length,not_applicable,null,needs_review
 lcw_w7j498z8_319ac7f891,pleats,not_applicable,null,needs_review
 lcw_w7j498z8_319ac7f891,waist_closure,not_applicable,null,needs_review
 lcw_w7j498z8_319ac7f891,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 30}, {""fiber"": ""polyamide"", ""percent"": 19}]",null,needs_review
-lcw_w7j498z8_319ac7f891,color,"{""priority"":1,""rgb"":[22,17,39]}","{""type"":""point"",""point"":[52.0,54.0]}",needs_review
-lcw_w7j498z8_319ac7f891,color,"{""priority"":2,""rgb"":[33,17,20]}","{""type"":""point"",""point"":[25.0,48.0]}",needs_review
-lcw_w7j498z8_319ac7f891,color,"{""priority"":3,""rgb"":[38,22,23]}","{""type"":""point"",""point"":[43.0,23.0]}",needs_review
+lcw_w7j498z8_319ac7f891,color,"{""priority"":1,""rgb"":[25,20,43]}","{""type"":""point"",""point"":[50.0,54.0]}",needs_review
+lcw_w7j498z8_319ac7f891,color,"{""priority"":2,""rgb"":[31,15,16]}","{""type"":""point"",""point"":[34.0,52.0]}",needs_review
+lcw_w7j498z8_319ac7f891,color,"{""priority"":3,""rgb"":[34,19,16]}","{""type"":""point"",""point"":[75.3,22.1]}",needs_review
 lcw_w6v256z8_32b706b9e7,garment_type,sweater,null,needs_review
 lcw_w6v256z8_32b706b9e7,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[42.0,19.0,21.0,7.0]}",needs_review
 lcw_w6v256z8_32b706b9e7,collar_shape,collarless,null,needs_review
@@ -18887,9 +18880,9 @@ lcw_w6v256z8_32b706b9e7,trouser_length,not_applicable,null,needs_review
 lcw_w6v256z8_32b706b9e7,pleats,not_applicable,null,needs_review
 lcw_w6v256z8_32b706b9e7,waist_closure,not_applicable,null,needs_review
 lcw_w6v256z8_32b706b9e7,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review
-lcw_w6v256z8_32b706b9e7,color,"{""priority"":1,""rgb"":[46,11,17]}","{""type"":""point"",""point"":[45.0,32.0]}",needs_review
-lcw_w6v256z8_32b706b9e7,color,"{""priority"":2,""rgb"":[228,228,228]}","{""type"":""point"",""point"":[37.0,31.0]}",needs_review
-lcw_w6v256z8_32b706b9e7,color,"{""priority"":3,""rgb"":[31,21,20]}","{""type"":""point"",""point"":[58.0,32.0]}",needs_review
+lcw_w6v256z8_32b706b9e7,color,"{""priority"":1,""rgb"":[28,23,29]}","{""type"":""point"",""point"":[50.0,50.0]}",needs_review
+lcw_w6v256z8_32b706b9e7,color,"{""priority"":2,""rgb"":[46,11,17]}","{""type"":""point"",""point"":[45.0,32.0]}",needs_review
+lcw_w6v256z8_32b706b9e7,color,"{""priority"":3,""rgb"":[87,82,88]}","{""type"":""point"",""point"":[46.0,38.0]}",needs_review
 lcw_w63818z8_2cadaf6220,garment_type,sweater,null,needs_review
 lcw_w63818z8_2cadaf6220,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[40.0,31.0,24.0,16.0]}",needs_review
 lcw_w63818z8_2cadaf6220,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[31.0,28.0,40.0,18.0]}",needs_review
@@ -18993,7 +18986,6 @@ lcw_w6o770z8_3a82c1cb95,pleats,not_applicable,null,needs_review
 lcw_w6o770z8_3a82c1cb95,waist_closure,not_applicable,null,needs_review
 lcw_w6o770z8_3a82c1cb95,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 100}]",null,needs_review
 lcw_w6o770z8_3a82c1cb95,color,"{""priority"":1,""rgb"":[201,190,186]}","{""type"":""point"",""point"":[40.0,41.0]}",needs_review
-lcw_w6o770z8_3a82c1cb95,color,"{""priority"":2,""rgb"":[198,191,185]}","{""type"":""point"",""point"":[55.0,41.0]}",needs_review
 lcw_w6n380z8_1511afcde1,garment_type,sweater,null,needs_review
 lcw_w6n380z8_1511afcde1,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
 lcw_w6n380z8_1511afcde1,collar_shape,collarless,null,needs_review
@@ -19010,9 +19002,9 @@ lcw_w6n380z8_1511afcde1,trouser_length,not_applicable,null,needs_review
 lcw_w6n380z8_1511afcde1,pleats,not_applicable,null,needs_review
 lcw_w6n380z8_1511afcde1,waist_closure,not_applicable,null,needs_review
 lcw_w6n380z8_1511afcde1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review
-lcw_w6n380z8_1511afcde1,color,"{""priority"":1,""rgb"":[201,164,83]}","{""type"":""point"",""point"":[47.0,44.0]}",needs_review
-lcw_w6n380z8_1511afcde1,color,"{""priority"":2,""rgb"":[206,164,82]}","{""type"":""point"",""point"":[49.0,46.0]}",needs_review
-lcw_w6n380z8_1511afcde1,color,"{""priority"":3,""rgb"":[234,218,205]}","{""type"":""point"",""point"":[50.0,48.0]}",needs_review
+lcw_w6n380z8_1511afcde1,color,"{""priority"":1,""rgb"":[230,222,203]}","{""type"":""point"",""point"":[50.0,49.0]}",needs_review
+lcw_w6n380z8_1511afcde1,color,"{""priority"":2,""rgb"":[201,164,83]}","{""type"":""point"",""point"":[47.0,44.0]}",needs_review
+lcw_w6n380z8_1511afcde1,color,"{""priority"":3,""rgb"":[27,11,0]}","{""type"":""point"",""point"":[45.8,53.1]}",needs_review
 lcw_w6o015z8_22518a0d3b,garment_type,sweater,null,needs_review
 lcw_w6o015z8_22518a0d3b,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[42.0,20.0,21.0,10.0]}",needs_review
 lcw_w6o015z8_22518a0d3b,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[37.0,18.0,30.0,12.0]}",needs_review
@@ -19102,7 +19094,7 @@ lcw_w6go14z8_1777fa656b,material_composition,"[{""fiber"": ""polyester"", ""perc
 lcw_w6go14z8_1777fa656b,color,"{""priority"":1,""rgb"":[57,45,57]}","{""type"":""point"",""point"":[44.0,75.0]}",needs_review
 lcw_w6go14z8_1777fa656b,color,"{""priority"":2,""rgb"":[59,35,33]}","{""type"":""point"",""point"":[45.0,77.0]}",needs_review
 lcw_w6ee83z8_1da26d73ec,garment_type,sweatshirt,null,needs_review
-lcw_w6ee83z8_1da26d73ec,neckline_shape,boat,"{""type"":""rectangle"",""bbox"":[32.0,13.0,39.0,8.0]}",needs_review
+lcw_w6ee83z8_1da26d73ec,neckline_shape,boat,"{""type"":""rectangle"",""bbox"":[32.0,16.0,37.0,7.0]}",needs_review
 lcw_w6ee83z8_1da26d73ec,collar_shape,collarless,null,needs_review
 lcw_w6ee83z8_1da26d73ec,sleeve_length,long,null,needs_review
 lcw_w6ee83z8_1da26d73ec,pattern,solid,null,needs_review
@@ -19117,8 +19109,8 @@ lcw_w6ee83z8_1da26d73ec,trouser_length,not_applicable,null,needs_review
 lcw_w6ee83z8_1da26d73ec,pleats,not_applicable,null,needs_review
 lcw_w6ee83z8_1da26d73ec,waist_closure,not_applicable,null,needs_review
 lcw_w6ee83z8_1da26d73ec,material_composition,"[{""fiber"": ""cotton"", ""percent"": 67}, {""fiber"": ""polyester"", ""percent"": 33}]",null,needs_review
-lcw_w6ee83z8_1da26d73ec,color,"{""priority"":1,""rgb"":[239,235,223]}","{""type"":""point"",""point"":[35.0,44.0]}",needs_review
-lcw_w6ee83z8_1da26d73ec,color,"{""priority"":2,""rgb"":[235,233,220]}","{""type"":""point"",""point"":[49.0,40.0]}",needs_review
+lcw_w6ee83z8_1da26d73ec,color,"{""priority"":1,""rgb"":[240,236,224]}","{""type"":""point"",""point"":[35.0,60.0]}",needs_review
+lcw_w6ee83z8_1da26d73ec,color,"{""priority"":2,""rgb"":[12,2,0]}","{""type"":""point"",""point"":[54.2,35.2]}",needs_review
 lcw_w6io29z8_18ab8d0dff,garment_type,sweatshirt,null,needs_review
 lcw_w6io29z8_18ab8d0dff,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
 lcw_w6io29z8_18ab8d0dff,collar_shape,collarless,null,needs_review
@@ -19241,7 +19233,6 @@ lcw_w6hk55z8_418f691ef6,pleats,not_applicable,null,needs_review
 lcw_w6hk55z8_418f691ef6,waist_closure,not_applicable,null,needs_review
 lcw_w6hk55z8_418f691ef6,material_composition,"[{""fiber"": ""viscose"", ""percent"": 52}, {""fiber"": ""polyester"", ""percent"": 43}, {""fiber"": ""elastane"", ""percent"": 5}]",null,needs_review
 lcw_w6hk55z8_418f691ef6,color,"{""priority"":1,""rgb"":[65,63,48]}","{""type"":""point"",""point"":[50.0,43.0]}",needs_review
-lcw_w6hk55z8_418f691ef6,color,"{""priority"":2,""rgb"":[227,226,224]}","{""type"":""point"",""point"":[22.0,21.0]}",needs_review
 lcw_w6ip94z8_0c6f3b20ac,garment_type,sweatshirt,null,needs_review
 lcw_w6ip94z8_0c6f3b20ac,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[42.0,19.0,21.0,7.0]}",needs_review
 lcw_w6ip94z8_0c6f3b20ac,collar_shape,collarless,null,needs_review
@@ -19328,7 +19319,7 @@ lcw_w6jr62z8_5859cff6dd,waist_closure,not_applicable,null,needs_review
 lcw_w6jr62z8_5859cff6dd,material_composition,"[{""fiber"": ""polyester"", ""percent"": 59}, {""fiber"": ""cotton"", ""percent"": 41}]",null,needs_review
 lcw_w6jr62z8_5859cff6dd,color,"{""priority"":1,""rgb"":[208,206,209]}","{""type"":""point"",""point"":[50.0,48.0]}",needs_review
 lcw_w6he35z8_0b4e33631e,garment_type,sweatshirt,null,needs_review
-lcw_w6he35z8_0b4e33631e,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6he35z8_0b4e33631e,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,19.0,24.0,8.0]}",needs_review
 lcw_w6he35z8_0b4e33631e,collar_shape,collarless,null,needs_review
 lcw_w6he35z8_0b4e33631e,sleeve_length,long,null,needs_review
 lcw_w6he35z8_0b4e33631e,pattern,solid,null,needs_review
@@ -19583,7 +19574,7 @@ lcw_w6ch80z8_066d4bfd7a,waist_closure,not_applicable,null,needs_review
 lcw_w6ch80z8_066d4bfd7a,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,needs_review
 lcw_w6ch80z8_066d4bfd7a,color,"{""priority"":1,""rgb"":[107,53,67]}","{""type"":""point"",""point"":[42.0,34.0]}",needs_review
 lcw_w6fr07z8_2f25a6f645,garment_type,sweatshirt,null,needs_review
-lcw_w6fr07z8_2f25a6f645,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6fr07z8_2f25a6f645,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,15.0,24.0,9.0]}",needs_review
 lcw_w6fr07z8_2f25a6f645,collar_shape,collarless,null,needs_review
 lcw_w6fr07z8_2f25a6f645,sleeve_length,long,null,needs_review
 lcw_w6fr07z8_2f25a6f645,pattern,polka_dot,null,needs_review
@@ -19599,7 +19590,7 @@ lcw_w6fr07z8_2f25a6f645,pleats,not_applicable,null,needs_review
 lcw_w6fr07z8_2f25a6f645,waist_closure,not_applicable,null,needs_review
 lcw_w6fr07z8_2f25a6f645,material_composition,"[{""fiber"": ""cotton"", ""percent"": 68}, {""fiber"": ""polyester"", ""percent"": 32}]",null,needs_review
 lcw_w6fr07z8_2f25a6f645,color,"{""priority"":1,""rgb"":[53,37,38]}","{""type"":""point"",""point"":[43.0,48.0]}",needs_review
-lcw_w6fr07z8_2f25a6f645,color,"{""priority"":2,""rgb"":[57,42,39]}","{""type"":""point"",""point"":[53.0,47.0]}",needs_review
+lcw_w6fr07z8_2f25a6f645,color,"{""priority"":2,""rgb"":[225,227,242]}","{""type"":""point"",""point"":[48.4,54.1]}",needs_review
 lcw_w6e403z8_4752062cd1,garment_type,sweatshirt,null,needs_review
 lcw_w6e403z8_4752062cd1,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[42.0,20.0,21.0,12.0]}",needs_review
 lcw_w6e403z8_4752062cd1,collar_shape,stand_collar,"{""type"":""rectangle"",""bbox"":[37.0,18.0,30.0,13.0]}",needs_review
@@ -19685,7 +19676,7 @@ lcw_w6y439z8_0afb094889,pleats,not_applicable,null,needs_review
 lcw_w6y439z8_0afb094889,waist_closure,not_applicable,null,needs_review
 lcw_w6y439z8_0afb094889,material_composition,"[{""fiber"": ""polyester"", ""percent"": 57}, {""fiber"": ""cotton"", ""percent"": 43}]",null,needs_review
 lcw_w6y439z8_0afb094889,color,"{""priority"":1,""rgb"":[227,225,228]}","{""type"":""point"",""point"":[41.0,67.0]}",needs_review
-lcw_w6y439z8_0afb094889,color,"{""priority"":2,""rgb"":[234,233,238]}","{""type"":""point"",""point"":[32.0,80.0]}",needs_review
+lcw_w6y439z8_0afb094889,color,"{""priority"":2,""rgb"":[35,33,44]}","{""type"":""point"",""point"":[24.7,84.2]}",needs_review
 lcw_w6u999z8_407400b65e,garment_type,sweatshirt,null,needs_review
 lcw_w6u999z8_407400b65e,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[39.0,23.0,25.0,16.0]}",needs_review
 lcw_w6u999z8_407400b65e,collar_shape,polo_collar,"{""type"":""rectangle"",""bbox"":[30.0,20.0,41.0,21.0]}",needs_review
@@ -19967,7 +19958,7 @@ lcw_w6jg01z8_00cf4bcbca,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[34.0
 lcw_w6jg01z8_00cf4bcbca,collar_shape,collarless,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,sleeve_length,long,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,pattern,patterned_other,null,needs_review
-lcw_w6jg01z8_00cf4bcbca,decoration,"[""text""]","{""type"":""rectangle"",""bbox"":[27.0,27.0,49.0,20.0]}",needs_review
+lcw_w6jg01z8_00cf4bcbca,decoration,"[""text"",""logo""]","{""type"":""rectangle"",""bbox"":[27.0,27.0,49.0,20.0]}",needs_review
 lcw_w6jg01z8_00cf4bcbca,hood,absent,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,fit,loose,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,fabric_appearance,smooth,null,needs_review
@@ -19978,8 +19969,7 @@ lcw_w6jg01z8_00cf4bcbca,trouser_length,not_applicable,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,pleats,not_applicable,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,waist_closure,not_applicable,null,needs_review
 lcw_w6jg01z8_00cf4bcbca,material_composition,"[{""fiber"": ""cotton"", ""percent"": 64}, {""fiber"": ""polyester"", ""percent"": 36}]",null,needs_review
-lcw_w6jg01z8_00cf4bcbca,color,"{""priority"":1,""rgb"":[27,27,29]}","{""type"":""point"",""point"":[47.0,48.0]}",needs_review
-lcw_w6jg01z8_00cf4bcbca,color,"{""priority"":2,""rgb"":[224,224,224]}","{""type"":""point"",""point"":[19.0,30.0]}",needs_review
+lcw_w6jg01z8_00cf4bcbca,color,"{""priority"":1,""rgb"":[30,30,32]}","{""type"":""point"",""point"":[47.0,56.0]}",needs_review
 lcw_w65985z8_5162b25a80,garment_type,sweatshirt,null,needs_review
 lcw_w65985z8_5162b25a80,neckline_shape,v,"{""type"":""rectangle"",""bbox"":[30.0,24.0,35.0,35.0]}",needs_review
 lcw_w65985z8_5162b25a80,collar_shape,stand_collar,"{""type"":""rectangle"",""bbox"":[14.0,10.0,66.0,32.0]}",needs_review
@@ -20015,7 +20005,7 @@ lcw_w5ct67z8_7b59045e9f,waist_closure,not_applicable,null,needs_review
 lcw_w5ct67z8_7b59045e9f,material_composition,"[{""fiber"": ""polyester"", ""percent"": 55}, {""fiber"": ""cotton"", ""percent"": 42}, {""fiber"": ""elastane"", ""percent"": 3}]",null,needs_review
 lcw_w5ct67z8_7b59045e9f,color,"{""priority"":1,""rgb"":[40,39,45]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review
 lcw_w6fn71z8_1b5b1dc328,garment_type,sweatshirt,null,needs_review
-lcw_w6fn71z8_1b5b1dc328,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6fn71z8_1b5b1dc328,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,18.0,25.0,9.0]}",needs_review
 lcw_w6fn71z8_1b5b1dc328,collar_shape,collarless,null,needs_review
 lcw_w6fn71z8_1b5b1dc328,sleeve_length,long,null,needs_review
 lcw_w6fn71z8_1b5b1dc328,pattern,solid,null,needs_review
@@ -20391,7 +20381,7 @@ lcw_w5lv09z8_0f888a49d2,waist_closure,not_applicable,null,needs_review
 lcw_w5lv09z8_0f888a49d2,material_composition,"[{""fiber"": ""cotton"", ""percent"": 68}, {""fiber"": ""polyester"", ""percent"": 27}, {""fiber"": ""elastane"", ""percent"": 5}]",null,needs_review
 lcw_w5lv09z8_0f888a49d2,color,"{""priority"":1,""rgb"":[86,89,98]}","{""type"":""point"",""point"":[50.0,48.0]}",needs_review
 lcw_w6aa30z8_1501050abb,garment_type,sweatshirt,null,needs_review
-lcw_w6aa30z8_1501050abb,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[36.0,25.0,29.0,11.0]}",needs_review
+lcw_w6aa30z8_1501050abb,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[36.0,13.0,29.0,9.0]}",needs_review
 lcw_w6aa30z8_1501050abb,collar_shape,collarless,null,needs_review
 lcw_w6aa30z8_1501050abb,sleeve_length,long,null,needs_review
 lcw_w6aa30z8_1501050abb,pattern,solid,null,needs_review
@@ -20546,7 +20536,7 @@ lcw_s64889z8_149eb354b0,waist_closure,not_applicable,null,needs_review
 lcw_s64889z8_149eb354b0,material_composition,"[{""fiber"": ""polyester"", ""percent"": 50}, {""fiber"": ""cotton"", ""percent"": 50}]",null,needs_review
 lcw_s64889z8_149eb354b0,color,"{""priority"":1,""rgb"":[200,206,206]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review
 lcw_w6ih38z8_0d4cb405fa,garment_type,sweatshirt,null,needs_review
-lcw_w6ih38z8_0d4cb405fa,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w6ih38z8_0d4cb405fa,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,18.0,25.0,9.0]}",needs_review
 lcw_w6ih38z8_0d4cb405fa,collar_shape,collarless,null,needs_review
 lcw_w6ih38z8_0d4cb405fa,sleeve_length,long,null,needs_review
 lcw_w6ih38z8_0d4cb405fa,pattern,heathered,null,needs_review
@@ -20686,7 +20676,7 @@ lcw_w54535z8_2c8f4ce5dd,neckline_shape,high_neck,"{""type"":""rectangle"",""bbox
 lcw_w54535z8_2c8f4ce5dd,collar_shape,stand_collar,"{""type"":""rectangle"",""bbox"":[14.0,0.0,63.0,20.0]}",needs_review
 lcw_w54535z8_2c8f4ce5dd,sleeve_length,not_visible,null,needs_review
 lcw_w54535z8_2c8f4ce5dd,pattern,solid,null,needs_review
-lcw_w54535z8_2c8f4ce5dd,decoration,"[""logo""]","{""type"":""rectangle"",""bbox"":[67.0,52.0,15.0,15.0]}",needs_review
+lcw_w54535z8_2c8f4ce5dd,decoration,"[""logo""]","{""type"":""rectangle"",""bbox"":[67.0,45.0,10.0,8.0]}",needs_review
 lcw_w54535z8_2c8f4ce5dd,hood,not_visible,null,needs_review
 lcw_w54535z8_2c8f4ce5dd,fit,regular,null,needs_review
 lcw_w54535z8_2c8f4ce5dd,fabric_appearance,smooth,null,needs_review
@@ -20716,7 +20706,7 @@ lcw_w67179z8_21af32f04b,waist_closure,not_applicable,null,needs_review
 lcw_w67179z8_21af32f04b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 86}, {""fiber"": ""polyester"", ""percent"": 14}]",null,needs_review
 lcw_w67179z8_21af32f04b,color,"{""priority"":1,""rgb"":[76,74,87]}","{""type"":""point"",""point"":[48.0,46.0]}",needs_review
 lcw_w7i312z8_21235cd9ec,garment_type,sweatshirt,null,needs_review
-lcw_w7i312z8_21235cd9ec,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,12.0,24.0,9.0]}",needs_review
+lcw_w7i312z8_21235cd9ec,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,15.0,24.0,9.0]}",needs_review
 lcw_w7i312z8_21235cd9ec,collar_shape,collarless,null,needs_review
 lcw_w7i312z8_21235cd9ec,sleeve_length,long,null,needs_review
 lcw_w7i312z8_21235cd9ec,pattern,solid,null,needs_review

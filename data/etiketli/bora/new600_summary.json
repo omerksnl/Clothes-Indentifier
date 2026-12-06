@@ -1,0 +1,22 @@
+{
+  "selected": 600,
+  "labeled": 600,
+  "excluded": 0,
+  "label_rows": 10280,
+  "class_counts": {
+    "tshirt": 99,
+    "unknown": 4,
+    "shirt": 98,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 99,
+    "sweatshirt": 100
+  },
+  "review_queue_rows": 1186,
+  "model": "gemini-4-carbon-direct-visual",
+  "all_images_viewed": true,
+  "viewing_method": "30 contact sheets of 20 photos at near-native resolution + targeted audit sheet; source metadata used for fit and fiber composition",
+  "elapsed_per_photo_measured": false,
+  "geometry": "Explicitly recorded neckline, collar, leg_shape, waist_closure, pleats, hood, decoration rectangles and garment RGB sample points; unrecorded regions queued.",
+  "paid_api_calls": 0
+}

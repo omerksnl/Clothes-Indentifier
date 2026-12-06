@@ -1,0 +1,6002 @@
+[
+  {
+    "photo_index": 0,
+    "photo_id": "mango_37016014_305eeb8433",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 1,
+    "photo_id": "mango_47011435_0b559763e5",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 2,
+    "photo_id": "mango_37095843_037b17aed6",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 3,
+    "photo_id": "mango_37061351_8f2a690cd8",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 4,
+    "photo_id": "mango_87044082_70097b7e89",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 5,
+    "photo_id": "mango_37082896_174a590c9d",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 6,
+    "photo_id": "mango_17031199_c8eac8b827",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 7,
+    "photo_id": "mango_37027816_32c0a7df6c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 8,
+    "photo_id": "mango_17081173_4a9f516cce",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 9,
+    "photo_id": "mango_27063317_7e46e87f32",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 10,
+    "photo_id": "mango_37057944_45ecdd231f",
+    "garment_type": "unknown",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 11,
+    "photo_id": "mango_17091515_a49cacfdd1",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 12,
+    "photo_id": "mango_37092525_4908e22d3b",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 13,
+    "photo_id": "mango_37054076_136be5893f",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 14,
+    "photo_id": "mango_37091352_0e8c1a448e",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 15,
+    "photo_id": "mango_87025747_60f4488bc3",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 16,
+    "photo_id": "mango_37041354_8e185cdf72",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 17,
+    "photo_id": "mango_37081425_1f4b5de698",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 18,
+    "photo_id": "mango_37054112_129e55f428",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 19,
+    "photo_id": "mango_87059213_9728e07bce",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 20,
+    "photo_id": "mango_37091331_2b3f717619",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 21,
+    "photo_id": "mango_37016018_37de6f0299",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 22,
+    "photo_id": "lcw_w6ee87z8_0c693e3c7c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 23,
+    "photo_id": "lcw_w5n235z8_15a36e7d4c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 24,
+    "photo_id": "lcw_w5lu98z8_0a4e3345a8",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 25,
+    "photo_id": "lcw_s6y777z8_74dfb7b506",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 26,
+    "photo_id": "lcw_w6ik64z8_2f79160058",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 27,
+    "photo_id": "lcw_s6n685z8_05c7042399",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 28,
+    "photo_id": "lcw_s7l224z8_3cfc84d681",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 29,
+    "photo_id": "lcw_w6fv59z8_2291817c78",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 30,
+    "photo_id": "lcw_w6gs79z8_335b37f4c0",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 31,
+    "photo_id": "lcw_w6ad24z8_0dcc7332ae",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 32,
+    "photo_id": "lcw_s6qj96z8_27c81cf63a",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 33,
+    "photo_id": "lcw_s6d751z8_29be1d9fb9",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 34,
+    "photo_id": "lcw_w6id02z8_950681a31d",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 35,
+    "photo_id": "lcw_s6t448z8_7caf72b802",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 36,
+    "photo_id": "lcw_s5fq38z8_1bc734a751",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 37,
+    "photo_id": "lcw_w6aj72z8_052f3f2b48",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 38,
+    "photo_id": "lcw_w6cy11z8_0d599d75a1",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 39,
+    "photo_id": "lcw_w6eh72z8_12c2ea5d77",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 40,
+    "photo_id": "lcw_s6v246z8_21954ec195",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 41,
+    "photo_id": "lcw_w6hk63z8_12e3995e20",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 42,
+    "photo_id": "lcw_s6v500z8_557c076a2f",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 43,
+    "photo_id": "lcw_w6u516z8_855e735891",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 44,
+    "photo_id": "lcw_w5ky78z8_071452c6f4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 45,
+    "photo_id": "lcw_s6l266z8_b2162ca7d4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 46,
+    "photo_id": "lcw_w6cp03z8_54401725e8",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 47,
+    "photo_id": "lcw_w6t643z8_cad5c4b1ed",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 48,
+    "photo_id": "lcw_w6hj64z8_2e559cd383",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 49,
+    "photo_id": "lcw_w6ju53z8_728e5f7761",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 50,
+    "photo_id": "lcw_w6p951z8_512d61a412",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 51,
+    "photo_id": "lcw_w6fd59z8_3185e5acf4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 52,
+    "photo_id": "lcw_s55685z8_129c28de42",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 53,
+    "photo_id": "lcw_w6cp41z8_17ab8e2c26",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 54,
+    "photo_id": "lcw_s6fr17z8_70259a0216",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 55,
+    "photo_id": "lcw_s7n674z8_4acbb966ac",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 56,
+    "photo_id": "lcw_w4j402z8_5f4f53604c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 57,
+    "photo_id": "lcw_w54704z8_16a24c54d2",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 58,
+    "photo_id": "lcw_s7bc61z8_3abb29ff6d",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 59,
+    "photo_id": "lcw_s6gu65z8_19c1c5ddd5",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 60,
+    "photo_id": "lcw_w6y186z8_06b0dc8351",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 61,
+    "photo_id": "lcw_s6b842z8_6a176faa39",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 62,
+    "photo_id": "lcw_w64315z8_084a35658f",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 63,
+    "photo_id": "lcw_s6ej52z8_0dec8cbca4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 64,
+    "photo_id": "lcw_s6qj33z8_3e16cb6753",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 65,
+    "photo_id": "lcw_w5is17z8_1bb993bf99",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 66,
+    "photo_id": "lcw_s6eo17z8_02267d431d",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 67,
+    "photo_id": "lcw_w6y188z8_44fb8bdcc8",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 68,
+    "photo_id": "lcw_s6ej48z8_3f71148cad",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 69,
+    "photo_id": "lcw_s6lk39z8_9fc399d3b2",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 70,
+    "photo_id": "lcw_w6fy92z8_07c18d8317",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 71,
+    "photo_id": "lcw_w40806z8_25a3315e0c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 72,
+    "photo_id": "lcw_w6jr46z8_073497f6d4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 73,
+    "photo_id": "lcw_s7hh03z8_364ed1f3e4",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 74,
+    "photo_id": "lcw_s6a241z8_269d480270",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 75,
+    "photo_id": "lcw_w6jf84z8_696e1b42f5",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 76,
+    "photo_id": "lcw_w6k766z8_3de3c8a08f",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 77,
+    "photo_id": "lcw_w6bj30z8_81a42d61b5",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 78,
+    "photo_id": "lcw_w6y106z8_5bcc30e962",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 79,
+    "photo_id": "lcw_w65951z8_3a73e56fe1",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 80,
+    "photo_id": "lcw_s76357z8_c0664e1167",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 81,
+    "photo_id": "lcw_s64158z8_340e4f64f0",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 82,
+    "photo_id": "lcw_s68700z8_05e9d9e1ab",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 83,
+    "photo_id": "lcw_s6dk27z8_13445a242e",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 84,
+    "photo_id": "lcw_w6o693z8_2cab251386",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 85,
+    "photo_id": "lcw_w6gm16z8_89c70d6bf2",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 86,
+    "photo_id": "lcw_w68098z8_2478a230cc",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 87,
+    "photo_id": "lcw_s6v225z8_159724894d",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 88,
+    "photo_id": "lcw_s7l086z8_1a2aa868ea",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 89,
+    "photo_id": "lcw_w67274z8_04ce5eaeb1",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 90,
+    "photo_id": "lcw_s6qh49z8_0f27900214",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 91,
+    "photo_id": "lcw_s6ej59z8_060ca16000",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 92,
+    "photo_id": "lcw_w5hy36z8_371769ba35",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 93,
+    "photo_id": "lcw_s6u154z8_07f0b32cac",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 94,
+    "photo_id": "lcw_s68691z8_159f61980b",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 95,
+    "photo_id": "lcw_s62194z8_84dcd8f5e2",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 96,
+    "photo_id": "lcw_s6ic67z8_04c08e9455",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 97,
+    "photo_id": "lcw_s6u499z8_525068d94c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 98,
+    "photo_id": "lcw_s68221z8_1937d62734",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 99,
+    "photo_id": "lcw_w67867z8_3a3b6c364c",
+    "garment_type": "tshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 100,
+    "photo_id": "lcw_w6fy42z8_4b16765369",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 101,
+    "photo_id": "lcw_w6kv20z8_5dbd606419",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 102,
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 103,
+    "photo_id": "lcw_s6c799z8_033edeaf91",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 104,
+    "photo_id": "lcw_w6jn99z8_2c1170a06f",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 105,
+    "photo_id": "lcw_w6ep77z8_851e63decb",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 106,
+    "photo_id": "lcw_w6jf34z8_0cdac9cccc",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 107,
+    "photo_id": "lcw_s5ri10z8_0040160fef",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 108,
+    "photo_id": "lcw_w6gp49z8_1e195282d5",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 109,
+    "photo_id": "lcw_w5nu56z8_21d04823ca",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 110,
+    "photo_id": "lcw_w6fq77z8_226900c252",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 111,
+    "photo_id": "lcw_w6t178z8_1283210c85",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 112,
+    "photo_id": "lcw_w6ep64z8_13c9940613",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 113,
+    "photo_id": "lcw_w5l306z8_200618b1a0",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 114,
+    "photo_id": "lcw_w6ct43z8_457ef094ae",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 115,
+    "photo_id": "lcw_s6lu72z8_a00e7b572a",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 116,
+    "photo_id": "lcw_s6p339z8_5cb60448c5",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 117,
+    "photo_id": "lcw_w6y122z8_be5e8e1e6e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 118,
+    "photo_id": "lcw_w6ev86z8_7edeb7cb20",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 119,
+    "photo_id": "lcw_w6q937z8_2dca498d34",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 120,
+    "photo_id": "lcw_w6ev89z8_1f7184d4a4",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 121,
+    "photo_id": "lcw_w6v292z8_40e23bd00e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 122,
+    "photo_id": "lcw_w6ho98z8_35a292da91",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 123,
+    "photo_id": "lcw_w6p864z8_0f3399729e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 124,
+    "photo_id": "lcw_w6y575z8_02c916aa6e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 125,
+    "photo_id": "lcw_w6gf05z8_299681b8ac",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 126,
+    "photo_id": "lcw_w6iq63z8_84a70a5900",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 127,
+    "photo_id": "lcw_w6dd53z8_3681123b10",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 128,
+    "photo_id": "lcw_w6jo95z8_465d32e70d",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 129,
+    "photo_id": "lcw_w5ij07z8_1e7387bdf7",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 130,
+    "photo_id": "lcw_w7ph90z8_359bb7e4b6",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 131,
+    "photo_id": "lcw_w6gd72z8_0e609dd071",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 132,
+    "photo_id": "lcw_w6jg70z8_36f4013873",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 133,
+    "photo_id": "lcw_w6m733z8_af0e94082f",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 134,
+    "photo_id": "lcw_w6cv26z8_05f32c386c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 135,
+    "photo_id": "lcw_s6np11z8_637ad5d744",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 136,
+    "photo_id": "lcw_w6cn10z8_4ef843985c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 137,
+    "photo_id": "lcw_s5ky46z8_0c99225fd2",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 138,
+    "photo_id": "lcw_s6b594z8_0551d8053f",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 139,
+    "photo_id": "lcw_w6if71z8_2f63eefc88",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 140,
+    "photo_id": "lcw_w6hh87z8_076863c315",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 141,
+    "photo_id": "lcw_w6jr99z8_bffa646b24",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 142,
+    "photo_id": "lcw_w5md81z8_2737f3287c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 143,
+    "photo_id": "lcw_w6t371z8_26d177a166",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 144,
+    "photo_id": "lcw_w6em10z8_1e1f34f4b7",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 145,
+    "photo_id": "lcw_w5mf17z8_249b2a9276",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 146,
+    "photo_id": "lcw_w6ka28z8_044fce02e9",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 147,
+    "photo_id": "lcw_s6rb41z8_155cadc0c9",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 148,
+    "photo_id": "lcw_s6rf80z8_38c388f2a5",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 149,
+    "photo_id": "lcw_w6gh89z8_5ba7036247",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 150,
+    "photo_id": "mango_17091247_9e310c14aa",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 151,
+    "photo_id": "mango_17091146_bcd0d2bd28",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 152,
+    "photo_id": "mango_87047890_1e6161a3b0",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 153,
+    "photo_id": "mango_37087771_474cd58e48",
+    "garment_type": "unknown",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 154,
+    "photo_id": "mango_27075938_2a5fe87574",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 155,
+    "photo_id": "mango_17022924_d376bc53ab",
+    "garment_type": "unknown",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 156,
+    "photo_id": "mango_17075984_3425d07c13",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 157,
+    "photo_id": "mango_37072897_2cf7cbaf5b",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 158,
+    "photo_id": "mango_87045932_1b9aae0376",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 159,
+    "photo_id": "mango_17031275_c6622cd886",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 160,
+    "photo_id": "mango_17046001_c6434fcfd0",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 161,
+    "photo_id": "mango_27085939_7b287c4369",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 162,
+    "photo_id": "mango_37075860_6b3eb4da4e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 163,
+    "photo_id": "mango_87047902_57a906da12",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 164,
+    "photo_id": "mango_17041228_08646ec38c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 165,
+    "photo_id": "mango_17039208_98230bec60",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 166,
+    "photo_id": "mango_37091483_759f7af3d3",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 167,
+    "photo_id": "mango_37087795_340b312a0c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 168,
+    "photo_id": "mango_37047934_aa9a5b4a85",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 169,
+    "photo_id": "mango_37035987_1ece71774a",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 170,
+    "photo_id": "mango_37071424_49ded5a920",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 171,
+    "photo_id": "mango_37021407_5f68c27db8",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 172,
+    "photo_id": "mango_17049209_51d92c32ba",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 173,
+    "photo_id": "mango_37067938_1c4977397c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 174,
+    "photo_id": "mango_87065929_ee3b4e66f6",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 175,
+    "photo_id": "lcw_s6my51z8_8395d29e96",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 176,
+    "photo_id": "lcw_w53408z8_3e43e5fcaa",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 177,
+    "photo_id": "lcw_s6f878z8_3e96c358b2",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 178,
+    "photo_id": "lcw_w5ct07z8_0c74e46544",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 179,
+    "photo_id": "lcw_s6t380z8_57759cc9f7",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 180,
+    "photo_id": "lcw_s6d035z8_64094feca1",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 181,
+    "photo_id": "lcw_w6fu53z8_2b8adc844a",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 182,
+    "photo_id": "lcw_s6jy99z8_2d693ed285",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 183,
+    "photo_id": "lcw_s76171z8_0017b5f46f",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 184,
+    "photo_id": "lcw_w6kf03z8_22cdf08b27",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 185,
+    "photo_id": "lcw_w67017z8_22cc0b7cbe",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 186,
+    "photo_id": "lcw_s7sy96z8_5f2986bad7",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 187,
+    "photo_id": "lcw_w6fs17z8_6de7883c65",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 188,
+    "photo_id": "lcw_w6dr90z8_830a32e8f0",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 189,
+    "photo_id": "lcw_w5kq46z8_1b060143d7",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 190,
+    "photo_id": "lcw_w6p246z8_69e023077b",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 191,
+    "photo_id": "lcw_w6kg64z8_3e7c109df0",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 192,
+    "photo_id": "lcw_w6fs15z8_03276167e8",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 193,
+    "photo_id": "lcw_s6t562z8_183865ec0c",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 194,
+    "photo_id": "lcw_w5op39z8_d8c2d7bf54",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 195,
+    "photo_id": "lcw_w6jm02z8_43ac2882e5",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 196,
+    "photo_id": "lcw_w5ma11z8_3c95f48d0f",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 197,
+    "photo_id": "lcw_w6y072z8_32f36cb0fa",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 198,
+    "photo_id": "lcw_w5i692z8_aed14dc46e",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 199,
+    "photo_id": "lcw_w6kh37z8_0773d61838",
+    "garment_type": "shirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 200,
+    "photo_id": "mango_87075767_8f56e8fc06",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 201,
+    "photo_id": "mango_37091409_45f313a81a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 202,
+    "photo_id": "mango_87080425_58fa62b0f2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 203,
+    "photo_id": "mango_37092893_0185b6cd82",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 204,
+    "photo_id": "mango_17044139_68468290b0",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 205,
+    "photo_id": "mango_87078652_412ff56904",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 206,
+    "photo_id": "mango_77024766_e8542e62e5",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 207,
+    "photo_id": "mango_37057795_1a0740ef60",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 208,
+    "photo_id": "mango_37063316_104c34e2bb",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 209,
+    "photo_id": "mango_37091369_3f1087e801",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 210,
+    "photo_id": "mango_37099141_24c2289a42",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 211,
+    "photo_id": "mango_37031391_69311f9763",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 212,
+    "photo_id": "mango_37045854_90cf5ee114",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 213,
+    "photo_id": "mango_37075985_62d8559b0d",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 214,
+    "photo_id": "mango_87000353_eeebf93fd2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 215,
+    "photo_id": "mango_87038267_4dfa393507",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 216,
+    "photo_id": "mango_37054086_04219e16be",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 217,
+    "photo_id": "mango_87049065_f393de92e1",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 218,
+    "photo_id": "mango_77062005_d257105a03",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 219,
+    "photo_id": "mango_17062900_93baa13ca7",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 220,
+    "photo_id": "mango_27045830_89eeac5d66",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 221,
+    "photo_id": "mango_37085992_2326896d4f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 222,
+    "photo_id": "mango_27081270_17c9a0b634",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 223,
+    "photo_id": "mango_37052892_c6fb835ad2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 224,
+    "photo_id": "mango_77045650_47e0045962",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 225,
+    "photo_id": "lcw_w6fg52z8_29cd4d984c",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 226,
+    "photo_id": "lcw_s6r333z8_4d6427f5e2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 227,
+    "photo_id": "lcw_w6jh77z8_2dfc527245",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 228,
+    "photo_id": "lcw_s7qs42z8_7c322fb27a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 229,
+    "photo_id": "lcw_w5o924z8_1a1b1eeb46",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 230,
+    "photo_id": "lcw_w6ge52z8_2046c2e6d0",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 231,
+    "photo_id": "lcw_s5de00z8_692e6a4576",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 232,
+    "photo_id": "lcw_s6nc65z8_0a817d3a20",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 233,
+    "photo_id": "lcw_w6ij25z8_1c248168a5",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 234,
+    "photo_id": "lcw_s6nf98z8_3e7e7037d2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 235,
+    "photo_id": "lcw_s6qr03z8_1f861545f7",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 236,
+    "photo_id": "lcw_w4k516z8_18911f2b99",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 237,
+    "photo_id": "lcw_w5nd36z8_76a825c49f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 238,
+    "photo_id": "lcw_s7a913z8_4e3786ef62",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 239,
+    "photo_id": "lcw_w5kr95z8_2f519cf917",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 240,
+    "photo_id": "lcw_w6jv55z8_5f1a6f25a7",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 241,
+    "photo_id": "lcw_w6jh83z8_053a964fc6",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 242,
+    "photo_id": "lcw_s6c099z8_4a12f8b0ca",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 243,
+    "photo_id": "lcw_w6ir39z8_63610cfb2a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 244,
+    "photo_id": "lcw_s6d806z8_105e712e15",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 245,
+    "photo_id": "lcw_w67925z8_1ae1f168a6",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 246,
+    "photo_id": "lcw_w6fc74z8_130829c56b",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 247,
+    "photo_id": "lcw_w6ju61z8_3a069f5be7",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 248,
+    "photo_id": "lcw_w6js64z8_1366ad2cdb",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 249,
+    "photo_id": "lcw_w5m335z8_2ffefb62d7",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 250,
+    "photo_id": "mango_17071142_b99cd22a4c",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 251,
+    "photo_id": "mango_87030254_d09d4c318c",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 252,
+    "photo_id": "mango_47051322_188f7cff7a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 253,
+    "photo_id": "mango_87075965_0775639a0b",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 254,
+    "photo_id": "mango_17071161_6b114d02d9",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 255,
+    "photo_id": "mango_27057895_f8ebbcd521",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 256,
+    "photo_id": "mango_87094388_82aefaca2f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 257,
+    "photo_id": "mango_27035932_24b0d4acd6",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 258,
+    "photo_id": "mango_27021206_df6a368fa2",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 259,
+    "photo_id": "mango_37055976_12a3385a3f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 260,
+    "photo_id": "mango_87005941_3cf6e70740",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 261,
+    "photo_id": "mango_37031366_386524288d",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 262,
+    "photo_id": "mango_87005940_0278e4b38a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 263,
+    "photo_id": "mango_17098265_8cabad116a",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 264,
+    "photo_id": "mango_37055154_2b2de2afa8",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 265,
+    "photo_id": "mango_37002898_67f15abdb8",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 266,
+    "photo_id": "mango_37061331_512e1a5f19",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 267,
+    "photo_id": "mango_17054410_27b923f242",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 268,
+    "photo_id": "mango_17056327_ef021fd5f4",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 269,
+    "photo_id": "mango_87029205_533f42f7cc",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 270,
+    "photo_id": "mango_17018273_986747d823",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 271,
+    "photo_id": "mango_17097912_d0d2f31c97",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 272,
+    "photo_id": "mango_37021360_3bf4ca0a59",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 273,
+    "photo_id": "mango_17007891_b81005828d",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 274,
+    "photo_id": "mango_37035977_4c13f00d52",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 275,
+    "photo_id": "lcw_s5ee27z8_5f089ac44e",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 276,
+    "photo_id": "lcw_w5jy83z8_0d7a8bb0c9",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 277,
+    "photo_id": "lcw_s6s051z8_2fb0e79b50",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 278,
+    "photo_id": "lcw_w6cy71z8_0d2bc31ee8",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 279,
+    "photo_id": "lcw_w6y153z8_109a3b6f3c",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 280,
+    "photo_id": "lcw_s7qb42z8_0fc7af54ac",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 281,
+    "photo_id": "lcw_w6v391z8_0aedd123b6",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 282,
+    "photo_id": "lcw_s7ty47z8_145707539c",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 283,
+    "photo_id": "lcw_s6kq42z8_082b499735",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 284,
+    "photo_id": "lcw_w6du45z8_0ff8446e2f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 285,
+    "photo_id": "lcw_s6oo75z8_9e157aa0d0",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 286,
+    "photo_id": "lcw_s6b964z8_1d7cc4adee",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 287,
+    "photo_id": "lcw_w6fi32z8_17848f9208",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 288,
+    "photo_id": "lcw_s7n170z8_93e605ac24",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 289,
+    "photo_id": "lcw_s6a008z8_018bbad69f",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 290,
+    "photo_id": "lcw_w51258z8_27bc07df46",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 291,
+    "photo_id": "lcw_w6jn17z8_1c117b8bfc",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 292,
+    "photo_id": "lcw_w6gm10z8_1444f2b893",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 293,
+    "photo_id": "lcw_w6if23z8_10090772e3",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 294,
+    "photo_id": "lcw_s5gl83z8_2cab317168",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 295,
+    "photo_id": "lcw_s6e257z8_0a9cdd6611",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 296,
+    "photo_id": "lcw_w5mn33z8_0f285de206",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 297,
+    "photo_id": "lcw_s6cl09z8_72424d1716",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 298,
+    "photo_id": "lcw_s7f993z8_1b1336f8e3",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 299,
+    "photo_id": "lcw_s7it33z8_9aa1274a56",
+    "garment_type": "trousers",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 300,
+    "photo_id": "lcw_w6f843z8_0a695cc59e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 301,
+    "photo_id": "lcw_w6do14z8_72167a34ed",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 302,
+    "photo_id": "lcw_w6ch70z8_6b2efc5462",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 303,
+    "photo_id": "lcw_w6fg55z8_0074a1031d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 304,
+    "photo_id": "lcw_w6kk04z8_1fa89e4c7e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 305,
+    "photo_id": "lcw_w6m130z8_cb3efc2e92",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 306,
+    "photo_id": "lcw_w5l054z8_5aeb8272c5",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 307,
+    "photo_id": "lcw_s79545z8_0b0186d157",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 308,
+    "photo_id": "lcw_w6gc61z8_24072e766e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 309,
+    "photo_id": "lcw_w6hu90z8_5dba08cd50",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 310,
+    "photo_id": "lcw_s7f619z8_11f2d3f5d3",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 311,
+    "photo_id": "lcw_s79546z8_06a8b1804d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 312,
+    "photo_id": "lcw_w6eb35z8_38498d84b7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 313,
+    "photo_id": "lcw_w6kk44z8_16fc467cb5",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 314,
+    "photo_id": "lcw_w6ea84z8_6b53e9c0a7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 315,
+    "photo_id": "lcw_w6e244z8_97a56780fa",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 316,
+    "photo_id": "lcw_w6aj77z8_0f7da31553",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 317,
+    "photo_id": "lcw_w6fa72z8_403329cd97",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 318,
+    "photo_id": "lcw_w6gd51z8_d20bce7970",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 319,
+    "photo_id": "lcw_w6c754z8_03a41123ca",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 320,
+    "photo_id": "lcw_w6ky31z8_0c515f48a7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 321,
+    "photo_id": "lcw_w6hs59z8_9b8732c57a",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 322,
+    "photo_id": "lcw_w6ct66z8_94ff9a7dac",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 323,
+    "photo_id": "lcw_w6hq09z8_0fc6141f09",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 324,
+    "photo_id": "lcw_w6if38z8_23b862ad76",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 325,
+    "photo_id": "lcw_w6y437z8_6cc22958a8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 326,
+    "photo_id": "lcw_s7v463z8_0ac8c537fd",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 327,
+    "photo_id": "lcw_w6kc13z8_0d4e1d9c66",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 328,
+    "photo_id": "lcw_w6id80z8_4d05d9e001",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 329,
+    "photo_id": "lcw_w6i871z8_142c17fae6",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 330,
+    "photo_id": "lcw_w6eb34z8_5638f44f2e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 331,
+    "photo_id": "lcw_w5i941z8_04667dddb4",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 332,
+    "photo_id": "lcw_w6e402z8_1459a9db2d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 333,
+    "photo_id": "lcw_w6fb93z8_2e7206fd97",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 334,
+    "photo_id": "lcw_w6if46z8_2441ff19d8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 335,
+    "photo_id": "lcw_w6eb06z8_24da388b72",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 336,
+    "photo_id": "lcw_w6kv88z8_3a5f70f5cc",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 337,
+    "photo_id": "lcw_s7e619z8_54f41f6da8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 338,
+    "photo_id": "lcw_w6dd60z8_21dfac7065",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 339,
+    "photo_id": "lcw_s7qk26z8_3d0f9ef246",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 340,
+    "photo_id": "lcw_w6ih67z8_0177185ef0",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 341,
+    "photo_id": "lcw_w6lb32z8_328300cef3",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 342,
+    "photo_id": "lcw_w6c773z8_1e227ed44a",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 343,
+    "photo_id": "lcw_w6ep04z8_3617496cef",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 344,
+    "photo_id": "lcw_s7v464z8_1c5c33fdf7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 345,
+    "photo_id": "lcw_w6eb32z8_57d7bfe9b7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 346,
+    "photo_id": "lcw_w6ki94z8_40da1ae8da",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 347,
+    "photo_id": "lcw_w6bi87z8_437dc4847b",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 348,
+    "photo_id": "lcw_s6ra22z8_0f520e3154",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 349,
+    "photo_id": "lcw_w6u077z8_2da930e9e9",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 350,
+    "photo_id": "lcw_w7i297z8_494c58165f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 351,
+    "photo_id": "lcw_w6ic28z8_1fc4a0f3c8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 352,
+    "photo_id": "lcw_w6k488z8_3db0c7841b",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 353,
+    "photo_id": "lcw_w6i857z8_022bc9c2c7",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 354,
+    "photo_id": "lcw_w6bv27z8_2e567269b1",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 355,
+    "photo_id": "lcw_w6jp71z8_077a72a87c",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 356,
+    "photo_id": "lcw_s7tb23z8_0116894f48",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 357,
+    "photo_id": "lcw_w6y324z8_258b8b606e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 358,
+    "photo_id": "lcw_w68119z8_72ce24d88e",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 359,
+    "photo_id": "lcw_w5md27z8_1637921933",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 360,
+    "photo_id": "lcw_w6s853z8_4e6df1195d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 361,
+    "photo_id": "lcw_w54341z8_5404978f97",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 362,
+    "photo_id": "lcw_w6kk10z8_3116e81cf9",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 363,
+    "photo_id": "lcw_w6y306z8_0f3c1f61d4",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 364,
+    "photo_id": "lcw_w6ge72z8_56f2ad1eea",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 365,
+    "photo_id": "lcw_w6gm82z8_11ed5443e4",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 366,
+    "photo_id": "lcw_w6ck77z8_0978ad1ad8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 367,
+    "photo_id": "lcw_w6h450z8_5bae2f43c3",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 368,
+    "photo_id": "lcw_w68542z8_17c66b13e5",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 369,
+    "photo_id": "lcw_w53003z8_112ad4c01b",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 370,
+    "photo_id": "lcw_w6ay13z8_2cd9b45fb5",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 371,
+    "photo_id": "lcw_w5or42z8_7be5764939",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 372,
+    "photo_id": "lcw_w6cl25z8_4a3610b811",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 373,
+    "photo_id": "lcw_w6l526z8_5edcdbe18d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 374,
+    "photo_id": "lcw_w6gy13z8_000c7d1c62",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 375,
+    "photo_id": "lcw_w6lk03z8_324c744651",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 376,
+    "photo_id": "lcw_w6h449z8_0640a4f83c",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 377,
+    "photo_id": "lcw_w6s591z8_8543d9db9f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 378,
+    "photo_id": "lcw_w5dc73z8_26b5598b84",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 379,
+    "photo_id": "lcw_w6hj17z8_0b4404d6ba",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 380,
+    "photo_id": "lcw_s7n100z8_0ddeb14f0c",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 381,
+    "photo_id": "lcw_w7i469z8_53459c8c0f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 382,
+    "photo_id": "lcw_w6ck71z8_6ac71bb6f2",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 383,
+    "photo_id": "lcw_w6ic30z8_9a591bf8c2",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 384,
+    "photo_id": "lcw_w67709z8_317084599c",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 385,
+    "photo_id": "lcw_w65326z8_11706c041d",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 386,
+    "photo_id": "lcw_w7i294z8_0dc270ebd8",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 387,
+    "photo_id": "lcw_w65324z8_61f442c890",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 388,
+    "photo_id": "lcw_w54379z8_1dee20dd9a",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 389,
+    "photo_id": "lcw_w50171z8_54c4706d0a",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 390,
+    "photo_id": "lcw_w6jm36z8_c5f27fa30f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 391,
+    "photo_id": "lcw_w7i299z8_58da844791",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 392,
+    "photo_id": "lcw_s7tq08z8_3d39d48149",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 393,
+    "photo_id": "lcw_w6s573z8_1aebf7e124",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 394,
+    "photo_id": "lcw_s6nf45z8_03185fbda1",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 395,
+    "photo_id": "lcw_w6i860z8_03a2865a8b",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 396,
+    "photo_id": "lcw_w7i314z8_22482607cb",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 397,
+    "photo_id": "lcw_w6hj16z8_51dfd81a6f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 398,
+    "photo_id": "lcw_w6ck72z8_5eff24ca38",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 399,
+    "photo_id": "lcw_w5oq68z8_0bdfb2671f",
+    "garment_type": "sweatpants",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 400,
+    "photo_id": "mango_37017783_20ab386afb",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 401,
+    "photo_id": "mango_17005825_f7b4b855d2",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 402,
+    "photo_id": "mango_37051361_42885b2e1c",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 403,
+    "photo_id": "mango_47021449_4e37cf1be6",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 404,
+    "photo_id": "mango_47051361_b0d87e6520",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 405,
+    "photo_id": "mango_37034108_5564e0236e",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 406,
+    "photo_id": "mango_27035821_5ebafc4703",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 407,
+    "photo_id": "mango_37092554_1d855562c3",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 408,
+    "photo_id": "mango_37007804_02d3c797d5",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 409,
+    "photo_id": "mango_37024116_4c2e0f8fe5",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 410,
+    "photo_id": "mango_17081185_0678157646",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 411,
+    "photo_id": "mango_47041362_3c1e25fb69",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 412,
+    "photo_id": "mango_37012926_05744e5ff0",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 413,
+    "photo_id": "mango_87030454_c751ad20f7",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 414,
+    "photo_id": "mango_37007822_87ab95ee58",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 415,
+    "photo_id": "mango_37007827_2a30291e18",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 416,
+    "photo_id": "mango_17005849_d0e40c27c4",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 417,
+    "photo_id": "mango_37034109_0c0d3b1a01",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 418,
+    "photo_id": "mango_37024075_16c647477e",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 419,
+    "photo_id": "mango_37034113_0b79193b33",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 420,
+    "photo_id": "mango_37007824_1aab17a0cd",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 421,
+    "photo_id": "mango_37005867_e0e1f7ebfc",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 422,
+    "photo_id": "mango_37072946_58a9f02330",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 423,
+    "photo_id": "mango_37051449_3f0351f6cb",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 424,
+    "photo_id": "mango_37042921_3634099372",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 425,
+    "photo_id": "lcw_w6k907z8_33793282c4",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 426,
+    "photo_id": "lcw_s75262z8_03bf91ccef",
+    "garment_type": "unknown",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 427,
+    "photo_id": "lcw_s5lu85z8_0645e9ef0d",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 428,
+    "photo_id": "lcw_w6bf06z8_3dad0e296a",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 429,
+    "photo_id": "lcw_w6as70z8_34883ec920",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 430,
+    "photo_id": "lcw_w6q776z8_228a9a0870",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 431,
+    "photo_id": "lcw_w6kn72z8_0530e5c0b4",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 432,
+    "photo_id": "lcw_w5js03z8_03fec0fa3b",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 433,
+    "photo_id": "lcw_w6br94z8_12f8c28101",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 434,
+    "photo_id": "lcw_w6bf01z8_a0c56fb811",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 435,
+    "photo_id": "lcw_w6dp26z8_004e1a4814",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 436,
+    "photo_id": "lcw_w6i558z8_1ebd2da768",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 437,
+    "photo_id": "lcw_s6b758z8_365314a832",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 438,
+    "photo_id": "lcw_w6ks22z8_2c5c505b98",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 439,
+    "photo_id": "lcw_w6hr41z8_0405bd3717",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 440,
+    "photo_id": "lcw_w6ja46z8_2d6b446fcf",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 441,
+    "photo_id": "lcw_w6k263z8_66336e7408",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 442,
+    "photo_id": "lcw_w6k932z8_0f25efa95d",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 443,
+    "photo_id": "lcw_w6hn88z8_1de7c35d28",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 444,
+    "photo_id": "lcw_w6ej56z8_0498d3a2b8",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 445,
+    "photo_id": "lcw_w6jh65z8_189d9765ec",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 446,
+    "photo_id": "lcw_w6ji54z8_07beee0655",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 447,
+    "photo_id": "lcw_w6ea77z8_13af4896a7",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 448,
+    "photo_id": "lcw_w6n552z8_3d5fe04a89",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 449,
+    "photo_id": "lcw_w6i880z8_cb2a593fe0",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 450,
+    "photo_id": "lcw_w7c305z8_707f2a3d90",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 451,
+    "photo_id": "lcw_w5dh71z8_2f3c587478",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 452,
+    "photo_id": "lcw_w6dm33z8_1c090790d1",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 453,
+    "photo_id": "lcw_w6e321z8_a0ed01024d",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 454,
+    "photo_id": "lcw_w7i504z8_1bdaa34dda",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 455,
+    "photo_id": "lcw_w52331z8_1b77082769",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 456,
+    "photo_id": "lcw_w5of14z8_3331258584",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 457,
+    "photo_id": "lcw_w6u048z8_05bc2f629c",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 458,
+    "photo_id": "lcw_w6k798z8_4a70d7af46",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 459,
+    "photo_id": "lcw_w6v223z8_6cc8b15c33",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 460,
+    "photo_id": "lcw_w4g377z8_7d2e5c45a2",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 461,
+    "photo_id": "lcw_w6m870z8_2452a76666",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 462,
+    "photo_id": "lcw_w6ce52z8_25c9117bc2",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 463,
+    "photo_id": "lcw_s6i183z8_1c0994c58a",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 464,
+    "photo_id": "lcw_w63373z8_257b6f8105",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 465,
+    "photo_id": "lcw_w7i763z8_04948afd0e",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 466,
+    "photo_id": "lcw_w53049z8_1843c4d818",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 467,
+    "photo_id": "lcw_w6y679z8_0e0a85abca",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 468,
+    "photo_id": "lcw_w7j006z8_1a759c5c80",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 469,
+    "photo_id": "lcw_w64814z8_4bca6e52c9",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 470,
+    "photo_id": "lcw_w6cq10z8_1d77e798e4",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 471,
+    "photo_id": "lcw_w6g727z8_b54358ef8b",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 472,
+    "photo_id": "lcw_w6co47z8_84ed985bfe",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 473,
+    "photo_id": "lcw_w5lm56z8_54c1842e69",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 474,
+    "photo_id": "lcw_s5h933z8_3a362473db",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 475,
+    "photo_id": "lcw_w6u043z8_27becbe4a4",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 476,
+    "photo_id": "lcw_w7gd85z8_4b603e3177",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 477,
+    "photo_id": "lcw_w6o739z8_407dcde262",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 478,
+    "photo_id": "lcw_w6d254z8_3214be52e9",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 479,
+    "photo_id": "lcw_w6v177z8_402ac9b713",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 480,
+    "photo_id": "lcw_w52467z8_04bd76f4d5",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 481,
+    "photo_id": "lcw_w6v426z8_48697b0ba6",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 482,
+    "photo_id": "lcw_w6s145z8_12192ca4a6",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 483,
+    "photo_id": "lcw_w7i731z8_29be95ec13",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 484,
+    "photo_id": "lcw_w7j077z8_09a3884ae7",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 485,
+    "photo_id": "lcw_w6y678z8_109f8d258f",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 486,
+    "photo_id": "lcw_w5fb22z8_3f7171415c",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 487,
+    "photo_id": "lcw_w65197z8_2e64a4b9c7",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 488,
+    "photo_id": "lcw_w5ol50z8_3122506cd2",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 489,
+    "photo_id": "lcw_w63531z8_08d4308555",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 490,
+    "photo_id": "lcw_w57937z8_4c96411b9e",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 491,
+    "photo_id": "lcw_w63064z8_6bc33a24ba",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 492,
+    "photo_id": "lcw_w7i708z8_03850333d5",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 493,
+    "photo_id": "lcw_w59057z8_5e14eab421",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 494,
+    "photo_id": "lcw_w55109z8_17d6b55f43",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 495,
+    "photo_id": "lcw_w6at07z8_25cbf5bfd9",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 496,
+    "photo_id": "lcw_w7i776z8_0d740199b2",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 497,
+    "photo_id": "lcw_w7j093z8_213ec8893b",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 498,
+    "photo_id": "lcw_w6km36z8_6de1f32f01",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 499,
+    "photo_id": "lcw_w6lc85z8_03669f8b35",
+    "garment_type": "sweater",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 500,
+    "photo_id": "lcw_w5n293z8_155fad24b7",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 501,
+    "photo_id": "lcw_s7e288z8_29200bc29a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 502,
+    "photo_id": "lcw_w6gi90z8_302a875178",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 503,
+    "photo_id": "lcw_w6ku98z8_1ec5a268a8",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 504,
+    "photo_id": "lcw_w6gm18z8_19ac020584",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 505,
+    "photo_id": "lcw_w6u726z8_627b57f96d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 506,
+    "photo_id": "lcw_w6gy34z8_1f92035250",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 507,
+    "photo_id": "lcw_w6eo91z8_002ad06e88",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 508,
+    "photo_id": "lcw_w6ct67z8_30ea5b642d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 509,
+    "photo_id": "lcw_w6lc93z8_067a7a5476",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 510,
+    "photo_id": "lcw_w6hr24z8_7a8c9d2700",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 511,
+    "photo_id": "lcw_w6fk88z8_3b7c5e5007",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 512,
+    "photo_id": "lcw_w6fq87z8_1824c92ee4",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 513,
+    "photo_id": "lcw_w6ev03z8_15e8172763",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 514,
+    "photo_id": "lcw_w6ce36z8_146f2002f3",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 515,
+    "photo_id": "lcw_w6im30z8_537a2149e6",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 516,
+    "photo_id": "lcw_w6gc33z8_50ef849bda",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 517,
+    "photo_id": "lcw_w6ip10z8_1046f914cb",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 518,
+    "photo_id": "lcw_w6u055z8_757c320de7",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 519,
+    "photo_id": "lcw_w6hj29z8_15351bd59b",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 520,
+    "photo_id": "lcw_w6ir95z8_9aa69ba7d7",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 521,
+    "photo_id": "lcw_w6eu55z8_2fa71b9b66",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 522,
+    "photo_id": "lcw_w6jy80z8_5415e7155d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 523,
+    "photo_id": "lcw_w6fu07z8_2980071e27",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 524,
+    "photo_id": "lcw_w6ho00z8_2ac64bbfa8",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 525,
+    "photo_id": "lcw_w6k776z8_17f6eaf373",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 526,
+    "photo_id": "lcw_s6l855z8_275b2498da",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 527,
+    "photo_id": "lcw_w6ja56z8_27b8f82624",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 528,
+    "photo_id": "lcw_w6hk71z8_727b5a3973",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 529,
+    "photo_id": "lcw_w6if36z8_14f6b4c0c0",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 530,
+    "photo_id": "lcw_w6jr59z8_7bb581b1c1",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 531,
+    "photo_id": "lcw_w6go12z8_2d6aac3e5c",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 532,
+    "photo_id": "lcw_s7mn00z8_0f29a97e40",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 533,
+    "photo_id": "lcw_w6ec77z8_2c6c77dd0a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 534,
+    "photo_id": "lcw_w6eb98z8_14ea9e0c51",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 535,
+    "photo_id": "lcw_w6fr38z8_072be30163",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 536,
+    "photo_id": "lcw_w6jr71z8_4fde6796d4",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 537,
+    "photo_id": "lcw_w6y435z8_0187cd00e7",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 538,
+    "photo_id": "lcw_w6fm06z8_27248b3ccc",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 539,
+    "photo_id": "lcw_w6y910z8_02279155fa",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 540,
+    "photo_id": "lcw_w6ce49z8_00781cd27a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 541,
+    "photo_id": "lcw_w6gd50z8_466ad2409d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 542,
+    "photo_id": "lcw_w6gd04z8_7192a6bf69",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 543,
+    "photo_id": "lcw_w6ln86z8_b97a751158",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 544,
+    "photo_id": "lcw_w6ko26z8_1aa7c9b932",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 545,
+    "photo_id": "lcw_w6ct11z8_1f1b543de1",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 546,
+    "photo_id": "lcw_w6hp76z8_4b77328264",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 547,
+    "photo_id": "lcw_w6gv01z8_079f36e905",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 548,
+    "photo_id": "lcw_w6iy08z8_0160a06aab",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 549,
+    "photo_id": "lcw_w5o456z8_39fcf6c544",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 550,
+    "photo_id": "lcw_w53314z8_2a3c04d2f4",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 551,
+    "photo_id": "lcw_w6kg10z8_40fe7f6c08",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 552,
+    "photo_id": "lcw_w67715z8_4286e7fda7",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 553,
+    "photo_id": "lcw_w6v313z8_11e429ab63",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 554,
+    "photo_id": "lcw_w6s566z8_08784f6a54",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 555,
+    "photo_id": "lcw_w62278z8_92a378eb3c",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 556,
+    "photo_id": "lcw_w64419z8_75e8089695",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 557,
+    "photo_id": "lcw_w7i331z8_06d82ca529",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 558,
+    "photo_id": "lcw_w6fd56z8_0205ea5319",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 559,
+    "photo_id": "lcw_w6j875z8_08f7648820",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 560,
+    "photo_id": "lcw_w5ab74z8_2e090c031b",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 561,
+    "photo_id": "lcw_w5cl11z8_0afec64a2a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 562,
+    "photo_id": "lcw_w6lm13z8_2392d98a6b",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 563,
+    "photo_id": "lcw_w5ft74z8_5c4cd51c93",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 564,
+    "photo_id": "lcw_w6jf93z8_04cc4395cc",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 565,
+    "photo_id": "lcw_w6y409z8_0e85121b85",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 566,
+    "photo_id": "lcw_s61729z8_25311515c9",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 567,
+    "photo_id": "lcw_w6ka65z8_276c9cdd12",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 568,
+    "photo_id": "lcw_w5g043z8_0a15812816",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 569,
+    "photo_id": "lcw_w61280z8_1cceab57e1",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 570,
+    "photo_id": "lcw_w6p725z8_4c138453fe",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 571,
+    "photo_id": "lcw_w52048z8_16479f05df",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 572,
+    "photo_id": "lcw_w6le48z8_2148808fdd",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 573,
+    "photo_id": "lcw_w6hm30z8_1e9d355457",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 574,
+    "photo_id": "lcw_w65315z8_83f791824d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 575,
+    "photo_id": "lcw_s75101z8_71390e441e",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 576,
+    "photo_id": "lcw_s6kv03z8_0771a219b6",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 577,
+    "photo_id": "lcw_w6hf58z8_830c2bd6b5",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 578,
+    "photo_id": "lcw_w5ab84z8_05a5aaa22f",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 579,
+    "photo_id": "lcw_w6s564z8_3bed3e08a9",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 580,
+    "photo_id": "lcw_w6j513z8_5e76d3b9d6",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 581,
+    "photo_id": "lcw_w6i053z8_19a55c51bb",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 582,
+    "photo_id": "lcw_w5n204z8_0c9e872fcb",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 583,
+    "photo_id": "lcw_w6fq94z8_498bbc837a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 584,
+    "photo_id": "lcw_w5cs82z8_152861a50a",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 585,
+    "photo_id": "lcw_w6lq17z8_11c2d67c19",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 586,
+    "photo_id": "lcw_s7l796z8_3b73db7adb",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 587,
+    "photo_id": "lcw_w6i848z8_50a352ea41",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 588,
+    "photo_id": "lcw_w6c717z8_0084d4742c",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 589,
+    "photo_id": "lcw_w6y763z8_0d5d2fff48",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 590,
+    "photo_id": "lcw_w6ba07z8_0bccfb88f3",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 591,
+    "photo_id": "lcw_w6v633z8_3f024432b6",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 592,
+    "photo_id": "lcw_w6s518z8_3e01785f0c",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 593,
+    "photo_id": "lcw_w61758z8_5bd94bb13d",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 594,
+    "photo_id": "lcw_w65321z8_2104cfd7bb",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 595,
+    "photo_id": "lcw_w52670z8_0c0c970da4",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 596,
+    "photo_id": "lcw_w6a509z8_0cdae295e4",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 597,
+    "photo_id": "lcw_s53485z8_289fa22b8b",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 598,
+    "photo_id": "lcw_w5im77z8_0d65824b7c",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  },
+  {
+    "photo_index": 599,
+    "photo_id": "lcw_w6is84z8_1d381aca05",
+    "garment_type": "sweatshirt",
+    "method": "direct_visual_first_pass",
+    "model": "gemini-4-carbon-direct-visual",
+    "first_pass_budget_seconds": 30,
+    "additional_review_cap_seconds": 20,
+    "elapsed_seconds": null
+  }
+]
