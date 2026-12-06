@@ -17602,7 +17602,7 @@ lcw_w7i314z8_22482607cb,trouser_length,full_length,null,needs_review
 lcw_w7i314z8_22482607cb,pleats,absent,null,needs_review
 lcw_w7i314z8_22482607cb,waist_closure,"[""drawstring""]",null,needs_review
 lcw_w7i314z8_22482607cb,material_composition,"[{""fiber"": ""polyester"", ""percent"": 60}, {""fiber"": ""cotton"", ""percent"": 40}]",null,needs_review
-lcw_w7i314z8_22482607cb,color,"{""priority"":1,""rgb"":[241,241,241]}","{""type"":""point"",""point"":[45.0,62.0]}",needs_review
+lcw_w7i314z8_22482607cb,color,"{""priority"":1,""rgb"":[27,22,26]}","{""type"":""point"",""point"":[52.0,56.0]}",needs_review
 lcw_w6hj16z8_51dfd81a6f,garment_type,sweatpants,null,needs_review
 lcw_w6hj16z8_51dfd81a6f,neckline_shape,not_applicable,null,needs_review
 lcw_w6hj16z8_51dfd81a6f,collar_shape,not_applicable,null,needs_review
@@ -19260,7 +19260,7 @@ lcw_w59057z8_5e14eab421,collar_shape,collarless,null,needs_review
 lcw_w59057z8_5e14eab421,sleeve_length,long,null,needs_review
 lcw_w59057z8_5e14eab421,pattern,striped,null,needs_review
 lcw_w59057z8_5e14eab421,decoration,"[""none""]",null,needs_review
-lcw_w59057z8_5e14eab421,hood,not_visible,null,needs_review
+lcw_w59057z8_5e14eab421,hood,absent,null,needs_review
 lcw_w59057z8_5e14eab421,fit,loose,null,needs_review
 lcw_w59057z8_5e14eab421,fabric_appearance,knitted,null,needs_review
 lcw_w59057z8_5e14eab421,leg_shape,not_applicable,null,needs_review

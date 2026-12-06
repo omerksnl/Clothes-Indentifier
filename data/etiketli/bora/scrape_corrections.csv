@@ -1270,7 +1270,6 @@ lcw_w5jo82z8_1a381042e4,scraped_decoration,unknown,"[""none""]"
 lcw_w5jo82z8_1a381042e4,scraped_leg_shape,unknown,cuffed
 lcw_w6lg21z8_41582ffb30,scraped_pattern,unknown,solid
 lcw_w6lg21z8_41582ffb30,scraped_decoration,unknown,"[""none""]"
-lcw_w6lg21z8_41582ffb30,scraped_fabric,smooth,fleece_fuzzy
 lcw_w5co80z8_043027fa2b,scraped_pattern,unknown,heathered
 lcw_w5co80z8_043027fa2b,scraped_decoration,unknown,"[""none""]"
 lcw_w5co80z8_043027fa2b,scraped_leg_shape,unknown,cuffed
@@ -1909,7 +1908,6 @@ lcw_w5ly76z8_00ac50daca,scraped_hood,unknown,absent
 lcw_w6ja25z8_1460848630,scraped_collar,unknown,collarless
 lcw_w6ja25z8_1460848630,scraped_pattern,unknown,heathered
 lcw_w6ja25z8_1460848630,scraped_decoration,unknown,"[""none""]"
-lcw_w6ja25z8_1460848630,scraped_hood,unknown,absent
 lcw_w6ja25z8_1460848630,scraped_fabric,unknown,smooth
 lcw_w6eu45z8_47c5275ee2,scraped_neckline,unknown,v
 lcw_w6eu45z8_47c5275ee2,scraped_pattern,checked,solid
@@ -1949,7 +1947,6 @@ lcw_w6jr68z8_4549744ed0,scraped_neckline,unknown,high_neck
 lcw_w6jr68z8_4549744ed0,scraped_collar,unknown,stand_collar
 lcw_w6jr68z8_4549744ed0,scraped_pattern,unknown,solid
 lcw_w6jr68z8_4549744ed0,scraped_decoration,unknown,"[""none""]"
-lcw_w6jr68z8_4549744ed0,scraped_hood,unknown,absent
 lcw_w57947z8_07327b8024,scraped_neckline,unknown,round_crew
 lcw_w57947z8_07327b8024,scraped_collar,unknown,collarless
 lcw_w57947z8_07327b8024,scraped_sleeve,unknown,long
@@ -1968,7 +1965,6 @@ lcw_w6ev00z8_30835ecf5e,scraped_fabric,unknown,smooth
 lcw_w6hp77z8_5cf2329fb2,scraped_collar,unknown,collarless
 lcw_w6hp77z8_5cf2329fb2,scraped_pattern,unknown,patterned_other
 lcw_w6hp77z8_5cf2329fb2,scraped_decoration,unknown,"[""none""]"
-lcw_w6hp77z8_5cf2329fb2,scraped_hood,unknown,absent
 lcw_w6ip91z8_1cb8357789,scraped_neckline,unknown,round_crew
 lcw_w6ip91z8_1cb8357789,scraped_collar,unknown,collarless
 lcw_w6ip91z8_1cb8357789,scraped_pattern,unknown,heathered
@@ -1988,7 +1984,6 @@ lcw_w6jk12z8_4feed9549f,scraped_neckline,unknown,high_neck
 lcw_w6jk12z8_4feed9549f,scraped_collar,unknown,stand_collar
 lcw_w6jk12z8_4feed9549f,scraped_pattern,unknown,heathered
 lcw_w6jk12z8_4feed9549f,scraped_decoration,unknown,"[""none""]"
-lcw_w6jk12z8_4feed9549f,scraped_hood,unknown,absent
 lcw_w6jk12z8_4feed9549f,scraped_fabric,unknown,smooth
 lcw_w6ko33z8_03b8600917,scraped_neckline,unknown,round_crew
 lcw_w6ko33z8_03b8600917,scraped_collar,unknown,collarless
@@ -2028,7 +2023,6 @@ lcw_w6go06z8_5088ab84a8,scraped_neckline,unknown,high_neck
 lcw_w6go06z8_5088ab84a8,scraped_collar,unknown,stand_collar
 lcw_w6go06z8_5088ab84a8,scraped_pattern,unknown,solid
 lcw_w6go06z8_5088ab84a8,scraped_decoration,unknown,"[""text""]"
-lcw_w6go06z8_5088ab84a8,scraped_hood,unknown,absent
 lcw_w6go06z8_5088ab84a8,scraped_fabric,unknown,smooth
 lcw_w6if37z8_0501448b21,scraped_neckline,unknown,v
 lcw_w6if37z8_0501448b21,scraped_collar,unknown,collarless
@@ -2081,7 +2075,6 @@ lcw_w6fk18z8_19ac899bbb,scraped_fabric,unknown,smooth
 lcw_w6ie08z8_245b42f55e,scraped_collar,unknown,collarless
 lcw_w6ie08z8_245b42f55e,scraped_pattern,unknown,solid
 lcw_w6ie08z8_245b42f55e,scraped_decoration,unknown,"[""floral""]"
-lcw_w6ie08z8_245b42f55e,scraped_hood,unknown,absent
 lcw_s6o148z8_02423e7b2c,scraped_collar,unknown,shawl_collar
 lcw_s6o148z8_02423e7b2c,scraped_pattern,unknown,solid
 lcw_s6o148z8_02423e7b2c,scraped_decoration,unknown,"[""none""]"
@@ -2090,7 +2083,6 @@ lcw_s6o148z8_02423e7b2c,scraped_fabric,unknown,smooth
 lcw_w6jq39z8_05e98e81c1,scraped_collar,unknown,collarless
 lcw_w6jq39z8_05e98e81c1,scraped_pattern,unknown,solid
 lcw_w6jq39z8_05e98e81c1,scraped_decoration,unknown,"[""text""]"
-lcw_w6jq39z8_05e98e81c1,scraped_hood,unknown,absent
 lcw_w6gn18z8_3002f3a37a,scraped_neckline,unknown,v
 lcw_w6gn18z8_3002f3a37a,scraped_pattern,unknown,solid
 lcw_w6gn18z8_3002f3a37a,scraped_decoration,unknown,"[""none""]"
@@ -2108,7 +2100,6 @@ lcw_w6p871z8_23f5f24545,scraped_fabric,smooth,ribbed
 lcw_w5n266z8_2bae52a8a1,scraped_collar,unknown,collarless
 lcw_w5n266z8_2bae52a8a1,scraped_pattern,unknown,solid
 lcw_w5n266z8_2bae52a8a1,scraped_decoration,unknown,"[""graphic_other""]"
-lcw_w5n266z8_2bae52a8a1,scraped_hood,unknown,absent
 lcw_w5n266z8_2bae52a8a1,scraped_fabric,unknown,smooth
 lcw_w6ev59z8_29393407d9,scraped_collar,unknown,collarless
 lcw_w6ev59z8_29393407d9,scraped_decoration,unknown,"[""logo""]"
@@ -2127,7 +2118,6 @@ lcw_w6fk33z8_26976b08c6,scraped_decoration,unknown,"[""none""]"
 lcw_w6gu89z8_4b3789bd02,scraped_neckline,unknown,v
 lcw_w6gu89z8_4b3789bd02,scraped_pattern,unknown,solid
 lcw_w6gu89z8_4b3789bd02,scraped_decoration,unknown,"[""none""]"
-lcw_w6gu89z8_4b3789bd02,scraped_hood,unknown,absent
 lcw_w6gu89z8_4b3789bd02,scraped_fabric,unknown,smooth
 mango_37026728_17b4aaf13f,scraped_neckline,unknown,high_neck
 mango_37026728_17b4aaf13f,scraped_collar,unknown,stand_collar
@@ -2195,7 +2185,6 @@ mango_17054439_955388c0e1,scraped_fabric,ribbed,smooth
 lcw_w58465z8_1ac7ccbb6d,scraped_neckline,high_neck,v
 lcw_w58465z8_1ac7ccbb6d,scraped_pattern,unknown,solid
 lcw_w58465z8_1ac7ccbb6d,scraped_decoration,unknown,"[""none""]"
-lcw_w58465z8_1ac7ccbb6d,scraped_hood,unknown,absent
 lcw_w6m422z8_9272aca530,scraped_collar,unknown,collarless
 lcw_w6m422z8_9272aca530,scraped_decoration,unknown,"[""none""]"
 lcw_w6m422z8_9272aca530,scraped_fabric,unknown,smooth
@@ -2224,7 +2213,6 @@ lcw_w7pc07z8_3ec2aca000,scraped_fabric,smooth,ribbed
 lcw_w5m047z8_6f4f997f9d,scraped_collar,unknown,collarless
 lcw_w5m047z8_6f4f997f9d,scraped_pattern,unknown,solid
 lcw_w5m047z8_6f4f997f9d,scraped_decoration,unknown,"[""none""]"
-lcw_w5m047z8_6f4f997f9d,scraped_hood,unknown,absent
 lcw_w5m047z8_6f4f997f9d,scraped_fabric,unknown,knitted
 lcw_w6i420z8_9e2a8af870,scraped_neckline,unknown,v
 lcw_w6i420z8_9e2a8af870,scraped_collar,unknown,collarless
@@ -2253,7 +2241,6 @@ lcw_s6b490z8_165f438cfd,scraped_hood,unknown,absent
 lcw_w6j477z8_1eee74a9d8,scraped_neckline,unknown,v
 lcw_w6j477z8_1eee74a9d8,scraped_pattern,unknown,solid
 lcw_w6j477z8_1eee74a9d8,scraped_decoration,unknown,"[""none""]"
-lcw_w6j477z8_1eee74a9d8,scraped_hood,unknown,absent
 lcw_w6j477z8_1eee74a9d8,scraped_fabric,unknown,smooth
 lcw_w52053z8_48311e8c57,scraped_neckline,unknown,v
 lcw_w52053z8_48311e8c57,scraped_collar,unknown,collarless
@@ -2326,7 +2313,6 @@ lcw_w6p399z8_0c92f864af,scraped_neckline,high_neck,v
 lcw_w6p399z8_0c92f864af,scraped_collar,stand_collar,polo_collar
 lcw_w6p399z8_0c92f864af,scraped_pattern,unknown,solid
 lcw_w6p399z8_0c92f864af,scraped_decoration,unknown,"[""none""]"
-lcw_w6p399z8_0c92f864af,scraped_hood,unknown,absent
 lcw_w6p399z8_0c92f864af,scraped_fabric,unknown,smooth
 lcw_w53543z8_515833803e,scraped_collar,unknown,collarless
 lcw_w53543z8_515833803e,scraped_pattern,unknown,solid
@@ -2348,7 +2334,6 @@ lcw_w6ad37z8_2afca9a74f,scraped_decoration,unknown,"[""text""]"
 lcw_w53383z8_4067f5a323,scraped_collar,unknown,collarless
 lcw_w53383z8_4067f5a323,scraped_pattern,unknown,striped
 lcw_w53383z8_4067f5a323,scraped_decoration,unknown,"[""text""]"
-lcw_w53383z8_4067f5a323,scraped_hood,unknown,absent
 lcw_w53383z8_4067f5a323,scraped_fabric,unknown,smooth
 mango_37016014_305eeb8433,scraped_neckline,unknown,scoop_u
 mango_37016014_305eeb8433,scraped_collar,unknown,collarless

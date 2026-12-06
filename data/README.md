@@ -4,8 +4,8 @@
 | --- | ---: | ---: | ---: | ---: |
 | Ömer | 1.200 | 1.197 | 3 | 0 |
 | Bora | 1.200 | 1.200 | 0 | 0 |
-| Emir | 1.200 | 600 | 0 | 600 |
-| Toplam | 3.600 | 2.997 | 3 | 600 |
+| Emir | 1.200 | 1.198 | 2 | 0 |
+| Toplam | 3.600 | 3.595 | 5 | 0 |
 
 Her yeni 600'lük ek altı türden 100'er ürün içerir; kümülatif kişisel seçimlerde tür başına 200 ürün vardır.
 Bunlar kaynak seçim sınıflarıdır; doğru görsel etiketler sırf kotayı korumak için değiştirilmez.

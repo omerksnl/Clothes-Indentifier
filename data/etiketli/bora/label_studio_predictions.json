@@ -531004,8 +531004,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 45.0,
-              "y": 62.0
+              "x": 52.0,
+              "y": 56.0
             }
           },
           {
@@ -574991,7 +574991,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "absent"
               ]
             }
           },
