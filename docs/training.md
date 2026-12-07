@@ -108,6 +108,11 @@ Tam karşılaştırmada tüm modeller aynı test fotoğraflarında ölçülür; 
 API anahtarı yalnız `OPENAI_API_KEY` ortam değişkeninden okunur.
 Notebook'ta ücretli çalışma varsayılan kapalıdır; Run all API çağrısı yapmaz.
 
+Güncel API protokolü v2'dir. Tüm özellikler birlikte istenir; desen kumaşın
+yüzeyi olarak açıklanır ve `pattern=not_applicable` şemadan çıkarılır.
+V2 cache ve maliyet defteri `OUTPUT/api/v2/` altındadır; eski protokolün
+kayıtları ezilmez. Ana karşılaştırma yalnız düzeltilmiş 100'lük partiyi kullanır.
+
 Varsayılan seed 423; tekrarlar için 466 ve 2026 kullanılabilir. Split seed'i
 değiştirilmez. `run.json`, train/validation dağılımları, epoch geçmişi,
 checkpoint, ham tahminler ve metrikler çıktı klasöründe saklanır.

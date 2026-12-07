@@ -80,6 +80,10 @@ The fixed evaluation set has 300 validation and 300 test products: 50 of each
 garment type in each split. The initial training pool has 2,995 products;
 later 6k/9k runs preserve the same evaluation IDs. Paid API execution is off by default.
 
+The [first 3k experiment report](reports/experiments_3k_20261207/README.md) verifies
+all three 300-photo tests and compares all four approaches on the same 100 test
+photos, including GPT token usage and attribute-level failure analysis.
+
 Validation data will guide model and prompt selection. Final evaluation uses held-out photos with team AI peer-reviewed reference labels, recorded as `team_ai_reviewed`. The snapshot-bound review record is `data/etiketli/review_status.json`; original annotation provenance is retained. Metrics include per-attribute macro-F1 and accuracy, failure analysis, inference time, and computational requirements. Stochastic training runs report variability where feasible.
 
 The main full-image comparison will give both the classifier and VLM the same photos. Experiments using manually supplied test regions will be reported separately. Product descriptions and reference labels will not be given to the VLM during testing.

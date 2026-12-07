@@ -7,6 +7,20 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_v2_pattern_schema_and_normalization(self):
+        from src.training.api_evaluation import response_schema, normalize_response
+        from src.training.experiment_data import CATEGORIES, MULTILABEL
+        self.assertNotIn('not_applicable', response_schema()['properties']['pattern']['enum'])
+        self.assertIn('not_applicable', response_schema('v1')['properties']['pattern']['enum'])
+        value = {f: 'unknown' for f in CATEGORIES}
+        value.update({f: ['unknown'] for f in MULTILABEL})
+        value['colors'] = None
+        value['pattern'] = 'solid'
+        self.assertEqual(normalize_response(value)['categorical']['pattern'], CATEGORIES['pattern'].index('solid'))
+        value['pattern'] = 'not_applicable'
+        with self.assertRaises(ValueError):
+            normalize_response(value)
+
     def test_classical_feature_cache_reuses_images_and_preserves_order(self):
         import numpy as np
         from unittest.mock import patch
@@ -97,6 +111,13 @@ class ExperimentSafetyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             reserve_request(ledger, 'request-1', 0.4, 1)
         self.assertEqual(ledger['entries']['request-1']['state'], 'pending')
+
+    def test_auth_rejection_can_resume_without_repeating_unknown_requests(self):
+        ledger = {'entries': {'rejected': {'state': 'rejected', 'error_status': 401, 'charged_usd': 0., 'reserved_usd': .4}}}
+        reserve_request(ledger, 'rejected', .4, .5)
+        self.assertEqual(ledger['entries']['rejected']['previous_auth_rejections'], 1)
+        with self.assertRaises(ValueError):
+            reserve_request(ledger, 'rejected', .4, 1.)
 
 
 if __name__ == '__main__':
