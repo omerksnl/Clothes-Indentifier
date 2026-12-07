@@ -4,10 +4,10 @@
   "products": 1800,
   "photos": 1800,
   "selected_products": 1800,
-  "labeled_photos": 1200,
+  "labeled_photos": 1800,
   "excluded_photos": 0,
-  "pending_photos": 600,
-  "status": "pending_new600",
+  "pending_photos": 0,
+  "status": "needs_review",
   "class_counts": {
     "tshirt": 320,
     "shirt": 320,
@@ -21,12 +21,12 @@
     "men": 900
   },
   "labeled_class_counts": {
-    "tshirt": 199,
-    "shirt": 198,
-    "trousers": 200,
+    "tshirt": 319,
+    "shirt": 318,
+    "trousers": 320,
     "sweatpants": 200,
-    "sweater": 199,
-    "sweatshirt": 200,
+    "sweater": 319,
+    "sweatshirt": 320,
     "unknown": 4
   },
   "models": [
@@ -35,8 +35,8 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
-  "current_labels_sha256": "ad8f930352d3d834724af5653c9b5f7dfa099e89fb593dc78edeaf5e5eec6c2a",
-  "task_sha256": "5139ec8aec69897c7b6466669aae30ae67a725c5f8c0fb6c88b3b15a67fdca27",
+  "current_labels_sha256": "e76cc666bfd0426857e70131642fcc74f5a14cfc8b68b936e33e6ed134eb7cb1",
+  "task_sha256": "4904472df9968a735147baee5beccd9fe5c225f72579774d9e7821da32b4af8b",
   "new_rows_start": 1200,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/bora/selection.csv",
@@ -47,5 +47,6 @@
     "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
   ],
   "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693",
-  "current_round": "20261207"
+  "current_round": "20261207",
+  "ai_labels_20261207_sha256": "8aec944fb0f135603aed46737d3fdca9c82495515fc325ff387c42a052c1c238"
 }

@@ -1,0 +1,144 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6er89z8_2b3b3133d9,neckline_shape,round_crew,v,Visual check: open V-shaped neckline beneath attached leopard-print shawl collar.,bora_ai_review
+lcw_w6er89z8_2b3b3133d9,collar_shape,collarless,shawl_collar,"Visual check + title ('Şal Detaylı Tişört'): attached leopard-print shawl collar, not collarless.",bora_ai_review
+lcw_s6jt39z8_1dad9ddcad,fabric_appearance,unknown,smooth,Visual check: smooth cotton jersey t-shirt surface clearly visible.,bora_ai_review
+lcw_s6jt39z8_1dad9ddcad,decoration,"[""none""]","[""text""]",Visual check + title ('Nakışlı Tişört'): brown embroidered script text across chest.,bora_ai_review
+lcw_w6im52z8_32a7ebd439,decoration,"[""none""]","[""graphic_other""]",Visual check: red heart/emblem graphic patch visible on left chest.,bora_ai_review
+lcw_w6dr97z8_4f5dd0af7f,decoration,"[""graphic_other""]","[""text"",""graphic_other""]",Visual check: chest print includes green script text underneath the lemon graphic.,bora_ai_review
+lcw_s6la39z8_3a93937b9a,garment_type,sweatshirt,tshirt,"Visual check + source ('Bisiklet Yaka Baskılı Erkek Spor Tişört'): lightweight athletic long-sleeve jersey t-shirt, not sweatshirt.",bora_ai_review
+lcw_s6d728z8_bb6d479257,collar_shape,polo_collar,collarless,Visual check: target Manchester City V-neck jersey underneath open grey zip jacket is collarless.,bora_ai_review
+lcw_s6oc43z8_028492224c,decoration,"[""graphic_other""]","[""text"",""graphic_other""]",Visual check: chest print contains large 'Ibiza' script text alongside wave graphic.,bora_ai_review
+lcw_s6lf17z8_402dbfcdc8,color,"{""priority"":1,""rgb"":[241,241,241]} coords={""type"":""point"",""point"":[31,60]}","{""priority"":1,""rgb"":[230,229,227]} coords={""type"":""point"",""point"":[52.0,58.0]}","Visual check: C1 [31,60] landed on studio wall background left of side-slit t-shirt; moved onto ecru t-shirt fabric.",bora_ai_review
+lcw_w6en29z8_6f2e90708f,color,"{""priority"":1,""rgb"":[185,155,157]} coords={""type"":""point"",""point"":[50,36]}; {""priority"":2,""rgb"":[208,198,196]} coords={""type"":""point"",""point"":[50,39]}","{""priority"":1,""rgb"":[131,85,88]} coords={""type"":""point"",""point"":[43.5,36.2]}; {""priority"":2,""rgb"":[208,198,196]} coords={""type"":""point"",""point"":[50.0,39.0]}",Visual check: C1 and C2 both sampled light plaid lines and missed dominant burgundy check; moved C1 onto burgundy check.,bora_ai_review
+lcw_w54511z8_009ac75cca,collar_shape,not_visible,shirt_collar,Visual check: folded shirt collar clearly visible from the back view.,bora_ai_review
+lcw_w5br33z8_409c1a0d13,collar_shape,not_visible,shirt_collar,Visual check: folded shirt collar clearly visible from the back view.,bora_ai_review
+mango_37051376_2e62d9b39f,fabric_appearance,denim,smooth,"Visual check + source ('Orta bel düz kesim bambula pantolon'): lightweight woven cotton bambula trousers, not denim.",bora_ai_review
+lcw_w6ji45z8_4dfcebd484,pleats,absent,present,Visual check: deep open front pleats clearly visible below waistband on balloon crepe trousers.,bora_ai_review
+lcw_w6is38z8_53c81ed506,pleats,present,absent,"Visual check + guide rule: slim flat-front trousers have stitched waist darts and pressed crease, not front pleats.",bora_ai_review
+mango_37037900_b2c121c30c,fabric_appearance,denim,corduroy,"Visual check + source ('Regular kesim fitilli kadife pantolon'): visible vertical corduroy wales, not denim.",bora_ai_review
+mango_37067884_386c443c3f,fabric_appearance,denim,smooth,"Visual check + source ('Slim fit flanel pantolon'): smooth tailored navy flannel trousers with slant pockets, not denim.",bora_ai_review
+mango_37071330_417983975a,fabric_appearance,denim,smooth,"Visual check + source ('Slim fit %100 keten pantolon'): smooth 100% linen tailored trousers, not denim.",bora_ai_review
+mango_37071330_417983975a,pleats,absent,present,Visual check: sewn open front pleats clearly visible below waistband.,bora_ai_review
+lcw_w6b444z8_24d08ed0f8,color,"{""priority"":1,""rgb"":[3,2,7]} coords={""type"":""point"",""point"":[47.0,70.0]}","{""priority"":1,""rgb"":[2,2,4]} coords={""type"":""point"",""point"":[41.5,74.0]}","Visual check: C1 [47.0,70.0] landed on hanging sleeve of shirt tied around waist; moved onto black denim jeans right thigh.",bora_ai_review
+mango_87024093_15f4d8a5b3,garment_type,tshirt,sweater,"Visual check + source ('Kısa kollu oversize kazak'): fine-knit short/elbow-sleeve pullover sweater, not tshirt.",bora_ai_review
+mango_87024093_15f4d8a5b3,fabric_appearance,smooth,knitted,Visual check: fine knitted sweater construction with ribbed cuffs and hem.,bora_ai_review
+mango_37051384_37e04b6968,garment_type,tshirt,sweater,"Visual check + source ('Çizgili rib kazak'): ribbed knit polo sweater belongs to sweater, not tshirt.",bora_ai_review
+mango_37009141_787f2ac02a,garment_type,tshirt,sweater,"Visual check + source ('Kısa kollu kazak'): fine-knit mock-neck short-sleeve sweater, not tshirt.",bora_ai_review
+mango_37009141_787f2ac02a,fabric_appearance,smooth,knitted,Visual check: fine knitted sweater texture with ribbed mock-neck collar and cuffs.,bora_ai_review
+mango_37034071_26c535a3b2,garment_type,tshirt,sweater,"Visual check + source ('Polo yaka çizgili kazak'): knitted polo sweater belongs to sweater, not tshirt.",bora_ai_review
+mango_67058651_e1b81f3efb,garment_type,tshirt,sweater,"Visual check + source ('Kroşe polo yaka kazak'): open-knit crochet polo sweater belongs to sweater, not tshirt.",bora_ai_review
+lcw_w6r794z8_250c0bbf5a,garment_type,tshirt,sweater,"Visual check + source ('Bisiklet Yaka Kadın Triko Kazak'): diamond-knit short-sleeve triko sweater, not tshirt.",bora_ai_review
+lcw_w6n023z8_1b186065f6,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v958z8_03921f69e0,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6fc10z8_6f8979a7bf,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jn29z8_959792a505,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6fb12z8_006edffe52,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s6j204z8_039444d161,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jy08z8_4646d8afd3,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jg60z8_8caa17f66b,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6ji62z8_4f6f2364b1,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6gs92z8_64f3966fb8,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6gc94z8_02dd1b578e,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w4la49z8_686c47e16d,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6f645z8_3731b1ba9a,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jb06z8_2ae198b642,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6iy73z8_001d11636c,garment_type,tshirt,sweater,"Visual check + source ('Polo Yaka Baklava Desenli Erkek Kazak'): diamond-knit short-sleeve polo sweater, not tshirt.",bora_ai_review
+lcw_w6iy73z8_001d11636c,fabric_appearance,smooth,knitted,Visual check: visible diamond-patterned knitted texture on sweater body.,bora_ai_review
+lcw_w6iy73z8_001d11636c,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6km40z8_269b71b2e8,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v403z8_3aaffc88f7,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w60924z8_105d59b974,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6i485z8_7ddecb6283,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5ly77z8_66186cbfd6,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s63700z8_94244ce72a,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6s209z8_24ddcf075d,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w52989z8_4f0631e520,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6i289z8_72daa58d35,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6s845z8_0ef754173c,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6bo84z8_319e76024d,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w7i744z8_8a58409cd8,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6ei83z8_4ca075a5c7,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5o842z8_654dbaa2f5,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v285z8_886891ff0e,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w63051z8_4429ea4263,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5kn38z8_617bceaa77,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w7i773z8_700c2aa14f,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s7hn70z8_7dbd506fcb,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v248z8_320226a34d,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6a985z8_1f59dcb5c5,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s65480z8_2008fac46b,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5lm54z8_3fb5d9a728,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v237z8_87c5bbccba,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5lm55z8_11cc81dd4e,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6v225z8_5919fc8aa5,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5m884z8_0e132326b0,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6i481z8_65e60f5b82,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6s212z8_392864dda4,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hn69z8_137935bd80,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hs40z8_1853ecf31a,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s7s802z8_2ca5b2b37b,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jt00z8_1885f97538,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6kq04z8_05e213c458,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6y769z8_38ba57aed9,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6cv31z8_1a8f50d970,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6gd03z8_08f31d39f0,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hk73z8_05d5ed2544,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hk70z8_5364e81ea1,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6iy11z8_30022b48c5,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hs38z8_9467ac3a79,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6kb03z8_6160d61785,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hk53z8_164dfda8aa,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hp78z8_2e8fae6ea1,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6if70z8_102ac1a8ea,neckline_shape,not_visible,round_crew,Visual check: target navy sweatshirt tunic has a visible round crew neckline worn over a separate white collared shirt.,bora_ai_review
+lcw_w6if70z8_102ac1a8ea,collar_shape,shirt_collar,collarless,"Visual check: shirt collar belongs to the separate white inner shirt layer, while target sweatshirt tunic is collarless.",bora_ai_review
+lcw_w6if70z8_102ac1a8ea,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6if70z8_102ac1a8ea,color,"{""priority"":1,""rgb"":[32,31,47]} coords={""type"":""point"",""point"":[51,50]}; {""priority"":2,""rgb"":[219,219,231]} coords={""type"":""point"",""point"":[54,85]}","{""priority"":1,""rgb"":[32,31,47]} coords={""type"":""point"",""point"":[51.0,50.0]}","Visual check + guide rule: removed C2 [54,85] sampled from separate white inner shirt hem underneath navy sweatshirt.",bora_ai_review
+lcw_w6ip86z8_1dafe20708,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6ce55z8_406b017249,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s7s843z8_80be289e63,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6eb44z8_110caf2cf4,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6im26z8_4de400248c,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6q269z8_0cc35e8f11,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jo42z8_4df0d81768,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6bk34z8_1df4be0566,color,"{""priority"":1,""rgb"":[34,32,45]} coords={""type"":""point"",""point"":[50,55]}; {""priority"":2,""rgb"":[233,232,230]} coords={""type"":""point"",""point"":[53,19]}","{""priority"":1,""rgb"":[34,32,45]} coords={""type"":""point"",""point"":[50.0,55.0]}; {""priority"":2,""rgb"":[232,231,226]} coords={""type"":""point"",""point"":[42.0,22.0]}","Visual check: C2 [53,19] landed on background wall above collar opening; moved onto white polo collar flap.",bora_ai_review
+lcw_w6hj97z8_19858a4d98,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6he95z8_0b7f1d998d,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6h505z8_29f057cc6f,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6ky30z8_10662d8cc2,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6js49z8_4001e6f14f,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6go10z8_6950a61312,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6hi57z8_5a2904e25b,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6kn63z8_26fcb13152,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6p495z8_450aa3fdb7,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jm34z8_065d365aaa,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6cb42z8_2cef39f315,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6eh11z8_1f23547473,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5ab05z8_91da612969,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5ab82z8_53f6398bc9,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6i846z8_36092c9c31,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6lm56z8_327428d088,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6y328z8_009a9f7354,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6l016z8_26c6fdc589,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6dm27z8_407dbf4102,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5ol59z8_88a911253c,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6k873z8_1b835de291,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6cl09z8_10d91f53ad,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6if34z8_510484f062,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6k874z8_30bf038f79,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5ev13z8_2f6d96e641,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6t049z8_05f7f57562,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6p389z8_7c6fa952c4,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6k872z8_0444b3e9ef,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6kh54z8_1505105ac4,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6cs75z8_90e213e4e8,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6eo85z8_497c8900d0,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jy56z8_10693794a6,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_s5lv18z8_029709a443,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6jg11z8_46bca0d624,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6cm29z8_0232710aa2,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w65322z8_2af888f327,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w7pf52z8_21fef46bf3,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6eu68z8_790965367b,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6id91z8_3d48a68a3f,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w5lv57z8_622e26eb36,hood,absent,not_visible,Visual check + guide rule: front model shot does not prove absence of a rear hood; aligned to not_visible across dataset.,bora_ai_review
+lcw_w6s562z8_2c011d8c87,color,"{""priority"":1,""rgb"":[196,192,189]} coords={""type"":""point"",""point"":[29,64]}; {""priority"":2,""rgb"":[160,1,31]} coords={""type"":""point"",""point"":[60,82]}","{""priority"":1,""rgb"":[196,192,189]} coords={""type"":""point"",""point"":[29.0,64.0]}","Visual check + guide rule: removed C2 [60,82] sampled from separate red inner t-shirt hem below white hoodie.",bora_ai_review

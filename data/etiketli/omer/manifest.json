@@ -21,20 +21,20 @@
     "men": 900
   },
   "labeled_class_counts": {
-    "tshirt": 331,
+    "tshirt": 325,
     "shirt": 310,
-    "sweater": 310,
+    "sweater": 317,
     "unknown": 8,
     "trousers": 319,
     "sweatpants": 199,
-    "sweatshirt": 317
+    "sweatshirt": 316
   },
   "models": [
     "codex-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
-  "current_labels_sha256": "15e57d8e1774ce6f10bfb618434e9ec44d86cb4ebec7d4f89691a41f87767095",
+  "current_labels_sha256": "13fd73f50833740bb30ba5cf810117fa41affff382ef28e13cd300af4d67c83e",
   "task_sha256": "79aae1aa32e33ef3312dfc694c855f63a2b690cfe2fbba19f19fb5fc26cda6b3",
   "new_rows_start": 1200,
   "new_rows_count": 600,

@@ -21287,8 +21287,8 @@ lcw_s6j411z8_379612cd3f,waist_closure,not_applicable,null,needs_review,lcw,lcw_s
 lcw_s6j411z8_379612cd3f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6j411z8,omer,ai,codex-direct-visual,
 lcw_s6j411z8_379612cd3f,color,"{""priority"":1,""rgb"":[228,226,239]}","{""type"":""point"",""point"":[33,33]}",needs_review,lcw,lcw_s6j411z8,omer,ai,codex-direct-visual,
 lcw_w6er89z8_2b3b3133d9,garment_type,tshirt,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
-lcw_w6er89z8_2b3b3133d9,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
-lcw_w6er89z8_2b3b3133d9,collar_shape,collarless,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
+lcw_w6er89z8_2b3b3133d9,neckline_shape,v,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,bora_ai_review
+lcw_w6er89z8_2b3b3133d9,collar_shape,shawl_collar,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6er89z8_2b3b3133d9,sleeve_length,short,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
 lcw_w6er89z8_2b3b3133d9,pattern,solid,null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
 lcw_w6er89z8_2b3b3133d9,decoration,"[""none""]",null,needs_review,lcw,lcw_w6er89z8,omer,ai,codex-direct-visual,
@@ -21377,10 +21377,10 @@ lcw_s6jt39z8_1dad9ddcad,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6jt
 lcw_s6jt39z8_1dad9ddcad,collar_shape,collarless,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
 lcw_s6jt39z8_1dad9ddcad,sleeve_length,short,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
 lcw_s6jt39z8_1dad9ddcad,pattern,solid,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
-lcw_s6jt39z8_1dad9ddcad,decoration,"[""none""]",null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
+lcw_s6jt39z8_1dad9ddcad,decoration,"[""text""]",null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6jt39z8_1dad9ddcad,hood,not_visible,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
 lcw_s6jt39z8_1dad9ddcad,fit,loose,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
-lcw_s6jt39z8_1dad9ddcad,fabric_appearance,unknown,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
+lcw_s6jt39z8_1dad9ddcad,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6jt39z8_1dad9ddcad,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
 lcw_s6jt39z8_1dad9ddcad,image_view,front,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
 lcw_s6jt39z8_1dad9ddcad,presentation,model,null,needs_review,lcw,lcw_s6jt39z8,omer,ai,codex-direct-visual,
@@ -21649,7 +21649,7 @@ lcw_w6im52z8_32a7ebd439,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6im
 lcw_w6im52z8_32a7ebd439,collar_shape,collarless,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
 lcw_w6im52z8_32a7ebd439,sleeve_length,long,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
 lcw_w6im52z8_32a7ebd439,pattern,striped,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
-lcw_w6im52z8_32a7ebd439,decoration,"[""none""]",null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
+lcw_w6im52z8_32a7ebd439,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6im52z8_32a7ebd439,hood,not_visible,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
 lcw_w6im52z8_32a7ebd439,fit,oversized,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
 lcw_w6im52z8_32a7ebd439,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6im52z8,omer,ai,codex-direct-visual,
@@ -21667,7 +21667,7 @@ lcw_w6dr97z8_4f5dd0af7f,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6dr
 lcw_w6dr97z8_4f5dd0af7f,collar_shape,collarless,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
 lcw_w6dr97z8_4f5dd0af7f,sleeve_length,short,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
 lcw_w6dr97z8_4f5dd0af7f,pattern,solid,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
-lcw_w6dr97z8_4f5dd0af7f,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
+lcw_w6dr97z8_4f5dd0af7f,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6dr97z8_4f5dd0af7f,hood,not_visible,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
 lcw_w6dr97z8_4f5dd0af7f,fit,oversized,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
 lcw_w6dr97z8_4f5dd0af7f,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6dr97z8,omer,ai,codex-direct-visual,
@@ -21971,7 +21971,7 @@ lcw_w6ck59z8_21e9fe476b,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6ck59z8_21e9fe476b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 85}, {""fiber"": ""polyester"", ""percent"": 15}]",null,needs_review,lcw,lcw_w6ck59z8,omer,ai,codex-direct-visual,
 lcw_w6ck59z8_21e9fe476b,color,"{""priority"":1,""rgb"":[190,185,182]}","{""type"":""point"",""point"":[50,51]}",needs_review,lcw,lcw_w6ck59z8,omer,ai,codex-direct-visual,
 lcw_w6ck59z8_21e9fe476b,color,"{""priority"":2,""rgb"":[64,68,79]}","{""type"":""point"",""point"":[51,53]}",needs_review,lcw,lcw_w6ck59z8,omer,ai,codex-direct-visual,
-lcw_s6la39z8_3a93937b9a,garment_type,sweatshirt,null,needs_review,lcw,lcw_s6la39z8,omer,ai,codex-direct-visual,
+lcw_s6la39z8_3a93937b9a,garment_type,tshirt,null,needs_review,lcw,lcw_s6la39z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6la39z8_3a93937b9a,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6la39z8,omer,ai,codex-direct-visual,
 lcw_s6la39z8_3a93937b9a,collar_shape,collarless,null,needs_review,lcw,lcw_s6la39z8,omer,ai,codex-direct-visual,
 lcw_s6la39z8_3a93937b9a,sleeve_length,long,null,needs_review,lcw,lcw_s6la39z8,omer,ai,codex-direct-visual,
@@ -22264,7 +22264,7 @@ lcw_s6f151z8_947a1f20c4,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_s6f151z8_947a1f20c4,color,"{""priority"":1,""rgb"":[19,19,19]}","{""type"":""point"",""point"":[53,62]}",needs_review,lcw,lcw_s6f151z8,omer,ai,codex-direct-visual,
 lcw_s6d728z8_bb6d479257,garment_type,tshirt,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
 lcw_s6d728z8_bb6d479257,neckline_shape,v,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
-lcw_s6d728z8_bb6d479257,collar_shape,polo_collar,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
+lcw_s6d728z8_bb6d479257,collar_shape,collarless,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6d728z8_bb6d479257,sleeve_length,not_visible,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
 lcw_s6d728z8_bb6d479257,pattern,striped,null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
 lcw_s6d728z8_bb6d479257,decoration,"[""logo""]",null,needs_review,lcw,lcw_s6d728z8,omer,ai,codex-direct-visual,
@@ -22370,7 +22370,7 @@ lcw_s6oc43z8_028492224c,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6oc
 lcw_s6oc43z8_028492224c,collar_shape,collarless,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
 lcw_s6oc43z8_028492224c,sleeve_length,sleeveless,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
 lcw_s6oc43z8_028492224c,pattern,solid,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
-lcw_s6oc43z8_028492224c,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
+lcw_s6oc43z8_028492224c,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6oc43z8_028492224c,hood,not_visible,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
 lcw_s6oc43z8_028492224c,fit,regular,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
 lcw_s6oc43z8_028492224c,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6oc43z8,omer,ai,codex-direct-visual,
@@ -22551,7 +22551,7 @@ lcw_s6lf17z8_402dbfcdc8,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6lf17z8_402dbfcdc8,pleats,not_applicable,null,needs_review,lcw,lcw_s6lf17z8,omer,ai,codex-direct-visual,
 lcw_s6lf17z8_402dbfcdc8,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6lf17z8,omer,ai,codex-direct-visual,
 lcw_s6lf17z8_402dbfcdc8,material_composition,"[{""fiber"": ""cotton"", ""percent"": 52}, {""fiber"": ""polyester"", ""percent"": 48}]",null,needs_review,lcw,lcw_s6lf17z8,omer,ai,codex-direct-visual,
-lcw_s6lf17z8_402dbfcdc8,color,"{""priority"":1,""rgb"":[241,241,241]}","{""type"":""point"",""point"":[31,60]}",needs_review,lcw,lcw_s6lf17z8,omer,ai,codex-direct-visual,
+lcw_s6lf17z8_402dbfcdc8,color,"{""priority"":1,""rgb"":[230,229,227]}","{""type"":""point"",""point"":[52.0,58.0]}",needs_review,lcw,lcw_s6lf17z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6cc09z8_4cae0b3ab0,garment_type,tshirt,null,needs_review,lcw,lcw_s6cc09z8,omer,ai,codex-direct-visual,
 lcw_s6cc09z8_4cae0b3ab0,neckline_shape,not_visible,null,needs_review,lcw,lcw_s6cc09z8,omer,ai,codex-direct-visual,
 lcw_s6cc09z8_4cae0b3ab0,collar_shape,collarless,null,needs_review,lcw,lcw_s6cc09z8,omer,ai,codex-direct-visual,
@@ -23320,8 +23320,8 @@ lcw_w6en29z8_6f2e90708f,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6en29z8_6f2e90708f,pleats,not_applicable,null,needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,
 lcw_w6en29z8_6f2e90708f,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,
 lcw_w6en29z8_6f2e90708f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,
-lcw_w6en29z8_6f2e90708f,color,"{""priority"":1,""rgb"":[185,155,157]}","{""type"":""point"",""point"":[50,36]}",needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,
-lcw_w6en29z8_6f2e90708f,color,"{""priority"":2,""rgb"":[208,198,196]}","{""type"":""point"",""point"":[50,39]}",needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,
+lcw_w6en29z8_6f2e90708f,color,"{""priority"":1,""rgb"":[131,85,88]}","{""type"":""point"",""point"":[43.5,36.2]}",needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,bora_ai_review
+lcw_w6en29z8_6f2e90708f,color,"{""priority"":2,""rgb"":[208,198,196]}","{""type"":""point"",""point"":[50.0,39.0]}",needs_review,lcw,lcw_w6en29z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5de50z8_3eab0194a9,garment_type,shirt,null,needs_review,lcw,lcw_w5de50z8,omer,ai,codex-direct-visual,
 lcw_w5de50z8_3eab0194a9,neckline_shape,v,null,needs_review,lcw,lcw_w5de50z8,omer,ai,codex-direct-visual,
 lcw_w5de50z8_3eab0194a9,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w5de50z8,omer,ai,codex-direct-visual,
@@ -24434,7 +24434,7 @@ lcw_w6go59z8_285e21bfec,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_w6go59z8_285e21bfec,color,"{""priority"":1,""rgb"":[161,147,138]}","{""type"":""point"",""point"":[45,60]}",needs_review,lcw,lcw_w6go59z8,omer,ai,codex-direct-visual,
 lcw_w54511z8_009ac75cca,garment_type,shirt,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
 lcw_w54511z8_009ac75cca,neckline_shape,not_visible,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
-lcw_w54511z8_009ac75cca,collar_shape,not_visible,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
+lcw_w54511z8_009ac75cca,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w54511z8_009ac75cca,sleeve_length,long,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
 lcw_w54511z8_009ac75cca,pattern,striped,null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
 lcw_w54511z8_009ac75cca,decoration,"[""none""]",null,needs_review,lcw,lcw_w54511z8,omer,ai,codex-direct-visual,
@@ -24469,7 +24469,7 @@ lcw_s6r321z8_1149abf2e6,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_s6r321z8_1149abf2e6,color,"{""priority"":1,""rgb"":[49,53,65]}","{""type"":""point"",""point"":[47.0,38.0]}",needs_review,lcw,lcw_s6r321z8,omer,ai,codex-direct-visual,
 lcw_w5br33z8_409c1a0d13,garment_type,shirt,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
 lcw_w5br33z8_409c1a0d13,neckline_shape,not_visible,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
-lcw_w5br33z8_409c1a0d13,collar_shape,not_visible,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
+lcw_w5br33z8_409c1a0d13,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5br33z8_409c1a0d13,sleeve_length,long,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
 lcw_w5br33z8_409c1a0d13,pattern,solid,null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
 lcw_w5br33z8_409c1a0d13,decoration,"[""none""]",null,needs_review,lcw,lcw_w5br33z8,omer,ai,codex-direct-visual,
@@ -25010,7 +25010,7 @@ mango_37051376_2e62d9b39f,pattern,solid,null,needs_review,mango,mango_37051376,o
 mango_37051376_2e62d9b39f,decoration,"[""none""]",null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
 mango_37051376_2e62d9b39f,hood,not_applicable,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
 mango_37051376_2e62d9b39f,fit,unknown,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
-mango_37051376_2e62d9b39f,fabric_appearance,denim,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
+mango_37051376_2e62d9b39f,fabric_appearance,smooth,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,bora_ai_review
 mango_37051376_2e62d9b39f,leg_shape,wide,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
 mango_37051376_2e62d9b39f,image_view,front,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
 mango_37051376_2e62d9b39f,presentation,model,null,needs_review,mango,mango_37051376,omer,ai,codex-direct-visual,
@@ -25545,7 +25545,7 @@ lcw_w6ji45z8_4dfcebd484,leg_shape,tapered,null,needs_review,lcw,lcw_w6ji45z8,ome
 lcw_w6ji45z8_4dfcebd484,image_view,front,null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
 lcw_w6ji45z8_4dfcebd484,presentation,model,null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
 lcw_w6ji45z8_4dfcebd484,trouser_length,cropped,null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
-lcw_w6ji45z8_4dfcebd484,pleats,absent,null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
+lcw_w6ji45z8_4dfcebd484,pleats,present,null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ji45z8_4dfcebd484,waist_closure,"[""button_zip""]",null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
 lcw_w6ji45z8_4dfcebd484,material_composition,"[{""fiber"": ""polyester"", ""percent"": 76}, {""fiber"": ""viscose"", ""percent"": 17}, {""fiber"": ""elastane"", ""percent"": 7}]",null,needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
 lcw_w6ji45z8_4dfcebd484,color,"{""priority"":1,""rgb"":[158,129,111]}","{""type"":""point"",""point"":[40.0,51.0]}",needs_review,lcw,lcw_w6ji45z8,omer,ai,codex-direct-visual,
@@ -25834,7 +25834,7 @@ lcw_w6is38z8_53c81ed506,leg_shape,not_visible,null,needs_review,lcw,lcw_w6is38z8
 lcw_w6is38z8_53c81ed506,image_view,front,null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
 lcw_w6is38z8_53c81ed506,presentation,model,null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
 lcw_w6is38z8_53c81ed506,trouser_length,not_visible,null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
-lcw_w6is38z8_53c81ed506,pleats,present,null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
+lcw_w6is38z8_53c81ed506,pleats,absent,null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6is38z8_53c81ed506,waist_closure,"[""button_zip""]",null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
 lcw_w6is38z8_53c81ed506,material_composition,"[{""fiber"": ""polyester"", ""percent"": 72}, {""fiber"": ""viscose"", ""percent"": 22}, {""fiber"": ""elastane"", ""percent"": 6}]",null,needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
 lcw_w6is38z8_53c81ed506,color,"{""priority"":1,""rgb"":[21,19,24]}","{""type"":""point"",""point"":[35.0,65.0]}",needs_review,lcw,lcw_w6is38z8,omer,ai,codex-direct-visual,
@@ -26016,7 +26016,7 @@ mango_37037900_b2c121c30c,pattern,solid,null,needs_review,mango,mango_37037900,o
 mango_37037900_b2c121c30c,decoration,"[""none""]",null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
 mango_37037900_b2c121c30c,hood,not_applicable,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
 mango_37037900_b2c121c30c,fit,regular,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
-mango_37037900_b2c121c30c,fabric_appearance,denim,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
+mango_37037900_b2c121c30c,fabric_appearance,corduroy,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,bora_ai_review
 mango_37037900_b2c121c30c,leg_shape,straight,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
 mango_37037900_b2c121c30c,image_view,front,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
 mango_37037900_b2c121c30c,presentation,model,null,needs_review,mango,mango_37037900,omer,ai,codex-direct-visual,
@@ -26101,7 +26101,7 @@ mango_37067884_386c443c3f,pattern,solid,null,needs_review,mango,mango_37067884,o
 mango_37067884_386c443c3f,decoration,"[""none""]",null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
 mango_37067884_386c443c3f,hood,not_applicable,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
 mango_37067884_386c443c3f,fit,slim,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
-mango_37067884_386c443c3f,fabric_appearance,denim,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
+mango_37067884_386c443c3f,fabric_appearance,smooth,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,bora_ai_review
 mango_37067884_386c443c3f,leg_shape,straight,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
 mango_37067884_386c443c3f,image_view,front,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
 mango_37067884_386c443c3f,presentation,model,null,needs_review,mango,mango_37067884,omer,ai,codex-direct-visual,
@@ -26152,12 +26152,12 @@ mango_37071330_417983975a,pattern,solid,null,needs_review,mango,mango_37071330,o
 mango_37071330_417983975a,decoration,"[""none""]",null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,hood,not_applicable,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,fit,slim,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
-mango_37071330_417983975a,fabric_appearance,denim,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
+mango_37071330_417983975a,fabric_appearance,smooth,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,bora_ai_review
 mango_37071330_417983975a,leg_shape,straight,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,image_view,front,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,presentation,product_only,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,trouser_length,full_length,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
-mango_37071330_417983975a,pleats,absent,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
+mango_37071330_417983975a,pleats,present,null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,bora_ai_review
 mango_37071330_417983975a,waist_closure,"[""button_zip""]",null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,material_composition,"[{""fiber"": ""linen"", ""percent"": 100}]",null,needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
 mango_37071330_417983975a,color,"{""priority"":1,""rgb"":[222,213,206]}","{""type"":""point"",""point"":[40.0,55.0]}",needs_review,mango,mango_37071330,omer,ai,codex-direct-visual,
@@ -26653,7 +26653,7 @@ lcw_w6b444z8_24d08ed0f8,trouser_length,full_length,null,needs_review,lcw,lcw_w6b
 lcw_w6b444z8_24d08ed0f8,pleats,not_visible,null,needs_review,lcw,lcw_w6b444z8,omer,ai,codex-direct-visual,
 lcw_w6b444z8_24d08ed0f8,waist_closure,not_visible,null,needs_review,lcw,lcw_w6b444z8,omer,ai,codex-direct-visual,
 lcw_w6b444z8_24d08ed0f8,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6b444z8,omer,ai,codex-direct-visual,
-lcw_w6b444z8_24d08ed0f8,color,"{""priority"":1,""rgb"":[3,2,7]}","{""type"":""point"",""point"":[47.0,70.0]}",needs_review,lcw,lcw_w6b444z8,omer,ai,codex-direct-visual,
+lcw_w6b444z8_24d08ed0f8,color,"{""priority"":1,""rgb"":[2,2,4]}","{""type"":""point"",""point"":[41.5,74.0]}",needs_review,lcw,lcw_w6b444z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5bc34z8_0033cb8f06,garment_type,trousers,null,needs_review,lcw,lcw_w5bc34z8,omer,ai,codex-direct-visual,
 lcw_w5bc34z8_0033cb8f06,neckline_shape,not_applicable,null,needs_review,lcw,lcw_w5bc34z8,omer,ai,codex-direct-visual,
 lcw_w5bc34z8_0033cb8f06,collar_shape,not_applicable,null,needs_review,lcw,lcw_w5bc34z8,omer,ai,codex-direct-visual,
@@ -26994,7 +26994,7 @@ mango_37009129_187d48bed8,pleats,not_applicable,null,needs_review,mango,mango_37
 mango_37009129_187d48bed8,waist_closure,not_applicable,null,needs_review,mango,mango_37009129,omer,ai,codex-direct-visual,
 mango_37009129_187d48bed8,material_composition,unknown,null,needs_review,mango,mango_37009129,omer,ai,codex-direct-visual,
 mango_37009129_187d48bed8,color,"{""priority"":1,""rgb"":[185,194,209]}","{""type"":""point"",""point"":[50.0,33.0]}",needs_review,mango,mango_37009129,omer,ai,codex-direct-visual,
-mango_87024093_15f4d8a5b3,garment_type,tshirt,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
+mango_87024093_15f4d8a5b3,garment_type,sweater,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,bora_ai_review
 mango_87024093_15f4d8a5b3,neckline_shape,round_crew,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,collar_shape,collarless,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,sleeve_length,elbow,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
@@ -27002,7 +27002,7 @@ mango_87024093_15f4d8a5b3,pattern,solid,null,needs_review,mango,mango_87024093,o
 mango_87024093_15f4d8a5b3,decoration,"[""none""]",null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,hood,absent,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,fit,oversized,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
-mango_87024093_15f4d8a5b3,fabric_appearance,smooth,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
+mango_87024093_15f4d8a5b3,fabric_appearance,knitted,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,bora_ai_review
 mango_87024093_15f4d8a5b3,leg_shape,not_applicable,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,image_view,front,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
 mango_87024093_15f4d8a5b3,presentation,product_only,null,needs_review,mango,mango_87024093,omer,ai,codex-direct-visual,
@@ -27079,7 +27079,7 @@ mango_87068643_96789ee225,pleats,not_applicable,null,needs_review,mango,mango_87
 mango_87068643_96789ee225,waist_closure,not_applicable,null,needs_review,mango,mango_87068643,omer,ai,codex-direct-visual,
 mango_87068643_96789ee225,material_composition,"[{""fiber"": ""polyester"", ""percent"": 100}]",null,needs_review,mango,mango_87068643,omer,ai,codex-direct-visual,
 mango_87068643_96789ee225,color,"{""priority"":1,""rgb"":[49,88,147]}","{""type"":""point"",""point"":[45.0,40.0]}",needs_review,mango,mango_87068643,omer,ai,codex-direct-visual,
-mango_37051384_37e04b6968,garment_type,tshirt,null,needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
+mango_37051384_37e04b6968,garment_type,sweater,null,needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,bora_ai_review
 mango_37051384_37e04b6968,neckline_shape,v,null,needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
 mango_37051384_37e04b6968,collar_shape,polo_collar,null,needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
 mango_37051384_37e04b6968,sleeve_length,short,null,needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
@@ -27098,7 +27098,7 @@ mango_37051384_37e04b6968,material_composition,"[{""fiber"": ""viscose"", ""perc
 mango_37051384_37e04b6968,color,"{""priority"":1,""rgb"":[85,56,50]}","{""type"":""point"",""point"":[44,31]}",needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
 mango_37051384_37e04b6968,color,"{""priority"":2,""rgb"":[235,226,161]}","{""type"":""point"",""point"":[44,41]}",needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
 mango_37051384_37e04b6968,color,"{""priority"":3,""rgb"":[133,190,235]}","{""type"":""point"",""point"":[44,36.7]}",needs_review,mango,mango_37051384,omer,ai,codex-direct-visual,
-mango_37009141_787f2ac02a,garment_type,tshirt,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
+mango_37009141_787f2ac02a,garment_type,sweater,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,bora_ai_review
 mango_37009141_787f2ac02a,neckline_shape,high_neck,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,collar_shape,mock_neck,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,sleeve_length,short,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
@@ -27106,7 +27106,7 @@ mango_37009141_787f2ac02a,pattern,solid,null,needs_review,mango,mango_37009141,o
 mango_37009141_787f2ac02a,decoration,"[""none""]",null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,hood,not_visible,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,fit,unknown,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
-mango_37009141_787f2ac02a,fabric_appearance,smooth,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
+mango_37009141_787f2ac02a,fabric_appearance,knitted,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,bora_ai_review
 mango_37009141_787f2ac02a,leg_shape,not_applicable,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,image_view,front,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
 mango_37009141_787f2ac02a,presentation,model,null,needs_review,mango,mango_37009141,omer,ai,codex-direct-visual,
@@ -27166,7 +27166,7 @@ mango_17071196_02a424741b,pleats,not_applicable,null,needs_review,mango,mango_17
 mango_17071196_02a424741b,waist_closure,not_applicable,null,needs_review,mango,mango_17071196,omer,ai,codex-direct-visual,
 mango_17071196_02a424741b,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,mango,mango_17071196,omer,ai,codex-direct-visual,
 mango_17071196_02a424741b,color,"{""priority"":1,""rgb"":[34,23,19]}","{""type"":""point"",""point"":[45.0,40.0]}",needs_review,mango,mango_17071196,omer,ai,codex-direct-visual,
-mango_37034071_26c535a3b2,garment_type,tshirt,null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
+mango_37034071_26c535a3b2,garment_type,sweater,null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,bora_ai_review
 mango_37034071_26c535a3b2,neckline_shape,other,null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
 mango_37034071_26c535a3b2,collar_shape,polo_collar,null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
 mango_37034071_26c535a3b2,sleeve_length,short,null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
@@ -27184,7 +27184,7 @@ mango_37034071_26c535a3b2,waist_closure,not_applicable,null,needs_review,mango,m
 mango_37034071_26c535a3b2,material_composition,"[{""fiber"": ""polyester"", ""percent"": 28}, {""fiber"": ""viscose"", ""percent"": 50}, {""fiber"": ""polyamide"", ""percent"": 22}]",null,needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
 mango_37034071_26c535a3b2,color,"{""priority"":1,""rgb"":[21,23,35]}","{""type"":""point"",""point"":[45,40]}",needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
 mango_37034071_26c535a3b2,color,"{""priority"":2,""rgb"":[193,194,215]}","{""type"":""point"",""point"":[44,15.5]}",needs_review,mango,mango_37034071,omer,ai,codex-direct-visual,
-mango_67058651_e1b81f3efb,garment_type,tshirt,null,needs_review,mango,mango_67058651,omer,ai,codex-direct-visual,
+mango_67058651_e1b81f3efb,garment_type,sweater,null,needs_review,mango,mango_67058651,omer,ai,codex-direct-visual,bora_ai_review
 mango_67058651_e1b81f3efb,neckline_shape,v,null,needs_review,mango,mango_67058651,omer,ai,codex-direct-visual,
 mango_67058651_e1b81f3efb,collar_shape,polo_collar,null,needs_review,mango,mango_67058651,omer,ai,codex-direct-visual,
 mango_67058651_e1b81f3efb,sleeve_length,short,null,needs_review,mango,mango_67058651,omer,ai,codex-direct-visual,
@@ -27492,7 +27492,7 @@ lcw_w6n260z8_30ee88c893,pleats,not_applicable,null,needs_review,lcw,lcw_w6n260z8
 lcw_w6n260z8_30ee88c893,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6n260z8,omer,ai,codex-direct-visual,
 lcw_w6n260z8_30ee88c893,material_composition,"[{""fiber"": ""acrylic"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6n260z8,omer,ai,codex-direct-visual,
 lcw_w6n260z8_30ee88c893,color,"{""priority"":1,""rgb"":[6,5,10]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review,lcw,lcw_w6n260z8,omer,ai,codex-direct-visual,
-lcw_w6r794z8_250c0bbf5a,garment_type,tshirt,null,needs_review,lcw,lcw_w6r794z8,omer,ai,codex-direct-visual,
+lcw_w6r794z8_250c0bbf5a,garment_type,sweater,null,needs_review,lcw,lcw_w6r794z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6r794z8_250c0bbf5a,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6r794z8,omer,ai,codex-direct-visual,
 lcw_w6r794z8_250c0bbf5a,collar_shape,collarless,null,needs_review,lcw,lcw_w6r794z8,omer,ai,codex-direct-visual,
 lcw_w6r794z8_250c0bbf5a,sleeve_length,short,null,needs_review,lcw,lcw_w6r794z8,omer,ai,codex-direct-visual,
@@ -27583,7 +27583,7 @@ lcw_w6n023z8_1b186065f6,collar_shape,collarless,null,needs_review,lcw,lcw_w6n023
 lcw_w6n023z8_1b186065f6,sleeve_length,long,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
 lcw_w6n023z8_1b186065f6,pattern,solid,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
 lcw_w6n023z8_1b186065f6,decoration,"[""none""]",null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
-lcw_w6n023z8_1b186065f6,hood,absent,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
+lcw_w6n023z8_1b186065f6,hood,not_visible,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6n023z8_1b186065f6,fit,loose,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
 lcw_w6n023z8_1b186065f6,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
 lcw_w6n023z8_1b186065f6,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6n023z8,omer,ai,codex-direct-visual,
@@ -27619,7 +27619,7 @@ lcw_w6v958z8_03921f69e0,collar_shape,turtleneck,null,needs_review,lcw,lcw_w6v958
 lcw_w6v958z8_03921f69e0,sleeve_length,long,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
 lcw_w6v958z8_03921f69e0,pattern,solid,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
 lcw_w6v958z8_03921f69e0,decoration,"[""none""]",null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
-lcw_w6v958z8_03921f69e0,hood,absent,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
+lcw_w6v958z8_03921f69e0,hood,not_visible,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v958z8_03921f69e0,fit,loose,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
 lcw_w6v958z8_03921f69e0,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
 lcw_w6v958z8_03921f69e0,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v958z8,omer,ai,codex-direct-visual,
@@ -27636,7 +27636,7 @@ lcw_w6fc10z8_6f8979a7bf,collar_shape,mock_neck,null,needs_review,lcw,lcw_w6fc10z
 lcw_w6fc10z8_6f8979a7bf,sleeve_length,long,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
 lcw_w6fc10z8_6f8979a7bf,pattern,solid,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
 lcw_w6fc10z8_6f8979a7bf,decoration,"[""none""]",null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
-lcw_w6fc10z8_6f8979a7bf,hood,absent,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
+lcw_w6fc10z8_6f8979a7bf,hood,not_visible,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6fc10z8_6f8979a7bf,fit,oversized,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
 lcw_w6fc10z8_6f8979a7bf,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
 lcw_w6fc10z8_6f8979a7bf,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6fc10z8,omer,ai,codex-direct-visual,
@@ -27653,7 +27653,7 @@ lcw_w6jn29z8_959792a505,collar_shape,collarless,null,needs_review,lcw,lcw_w6jn29
 lcw_w6jn29z8_959792a505,sleeve_length,long,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
 lcw_w6jn29z8_959792a505,pattern,solid,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
 lcw_w6jn29z8_959792a505,decoration,"[""none""]",null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
-lcw_w6jn29z8_959792a505,hood,absent,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
+lcw_w6jn29z8_959792a505,hood,not_visible,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jn29z8_959792a505,fit,regular,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
 lcw_w6jn29z8_959792a505,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
 lcw_w6jn29z8_959792a505,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jn29z8,omer,ai,codex-direct-visual,
@@ -27704,7 +27704,7 @@ lcw_w6fb12z8_006edffe52,collar_shape,collarless,null,needs_review,lcw,lcw_w6fb12
 lcw_w6fb12z8_006edffe52,sleeve_length,long,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
 lcw_w6fb12z8_006edffe52,pattern,solid,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
 lcw_w6fb12z8_006edffe52,decoration,unknown,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
-lcw_w6fb12z8_006edffe52,hood,absent,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
+lcw_w6fb12z8_006edffe52,hood,not_visible,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6fb12z8_006edffe52,fit,regular,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
 lcw_w6fb12z8_006edffe52,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
 lcw_w6fb12z8_006edffe52,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6fb12z8,omer,ai,codex-direct-visual,
@@ -27790,7 +27790,7 @@ lcw_s6j204z8_039444d161,collar_shape,collarless,null,needs_review,lcw,lcw_s6j204
 lcw_s6j204z8_039444d161,sleeve_length,short,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
 lcw_s6j204z8_039444d161,pattern,heathered,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
 lcw_s6j204z8_039444d161,decoration,unknown,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
-lcw_s6j204z8_039444d161,hood,absent,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
+lcw_s6j204z8_039444d161,hood,not_visible,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s6j204z8_039444d161,fit,slim,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
 lcw_s6j204z8_039444d161,fabric_appearance,knitted,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
 lcw_s6j204z8_039444d161,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6j204z8,omer,ai,codex-direct-visual,
@@ -27807,7 +27807,7 @@ lcw_w6jy08z8_4646d8afd3,collar_shape,collarless,null,needs_review,lcw,lcw_w6jy08
 lcw_w6jy08z8_4646d8afd3,sleeve_length,short,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
 lcw_w6jy08z8_4646d8afd3,pattern,solid,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
 lcw_w6jy08z8_4646d8afd3,decoration,unknown,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
-lcw_w6jy08z8_4646d8afd3,hood,absent,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
+lcw_w6jy08z8_4646d8afd3,hood,not_visible,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jy08z8_4646d8afd3,fit,relaxed,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
 lcw_w6jy08z8_4646d8afd3,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
 lcw_w6jy08z8_4646d8afd3,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jy08z8,omer,ai,codex-direct-visual,
@@ -27841,7 +27841,7 @@ lcw_w6jg60z8_8caa17f66b,collar_shape,collarless,null,needs_review,lcw,lcw_w6jg60
 lcw_w6jg60z8_8caa17f66b,sleeve_length,short,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
 lcw_w6jg60z8_8caa17f66b,pattern,solid,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
 lcw_w6jg60z8_8caa17f66b,decoration,"[""none""]",null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
-lcw_w6jg60z8_8caa17f66b,hood,absent,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
+lcw_w6jg60z8_8caa17f66b,hood,not_visible,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jg60z8_8caa17f66b,fit,regular,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
 lcw_w6jg60z8_8caa17f66b,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
 lcw_w6jg60z8_8caa17f66b,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jg60z8,omer,ai,codex-direct-visual,
@@ -27858,7 +27858,7 @@ lcw_w6ji62z8_4f6f2364b1,collar_shape,mock_neck,null,needs_review,lcw,lcw_w6ji62z
 lcw_w6ji62z8_4f6f2364b1,sleeve_length,long,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
 lcw_w6ji62z8_4f6f2364b1,pattern,solid,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
 lcw_w6ji62z8_4f6f2364b1,decoration,"[""none""]",null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
-lcw_w6ji62z8_4f6f2364b1,hood,absent,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
+lcw_w6ji62z8_4f6f2364b1,hood,not_visible,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ji62z8_4f6f2364b1,fit,oversized,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
 lcw_w6ji62z8_4f6f2364b1,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
 lcw_w6ji62z8_4f6f2364b1,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ji62z8,omer,ai,codex-direct-visual,
@@ -27875,7 +27875,7 @@ lcw_w6gs92z8_64f3966fb8,collar_shape,collarless,null,needs_review,lcw,lcw_w6gs92
 lcw_w6gs92z8_64f3966fb8,sleeve_length,short,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
 lcw_w6gs92z8_64f3966fb8,pattern,solid,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
 lcw_w6gs92z8_64f3966fb8,decoration,"[""none""]",null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
-lcw_w6gs92z8_64f3966fb8,hood,absent,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
+lcw_w6gs92z8_64f3966fb8,hood,not_visible,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6gs92z8_64f3966fb8,fit,regular,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
 lcw_w6gs92z8_64f3966fb8,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
 lcw_w6gs92z8_64f3966fb8,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6gs92z8,omer,ai,codex-direct-visual,
@@ -27892,7 +27892,7 @@ lcw_w6gc94z8_02dd1b578e,collar_shape,collarless,null,needs_review,lcw,lcw_w6gc94
 lcw_w6gc94z8_02dd1b578e,sleeve_length,long,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
 lcw_w6gc94z8_02dd1b578e,pattern,checked,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
 lcw_w6gc94z8_02dd1b578e,decoration,"[""none""]",null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
-lcw_w6gc94z8_02dd1b578e,hood,absent,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
+lcw_w6gc94z8_02dd1b578e,hood,not_visible,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6gc94z8_02dd1b578e,fit,relaxed,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
 lcw_w6gc94z8_02dd1b578e,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
 lcw_w6gc94z8_02dd1b578e,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6gc94z8,omer,ai,codex-direct-visual,
@@ -27946,7 +27946,7 @@ lcw_w4la49z8_686c47e16d,collar_shape,collarless,null,needs_review,lcw,lcw_w4la49
 lcw_w4la49z8_686c47e16d,sleeve_length,long,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
 lcw_w4la49z8_686c47e16d,pattern,solid,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
 lcw_w4la49z8_686c47e16d,decoration,unknown,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
-lcw_w4la49z8_686c47e16d,hood,absent,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
+lcw_w4la49z8_686c47e16d,hood,not_visible,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w4la49z8_686c47e16d,fit,unknown,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
 lcw_w4la49z8_686c47e16d,fabric_appearance,smooth,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
 lcw_w4la49z8_686c47e16d,leg_shape,not_applicable,null,needs_review,lcw,lcw_w4la49z8,omer,ai,codex-direct-visual,
@@ -27997,7 +27997,7 @@ lcw_w6f645z8_3731b1ba9a,collar_shape,collarless,null,needs_review,lcw,lcw_w6f645
 lcw_w6f645z8_3731b1ba9a,sleeve_length,long,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
 lcw_w6f645z8_3731b1ba9a,pattern,solid,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
 lcw_w6f645z8_3731b1ba9a,decoration,"[""none""]",null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
-lcw_w6f645z8_3731b1ba9a,hood,absent,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
+lcw_w6f645z8_3731b1ba9a,hood,not_visible,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6f645z8_3731b1ba9a,fit,regular,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
 lcw_w6f645z8_3731b1ba9a,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
 lcw_w6f645z8_3731b1ba9a,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6f645z8,omer,ai,codex-direct-visual,
@@ -28032,7 +28032,7 @@ lcw_w6jb06z8_2ae198b642,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6jb0
 lcw_w6jb06z8_2ae198b642,sleeve_length,long,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
 lcw_w6jb06z8_2ae198b642,pattern,solid,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
 lcw_w6jb06z8_2ae198b642,decoration,"[""none""]",null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
-lcw_w6jb06z8_2ae198b642,hood,absent,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
+lcw_w6jb06z8_2ae198b642,hood,not_visible,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jb06z8_2ae198b642,fit,regular,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
 lcw_w6jb06z8_2ae198b642,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
 lcw_w6jb06z8_2ae198b642,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jb06z8,omer,ai,codex-direct-visual,
@@ -28167,15 +28167,15 @@ lcw_w6i483z8_098aab91a6,pleats,not_applicable,null,needs_review,lcw,lcw_w6i483z8
 lcw_w6i483z8_098aab91a6,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6i483z8,omer,ai,codex-direct-visual,
 lcw_w6i483z8_098aab91a6,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6i483z8,omer,ai,codex-direct-visual,
 lcw_w6i483z8_098aab91a6,color,"{""priority"":1,""rgb"":[144,143,139]}","{""type"":""point"",""point"":[48,46]}",needs_review,lcw,lcw_w6i483z8,omer,ai,codex-direct-visual,
-lcw_w6iy73z8_001d11636c,garment_type,tshirt,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
+lcw_w6iy73z8_001d11636c,garment_type,sweater,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6iy73z8_001d11636c,neckline_shape,v,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,sleeve_length,short,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,pattern,solid,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,decoration,"[""none""]",null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
-lcw_w6iy73z8_001d11636c,hood,absent,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
+lcw_w6iy73z8_001d11636c,hood,not_visible,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6iy73z8_001d11636c,fit,regular,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
-lcw_w6iy73z8_001d11636c,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
+lcw_w6iy73z8_001d11636c,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6iy73z8_001d11636c,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,image_view,front,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
 lcw_w6iy73z8_001d11636c,presentation,model,null,needs_review,lcw,lcw_w6iy73z8,omer,ai,codex-direct-visual,
@@ -28190,7 +28190,7 @@ lcw_w6km40z8_269b71b2e8,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6km
 lcw_w6km40z8_269b71b2e8,sleeve_length,long,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
 lcw_w6km40z8_269b71b2e8,pattern,solid,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
 lcw_w6km40z8_269b71b2e8,decoration,"[""none""]",null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
-lcw_w6km40z8_269b71b2e8,hood,absent,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
+lcw_w6km40z8_269b71b2e8,hood,not_visible,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6km40z8_269b71b2e8,fit,regular,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
 lcw_w6km40z8_269b71b2e8,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
 lcw_w6km40z8_269b71b2e8,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6km40z8,omer,ai,codex-direct-visual,
@@ -28207,7 +28207,7 @@ lcw_w6v403z8_3aaffc88f7,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6v40
 lcw_w6v403z8_3aaffc88f7,sleeve_length,long,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
 lcw_w6v403z8_3aaffc88f7,pattern,solid,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
 lcw_w6v403z8_3aaffc88f7,decoration,"[""none""]",null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
-lcw_w6v403z8_3aaffc88f7,hood,absent,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
+lcw_w6v403z8_3aaffc88f7,hood,not_visible,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v403z8_3aaffc88f7,fit,regular,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
 lcw_w6v403z8_3aaffc88f7,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
 lcw_w6v403z8_3aaffc88f7,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v403z8,omer,ai,codex-direct-visual,
@@ -28310,7 +28310,7 @@ lcw_w60924z8_105d59b974,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6092
 lcw_w60924z8_105d59b974,sleeve_length,long,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
 lcw_w60924z8_105d59b974,pattern,striped,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
 lcw_w60924z8_105d59b974,decoration,"[""none""]",null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
-lcw_w60924z8_105d59b974,hood,absent,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
+lcw_w60924z8_105d59b974,hood,not_visible,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w60924z8_105d59b974,fit,regular,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
 lcw_w60924z8_105d59b974,fabric_appearance,smooth,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
 lcw_w60924z8_105d59b974,leg_shape,not_applicable,null,needs_review,lcw,lcw_w60924z8,omer,ai,codex-direct-visual,
@@ -28328,7 +28328,7 @@ lcw_w6i485z8_7ddecb6283,collar_shape,mock_neck,null,needs_review,lcw,lcw_w6i485z
 lcw_w6i485z8_7ddecb6283,sleeve_length,long,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
 lcw_w6i485z8_7ddecb6283,pattern,solid,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
 lcw_w6i485z8_7ddecb6283,decoration,"[""none""]",null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
-lcw_w6i485z8_7ddecb6283,hood,absent,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
+lcw_w6i485z8_7ddecb6283,hood,not_visible,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6i485z8_7ddecb6283,fit,regular,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
 lcw_w6i485z8_7ddecb6283,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
 lcw_w6i485z8_7ddecb6283,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6i485z8,omer,ai,codex-direct-visual,
@@ -28345,7 +28345,7 @@ lcw_w5ly77z8_66186cbfd6,collar_shape,collarless,null,needs_review,lcw,lcw_w5ly77
 lcw_w5ly77z8_66186cbfd6,sleeve_length,long,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
 lcw_w5ly77z8_66186cbfd6,pattern,striped,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
 lcw_w5ly77z8_66186cbfd6,decoration,"[""none""]",null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
-lcw_w5ly77z8_66186cbfd6,hood,absent,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
+lcw_w5ly77z8_66186cbfd6,hood,not_visible,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5ly77z8_66186cbfd6,fit,regular,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
 lcw_w5ly77z8_66186cbfd6,fabric_appearance,knitted,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
 lcw_w5ly77z8_66186cbfd6,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5ly77z8,omer,ai,codex-direct-visual,
@@ -28382,7 +28382,7 @@ lcw_s63700z8_94244ce72a,collar_shape,polo_collar,null,needs_review,lcw,lcw_s6370
 lcw_s63700z8_94244ce72a,sleeve_length,not_visible,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
 lcw_s63700z8_94244ce72a,pattern,solid,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
 lcw_s63700z8_94244ce72a,decoration,"[""none""]",null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
-lcw_s63700z8_94244ce72a,hood,absent,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
+lcw_s63700z8_94244ce72a,hood,not_visible,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s63700z8_94244ce72a,fit,regular,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
 lcw_s63700z8_94244ce72a,fabric_appearance,ribbed,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
 lcw_s63700z8_94244ce72a,leg_shape,not_applicable,null,needs_review,lcw,lcw_s63700z8,omer,ai,codex-direct-visual,
@@ -28399,7 +28399,7 @@ lcw_w6s209z8_24ddcf075d,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6s20
 lcw_w6s209z8_24ddcf075d,sleeve_length,long,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
 lcw_w6s209z8_24ddcf075d,pattern,striped,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
 lcw_w6s209z8_24ddcf075d,decoration,"[""none""]",null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
-lcw_w6s209z8_24ddcf075d,hood,absent,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
+lcw_w6s209z8_24ddcf075d,hood,not_visible,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6s209z8_24ddcf075d,fit,regular,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
 lcw_w6s209z8_24ddcf075d,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
 lcw_w6s209z8_24ddcf075d,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6s209z8,omer,ai,codex-direct-visual,
@@ -28435,7 +28435,7 @@ lcw_w52989z8_4f0631e520,collar_shape,collarless,null,needs_review,lcw,lcw_w52989
 lcw_w52989z8_4f0631e520,sleeve_length,long,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
 lcw_w52989z8_4f0631e520,pattern,heathered,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
 lcw_w52989z8_4f0631e520,decoration,"[""none""]",null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
-lcw_w52989z8_4f0631e520,hood,absent,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
+lcw_w52989z8_4f0631e520,hood,not_visible,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w52989z8_4f0631e520,fit,regular,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
 lcw_w52989z8_4f0631e520,fabric_appearance,knitted,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
 lcw_w52989z8_4f0631e520,leg_shape,not_applicable,null,needs_review,lcw,lcw_w52989z8,omer,ai,codex-direct-visual,
@@ -28503,7 +28503,7 @@ lcw_w6i289z8_72daa58d35,collar_shape,mock_neck,null,needs_review,lcw,lcw_w6i289z
 lcw_w6i289z8_72daa58d35,sleeve_length,long,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
 lcw_w6i289z8_72daa58d35,pattern,solid,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
 lcw_w6i289z8_72daa58d35,decoration,"[""none""]",null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
-lcw_w6i289z8_72daa58d35,hood,absent,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
+lcw_w6i289z8_72daa58d35,hood,not_visible,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6i289z8_72daa58d35,fit,regular,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
 lcw_w6i289z8_72daa58d35,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
 lcw_w6i289z8_72daa58d35,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6i289z8,omer,ai,codex-direct-visual,
@@ -28520,7 +28520,7 @@ lcw_w6s845z8_0ef754173c,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6s84
 lcw_w6s845z8_0ef754173c,sleeve_length,long,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
 lcw_w6s845z8_0ef754173c,pattern,solid,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
 lcw_w6s845z8_0ef754173c,decoration,"[""none""]",null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
-lcw_w6s845z8_0ef754173c,hood,absent,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
+lcw_w6s845z8_0ef754173c,hood,not_visible,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6s845z8_0ef754173c,fit,regular,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
 lcw_w6s845z8_0ef754173c,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
 lcw_w6s845z8_0ef754173c,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6s845z8,omer,ai,codex-direct-visual,
@@ -28537,7 +28537,7 @@ lcw_w6bo84z8_319e76024d,collar_shape,collarless,null,needs_review,lcw,lcw_w6bo84
 lcw_w6bo84z8_319e76024d,sleeve_length,long,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
 lcw_w6bo84z8_319e76024d,pattern,striped,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
 lcw_w6bo84z8_319e76024d,decoration,"[""none""]",null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
-lcw_w6bo84z8_319e76024d,hood,absent,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
+lcw_w6bo84z8_319e76024d,hood,not_visible,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6bo84z8_319e76024d,fit,regular,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
 lcw_w6bo84z8_319e76024d,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
 lcw_w6bo84z8_319e76024d,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6bo84z8,omer,ai,codex-direct-visual,
@@ -28555,7 +28555,7 @@ lcw_w7i744z8_8a58409cd8,collar_shape,polo_collar,null,needs_review,lcw,lcw_w7i74
 lcw_w7i744z8_8a58409cd8,sleeve_length,long,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
 lcw_w7i744z8_8a58409cd8,pattern,solid,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
 lcw_w7i744z8_8a58409cd8,decoration,"[""none""]",null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
-lcw_w7i744z8_8a58409cd8,hood,absent,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
+lcw_w7i744z8_8a58409cd8,hood,not_visible,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w7i744z8_8a58409cd8,fit,regular,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
 lcw_w7i744z8_8a58409cd8,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
 lcw_w7i744z8_8a58409cd8,leg_shape,not_applicable,null,needs_review,lcw,lcw_w7i744z8,omer,ai,codex-direct-visual,
@@ -28572,7 +28572,7 @@ lcw_w6ei83z8_4ca075a5c7,collar_shape,collarless,null,needs_review,lcw,lcw_w6ei83
 lcw_w6ei83z8_4ca075a5c7,sleeve_length,long,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
 lcw_w6ei83z8_4ca075a5c7,pattern,solid,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
 lcw_w6ei83z8_4ca075a5c7,decoration,"[""none""]",null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
-lcw_w6ei83z8_4ca075a5c7,hood,absent,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
+lcw_w6ei83z8_4ca075a5c7,hood,not_visible,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ei83z8_4ca075a5c7,fit,regular,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
 lcw_w6ei83z8_4ca075a5c7,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
 lcw_w6ei83z8_4ca075a5c7,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ei83z8,omer,ai,codex-direct-visual,
@@ -28589,7 +28589,7 @@ lcw_w5o842z8_654dbaa2f5,collar_shape,collarless,null,needs_review,lcw,lcw_w5o842
 lcw_w5o842z8_654dbaa2f5,sleeve_length,long,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
 lcw_w5o842z8_654dbaa2f5,pattern,striped,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
 lcw_w5o842z8_654dbaa2f5,decoration,"[""none""]",null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
-lcw_w5o842z8_654dbaa2f5,hood,absent,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
+lcw_w5o842z8_654dbaa2f5,hood,not_visible,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5o842z8_654dbaa2f5,fit,regular,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
 lcw_w5o842z8_654dbaa2f5,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
 lcw_w5o842z8_654dbaa2f5,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5o842z8,omer,ai,codex-direct-visual,
@@ -28607,7 +28607,7 @@ lcw_w6v285z8_886891ff0e,collar_shape,collarless,null,needs_review,lcw,lcw_w6v285
 lcw_w6v285z8_886891ff0e,sleeve_length,long,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
 lcw_w6v285z8_886891ff0e,pattern,solid,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
 lcw_w6v285z8_886891ff0e,decoration,"[""text""]",null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
-lcw_w6v285z8_886891ff0e,hood,absent,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
+lcw_w6v285z8_886891ff0e,hood,not_visible,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v285z8_886891ff0e,fit,relaxed,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
 lcw_w6v285z8_886891ff0e,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
 lcw_w6v285z8_886891ff0e,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v285z8,omer,ai,codex-direct-visual,
@@ -28624,7 +28624,7 @@ lcw_w63051z8_4429ea4263,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6305
 lcw_w63051z8_4429ea4263,sleeve_length,long,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
 lcw_w63051z8_4429ea4263,pattern,solid,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
 lcw_w63051z8_4429ea4263,decoration,"[""text""]",null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
-lcw_w63051z8_4429ea4263,hood,absent,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
+lcw_w63051z8_4429ea4263,hood,not_visible,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w63051z8_4429ea4263,fit,regular,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
 lcw_w63051z8_4429ea4263,fabric_appearance,smooth,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
 lcw_w63051z8_4429ea4263,leg_shape,not_applicable,null,needs_review,lcw,lcw_w63051z8,omer,ai,codex-direct-visual,
@@ -28642,7 +28642,7 @@ lcw_w5kn38z8_617bceaa77,collar_shape,polo_collar,null,needs_review,lcw,lcw_w5kn3
 lcw_w5kn38z8_617bceaa77,sleeve_length,long,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
 lcw_w5kn38z8_617bceaa77,pattern,solid,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
 lcw_w5kn38z8_617bceaa77,decoration,"[""none""]",null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
-lcw_w5kn38z8_617bceaa77,hood,absent,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
+lcw_w5kn38z8_617bceaa77,hood,not_visible,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5kn38z8_617bceaa77,fit,regular,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
 lcw_w5kn38z8_617bceaa77,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
 lcw_w5kn38z8_617bceaa77,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5kn38z8,omer,ai,codex-direct-visual,
@@ -28659,7 +28659,7 @@ lcw_w7i773z8_700c2aa14f,collar_shape,turtleneck,null,needs_review,lcw,lcw_w7i773
 lcw_w7i773z8_700c2aa14f,sleeve_length,long,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
 lcw_w7i773z8_700c2aa14f,pattern,solid,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
 lcw_w7i773z8_700c2aa14f,decoration,"[""none""]",null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
-lcw_w7i773z8_700c2aa14f,hood,absent,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
+lcw_w7i773z8_700c2aa14f,hood,not_visible,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w7i773z8_700c2aa14f,fit,regular,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
 lcw_w7i773z8_700c2aa14f,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
 lcw_w7i773z8_700c2aa14f,leg_shape,not_applicable,null,needs_review,lcw,lcw_w7i773z8,omer,ai,codex-direct-visual,
@@ -28676,7 +28676,7 @@ lcw_s7hn70z8_7dbd506fcb,collar_shape,polo_collar,null,needs_review,lcw,lcw_s7hn7
 lcw_s7hn70z8_7dbd506fcb,sleeve_length,long,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
 lcw_s7hn70z8_7dbd506fcb,pattern,solid,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
 lcw_s7hn70z8_7dbd506fcb,decoration,"[""none""]",null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
-lcw_s7hn70z8_7dbd506fcb,hood,absent,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
+lcw_s7hn70z8_7dbd506fcb,hood,not_visible,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s7hn70z8_7dbd506fcb,fit,regular,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
 lcw_s7hn70z8_7dbd506fcb,fabric_appearance,smooth,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
 lcw_s7hn70z8_7dbd506fcb,leg_shape,not_applicable,null,needs_review,lcw,lcw_s7hn70z8,omer,ai,codex-direct-visual,
@@ -28693,7 +28693,7 @@ lcw_w6v248z8_320226a34d,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6v24
 lcw_w6v248z8_320226a34d,sleeve_length,long,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
 lcw_w6v248z8_320226a34d,pattern,striped,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
 lcw_w6v248z8_320226a34d,decoration,"[""none""]",null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
-lcw_w6v248z8_320226a34d,hood,absent,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
+lcw_w6v248z8_320226a34d,hood,not_visible,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v248z8_320226a34d,fit,regular,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
 lcw_w6v248z8_320226a34d,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
 lcw_w6v248z8_320226a34d,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v248z8,omer,ai,codex-direct-visual,
@@ -28711,7 +28711,7 @@ lcw_w6a985z8_1f59dcb5c5,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6a98
 lcw_w6a985z8_1f59dcb5c5,sleeve_length,long,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
 lcw_w6a985z8_1f59dcb5c5,pattern,solid,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
 lcw_w6a985z8_1f59dcb5c5,decoration,"[""none""]",null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
-lcw_w6a985z8_1f59dcb5c5,hood,absent,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
+lcw_w6a985z8_1f59dcb5c5,hood,not_visible,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6a985z8_1f59dcb5c5,fit,regular,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
 lcw_w6a985z8_1f59dcb5c5,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
 lcw_w6a985z8_1f59dcb5c5,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6a985z8,omer,ai,codex-direct-visual,
@@ -28745,7 +28745,7 @@ lcw_s65480z8_2008fac46b,collar_shape,collarless,null,needs_review,lcw,lcw_s65480
 lcw_s65480z8_2008fac46b,sleeve_length,long,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
 lcw_s65480z8_2008fac46b,pattern,solid,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
 lcw_s65480z8_2008fac46b,decoration,"[""none""]",null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
-lcw_s65480z8_2008fac46b,hood,absent,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
+lcw_s65480z8_2008fac46b,hood,not_visible,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s65480z8_2008fac46b,fit,regular,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
 lcw_s65480z8_2008fac46b,fabric_appearance,knitted,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
 lcw_s65480z8_2008fac46b,leg_shape,not_applicable,null,needs_review,lcw,lcw_s65480z8,omer,ai,codex-direct-visual,
@@ -28762,7 +28762,7 @@ lcw_w5lm54z8_3fb5d9a728,collar_shape,stand_collar,null,needs_review,lcw,lcw_w5lm
 lcw_w5lm54z8_3fb5d9a728,sleeve_length,long,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
 lcw_w5lm54z8_3fb5d9a728,pattern,solid,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
 lcw_w5lm54z8_3fb5d9a728,decoration,"[""none""]",null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
-lcw_w5lm54z8_3fb5d9a728,hood,absent,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
+lcw_w5lm54z8_3fb5d9a728,hood,not_visible,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5lm54z8_3fb5d9a728,fit,regular,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
 lcw_w5lm54z8_3fb5d9a728,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
 lcw_w5lm54z8_3fb5d9a728,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5lm54z8,omer,ai,codex-direct-visual,
@@ -28796,7 +28796,7 @@ lcw_w6v237z8_87c5bbccba,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6v23
 lcw_w6v237z8_87c5bbccba,sleeve_length,long,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
 lcw_w6v237z8_87c5bbccba,pattern,striped,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
 lcw_w6v237z8_87c5bbccba,decoration,"[""text""]",null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
-lcw_w6v237z8_87c5bbccba,hood,absent,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
+lcw_w6v237z8_87c5bbccba,hood,not_visible,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v237z8_87c5bbccba,fit,regular,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
 lcw_w6v237z8_87c5bbccba,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
 lcw_w6v237z8_87c5bbccba,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v237z8,omer,ai,codex-direct-visual,
@@ -28814,7 +28814,7 @@ lcw_w5lm55z8_11cc81dd4e,collar_shape,polo_collar,null,needs_review,lcw,lcw_w5lm5
 lcw_w5lm55z8_11cc81dd4e,sleeve_length,not_visible,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
 lcw_w5lm55z8_11cc81dd4e,pattern,solid,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
 lcw_w5lm55z8_11cc81dd4e,decoration,"[""none""]",null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
-lcw_w5lm55z8_11cc81dd4e,hood,absent,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
+lcw_w5lm55z8_11cc81dd4e,hood,not_visible,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5lm55z8_11cc81dd4e,fit,regular,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
 lcw_w5lm55z8_11cc81dd4e,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
 lcw_w5lm55z8_11cc81dd4e,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5lm55z8,omer,ai,codex-direct-visual,
@@ -28848,7 +28848,7 @@ lcw_w6v225z8_5919fc8aa5,collar_shape,other,null,needs_review,lcw,lcw_w6v225z8,om
 lcw_w6v225z8_5919fc8aa5,sleeve_length,long,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
 lcw_w6v225z8_5919fc8aa5,pattern,solid,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
 lcw_w6v225z8_5919fc8aa5,decoration,"[""none""]",null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
-lcw_w6v225z8_5919fc8aa5,hood,absent,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
+lcw_w6v225z8_5919fc8aa5,hood,not_visible,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6v225z8_5919fc8aa5,fit,regular,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
 lcw_w6v225z8_5919fc8aa5,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
 lcw_w6v225z8_5919fc8aa5,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6v225z8,omer,ai,codex-direct-visual,
@@ -28865,7 +28865,7 @@ lcw_w5m884z8_0e132326b0,collar_shape,collarless,null,needs_review,lcw,lcw_w5m884
 lcw_w5m884z8_0e132326b0,sleeve_length,long,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
 lcw_w5m884z8_0e132326b0,pattern,solid,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
 lcw_w5m884z8_0e132326b0,decoration,"[""none""]",null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
-lcw_w5m884z8_0e132326b0,hood,absent,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
+lcw_w5m884z8_0e132326b0,hood,not_visible,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5m884z8_0e132326b0,fit,regular,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
 lcw_w5m884z8_0e132326b0,fabric_appearance,knitted,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
 lcw_w5m884z8_0e132326b0,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5m884z8,omer,ai,codex-direct-visual,
@@ -28882,7 +28882,7 @@ lcw_w6i481z8_65e60f5b82,collar_shape,collarless,null,needs_review,lcw,lcw_w6i481
 lcw_w6i481z8_65e60f5b82,sleeve_length,long,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
 lcw_w6i481z8_65e60f5b82,pattern,solid,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
 lcw_w6i481z8_65e60f5b82,decoration,"[""none""]",null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
-lcw_w6i481z8_65e60f5b82,hood,absent,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
+lcw_w6i481z8_65e60f5b82,hood,not_visible,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6i481z8_65e60f5b82,fit,regular,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
 lcw_w6i481z8_65e60f5b82,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
 lcw_w6i481z8_65e60f5b82,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6i481z8,omer,ai,codex-direct-visual,
@@ -28899,7 +28899,7 @@ lcw_w6s212z8_392864dda4,collar_shape,collarless,null,needs_review,lcw,lcw_w6s212
 lcw_w6s212z8_392864dda4,sleeve_length,long,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
 lcw_w6s212z8_392864dda4,pattern,solid,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
 lcw_w6s212z8_392864dda4,decoration,"[""none""]",null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
-lcw_w6s212z8_392864dda4,hood,absent,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
+lcw_w6s212z8_392864dda4,hood,not_visible,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6s212z8_392864dda4,fit,regular,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
 lcw_w6s212z8_392864dda4,fabric_appearance,ribbed,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
 lcw_w6s212z8_392864dda4,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6s212z8,omer,ai,codex-direct-visual,
@@ -29002,7 +29002,7 @@ lcw_w6hn69z8_137935bd80,collar_shape,collarless,null,needs_review,lcw,lcw_w6hn69
 lcw_w6hn69z8_137935bd80,sleeve_length,long,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
 lcw_w6hn69z8_137935bd80,pattern,solid,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
 lcw_w6hn69z8_137935bd80,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
-lcw_w6hn69z8_137935bd80,hood,absent,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
+lcw_w6hn69z8_137935bd80,hood,not_visible,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hn69z8_137935bd80,fit,oversized,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
 lcw_w6hn69z8_137935bd80,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
 lcw_w6hn69z8_137935bd80,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hn69z8,omer,ai,codex-direct-visual,
@@ -29019,7 +29019,7 @@ lcw_w6hs40z8_1853ecf31a,collar_shape,collarless,null,needs_review,lcw,lcw_w6hs40
 lcw_w6hs40z8_1853ecf31a,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
 lcw_w6hs40z8_1853ecf31a,pattern,solid,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
 lcw_w6hs40z8_1853ecf31a,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
-lcw_w6hs40z8_1853ecf31a,hood,absent,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
+lcw_w6hs40z8_1853ecf31a,hood,not_visible,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hs40z8_1853ecf31a,fit,relaxed,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
 lcw_w6hs40z8_1853ecf31a,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
 lcw_w6hs40z8_1853ecf31a,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hs40z8,omer,ai,codex-direct-visual,
@@ -29053,7 +29053,7 @@ lcw_s7s802z8_2ca5b2b37b,collar_shape,collarless,null,needs_review,lcw,lcw_s7s802
 lcw_s7s802z8_2ca5b2b37b,sleeve_length,long,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
 lcw_s7s802z8_2ca5b2b37b,pattern,solid,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
 lcw_s7s802z8_2ca5b2b37b,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
-lcw_s7s802z8_2ca5b2b37b,hood,absent,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
+lcw_s7s802z8_2ca5b2b37b,hood,not_visible,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s7s802z8_2ca5b2b37b,fit,oversized,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
 lcw_s7s802z8_2ca5b2b37b,fabric_appearance,smooth,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
 lcw_s7s802z8_2ca5b2b37b,leg_shape,not_applicable,null,needs_review,lcw,lcw_s7s802z8,omer,ai,codex-direct-visual,
@@ -29087,7 +29087,7 @@ lcw_w6jt00z8_1885f97538,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6jt
 lcw_w6jt00z8_1885f97538,sleeve_length,long,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
 lcw_w6jt00z8_1885f97538,pattern,solid,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
 lcw_w6jt00z8_1885f97538,decoration,"[""text""]",null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
-lcw_w6jt00z8_1885f97538,hood,absent,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
+lcw_w6jt00z8_1885f97538,hood,not_visible,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jt00z8_1885f97538,fit,oversized,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
 lcw_w6jt00z8_1885f97538,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
 lcw_w6jt00z8_1885f97538,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jt00z8,omer,ai,codex-direct-visual,
@@ -29156,7 +29156,7 @@ lcw_w6kq04z8_05e213c458,collar_shape,collarless,null,needs_review,lcw,lcw_w6kq04
 lcw_w6kq04z8_05e213c458,sleeve_length,long,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
 lcw_w6kq04z8_05e213c458,pattern,solid,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
 lcw_w6kq04z8_05e213c458,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
-lcw_w6kq04z8_05e213c458,hood,absent,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
+lcw_w6kq04z8_05e213c458,hood,not_visible,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6kq04z8_05e213c458,fit,oversized,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
 lcw_w6kq04z8_05e213c458,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
 lcw_w6kq04z8_05e213c458,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6kq04z8,omer,ai,codex-direct-visual,
@@ -29190,7 +29190,7 @@ lcw_w6y769z8_38ba57aed9,collar_shape,collarless,null,needs_review,lcw,lcw_w6y769
 lcw_w6y769z8_38ba57aed9,sleeve_length,long,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
 lcw_w6y769z8_38ba57aed9,pattern,solid,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
 lcw_w6y769z8_38ba57aed9,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
-lcw_w6y769z8_38ba57aed9,hood,absent,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
+lcw_w6y769z8_38ba57aed9,hood,not_visible,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6y769z8_38ba57aed9,fit,oversized,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
 lcw_w6y769z8_38ba57aed9,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
 lcw_w6y769z8_38ba57aed9,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6y769z8,omer,ai,codex-direct-visual,
@@ -29207,7 +29207,7 @@ lcw_w6cv31z8_1a8f50d970,collar_shape,collarless,null,needs_review,lcw,lcw_w6cv31
 lcw_w6cv31z8_1a8f50d970,sleeve_length,long,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
 lcw_w6cv31z8_1a8f50d970,pattern,patterned_other,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
 lcw_w6cv31z8_1a8f50d970,decoration,"[""none""]",null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
-lcw_w6cv31z8_1a8f50d970,hood,absent,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
+lcw_w6cv31z8_1a8f50d970,hood,not_visible,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6cv31z8_1a8f50d970,fit,regular,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
 lcw_w6cv31z8_1a8f50d970,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
 lcw_w6cv31z8_1a8f50d970,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cv31z8,omer,ai,codex-direct-visual,
@@ -29225,7 +29225,7 @@ lcw_w6gd03z8_08f31d39f0,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6gd0
 lcw_w6gd03z8_08f31d39f0,sleeve_length,long,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
 lcw_w6gd03z8_08f31d39f0,pattern,solid,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
 lcw_w6gd03z8_08f31d39f0,decoration,"[""none""]",null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
-lcw_w6gd03z8_08f31d39f0,hood,absent,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
+lcw_w6gd03z8_08f31d39f0,hood,not_visible,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6gd03z8_08f31d39f0,fit,regular,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
 lcw_w6gd03z8_08f31d39f0,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
 lcw_w6gd03z8_08f31d39f0,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6gd03z8,omer,ai,codex-direct-visual,
@@ -29242,7 +29242,7 @@ lcw_w6hk73z8_05d5ed2544,collar_shape,collarless,null,needs_review,lcw,lcw_w6hk73
 lcw_w6hk73z8_05d5ed2544,sleeve_length,long,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
 lcw_w6hk73z8_05d5ed2544,pattern,solid,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
 lcw_w6hk73z8_05d5ed2544,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
-lcw_w6hk73z8_05d5ed2544,hood,absent,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
+lcw_w6hk73z8_05d5ed2544,hood,not_visible,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hk73z8_05d5ed2544,fit,oversized,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
 lcw_w6hk73z8_05d5ed2544,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
 lcw_w6hk73z8_05d5ed2544,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hk73z8,omer,ai,codex-direct-visual,
@@ -29259,7 +29259,7 @@ lcw_w6hk70z8_5364e81ea1,collar_shape,collarless,null,needs_review,lcw,lcw_w6hk70
 lcw_w6hk70z8_5364e81ea1,sleeve_length,long,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
 lcw_w6hk70z8_5364e81ea1,pattern,solid,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
 lcw_w6hk70z8_5364e81ea1,decoration,"[""text""]",null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
-lcw_w6hk70z8_5364e81ea1,hood,absent,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
+lcw_w6hk70z8_5364e81ea1,hood,not_visible,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hk70z8_5364e81ea1,fit,relaxed,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
 lcw_w6hk70z8_5364e81ea1,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
 lcw_w6hk70z8_5364e81ea1,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hk70z8,omer,ai,codex-direct-visual,
@@ -29276,7 +29276,7 @@ lcw_w6iy11z8_30022b48c5,collar_shape,collarless,null,needs_review,lcw,lcw_w6iy11
 lcw_w6iy11z8_30022b48c5,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
 lcw_w6iy11z8_30022b48c5,pattern,striped,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
 lcw_w6iy11z8_30022b48c5,decoration,"[""none""]",null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
-lcw_w6iy11z8_30022b48c5,hood,absent,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
+lcw_w6iy11z8_30022b48c5,hood,not_visible,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6iy11z8_30022b48c5,fit,loose,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
 lcw_w6iy11z8_30022b48c5,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
 lcw_w6iy11z8_30022b48c5,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6iy11z8,omer,ai,codex-direct-visual,
@@ -29311,7 +29311,7 @@ lcw_w6hs38z8_9467ac3a79,collar_shape,collarless,null,needs_review,lcw,lcw_w6hs38
 lcw_w6hs38z8_9467ac3a79,sleeve_length,long,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
 lcw_w6hs38z8_9467ac3a79,pattern,solid,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
 lcw_w6hs38z8_9467ac3a79,decoration,"[""text""]",null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
-lcw_w6hs38z8_9467ac3a79,hood,absent,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
+lcw_w6hs38z8_9467ac3a79,hood,not_visible,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hs38z8_9467ac3a79,fit,relaxed,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
 lcw_w6hs38z8_9467ac3a79,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
 lcw_w6hs38z8_9467ac3a79,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hs38z8,omer,ai,codex-direct-visual,
@@ -29328,7 +29328,7 @@ lcw_w6kb03z8_6160d61785,collar_shape,collarless,null,needs_review,lcw,lcw_w6kb03
 lcw_w6kb03z8_6160d61785,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
 lcw_w6kb03z8_6160d61785,pattern,solid,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
 lcw_w6kb03z8_6160d61785,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
-lcw_w6kb03z8_6160d61785,hood,absent,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
+lcw_w6kb03z8_6160d61785,hood,not_visible,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6kb03z8_6160d61785,fit,oversized,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
 lcw_w6kb03z8_6160d61785,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
 lcw_w6kb03z8_6160d61785,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6kb03z8,omer,ai,codex-direct-visual,
@@ -29345,7 +29345,7 @@ lcw_w6hk53z8_164dfda8aa,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6hk5
 lcw_w6hk53z8_164dfda8aa,sleeve_length,long,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
 lcw_w6hk53z8_164dfda8aa,pattern,solid,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
 lcw_w6hk53z8_164dfda8aa,decoration,"[""text""]",null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
-lcw_w6hk53z8_164dfda8aa,hood,absent,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
+lcw_w6hk53z8_164dfda8aa,hood,not_visible,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hk53z8_164dfda8aa,fit,oversized,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
 lcw_w6hk53z8_164dfda8aa,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
 lcw_w6hk53z8_164dfda8aa,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hk53z8,omer,ai,codex-direct-visual,
@@ -29397,7 +29397,7 @@ lcw_w6hp78z8_2e8fae6ea1,collar_shape,collarless,null,needs_review,lcw,lcw_w6hp78
 lcw_w6hp78z8_2e8fae6ea1,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6hp78z8_2e8fae6ea1,pattern,solid,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6hp78z8_2e8fae6ea1,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
-lcw_w6hp78z8_2e8fae6ea1,hood,absent,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
+lcw_w6hp78z8_2e8fae6ea1,hood,not_visible,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hp78z8_2e8fae6ea1,fit,loose,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6hp78z8_2e8fae6ea1,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6hp78z8_2e8fae6ea1,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
@@ -29409,12 +29409,12 @@ lcw_w6hp78z8_2e8fae6ea1,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6hp78z8_2e8fae6ea1,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6hp78z8_2e8fae6ea1,color,"{""priority"":1,""rgb"":[26,24,27]}","{""type"":""point"",""point"":[50,66]}",needs_review,lcw,lcw_w6hp78z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
-lcw_w6if70z8_102ac1a8ea,neckline_shape,not_visible,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
-lcw_w6if70z8_102ac1a8ea,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
+lcw_w6if70z8_102ac1a8ea,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,bora_ai_review
+lcw_w6if70z8_102ac1a8ea,collar_shape,collarless,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6if70z8_102ac1a8ea,sleeve_length,long,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,pattern,solid,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,decoration,"[""none""]",null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
-lcw_w6if70z8_102ac1a8ea,hood,absent,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
+lcw_w6if70z8_102ac1a8ea,hood,not_visible,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6if70z8_102ac1a8ea,fit,oversized,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
@@ -29424,8 +29424,7 @@ lcw_w6if70z8_102ac1a8ea,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6if70z8_102ac1a8ea,pleats,not_applicable,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
 lcw_w6if70z8_102ac1a8ea,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
-lcw_w6if70z8_102ac1a8ea,color,"{""priority"":1,""rgb"":[32,31,47]}","{""type"":""point"",""point"":[51,50]}",needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
-lcw_w6if70z8_102ac1a8ea,color,"{""priority"":2,""rgb"":[219,219,231]}","{""type"":""point"",""point"":[54,85]}",needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,
+lcw_w6if70z8_102ac1a8ea,color,"{""priority"":1,""rgb"":[32,31,47]}","{""type"":""point"",""point"":[51.0,50.0]}",needs_review,lcw,lcw_w6if70z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6y434z8_4cfc938521,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6y434z8,omer,ai,codex-direct-visual,
 lcw_w6y434z8_4cfc938521,neckline_shape,other,null,needs_review,lcw,lcw_w6y434z8,omer,ai,codex-direct-visual,
 lcw_w6y434z8_4cfc938521,collar_shape,collarless,null,needs_review,lcw,lcw_w6y434z8,omer,ai,codex-direct-visual,
@@ -29467,7 +29466,7 @@ lcw_w6ip86z8_1dafe20708,collar_shape,collarless,null,needs_review,lcw,lcw_w6ip86
 lcw_w6ip86z8_1dafe20708,sleeve_length,long,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
 lcw_w6ip86z8_1dafe20708,pattern,solid,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
 lcw_w6ip86z8_1dafe20708,decoration,"[""geometric""]",null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
-lcw_w6ip86z8_1dafe20708,hood,absent,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
+lcw_w6ip86z8_1dafe20708,hood,not_visible,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ip86z8_1dafe20708,fit,regular,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
 lcw_w6ip86z8_1dafe20708,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
 lcw_w6ip86z8_1dafe20708,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ip86z8,omer,ai,codex-direct-visual,
@@ -29536,7 +29535,7 @@ lcw_w6ce55z8_406b017249,collar_shape,collarless,null,needs_review,lcw,lcw_w6ce55
 lcw_w6ce55z8_406b017249,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
 lcw_w6ce55z8_406b017249,pattern,heathered,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
 lcw_w6ce55z8_406b017249,decoration,"[""text""]",null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
-lcw_w6ce55z8_406b017249,hood,absent,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
+lcw_w6ce55z8_406b017249,hood,not_visible,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ce55z8_406b017249,fit,oversized,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
 lcw_w6ce55z8_406b017249,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
 lcw_w6ce55z8_406b017249,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ce55z8,omer,ai,codex-direct-visual,
@@ -29570,7 +29569,7 @@ lcw_s7s843z8_80be289e63,collar_shape,collarless,null,needs_review,lcw,lcw_s7s843
 lcw_s7s843z8_80be289e63,sleeve_length,long,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
 lcw_s7s843z8_80be289e63,pattern,solid,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
 lcw_s7s843z8_80be289e63,decoration,"[""text""]",null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
-lcw_s7s843z8_80be289e63,hood,absent,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
+lcw_s7s843z8_80be289e63,hood,not_visible,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s7s843z8_80be289e63,fit,oversized,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
 lcw_s7s843z8_80be289e63,fabric_appearance,smooth,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
 lcw_s7s843z8_80be289e63,leg_shape,not_applicable,null,needs_review,lcw,lcw_s7s843z8,omer,ai,codex-direct-visual,
@@ -29587,7 +29586,7 @@ lcw_w6eb44z8_110caf2cf4,collar_shape,collarless,null,needs_review,lcw,lcw_w6eb44
 lcw_w6eb44z8_110caf2cf4,sleeve_length,long,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
 lcw_w6eb44z8_110caf2cf4,pattern,solid,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
 lcw_w6eb44z8_110caf2cf4,decoration,"[""text""]",null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
-lcw_w6eb44z8_110caf2cf4,hood,absent,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
+lcw_w6eb44z8_110caf2cf4,hood,not_visible,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6eb44z8_110caf2cf4,fit,oversized,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
 lcw_w6eb44z8_110caf2cf4,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
 lcw_w6eb44z8_110caf2cf4,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6eb44z8,omer,ai,codex-direct-visual,
@@ -29604,7 +29603,7 @@ lcw_w6im26z8_4de400248c,collar_shape,collarless,null,needs_review,lcw,lcw_w6im26
 lcw_w6im26z8_4de400248c,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
 lcw_w6im26z8_4de400248c,pattern,solid,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
 lcw_w6im26z8_4de400248c,decoration,"[""text""]",null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
-lcw_w6im26z8_4de400248c,hood,absent,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
+lcw_w6im26z8_4de400248c,hood,not_visible,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6im26z8_4de400248c,fit,oversized,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
 lcw_w6im26z8_4de400248c,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
 lcw_w6im26z8_4de400248c,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6im26z8,omer,ai,codex-direct-visual,
@@ -29621,7 +29620,7 @@ lcw_w6q269z8_0cc35e8f11,collar_shape,collarless,null,needs_review,lcw,lcw_w6q269
 lcw_w6q269z8_0cc35e8f11,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
 lcw_w6q269z8_0cc35e8f11,pattern,solid,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
 lcw_w6q269z8_0cc35e8f11,decoration,unknown,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
-lcw_w6q269z8_0cc35e8f11,hood,absent,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
+lcw_w6q269z8_0cc35e8f11,hood,not_visible,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6q269z8_0cc35e8f11,fit,loose,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
 lcw_w6q269z8_0cc35e8f11,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
 lcw_w6q269z8_0cc35e8f11,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6q269z8,omer,ai,codex-direct-visual,
@@ -29638,7 +29637,7 @@ lcw_w6jo42z8_4df0d81768,collar_shape,collarless,null,needs_review,lcw,lcw_w6jo42
 lcw_w6jo42z8_4df0d81768,sleeve_length,long,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
 lcw_w6jo42z8_4df0d81768,pattern,solid,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
 lcw_w6jo42z8_4df0d81768,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
-lcw_w6jo42z8_4df0d81768,hood,absent,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
+lcw_w6jo42z8_4df0d81768,hood,not_visible,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jo42z8_4df0d81768,fit,oversized,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
 lcw_w6jo42z8_4df0d81768,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
 lcw_w6jo42z8_4df0d81768,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jo42z8,omer,ai,codex-direct-visual,
@@ -29683,15 +29682,15 @@ lcw_w6bk34z8_1df4be0566,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6bk34z8_1df4be0566,pleats,not_applicable,null,needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,
 lcw_w6bk34z8_1df4be0566,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,
 lcw_w6bk34z8_1df4be0566,material_composition,"[{""fiber"": ""cotton"", ""percent"": 64}, {""fiber"": ""polyester"", ""percent"": 36}]",null,needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,
-lcw_w6bk34z8_1df4be0566,color,"{""priority"":1,""rgb"":[34,32,45]}","{""type"":""point"",""point"":[50,55]}",needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,
-lcw_w6bk34z8_1df4be0566,color,"{""priority"":2,""rgb"":[233,232,230]}","{""type"":""point"",""point"":[53,19]}",needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,
+lcw_w6bk34z8_1df4be0566,color,"{""priority"":1,""rgb"":[34,32,45]}","{""type"":""point"",""point"":[50.0,55.0]}",needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,bora_ai_review
+lcw_w6bk34z8_1df4be0566,color,"{""priority"":2,""rgb"":[232,231,226]}","{""type"":""point"",""point"":[42.0,22.0]}",needs_review,lcw,lcw_w6bk34z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hj97z8_19858a4d98,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,neckline_shape,v,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,sleeve_length,long,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,pattern,solid,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
-lcw_w6hj97z8_19858a4d98,hood,absent,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
+lcw_w6hj97z8_19858a4d98,hood,not_visible,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hj97z8_19858a4d98,fit,loose,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
 lcw_w6hj97z8_19858a4d98,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hj97z8,omer,ai,codex-direct-visual,
@@ -29708,7 +29707,7 @@ lcw_w6he95z8_0b7f1d998d,collar_shape,collarless,null,needs_review,lcw,lcw_w6he95
 lcw_w6he95z8_0b7f1d998d,sleeve_length,long,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
 lcw_w6he95z8_0b7f1d998d,pattern,solid,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
 lcw_w6he95z8_0b7f1d998d,decoration,"[""none""]",null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
-lcw_w6he95z8_0b7f1d998d,hood,absent,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
+lcw_w6he95z8_0b7f1d998d,hood,not_visible,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6he95z8_0b7f1d998d,fit,oversized,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
 lcw_w6he95z8_0b7f1d998d,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
 lcw_w6he95z8_0b7f1d998d,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6he95z8,omer,ai,codex-direct-visual,
@@ -29725,7 +29724,7 @@ lcw_w6h505z8_29f057cc6f,collar_shape,collarless,null,needs_review,lcw,lcw_w6h505
 lcw_w6h505z8_29f057cc6f,sleeve_length,long,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
 lcw_w6h505z8_29f057cc6f,pattern,solid,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
 lcw_w6h505z8_29f057cc6f,decoration,"[""text""]",null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
-lcw_w6h505z8_29f057cc6f,hood,absent,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
+lcw_w6h505z8_29f057cc6f,hood,not_visible,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6h505z8_29f057cc6f,fit,relaxed,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
 lcw_w6h505z8_29f057cc6f,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
 lcw_w6h505z8_29f057cc6f,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6h505z8,omer,ai,codex-direct-visual,
@@ -29742,7 +29741,7 @@ lcw_w6ky30z8_10662d8cc2,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6ky
 lcw_w6ky30z8_10662d8cc2,sleeve_length,long,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
 lcw_w6ky30z8_10662d8cc2,pattern,solid,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
 lcw_w6ky30z8_10662d8cc2,decoration,"[""none""]",null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
-lcw_w6ky30z8_10662d8cc2,hood,absent,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
+lcw_w6ky30z8_10662d8cc2,hood,not_visible,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6ky30z8_10662d8cc2,fit,relaxed,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
 lcw_w6ky30z8_10662d8cc2,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
 lcw_w6ky30z8_10662d8cc2,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ky30z8,omer,ai,codex-direct-visual,
@@ -29777,7 +29776,7 @@ lcw_w6js49z8_4001e6f14f,collar_shape,collarless,null,needs_review,lcw,lcw_w6js49
 lcw_w6js49z8_4001e6f14f,sleeve_length,long,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
 lcw_w6js49z8_4001e6f14f,pattern,solid,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
 lcw_w6js49z8_4001e6f14f,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
-lcw_w6js49z8_4001e6f14f,hood,absent,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
+lcw_w6js49z8_4001e6f14f,hood,not_visible,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6js49z8_4001e6f14f,fit,relaxed,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
 lcw_w6js49z8_4001e6f14f,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
 lcw_w6js49z8_4001e6f14f,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6js49z8,omer,ai,codex-direct-visual,
@@ -29828,7 +29827,7 @@ lcw_w6go10z8_6950a61312,collar_shape,collarless,null,needs_review,lcw,lcw_w6go10
 lcw_w6go10z8_6950a61312,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
 lcw_w6go10z8_6950a61312,pattern,solid,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
 lcw_w6go10z8_6950a61312,decoration,"[""text""]",null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
-lcw_w6go10z8_6950a61312,hood,absent,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
+lcw_w6go10z8_6950a61312,hood,not_visible,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6go10z8_6950a61312,fit,oversized,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
 lcw_w6go10z8_6950a61312,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
 lcw_w6go10z8_6950a61312,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6go10z8,omer,ai,codex-direct-visual,
@@ -29913,7 +29912,7 @@ lcw_w6hi57z8_5a2904e25b,collar_shape,collarless,null,needs_review,lcw,lcw_w6hi57
 lcw_w6hi57z8_5a2904e25b,sleeve_length,long,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
 lcw_w6hi57z8_5a2904e25b,pattern,solid,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
 lcw_w6hi57z8_5a2904e25b,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
-lcw_w6hi57z8_5a2904e25b,hood,absent,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
+lcw_w6hi57z8_5a2904e25b,hood,not_visible,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6hi57z8_5a2904e25b,fit,oversized,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
 lcw_w6hi57z8_5a2904e25b,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
 lcw_w6hi57z8_5a2904e25b,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hi57z8,omer,ai,codex-direct-visual,
@@ -29947,7 +29946,7 @@ lcw_w6kn63z8_26fcb13152,collar_shape,collarless,null,needs_review,lcw,lcw_w6kn63
 lcw_w6kn63z8_26fcb13152,sleeve_length,long,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
 lcw_w6kn63z8_26fcb13152,pattern,solid,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
 lcw_w6kn63z8_26fcb13152,decoration,"[""text""]",null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
-lcw_w6kn63z8_26fcb13152,hood,absent,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
+lcw_w6kn63z8_26fcb13152,hood,not_visible,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6kn63z8_26fcb13152,fit,relaxed,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
 lcw_w6kn63z8_26fcb13152,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
 lcw_w6kn63z8_26fcb13152,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6kn63z8,omer,ai,codex-direct-visual,
@@ -29998,7 +29997,7 @@ lcw_w6p495z8_450aa3fdb7,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6p4
 lcw_w6p495z8_450aa3fdb7,sleeve_length,long,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
 lcw_w6p495z8_450aa3fdb7,pattern,solid,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
 lcw_w6p495z8_450aa3fdb7,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
-lcw_w6p495z8_450aa3fdb7,hood,absent,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
+lcw_w6p495z8_450aa3fdb7,hood,not_visible,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6p495z8_450aa3fdb7,fit,relaxed,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
 lcw_w6p495z8_450aa3fdb7,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
 lcw_w6p495z8_450aa3fdb7,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6p495z8,omer,ai,codex-direct-visual,
@@ -30015,7 +30014,7 @@ lcw_w6jm34z8_065d365aaa,collar_shape,collarless,null,needs_review,lcw,lcw_w6jm34
 lcw_w6jm34z8_065d365aaa,sleeve_length,long,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
 lcw_w6jm34z8_065d365aaa,pattern,heathered,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
 lcw_w6jm34z8_065d365aaa,decoration,"[""text""]",null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
-lcw_w6jm34z8_065d365aaa,hood,absent,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
+lcw_w6jm34z8_065d365aaa,hood,not_visible,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jm34z8_065d365aaa,fit,loose,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
 lcw_w6jm34z8_065d365aaa,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
 lcw_w6jm34z8_065d365aaa,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jm34z8,omer,ai,codex-direct-visual,
@@ -30032,7 +30031,7 @@ lcw_w6cb42z8_2cef39f315,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6cb
 lcw_w6cb42z8_2cef39f315,sleeve_length,long,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
 lcw_w6cb42z8_2cef39f315,pattern,solid,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
 lcw_w6cb42z8_2cef39f315,decoration,"[""none""]",null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
-lcw_w6cb42z8_2cef39f315,hood,absent,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
+lcw_w6cb42z8_2cef39f315,hood,not_visible,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6cb42z8_2cef39f315,fit,relaxed,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
 lcw_w6cb42z8_2cef39f315,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
 lcw_w6cb42z8_2cef39f315,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cb42z8,omer,ai,codex-direct-visual,
@@ -30049,7 +30048,7 @@ lcw_w6eh11z8_1f23547473,collar_shape,collarless,null,needs_review,lcw,lcw_w6eh11
 lcw_w6eh11z8_1f23547473,sleeve_length,long,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
 lcw_w6eh11z8_1f23547473,pattern,patterned_other,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
 lcw_w6eh11z8_1f23547473,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
-lcw_w6eh11z8_1f23547473,hood,absent,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
+lcw_w6eh11z8_1f23547473,hood,not_visible,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6eh11z8_1f23547473,fit,loose,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
 lcw_w6eh11z8_1f23547473,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
 lcw_w6eh11z8_1f23547473,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6eh11z8,omer,ai,codex-direct-visual,
@@ -30085,7 +30084,7 @@ lcw_w5ab05z8_91da612969,collar_shape,stand_collar,null,needs_review,lcw,lcw_w5ab
 lcw_w5ab05z8_91da612969,sleeve_length,long,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
 lcw_w5ab05z8_91da612969,pattern,solid,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
 lcw_w5ab05z8_91da612969,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
-lcw_w5ab05z8_91da612969,hood,absent,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
+lcw_w5ab05z8_91da612969,hood,not_visible,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5ab05z8_91da612969,fit,relaxed,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
 lcw_w5ab05z8_91da612969,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
 lcw_w5ab05z8_91da612969,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5ab05z8,omer,ai,codex-direct-visual,
@@ -30119,7 +30118,7 @@ lcw_w5ab82z8_53f6398bc9,collar_shape,stand_collar,null,needs_review,lcw,lcw_w5ab
 lcw_w5ab82z8_53f6398bc9,sleeve_length,long,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
 lcw_w5ab82z8_53f6398bc9,pattern,solid,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
 lcw_w5ab82z8_53f6398bc9,decoration,"[""text""]",null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
-lcw_w5ab82z8_53f6398bc9,hood,absent,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
+lcw_w5ab82z8_53f6398bc9,hood,not_visible,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5ab82z8_53f6398bc9,fit,relaxed,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
 lcw_w5ab82z8_53f6398bc9,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
 lcw_w5ab82z8_53f6398bc9,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5ab82z8,omer,ai,codex-direct-visual,
@@ -30137,7 +30136,7 @@ lcw_w6i846z8_36092c9c31,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6i8
 lcw_w6i846z8_36092c9c31,sleeve_length,long,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
 lcw_w6i846z8_36092c9c31,pattern,heathered,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
 lcw_w6i846z8_36092c9c31,decoration,"[""logo""]",null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
-lcw_w6i846z8_36092c9c31,hood,absent,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
+lcw_w6i846z8_36092c9c31,hood,not_visible,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6i846z8_36092c9c31,fit,loose,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
 lcw_w6i846z8_36092c9c31,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
 lcw_w6i846z8_36092c9c31,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6i846z8,omer,ai,codex-direct-visual,
@@ -30154,7 +30153,7 @@ lcw_w6lm56z8_327428d088,collar_shape,collarless,null,needs_review,lcw,lcw_w6lm56
 lcw_w6lm56z8_327428d088,sleeve_length,long,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
 lcw_w6lm56z8_327428d088,pattern,solid,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
 lcw_w6lm56z8_327428d088,decoration,"[""text""]",null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
-lcw_w6lm56z8_327428d088,hood,absent,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
+lcw_w6lm56z8_327428d088,hood,not_visible,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6lm56z8_327428d088,fit,regular,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
 lcw_w6lm56z8_327428d088,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
 lcw_w6lm56z8_327428d088,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6lm56z8,omer,ai,codex-direct-visual,
@@ -30171,7 +30170,7 @@ lcw_w6y328z8_009a9f7354,collar_shape,collarless,null,needs_review,lcw,lcw_w6y328
 lcw_w6y328z8_009a9f7354,sleeve_length,long,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
 lcw_w6y328z8_009a9f7354,pattern,heathered,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
 lcw_w6y328z8_009a9f7354,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
-lcw_w6y328z8_009a9f7354,hood,absent,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
+lcw_w6y328z8_009a9f7354,hood,not_visible,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6y328z8_009a9f7354,fit,relaxed,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
 lcw_w6y328z8_009a9f7354,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
 lcw_w6y328z8_009a9f7354,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6y328z8,omer,ai,codex-direct-visual,
@@ -30188,7 +30187,7 @@ lcw_w6l016z8_26c6fdc589,collar_shape,collarless,null,needs_review,lcw,lcw_w6l016
 lcw_w6l016z8_26c6fdc589,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
 lcw_w6l016z8_26c6fdc589,pattern,solid,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
 lcw_w6l016z8_26c6fdc589,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
-lcw_w6l016z8_26c6fdc589,hood,absent,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
+lcw_w6l016z8_26c6fdc589,hood,not_visible,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6l016z8_26c6fdc589,fit,regular,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
 lcw_w6l016z8_26c6fdc589,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
 lcw_w6l016z8_26c6fdc589,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6l016z8,omer,ai,codex-direct-visual,
@@ -30222,7 +30221,7 @@ lcw_w6dm27z8_407dbf4102,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6dm2
 lcw_w6dm27z8_407dbf4102,sleeve_length,long,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
 lcw_w6dm27z8_407dbf4102,pattern,solid,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
 lcw_w6dm27z8_407dbf4102,decoration,"[""none""]",null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
-lcw_w6dm27z8_407dbf4102,hood,absent,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
+lcw_w6dm27z8_407dbf4102,hood,not_visible,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6dm27z8_407dbf4102,fit,regular,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
 lcw_w6dm27z8_407dbf4102,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
 lcw_w6dm27z8_407dbf4102,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6dm27z8,omer,ai,codex-direct-visual,
@@ -30273,7 +30272,7 @@ lcw_w5ol59z8_88a911253c,collar_shape,stand_collar,null,needs_review,lcw,lcw_w5ol
 lcw_w5ol59z8_88a911253c,sleeve_length,long,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
 lcw_w5ol59z8_88a911253c,pattern,patterned_other,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
 lcw_w5ol59z8_88a911253c,decoration,"[""text""]",null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
-lcw_w5ol59z8_88a911253c,hood,absent,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
+lcw_w5ol59z8_88a911253c,hood,not_visible,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5ol59z8_88a911253c,fit,loose,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
 lcw_w5ol59z8_88a911253c,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
 lcw_w5ol59z8_88a911253c,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5ol59z8,omer,ai,codex-direct-visual,
@@ -30291,7 +30290,7 @@ lcw_w6k873z8_1b835de291,collar_shape,collarless,null,needs_review,lcw,lcw_w6k873
 lcw_w6k873z8_1b835de291,sleeve_length,long,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
 lcw_w6k873z8_1b835de291,pattern,solid,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
 lcw_w6k873z8_1b835de291,decoration,"[""none""]",null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
-lcw_w6k873z8_1b835de291,hood,absent,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
+lcw_w6k873z8_1b835de291,hood,not_visible,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6k873z8_1b835de291,fit,regular,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
 lcw_w6k873z8_1b835de291,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
 lcw_w6k873z8_1b835de291,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6k873z8,omer,ai,codex-direct-visual,
@@ -30325,7 +30324,7 @@ lcw_w6cl09z8_10d91f53ad,collar_shape,collarless,null,needs_review,lcw,lcw_w6cl09
 lcw_w6cl09z8_10d91f53ad,sleeve_length,long,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
 lcw_w6cl09z8_10d91f53ad,pattern,heathered,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
 lcw_w6cl09z8_10d91f53ad,decoration,"[""none""]",null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
-lcw_w6cl09z8_10d91f53ad,hood,absent,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
+lcw_w6cl09z8_10d91f53ad,hood,not_visible,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6cl09z8_10d91f53ad,fit,relaxed,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
 lcw_w6cl09z8_10d91f53ad,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
 lcw_w6cl09z8_10d91f53ad,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cl09z8,omer,ai,codex-direct-visual,
@@ -30376,7 +30375,7 @@ lcw_w6if34z8_510484f062,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6if
 lcw_w6if34z8_510484f062,sleeve_length,long,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
 lcw_w6if34z8_510484f062,pattern,solid,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
 lcw_w6if34z8_510484f062,decoration,"[""none""]",null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
-lcw_w6if34z8_510484f062,hood,absent,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
+lcw_w6if34z8_510484f062,hood,not_visible,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6if34z8_510484f062,fit,relaxed,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
 lcw_w6if34z8_510484f062,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
 lcw_w6if34z8_510484f062,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6if34z8,omer,ai,codex-direct-visual,
@@ -30393,7 +30392,7 @@ lcw_w6k874z8_30bf038f79,collar_shape,collarless,null,needs_review,lcw,lcw_w6k874
 lcw_w6k874z8_30bf038f79,sleeve_length,long,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
 lcw_w6k874z8_30bf038f79,pattern,solid,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
 lcw_w6k874z8_30bf038f79,decoration,"[""text""]",null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
-lcw_w6k874z8_30bf038f79,hood,absent,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
+lcw_w6k874z8_30bf038f79,hood,not_visible,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6k874z8_30bf038f79,fit,regular,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
 lcw_w6k874z8_30bf038f79,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
 lcw_w6k874z8_30bf038f79,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6k874z8,omer,ai,codex-direct-visual,
@@ -30463,7 +30462,7 @@ lcw_w5ev13z8_2f6d96e641,collar_shape,polo_collar,null,needs_review,lcw,lcw_w5ev1
 lcw_w5ev13z8_2f6d96e641,sleeve_length,not_visible,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
 lcw_w5ev13z8_2f6d96e641,pattern,solid,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
 lcw_w5ev13z8_2f6d96e641,decoration,"[""none""]",null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
-lcw_w5ev13z8_2f6d96e641,hood,absent,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
+lcw_w5ev13z8_2f6d96e641,hood,not_visible,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5ev13z8_2f6d96e641,fit,regular,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
 lcw_w5ev13z8_2f6d96e641,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
 lcw_w5ev13z8_2f6d96e641,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5ev13z8,omer,ai,codex-direct-visual,
@@ -30497,7 +30496,7 @@ lcw_w6t049z8_05f7f57562,collar_shape,collarless,null,needs_review,lcw,lcw_w6t049
 lcw_w6t049z8_05f7f57562,sleeve_length,long,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
 lcw_w6t049z8_05f7f57562,pattern,patterned_other,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
 lcw_w6t049z8_05f7f57562,decoration,"[""text""]",null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
-lcw_w6t049z8_05f7f57562,hood,absent,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
+lcw_w6t049z8_05f7f57562,hood,not_visible,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6t049z8_05f7f57562,fit,regular,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
 lcw_w6t049z8_05f7f57562,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
 lcw_w6t049z8_05f7f57562,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6t049z8,omer,ai,codex-direct-visual,
@@ -30532,7 +30531,7 @@ lcw_w6p389z8_7c6fa952c4,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6p38
 lcw_w6p389z8_7c6fa952c4,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
 lcw_w6p389z8_7c6fa952c4,pattern,striped,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
 lcw_w6p389z8_7c6fa952c4,decoration,"[""none""]",null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
-lcw_w6p389z8_7c6fa952c4,hood,absent,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
+lcw_w6p389z8_7c6fa952c4,hood,not_visible,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6p389z8_7c6fa952c4,fit,regular,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
 lcw_w6p389z8_7c6fa952c4,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
 lcw_w6p389z8_7c6fa952c4,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6p389z8,omer,ai,codex-direct-visual,
@@ -30567,7 +30566,7 @@ lcw_w6k872z8_0444b3e9ef,collar_shape,collarless,null,needs_review,lcw,lcw_w6k872
 lcw_w6k872z8_0444b3e9ef,sleeve_length,long,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
 lcw_w6k872z8_0444b3e9ef,pattern,solid,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
 lcw_w6k872z8_0444b3e9ef,decoration,"[""none""]",null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
-lcw_w6k872z8_0444b3e9ef,hood,absent,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
+lcw_w6k872z8_0444b3e9ef,hood,not_visible,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6k872z8_0444b3e9ef,fit,regular,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
 lcw_w6k872z8_0444b3e9ef,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
 lcw_w6k872z8_0444b3e9ef,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6k872z8,omer,ai,codex-direct-visual,
@@ -30584,7 +30583,7 @@ lcw_w6kh54z8_1505105ac4,collar_shape,collarless,null,needs_review,lcw,lcw_w6kh54
 lcw_w6kh54z8_1505105ac4,sleeve_length,long,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
 lcw_w6kh54z8_1505105ac4,pattern,solid,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
 lcw_w6kh54z8_1505105ac4,decoration,"[""geometric""]",null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
-lcw_w6kh54z8_1505105ac4,hood,absent,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
+lcw_w6kh54z8_1505105ac4,hood,not_visible,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6kh54z8_1505105ac4,fit,regular,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
 lcw_w6kh54z8_1505105ac4,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
 lcw_w6kh54z8_1505105ac4,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6kh54z8,omer,ai,codex-direct-visual,
@@ -30601,7 +30600,7 @@ lcw_w6cs75z8_90e213e4e8,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6cs
 lcw_w6cs75z8_90e213e4e8,sleeve_length,long,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
 lcw_w6cs75z8_90e213e4e8,pattern,patterned_other,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
 lcw_w6cs75z8_90e213e4e8,decoration,"[""text"",""logo""]",null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
-lcw_w6cs75z8_90e213e4e8,hood,absent,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
+lcw_w6cs75z8_90e213e4e8,hood,not_visible,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6cs75z8_90e213e4e8,fit,regular,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
 lcw_w6cs75z8_90e213e4e8,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
 lcw_w6cs75z8_90e213e4e8,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cs75z8,omer,ai,codex-direct-visual,
@@ -30619,7 +30618,7 @@ lcw_w6eo85z8_497c8900d0,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6eo8
 lcw_w6eo85z8_497c8900d0,sleeve_length,long,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
 lcw_w6eo85z8_497c8900d0,pattern,solid,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
 lcw_w6eo85z8_497c8900d0,decoration,"[""none""]",null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
-lcw_w6eo85z8_497c8900d0,hood,absent,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
+lcw_w6eo85z8_497c8900d0,hood,not_visible,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6eo85z8_497c8900d0,fit,regular,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
 lcw_w6eo85z8_497c8900d0,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
 lcw_w6eo85z8_497c8900d0,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6eo85z8,omer,ai,codex-direct-visual,
@@ -30636,7 +30635,7 @@ lcw_w6jy56z8_10693794a6,collar_shape,collarless,null,needs_review,lcw,lcw_w6jy56
 lcw_w6jy56z8_10693794a6,sleeve_length,long,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
 lcw_w6jy56z8_10693794a6,pattern,solid,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
 lcw_w6jy56z8_10693794a6,decoration,"[""none""]",null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
-lcw_w6jy56z8_10693794a6,hood,absent,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
+lcw_w6jy56z8_10693794a6,hood,not_visible,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jy56z8_10693794a6,fit,relaxed,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
 lcw_w6jy56z8_10693794a6,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
 lcw_w6jy56z8_10693794a6,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jy56z8,omer,ai,codex-direct-visual,
@@ -30653,7 +30652,7 @@ lcw_s5lv18z8_029709a443,collar_shape,collarless,null,needs_review,lcw,lcw_s5lv18
 lcw_s5lv18z8_029709a443,sleeve_length,not_visible,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
 lcw_s5lv18z8_029709a443,pattern,solid,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
 lcw_s5lv18z8_029709a443,decoration,"[""text"",""geometric""]",null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
-lcw_s5lv18z8_029709a443,hood,absent,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
+lcw_s5lv18z8_029709a443,hood,not_visible,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_s5lv18z8_029709a443,fit,regular,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
 lcw_s5lv18z8_029709a443,fabric_appearance,smooth,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
 lcw_s5lv18z8_029709a443,leg_shape,not_applicable,null,needs_review,lcw,lcw_s5lv18z8,omer,ai,codex-direct-visual,
@@ -30687,7 +30686,7 @@ lcw_w6jg11z8_46bca0d624,collar_shape,collarless,null,needs_review,lcw,lcw_w6jg11
 lcw_w6jg11z8_46bca0d624,sleeve_length,long,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
 lcw_w6jg11z8_46bca0d624,pattern,patterned_other,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
 lcw_w6jg11z8_46bca0d624,decoration,"[""text"",""logo""]",null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
-lcw_w6jg11z8_46bca0d624,hood,absent,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
+lcw_w6jg11z8_46bca0d624,hood,not_visible,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6jg11z8_46bca0d624,fit,loose,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
 lcw_w6jg11z8_46bca0d624,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
 lcw_w6jg11z8_46bca0d624,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6jg11z8,omer,ai,codex-direct-visual,
@@ -30740,7 +30739,7 @@ lcw_w6cm29z8_0232710aa2,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6cm
 lcw_w6cm29z8_0232710aa2,sleeve_length,long,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
 lcw_w6cm29z8_0232710aa2,pattern,solid,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
 lcw_w6cm29z8_0232710aa2,decoration,"[""none""]",null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
-lcw_w6cm29z8_0232710aa2,hood,absent,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
+lcw_w6cm29z8_0232710aa2,hood,not_visible,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6cm29z8_0232710aa2,fit,relaxed,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
 lcw_w6cm29z8_0232710aa2,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
 lcw_w6cm29z8_0232710aa2,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cm29z8,omer,ai,codex-direct-visual,
@@ -30774,7 +30773,7 @@ lcw_w65322z8_2af888f327,collar_shape,stand_collar,null,needs_review,lcw,lcw_w653
 lcw_w65322z8_2af888f327,sleeve_length,long,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
 lcw_w65322z8_2af888f327,pattern,solid,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
 lcw_w65322z8_2af888f327,decoration,"[""none""]",null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
-lcw_w65322z8_2af888f327,hood,absent,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
+lcw_w65322z8_2af888f327,hood,not_visible,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w65322z8_2af888f327,fit,regular,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
 lcw_w65322z8_2af888f327,fabric_appearance,smooth,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
 lcw_w65322z8_2af888f327,leg_shape,not_applicable,null,needs_review,lcw,lcw_w65322z8,omer,ai,codex-direct-visual,
@@ -30810,7 +30809,7 @@ lcw_w7pf52z8_21fef46bf3,collar_shape,polo_collar,null,needs_review,lcw,lcw_w7pf5
 lcw_w7pf52z8_21fef46bf3,sleeve_length,long,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
 lcw_w7pf52z8_21fef46bf3,pattern,solid,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
 lcw_w7pf52z8_21fef46bf3,decoration,"[""none""]",null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
-lcw_w7pf52z8_21fef46bf3,hood,absent,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
+lcw_w7pf52z8_21fef46bf3,hood,not_visible,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w7pf52z8_21fef46bf3,fit,regular,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
 lcw_w7pf52z8_21fef46bf3,fabric_appearance,smooth,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
 lcw_w7pf52z8_21fef46bf3,leg_shape,not_applicable,null,needs_review,lcw,lcw_w7pf52z8,omer,ai,codex-direct-visual,
@@ -30862,7 +30861,7 @@ lcw_w6eu68z8_790965367b,collar_shape,collarless,null,needs_review,lcw,lcw_w6eu68
 lcw_w6eu68z8_790965367b,sleeve_length,long,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
 lcw_w6eu68z8_790965367b,pattern,solid,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
 lcw_w6eu68z8_790965367b,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
-lcw_w6eu68z8_790965367b,hood,absent,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
+lcw_w6eu68z8_790965367b,hood,not_visible,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6eu68z8_790965367b,fit,relaxed,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
 lcw_w6eu68z8_790965367b,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
 lcw_w6eu68z8_790965367b,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6eu68z8,omer,ai,codex-direct-visual,
@@ -30896,7 +30895,7 @@ lcw_w6id91z8_3d48a68a3f,collar_shape,collarless,null,needs_review,lcw,lcw_w6id91
 lcw_w6id91z8_3d48a68a3f,sleeve_length,long,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
 lcw_w6id91z8_3d48a68a3f,pattern,solid,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
 lcw_w6id91z8_3d48a68a3f,decoration,"[""none""]",null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
-lcw_w6id91z8_3d48a68a3f,hood,absent,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
+lcw_w6id91z8_3d48a68a3f,hood,not_visible,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w6id91z8_3d48a68a3f,fit,relaxed,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
 lcw_w6id91z8_3d48a68a3f,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
 lcw_w6id91z8_3d48a68a3f,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6id91z8,omer,ai,codex-direct-visual,
@@ -30964,7 +30963,7 @@ lcw_w5lv57z8_622e26eb36,collar_shape,collarless,null,needs_review,lcw,lcw_w5lv57
 lcw_w5lv57z8_622e26eb36,sleeve_length,long,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
 lcw_w5lv57z8_622e26eb36,pattern,solid,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
 lcw_w5lv57z8_622e26eb36,decoration,"[""none""]",null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
-lcw_w5lv57z8_622e26eb36,hood,absent,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
+lcw_w5lv57z8_622e26eb36,hood,not_visible,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5lv57z8_622e26eb36,fit,regular,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
 lcw_w5lv57z8_622e26eb36,fabric_appearance,smooth,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
 lcw_w5lv57z8_622e26eb36,leg_shape,not_applicable,null,needs_review,lcw,lcw_w5lv57z8,omer,ai,codex-direct-visual,
@@ -30991,8 +30990,7 @@ lcw_w6s562z8_2c011d8c87,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6s562z8_2c011d8c87,pleats,not_applicable,null,needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,
 lcw_w6s562z8_2c011d8c87,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,
 lcw_w6s562z8_2c011d8c87,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,
-lcw_w6s562z8_2c011d8c87,color,"{""priority"":1,""rgb"":[196,192,189]}","{""type"":""point"",""point"":[29,64]}",needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,
-lcw_w6s562z8_2c011d8c87,color,"{""priority"":2,""rgb"":[160,1,31]}","{""type"":""point"",""point"":[60,82]}",needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,
+lcw_w6s562z8_2c011d8c87,color,"{""priority"":1,""rgb"":[196,192,189]}","{""type"":""point"",""point"":[29.0,64.0]}",needs_review,lcw,lcw_w6s562z8,omer,ai,codex-direct-visual,bora_ai_review
 lcw_w5db09z8_dc8b470ff1,garment_type,sweatshirt,null,needs_review,lcw,lcw_w5db09z8,omer,ai,codex-direct-visual,
 lcw_w5db09z8_dc8b470ff1,neckline_shape,v,null,needs_review,lcw,lcw_w5db09z8,omer,ai,codex-direct-visual,
 lcw_w5db09z8_dc8b470ff1,collar_shape,polo_collar,null,needs_review,lcw,lcw_w5db09z8,omer,ai,codex-direct-visual,

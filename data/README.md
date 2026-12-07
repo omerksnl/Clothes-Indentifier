@@ -3,9 +3,9 @@
 | Kişi | Seçilmiş | Etiketli | Dışlanmış | Etiketlenecek |
 | --- | ---: | ---: | ---: | ---: |
 | Ömer | 1.800 | 1.794 | 6 | 0 |
-| Bora | 1.800 | 1.200 | 0 | 600 |
+| Bora | 1.800 | 1.800 | 0 | 0 |
 | Emir | 1.800 | 1.198 | 2 | 600 |
-| Toplam | 5.400 | 4.192 | 8 | 1.200 |
+| Toplam | 5.400 | 4.792 | 8 | 600 |
 
 20261207 turunda herkese mevcut stoktan yeni 600 ürün ayrıldı: tshirt, shirt,
 trousers, sweater ve sweatshirt türlerinden 120'şer; kadın/erkek 300/300.
@@ -30,15 +30,16 @@ Güncel ortak çalışma `data/etiketli/` kökündedir:
 Ortak kök günceldir; değişiklik sonrası kişisel CSV, Label Studio görünümü ve manifest eşitlenir.
 İlk 1.200 eski teslimdir; 1200:1800 aralığı yeni turdur (Python dilimleme).
 `ai_labels.csv` ve `new600_ai_labels.csv` geçmiş ilk çıktılardır; değiştirilmez.
-Ömer'in bu turdaki ilk çıktısı `omer/ai_labels_20261207.csv` içindedir.
-Yeni 597 AI etiketi Bora'nın incelemesini bekler; etiketli olmak insan doğrulaması değildir.
+Ömer'in bu turdaki ilk çıktısı `omer/ai_labels_20261207.csv`, Bora'nın ilk çıktısı
+`bora/ai_labels_20261207.csv` içindedir. Ömer'in yeni 597 fotoğrafı Bora tarafından
+incelendi (toplam 4.192 incelenmiş fotoğraf parmak izi); Bora'nın yeni 600 AI etiketi
+Emir'in incelemesini bekler; etiketli olmak insan doğrulaması değildir.
 
-Arkadaşların bu turdaki 600'er görevi `etiketlenecek/bora/` ve `etiketlenecek/emir/`
-altındadır. Kaynak önerileri görsel etiket değildir. ZIP paketleri Git tarafından yok sayılır;
+Emir'in bu turdaki 600 görevi `etiketlenecek/emir/` altındadır. Kaynak önerileri görsel etiket değildir. ZIP paketleri Git tarafından yok sayılır;
 repo üzerinden modelle çalışmak ZIP gerektirmez. Mevcut seçimlere tekrar ürün ekleme.
 
-İnceleme kayıtları `inceleme/` altındadır. Güncel Ömer geçişi
-`inceleme/omer/ozet_20261207.md` ve `etiketli/omer/round_20261207_summary.json` içinde açıklanır.
+İnceleme kayıtları `inceleme/` altındadır. Güncel geçişler
+`inceleme/omer/ozet_20261207.md`, `inceleme/bora/ozet_20261207.md` ve ilgili `round_20261207_summary.json` dosyalarında açıklanır.
 `raw/` mağaza kayıtları/fotoğraflardır. `annotations/`, `combined/` ve
 `snapshots/pilot_v1/` eski pilotun eğitim/sonuç doğrulama kayıtlarıdır.
 Talimat: `docs/annotation_review_prompt.md`.

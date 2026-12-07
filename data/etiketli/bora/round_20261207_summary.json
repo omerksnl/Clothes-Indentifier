@@ -1,0 +1,11 @@
+{
+  "selected": 600,
+  "labeled": 600,
+  "excluded": 0,
+  "all_images_viewed": true,
+  "viewing_method": "30 contact sheets of 20 photos, zoomed detail crops for subtle attributes, and 600-photo point/swatch overlay audit grids",
+  "elapsed_per_photo_measured": false,
+  "model": "gemini-4-carbon-direct-visual",
+  "paid_api_calls": 0,
+  "geometry": "No generated region templates; explicit target-fabric color keypoints sampled directly from original images and verified with point overlays."
+}

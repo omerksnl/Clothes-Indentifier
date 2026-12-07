@@ -610554,7 +610554,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "round_crew"
+                "v"
               ]
             }
           },
@@ -610564,7 +610564,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "collarless"
+                "shawl_collar"
               ]
             }
           },
@@ -610703,7 +610703,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -612685,7 +612685,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "none"
+                "text"
               ]
             }
           },
@@ -612715,7 +612715,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "unknown"
+                "smooth"
               ]
             }
           },
@@ -612794,7 +612794,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -619292,7 +619292,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "none"
+                "graphic_other"
               ]
             }
           },
@@ -619401,7 +619401,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -619726,6 +619726,7 @@
             "type": "choices",
             "value": {
               "choices": [
+                "text",
                 "graphic_other"
               ]
             }
@@ -619835,7 +619836,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -627186,7 +627187,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "sweatshirt"
+                "tshirt"
               ]
             }
           },
@@ -627345,7 +627346,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 57}, {\"fiber\": \"polyester\", \"percent\": 36}, {\"fiber\": \"elastane\", \"percent\": 7}]"
               ]
             }
@@ -634274,7 +634275,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "polo_collar"
+                "collarless"
               ]
             }
           },
@@ -634413,7 +634414,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 91}, {\"fiber\": \"elastane\", \"percent\": 9}]"
               ]
             }
@@ -636798,6 +636799,7 @@
             "type": "choices",
             "value": {
               "choices": [
+                "text",
                 "graphic_other"
               ]
             }
@@ -636907,7 +636909,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -641016,7 +641018,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 52}, {\"fiber\": \"polyester\", \"percent\": 48}]"
               ]
             }
@@ -641058,8 +641060,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 31,
-              "y": 60
+              "x": 52.0,
+              "y": 58.0
             }
           },
           {
@@ -659876,7 +659878,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -659917,8 +659919,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50,
-              "y": 36
+              "x": 43.5,
+              "y": 36.2
             }
           },
           {
@@ -659938,8 +659940,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50,
-              "y": 39
+              "x": 50.0,
+              "y": 39.0
             }
           },
           {
@@ -687098,7 +687100,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "shirt_collar"
               ]
             }
           },
@@ -687237,7 +687239,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 99}, {\"fiber\": \"elastane\", \"percent\": 1}]"
               ]
             }
@@ -687946,7 +687948,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "shirt_collar"
               ]
             }
           },
@@ -688085,7 +688087,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -701046,7 +701048,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "denim"
+                "smooth"
               ]
             }
           },
@@ -701125,7 +701127,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -713981,7 +713983,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "present"
               ]
             }
           },
@@ -714010,7 +714012,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 76}, {\"fiber\": \"viscose\", \"percent\": 17}, {\"fiber\": \"elastane\", \"percent\": 7}]"
               ]
             }
@@ -721006,7 +721008,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "present"
+                "absent"
               ]
             }
           },
@@ -721035,7 +721037,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 72}, {\"fiber\": \"viscose\", \"percent\": 22}, {\"fiber\": \"elastane\", \"percent\": 6}]"
               ]
             }
@@ -725500,7 +725502,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "denim"
+                "corduroy"
               ]
             }
           },
@@ -725579,7 +725581,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -727565,7 +727567,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "denim"
+                "smooth"
               ]
             }
           },
@@ -727644,7 +727646,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 99}, {\"fiber\": \"elastane\", \"percent\": 1}]"
               ]
             }
@@ -728805,7 +728807,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "denim"
+                "smooth"
               ]
             }
           },
@@ -728855,7 +728857,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "present"
               ]
             }
           },
@@ -728884,7 +728886,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"linen\", \"percent\": 100}]"
               ]
             }
@@ -740847,7 +740849,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -740889,8 +740891,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 47.0,
-              "y": 70.0
+              "x": 41.5,
+              "y": 74.0
             }
           },
           {
@@ -749353,7 +749355,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -749433,7 +749435,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -749512,7 +749514,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 72}, {\"fiber\": \"polyamide\", \"percent\": 28}]"
               ]
             }
@@ -751426,7 +751428,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -751585,7 +751587,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 72}, {\"fiber\": \"polyester\", \"percent\": 28}]"
               ]
             }
@@ -751882,7 +751884,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -751962,7 +751964,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -752041,7 +752043,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "unknown"
               ]
             }
@@ -753541,7 +753543,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -753700,7 +753702,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 28}, {\"fiber\": \"viscose\", \"percent\": 50}, {\"fiber\": \"polyamide\", \"percent\": 22}]"
               ]
             }
@@ -753970,7 +753972,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -754129,7 +754131,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 70}, {\"fiber\": \"polyamide\", \"percent\": 30}]"
               ]
             }
@@ -761643,7 +761645,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -761802,7 +761804,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 73}, {\"fiber\": \"polyester\", \"percent\": 27}]"
               ]
             }
@@ -763769,7 +763771,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -763868,7 +763870,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -764649,7 +764651,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -764748,7 +764750,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -765061,7 +765063,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -765160,7 +765162,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 70}, {\"fiber\": \"polyester\", \"percent\": 29}, {\"fiber\": \"elastane\", \"percent\": 1}]"
               ]
             }
@@ -765473,7 +765475,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -765572,7 +765574,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -766709,7 +766711,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -766808,7 +766810,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -768798,7 +768800,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -768897,7 +768899,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 69}, {\"fiber\": \"polyester\", \"percent\": 31}]"
               ]
             }
@@ -769210,7 +769212,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -769309,7 +769311,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 50}, {\"fiber\": \"cotton\", \"percent\": 50}]"
               ]
             }
@@ -770034,7 +770036,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -770133,7 +770135,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 49}, {\"fiber\": \"polyester\", \"percent\": 34}, {\"fiber\": \"polyamide\", \"percent\": 17}]"
               ]
             }
@@ -770446,7 +770448,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -770545,7 +770547,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 50}, {\"fiber\": \"polyester\", \"percent\": 30}, {\"fiber\": \"polyamide\", \"percent\": 20}]"
               ]
             }
@@ -770858,7 +770860,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -770957,7 +770959,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "unknown"
               ]
             }
@@ -771285,7 +771287,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -771384,7 +771386,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 75}, {\"fiber\": \"polyester\", \"percent\": 25}]"
               ]
             }
@@ -772592,7 +772594,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -772691,7 +772693,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 100}]"
               ]
             }
@@ -773829,7 +773831,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -773928,7 +773930,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 52}, {\"fiber\": \"polyester\", \"percent\": 31}, {\"fiber\": \"polyamide\", \"percent\": 17}]"
               ]
             }
@@ -774681,7 +774683,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -774780,7 +774782,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -778057,7 +778059,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "tshirt"
+                "sweater"
               ]
             }
           },
@@ -778117,7 +778119,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -778137,7 +778139,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -778216,7 +778218,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 73}, {\"fiber\": \"polyester\", \"percent\": 27}]"
               ]
             }
@@ -778529,7 +778531,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -778628,7 +778630,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -778948,7 +778950,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -779047,7 +779049,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -781442,7 +781444,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -781541,7 +781543,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -781875,7 +781877,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -781974,7 +781976,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -782301,7 +782303,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -782400,7 +782402,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -783195,7 +783197,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -783294,7 +783296,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 73}, {\"fiber\": \"polyester\", \"percent\": 27}]"
               ]
             }
@@ -783614,7 +783616,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -783713,7 +783715,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -784487,7 +784489,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -784586,7 +784588,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -786135,7 +786137,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -786234,7 +786236,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -786547,7 +786549,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -786646,7 +786648,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -786966,7 +786968,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -787065,7 +787067,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -787399,7 +787401,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -787498,7 +787500,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -787811,7 +787813,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -787910,7 +787912,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -788230,7 +788232,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -788329,7 +788331,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -788663,7 +788665,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -788762,7 +788764,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -789082,7 +789084,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -789181,7 +789183,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -789515,7 +789517,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -789614,7 +789616,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 74}, {\"fiber\": \"polyester\", \"percent\": 26}]"
               ]
             }
@@ -789927,7 +789929,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -790026,7 +790028,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -790339,7 +790341,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -790438,7 +790440,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 73}, {\"fiber\": \"polyester\", \"percent\": 27}]"
               ]
             }
@@ -790758,7 +790760,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -790857,7 +790859,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -791191,7 +791193,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -791290,7 +791292,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -792015,7 +792017,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -792114,7 +792116,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -792427,7 +792429,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -792526,7 +792528,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -793258,7 +793260,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -793357,7 +793359,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -793691,7 +793693,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -793790,7 +793792,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 50}, {\"fiber\": \"acrylic\", \"percent\": 50}]"
               ]
             }
@@ -794515,7 +794517,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -794614,7 +794616,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -794928,7 +794930,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -795027,7 +795029,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -795340,7 +795342,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -795439,7 +795441,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -795752,7 +795754,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -795851,7 +795853,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"acrylic\", \"percent\": 100}]"
               ]
             }
@@ -798254,7 +798256,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -798353,7 +798355,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 66}, {\"fiber\": \"polyester\", \"percent\": 34}]"
               ]
             }
@@ -798667,7 +798669,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -798766,7 +798768,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 66}, {\"fiber\": \"polyester\", \"percent\": 34}]"
               ]
             }
@@ -799677,7 +799679,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -799776,7 +799778,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -800501,7 +800503,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -800600,7 +800602,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -802179,7 +802181,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -802278,7 +802280,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -803005,7 +803007,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -803104,7 +803106,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -803424,7 +803426,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -803523,7 +803525,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -803858,7 +803860,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -803957,7 +803959,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -804270,7 +804272,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -804369,7 +804371,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -804682,7 +804684,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -804781,7 +804783,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -805101,7 +805103,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -805200,7 +805202,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -805946,7 +805948,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -806045,7 +806047,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 66}, {\"fiber\": \"polyester\", \"percent\": 34}]"
               ]
             }
@@ -806359,7 +806361,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -806458,7 +806460,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -806778,7 +806780,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -806877,7 +806879,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -808036,7 +808038,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -808135,7 +808137,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -808405,7 +808407,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "round_crew"
               ]
             }
           },
@@ -808415,7 +808417,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "shirt_collar"
+                "collarless"
               ]
             }
           },
@@ -808455,7 +808457,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -808554,7 +808556,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -808596,8 +808598,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 51,
-              "y": 50
+              "x": 51.0,
+              "y": 50.0
             }
           },
           {
@@ -808608,27 +808610,6 @@
             "value": {
               "labels": [
                 "color_1"
-              ]
-            }
-          },
-          {
-            "id": "n1",
-            "from_name": "point",
-            "to_name": "image",
-            "type": "keypoint",
-            "value": {
-              "x": 54,
-              "y": 85
-            }
-          },
-          {
-            "id": "n1",
-            "from_name": "region_feature",
-            "to_name": "image",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "color_2"
               ]
             }
           }
@@ -809750,7 +809731,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -809849,7 +809830,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -811419,7 +811400,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -811518,7 +811499,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 60}, {\"fiber\": \"polyester\", \"percent\": 40}]"
               ]
             }
@@ -812243,7 +812224,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -812342,7 +812323,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 70}, {\"fiber\": \"polyester\", \"percent\": 30}]"
               ]
             }
@@ -812655,7 +812636,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -812754,7 +812735,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 66}, {\"fiber\": \"polyester\", \"percent\": 34}]"
               ]
             }
@@ -813067,7 +813048,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -813166,7 +813147,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -813479,7 +813460,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -813578,7 +813559,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 66}, {\"fiber\": \"polyester\", \"percent\": 34}]"
               ]
             }
@@ -813892,7 +813873,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -813991,7 +813972,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -814850,7 +814831,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -814891,8 +814872,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50,
-              "y": 55
+              "x": 50.0,
+              "y": 55.0
             }
           },
           {
@@ -814912,8 +814893,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 53,
-              "y": 19
+              "x": 42.0,
+              "y": 22.0
             }
           },
           {
@@ -815184,7 +815165,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -815283,7 +815264,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -815596,7 +815577,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -815695,7 +815676,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -816008,7 +815989,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -816107,7 +816088,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -816420,7 +816401,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -816519,7 +816500,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -817266,7 +817247,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -817365,7 +817346,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -818503,7 +818484,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -818602,7 +818583,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 68}, {\"fiber\": \"polyester\", \"percent\": 32}]"
               ]
             }
@@ -820564,7 +820545,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -820663,7 +820644,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"viscose\", \"percent\": 51}, {\"fiber\": \"polyester\", \"percent\": 45}, {\"fiber\": \"elastane\", \"percent\": 4}]"
               ]
             }
@@ -821388,7 +821369,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -821487,7 +821468,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 67}, {\"fiber\": \"polyester\", \"percent\": 33}]"
               ]
             }
@@ -822626,7 +822607,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -822725,7 +822706,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -823038,7 +823019,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -823137,7 +823118,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 56}, {\"fiber\": \"cotton\", \"percent\": 44}]"
               ]
             }
@@ -823451,7 +823432,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -823550,7 +823531,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -823878,7 +823859,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -823977,7 +823958,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -824745,7 +824726,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -824844,7 +824825,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -825577,7 +825558,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -825676,7 +825657,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -826010,7 +825991,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -826109,7 +826090,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 100}]"
               ]
             }
@@ -826422,7 +826403,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -826521,7 +826502,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -826835,7 +826816,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -826934,7 +826915,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -827247,7 +827228,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -827346,7 +827327,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -828071,7 +828052,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -828170,7 +828151,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -829315,7 +829296,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -829414,7 +829395,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"polyester\", \"percent\": 100}]"
               ]
             }
@@ -829748,7 +829729,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -829847,7 +829828,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -830572,7 +830553,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -830671,7 +830652,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 55}, {\"fiber\": \"polyester\", \"percent\": 45}]"
               ]
             }
@@ -831808,7 +831789,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -831907,7 +831888,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 62}, {\"fiber\": \"polyester\", \"percent\": 38}]"
               ]
             }
@@ -832220,7 +832201,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -832319,7 +832300,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -833926,7 +833907,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -834025,7 +834006,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -834758,7 +834739,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -834857,7 +834838,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -835610,7 +835591,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -835709,7 +835690,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -836456,7 +836437,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -836555,7 +836536,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -836862,7 +836843,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -836961,7 +836942,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 55}, {\"fiber\": \"polyester\", \"percent\": 45}]"
               ]
             }
@@ -837282,7 +837263,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -837381,7 +837362,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -837715,7 +837696,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -837814,7 +837795,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 100}]"
               ]
             }
@@ -838127,7 +838108,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -838226,7 +838207,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 68}, {\"fiber\": \"polyester\", \"percent\": 32}]"
               ]
             }
@@ -838540,7 +838521,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -838639,7 +838620,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -839372,7 +839353,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -839471,7 +839452,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -840659,7 +840640,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -840758,7 +840739,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -841483,7 +841464,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -841582,7 +841563,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 67}, {\"fiber\": \"polyester\", \"percent\": 33}]"
               ]
             }
@@ -842365,7 +842346,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -842464,7 +842445,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 81}, {\"fiber\": \"polyester\", \"percent\": 16}, {\"fiber\": \"elastane\", \"percent\": 3}]"
               ]
             }
@@ -843630,7 +843611,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -843729,7 +843710,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 64}, {\"fiber\": \"polyester\", \"percent\": 36}]"
               ]
             }
@@ -844456,7 +844437,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -844555,7 +844536,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 70}, {\"fiber\": \"polyester\", \"percent\": 30}]"
               ]
             }
@@ -846106,7 +846087,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "not_visible"
               ]
             }
           },
@@ -846205,7 +846186,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 63}, {\"fiber\": \"polyester\", \"percent\": 37}]"
               ]
             }
@@ -846625,7 +846606,7 @@
             "to_name": "image",
             "type": "textarea",
             "value": {
-              "text": [
+              "choices": [
                 "[{\"fiber\": \"cotton\", \"percent\": 65}, {\"fiber\": \"polyester\", \"percent\": 35}]"
               ]
             }
@@ -846667,8 +846648,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 29,
-              "y": 64
+              "x": 29.0,
+              "y": 64.0
             }
           },
           {
@@ -846679,27 +846660,6 @@
             "value": {
               "labels": [
                 "color_1"
-              ]
-            }
-          },
-          {
-            "id": "n1",
-            "from_name": "point",
-            "to_name": "image",
-            "type": "keypoint",
-            "value": {
-              "x": 60,
-              "y": 82
-            }
-          },
-          {
-            "id": "n1",
-            "from_name": "region_feature",
-            "to_name": "image",
-            "type": "labels",
-            "value": {
-              "labels": [
-                "color_2"
               ]
             }
           }
