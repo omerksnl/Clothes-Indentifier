@@ -4,8 +4,8 @@
 | --- | ---: | ---: | ---: | ---: |
 | Ömer | 1.800 | 1.794 | 6 | 0 |
 | Bora | 1.800 | 1.800 | 0 | 0 |
-| Emir | 1.800 | 1.198 | 2 | 600 |
-| Toplam | 5.400 | 4.792 | 8 | 600 |
+| Emir | 1.800 | 1.798 | 2 | 0 |
+| Toplam | 5.400 | 5.392 | 8 | 0 |
 
 20261207 turunda herkese mevcut stoktan yeni 600 ürün ayrıldı: tshirt, shirt,
 trousers, sweater ve sweatshirt türlerinden 120'şer; kadın/erkek 300/300.

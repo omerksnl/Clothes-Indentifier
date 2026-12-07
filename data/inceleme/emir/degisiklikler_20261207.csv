@@ -1,0 +1,2 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6im24z8_2ffec955e5,color,"{""priority"":1,""rgb"":[234,232,246]} coords={""type"":""point"",""point"":[50.0,36.0]}","{""priority"":1,""rgb"":[27,25,39]} coords={""type"":""point"",""point"":[46.0,34.0]}","Visual check on Bora 20261207: navy-dominant striped sweatshirt had C1 on thin white stripe (RGB 234,232,246); moved C1 onto dominant navy stripe.",emir

@@ -4,10 +4,10 @@
   "products": 1800,
   "photos": 1800,
   "selected_products": 1800,
-  "labeled_photos": 1198,
+  "labeled_photos": 1798,
   "excluded_photos": 2,
-  "pending_photos": 600,
-  "status": "pending_new600",
+  "pending_photos": 0,
+  "status": "etiketli",
   "class_counts": {
     "tshirt": 320,
     "shirt": 320,
@@ -21,19 +21,19 @@
     "men": 892
   },
   "labeled_class_counts": {
-    "tshirt": 199,
-    "shirt": 200,
-    "trousers": 200,
+    "tshirt": 319,
+    "shirt": 320,
+    "trousers": 320,
     "sweatpants": 199,
-    "sweater": 200,
-    "sweatshirt": 200
+    "sweater": 320,
+    "sweatshirt": 320
   },
   "models": [
     "gemini-4-neon-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "0e80ac34568b572d68915d6f2cc2d1647e5fecc0c711523b4a3664e514b5d1db",
+  "current_labels_sha256": "ddfe1fa84d2a0df371a06ba85d03afa273101749a3b231397207f316ca2fedf3",
   "task_sha256": "6726929269ca2a4c9683acdd2d369af0a820633c1df9bdbc5257fd8e0a8b11cb",
   "new_rows_start": 1200,
   "new_rows_count": 600,
@@ -45,5 +45,6 @@
     "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
   ],
   "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d",
-  "current_round": "20261207"
+  "current_round": "20261207",
+  "ai_labels_20261207_sha256": "2e203f0fe08dea4edecff35782c844ab68641f68d41c6ec00ca927e5a0a4fe0b"
 }
