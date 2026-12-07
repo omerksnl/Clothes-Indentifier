@@ -1,0 +1,11 @@
+{
+  "selected": 600,
+  "labeled": 597,
+  "excluded": 3,
+  "all_images_viewed": true,
+  "viewing_method": "30 contact sheets of 20 photos, three independent direct-visual passes on disjoint 200-photo parts",
+  "elapsed_per_photo_measured": false,
+  "model": "codex-direct-visual",
+  "paid_api_calls": 0,
+  "geometry": "No generated region templates; only explicit visual geometry applied. RGB sampled from selected original-image points."
+}

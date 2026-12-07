@@ -7,6 +7,16 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_old_photo_review_survives_new_deliveries_without_approving_them(self):
+        from src.training.experiment_data import digest, photo_team_reviewed
+        target = {'known': 'shirt'}
+        evidence = {'review_type': 'team_ai_cross_review', 'photo_fingerprints': {
+            'old': digest({'image_sha256': 'original', 'targets': target})}}
+        self.assertTrue(photo_team_reviewed(evidence, 'old', 'original', target))
+        self.assertFalse(photo_team_reviewed(evidence, 'new', 'original', target))
+        self.assertFalse(photo_team_reviewed(evidence, 'old', 'changed', target))
+        self.assertFalse(photo_team_reviewed(evidence, 'old', 'original', {'known': 'trousers'}))
+
     def test_v2_pattern_schema_and_normalization(self):
         from src.training.api_evaluation import response_schema, normalize_response
         from src.training.experiment_data import CATEGORIES, MULTILABEL

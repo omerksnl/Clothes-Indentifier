@@ -1,9 +1,13 @@
 # Güncel ortak veri
 
-3.600 benzersiz ürün: Ömer, Bora ve Emir'in her birine 1.200 seçim.
-2.997 fotoğraf etiketli, 3 dışlanmış, 600 fotoğraf etiketlenecek durumda.
-Çalışma dosyaları bu klasörün kökündedir; `data/README.md` dosyaları açıklar.
-Kişi alt klasörleri 1.200'er kayıtlık güncel seçim/görev görünümünü tutar;
-`labels.csv` henüz etiketlenmemiş görseller için sahte satır içermez.
-Ortak etiketler tek güncel kaynaktır. Değişiklikten sonra ilgili kişi görünümünü eşitle.
-`ai_labels.csv` ilk teslimdir; Ömer'in yeni ilk geçişi `new600_ai_labels.csv` içinde korunur.
+5.400 benzersiz ürün; Ömer, Bora ve Emir'in her birine 1.800 seçim.
+4.192 fotoğraf etiketli, 8 dışlanmış, Bora ve Emir'de 600'er fotoğraf bekliyor.
+20261207 yeni ekleri kişi başına beş türden 120'şer üründür; yeni eşofman altı yoktur.
+
+Ortak kök güncel kaynaktır; kişisel alt klasörler 1.800'er seçim/görev görünümüdür.
+Henüz etiketlenmeyen fotoğraflara sahte etiket satırı eklenmez.
+Değişiklikten sonra ilgili kişisel görünümü eşitle.
+`ai_labels.csv` ve `new600_ai_labels.csv` geçmiş teslimlerdir; değiştirme.
+Ömer'in bu tur ilk geçişi `omer/ai_labels_20261207.csv` içinde korunur.
+Önceki 3.595 fotoğraf ekip AI incelemesini korur; yeni 597 fotoğraf sonraki incelemeyi bekler.
+Dosya açıklamaları: `data/README.md`; işleyiş: `docs/annotation_review_prompt.md`.

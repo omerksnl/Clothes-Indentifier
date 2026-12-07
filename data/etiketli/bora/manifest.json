@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "owner": "bora",
-  "products": 1200,
-  "photos": 1200,
-  "selected_products": 1200,
+  "products": 1800,
+  "photos": 1800,
+  "selected_products": 1800,
   "labeled_photos": 1200,
   "excluded_photos": 0,
-  "pending_photos": 0,
-  "status": "needs_review",
+  "pending_photos": 600,
+  "status": "pending_new600",
   "class_counts": {
-    "tshirt": 200,
-    "shirt": 200,
-    "trousers": 200,
+    "tshirt": 320,
+    "shirt": 320,
+    "trousers": 320,
     "sweatpants": 200,
-    "sweater": 200,
-    "sweatshirt": 200
+    "sweater": 320,
+    "sweatshirt": 320
   },
   "gender_counts": {
-    "women": 600,
-    "men": 600
+    "women": 900,
+    "men": 900
   },
   "labeled_class_counts": {
     "tshirt": 199,
@@ -35,17 +35,17 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
-  "current_labels_sha256": "19fde175a5736360c700fd215c6175c477a260a752df36ada420a4c2ba281e0d",
-  "task_sha256": "f960dfa371f965f959eaab94e2fda59af7817f14510cfbe5d4a2afbf6d85a98a",
-  "new_rows_start": 600,
+  "current_labels_sha256": "ad8f930352d3d834724af5653c9b5f7dfa099e89fb593dc78edeaf5e5eec6c2a",
+  "task_sha256": "5139ec8aec69897c7b6466669aae30ae67a725c5f8c0fb6c88b3b15a67fdca27",
+  "new_rows_start": 1200,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/bora/selection.csv",
   "notes": [
-    "Common root labels are authoritative. Named files are synchronized cumulative views.",
-    "Rows 0-599 are the original selection, 600-1199 are the new addition.",
-    "ai_labels.csv preserves the first delivery; it is not the current 1200-row selection.",
-    "An unreviewed source seed is not a completed visual annotation.",
-    "Current source snapshots are in tasks.json; first-delivery metadata is in Git f040556e."
+    "Shared root is authoritative; this is a cumulative 1800-product view.",
+    "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
+    "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
+    "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
   ],
-  "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693"
+  "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693",
+  "current_round": "20261207"
 }

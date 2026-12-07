@@ -63,9 +63,13 @@ dosyalarının LF-normalize SHA256 değerlerine bağlar. Mevcut 3.595 fotoğraf
 varsayılan ayarlarla kullanılabilir; ayrıca insan onayı şartı yoktur.
 Sonuçların inceleme türü `team_ai_reviewed` olarak kaydedilir. İnsan doğrulaması
 ayrıca mevcutsa `human_verified` olarak ayrılır; ham etiket kökeni değiştirilmez.
-Yeni/değişmiş teslimin incelemesi tamamlandığında review kaydı o teslimin
-hash'leriyle güncellenir. İncelemesiz veri yalnız açık `--allow-unreviewed-eval`
-seçeneğiyle geçici çalıştırılır; sonuçları `unreviewed_provisional` olur.
+20261207 eklerinden sonra önceki 3.595 fotoğrafın incelemesi `photo_fingerprints`
+ile fotoğraf SHA-256 ve eğitim hedeflerine bağlanarak korunur. Yeni 597 etiket,
+önceki teslimin incelemesini miras almaz; sonraki ekip incelemesini bekler.
+Yeni/değişmiş teslimin incelemesi tamamlanınca yalnız incelenen hedeflerin kaydı güncellenir.
+İncelemesiz veri yalnız açık `--allow-unreviewed-eval` seçeneğiyle geçici
+çalıştırılır; sonuçları `unreviewed_provisional` olur. İlk deneyin sabit veri/commit
+kaydı korunur; yeni veriyle çalışırken ayrı deney etiketi kullanılır.
 
 API: sabit `gpt-5.4-mini-2026-03-17`, reasoning=none, 384 tam görüntü,
 high detail, strict JSON, en çok 1.024 çıktı tokenı. Varsayılan yalnız maliyet

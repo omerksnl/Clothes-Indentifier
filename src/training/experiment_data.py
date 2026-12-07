@@ -36,6 +36,13 @@ def team_review_matches(folder):
         for name in ('selection.csv', 'labels.csv'))
 
 
+def photo_team_reviewed(evidence, photo_id, image_sha256, targets):
+    if evidence.get('review_type') != 'team_ai_cross_review':
+        return False
+    fingerprint = digest({'image_sha256': image_sha256, 'targets': targets})
+    return evidence.get('photo_fingerprints', {}).get(photo_id) == fingerprint
+
+
 def encode_targets(rows):
     active = defaultdict(list)
     for row in rows:
@@ -90,6 +97,8 @@ def load_records(root=ROOT):
     folder = root / 'data/etiketli'
     selected, labels = read_csv(folder / 'selection.csv'), read_csv(folder / 'labels.csv')
     team_reviewed = team_review_matches(folder)
+    review_file = folder / 'review_status.json'
+    review_evidence = json.loads(review_file.read_text(encoding='utf-8')) if review_file.exists() else {}
     index = {r['photo_id']: r for r in read_csv(folder / 'dataset_index.csv')}
     grouped = defaultdict(list)
     for row in labels:
@@ -120,7 +129,7 @@ def load_records(root=ROOT):
         visual_rows = [r for r in rows if r['feature'] in FEATURES + ['color']]
         records.append({**{k: row[k] for k in ('photo_id', 'product_id', 'image_path', 'sha256', 'source', 'labeler')},
                         'targets': targets, 'verified': bool(visual_rows) and all(r['status'] == 'verified' for r in visual_rows),
-                        'team_reviewed': team_reviewed,
+                        'team_reviewed': team_reviewed or photo_team_reviewed(review_evidence, photo, actual_hash, targets),
                         'presentation': presentation, 'type_known': typ is not None,
                         'stratum': [CATEGORIES['garment_type'][typ] if typ is not None else row['garment_type'],
                                     row['source'], row['gender'], row['labeler'], presentation]})

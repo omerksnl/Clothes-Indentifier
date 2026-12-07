@@ -2,38 +2,43 @@
 
 | Kişi | Seçilmiş | Etiketli | Dışlanmış | Etiketlenecek |
 | --- | ---: | ---: | ---: | ---: |
-| Ömer | 1.200 | 1.197 | 3 | 0 |
-| Bora | 1.200 | 1.200 | 0 | 0 |
-| Emir | 1.200 | 1.198 | 2 | 0 |
-| Toplam | 3.600 | 3.595 | 5 | 0 |
+| Ömer | 1.800 | 1.794 | 6 | 0 |
+| Bora | 1.800 | 1.200 | 0 | 600 |
+| Emir | 1.800 | 1.198 | 2 | 600 |
+| Toplam | 5.400 | 4.192 | 8 | 1.200 |
 
-Her yeni 600'lük ek altı türden 100'er ürün içerir; kümülatif kişisel seçimlerde tür başına 200 ürün vardır.
-Bunlar kaynak seçim sınıflarıdır; doğru görsel etiketler sırf kotayı korumak için değiştirilmez.
-Eşofman altı stoğu nedeniyle Emir'in yeni 600'ünde kadın/erkek dağılımı 308/292;
-diğer iki yeni seçimde 300/300'dür. Ürün ve görüntü SHA-256 çakışması yoktur.
+20261207 turunda herkese mevcut stoktan yeni 600 ürün ayrıldı: tshirt, shirt,
+trousers, sweater ve sweatshirt türlerinden 120'şer; kadın/erkek 300/300.
+Kullanılmamış eşofman altı kalmadığından bu turdaki dağılım kullanıcı onayıyla değişti.
+Kişisel toplam kaynak seçimlerinde beş türden 320'şer, sweatpants türünden 200 ürün var.
+Bunlar kaynak sınıflarıdır; görsel etiketler kotayı korumak için değiştirilmez.
+Ürün ve görüntü SHA-256 çakışması yoktur. Emir'in önceki turdan gelen kümülatif
+kadın/erkek dağılımı 908/892; diğer kişilerin 900/900'dür.
 
 Güncel ortak çalışma `data/etiketli/` kökündedir:
 
 - `labels.csv`: etiketler; ilk beş sütun `photo_id,feature,label,coords,status`.
   `source,product_id,labeler,annotator,model,reviewer` alanları kökeni korur.
-- `selection.csv`: bütün seçilmiş ürünler ve fotoğraf yolları/SHA-256 değerleri.
-- `dataset_index.csv`, `excluded_photos.csv`: etiketli, dışlanmış ve bekleyen durum hesabı.
-- `review_queue.csv`, `scrape_corrections.csv`: inceleme kuyruğu ve otomatik uygulanmayan kaynak önerileri.
-- `manifest.json`: güncel sayılar ve LF satır sonuyla hesaplanmış metin dosyası hash'leri.
+- `selection.csv`: seçilmiş ürünler, fotoğraf yolları ve SHA-256 değerleri.
+- `dataset_index.csv`, `excluded_photos.csv`: etiketli/dışlanmış/bekleyen hesabı.
+- `review_queue.csv`, `scrape_corrections.csv`: belirsizlikler ve otomatik uygulanmayan kaynak önerileri.
+- `manifest.json`: güncel sayılar ve LF-normalize metin hash'leri.
+- `review_status.json`: önceki 3.595 fotoğrafın ekip AI incelemesini bağlayan kayıt;
+  fotoğraf bazlı parmak izleri yeni ekler yüzünden eski incelemeyi kaybettirmez.
 
-`etiketli/omer/`, `bora/`, `emir/` içinde herkesin 1.200'er kayıtlık seçim ve görev dosyaları vardır.
-Bunlar ortak verinin kişisel görünümleridir; ortak düzeltmeleri eski bir kopyayla ezme.
-Düzeltme sonrası ilgili kişinin CSV/Label Studio görünümünü ve manifestini eşitle.
-`ai_labels.csv` ilk 600'ün AI teslimidir; Ömer'in ek ilk geçişi `new600_ai_labels.csv` içindedir.
-AI kökeni ve `needs_review` korunur; etiketli olmak insan doğrulaması değildir.
+`etiketli/omer/`, `bora/`, `emir/` kişilerin 1.800'er seçim/görev görünümünü tutar.
+Ortak kök günceldir; değişiklik sonrası kişisel CSV, Label Studio görünümü ve manifest eşitlenir.
+İlk 1.200 eski teslimdir; 1200:1800 aralığı yeni turdur (Python dilimleme).
+`ai_labels.csv` ve `new600_ai_labels.csv` geçmiş ilk çıktılardır; değiştirilmez.
+Ömer'in bu turdaki ilk çıktısı `omer/ai_labels_20261207.csv` içindedir.
+Yeni 597 AI etiketi Bora'nın incelemesini bekler; etiketli olmak insan doğrulaması değildir.
 
-Arkadaşların yeni 600'leri `etiketlenecek/bora/` ve `etiketlenecek/emir/` altındadır.
-Buradaki kaynak önerileri görsel etiket değildir. ZIP paketleri yereldir ve Git tarafından yok sayılır;
-repo üzerinden modelle çalışmak ZIP gerektirmez. Tamamlanınca ortak tablolara eklenir,
-mevcut 1.200'lük kişisel seçimin üzerine tekrar yeni seçim eklenmez.
+Arkadaşların bu turdaki 600'er görevi `etiketlenecek/bora/` ve `etiketlenecek/emir/`
+altındadır. Kaynak önerileri görsel etiket değildir. ZIP paketleri Git tarafından yok sayılır;
+repo üzerinden modelle çalışmak ZIP gerektirmez. Mevcut seçimlere tekrar ürün ekleme.
 
-`inceleme/omer/` önceki ortak kontrolü, `inceleme/bora/` ve `emir/` ekip düzeltmelerini tutar.
-Ömer'in yeni görsel geçişinin kapsamı `etiketli/omer/new600_summary.json` içindedir.
-`raw/` kaynak mağaza kayıtları ve fotoğraflardır. `annotations/`, `combined/` ve
-`snapshots/pilot_v1/` eski pilotun çalışmakta olan eğitim/sonuç doğrulama kayıtlarıdır.
-Model talimatı: `docs/annotation_review_prompt.md`.
+İnceleme kayıtları `inceleme/` altındadır. Güncel Ömer geçişi
+`inceleme/omer/ozet_20261207.md` ve `etiketli/omer/round_20261207_summary.json` içinde açıklanır.
+`raw/` mağaza kayıtları/fotoğraflardır. `annotations/`, `combined/` ve
+`snapshots/pilot_v1/` eski pilotun eğitim/sonuç doğrulama kayıtlarıdır.
+Talimat: `docs/annotation_review_prompt.md`.

@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 3,600 distinct products allocated, 1,200 per teammate. 3,595 photos have AI labels and 5 are excluded. The user confirmed that team AI peer review is complete for this delivery; training accepts it by default.
+**Status:** 5,400 distinct products allocated, 1,800 per teammate. 4,192 photos have AI labels, 8 are excluded and 1,200 await labeling. The previous 3,595 photos retain team AI peer review; the new 597 annotations await the next review cycle.
 
 ## What we are building
 
@@ -49,16 +49,16 @@ See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_
 
 The shared working set lives directly in `data/etiketli/`: `labels.csv`, `selection.csv`,
 `dataset_index.csv`, `excluded_photos.csv`, `review_queue.csv`, `scrape_corrections.csv`
-and `manifest.json`. It contains 3,600 unique products and preserves the initial
+and `manifest.json`. It contains 5,400 unique products and preserves the initial
 labeler, AI model and explicitly recorded reviewers. Edit this shared set.
 
-The `omer/`, `bora/` and `emir/` subfolders hold 1,200-product cumulative views.
+The `omer/`, `bora/` and `emir/` subfolders hold 1,800-product cumulative views.
 The shared root is authoritative; synchronize the relevant personal view after
 corrections. First-delivery AI snapshots remain unchanged. The old Zara training tables remain separate.
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-Bora and Emir have delivered their additional 600-photo annotations and assigned corrections.
+The 20261207 round adds 600 per person from existing stock: 120 each of five types, with no new sweatpants. Omer’s 597 new labels and 3 exclusions are ready for Bora’s review; Bora and Emir each have 600 pending tasks.
 Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 
@@ -84,7 +84,7 @@ The [first 3k experiment report](reports/experiments_3k_20261207/README.md) veri
 all three 300-photo tests and compares all four approaches on the same 100 test
 photos, including GPT token usage and attribute-level failure analysis.
 
-Validation data will guide model and prompt selection. Final evaluation uses held-out photos with team AI peer-reviewed reference labels, recorded as `team_ai_reviewed`. The snapshot-bound review record is `data/etiketli/review_status.json`; original annotation provenance is retained. Metrics include per-attribute macro-F1 and accuracy, failure analysis, inference time, and computational requirements. Stochastic training runs report variability where feasible.
+Validation data will guide model and prompt selection. Final evaluation uses held-out photos with team AI peer-reviewed reference labels, recorded as `team_ai_reviewed`. The snapshot and photo-fingerprint review record is `data/etiketli/review_status.json`; original annotation provenance is retained. Metrics include per-attribute macro-F1 and accuracy, failure analysis, inference time, and computational requirements. Stochastic training runs report variability where feasible.
 
 The main full-image comparison will give both the classifier and VLM the same photos. Experiments using manually supplied test regions will be reported separately. Product descriptions and reference labels will not be given to the VLM during testing.
 

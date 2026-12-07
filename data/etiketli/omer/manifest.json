@@ -1,49 +1,49 @@
 {
   "schema_version": 2,
   "owner": "omer",
-  "products": 1200,
-  "photos": 1200,
-  "selected_products": 1200,
-  "labeled_photos": 1197,
-  "excluded_photos": 3,
+  "products": 1800,
+  "photos": 1800,
+  "selected_products": 1800,
+  "labeled_photos": 1794,
+  "excluded_photos": 6,
   "pending_photos": 0,
   "status": "needs_review",
   "class_counts": {
-    "tshirt": 200,
-    "shirt": 200,
-    "trousers": 200,
+    "tshirt": 320,
+    "shirt": 320,
+    "trousers": 320,
     "sweatpants": 200,
-    "sweater": 200,
-    "sweatshirt": 200
+    "sweater": 320,
+    "sweatshirt": 320
   },
   "gender_counts": {
-    "women": 600,
-    "men": 600
+    "women": 900,
+    "men": 900
   },
   "labeled_class_counts": {
-    "tshirt": 206,
-    "shirt": 190,
-    "sweater": 198,
+    "tshirt": 331,
+    "shirt": 310,
+    "sweater": 310,
     "unknown": 8,
-    "trousers": 199,
+    "trousers": 319,
     "sweatpants": 199,
-    "sweatshirt": 197
+    "sweatshirt": 317
   },
   "models": [
     "codex-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
-  "current_labels_sha256": "172d39391858eae84d1accbec5b3662883337f4ad557e81eb804a01810cdea6a",
-  "task_sha256": "e0d082f8df777d9883c4bcd120d949fa2add2f66e5c6d09c5c98a2c8abbd06dd",
-  "new_rows_start": 600,
+  "current_labels_sha256": "15e57d8e1774ce6f10bfb618434e9ec44d86cb4ebec7d4f89691a41f87767095",
+  "task_sha256": "79aae1aa32e33ef3312dfc694c855f63a2b690cfe2fbba19f19fb5fc26cda6b3",
+  "new_rows_start": 1200,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
-    "Common root labels are authoritative. Named files are synchronized cumulative views.",
-    "Rows 0-599 are the original selection, 600-1199 are the new addition.",
-    "ai_labels.csv preserves the first delivery; it is not the current 1200-row selection.",
-    "An unreviewed source seed is not a completed visual annotation.",
-    "Current source snapshots are in tasks.json; first-delivery metadata is in Git f040556e."
-  ]
+    "Shared root is authoritative; this is a cumulative 1800-product view.",
+    "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
+    "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
+    "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
+  ],
+  "current_round": "20261207"
 }

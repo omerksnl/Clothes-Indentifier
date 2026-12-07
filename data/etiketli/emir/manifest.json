@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "owner": "emir",
-  "products": 1200,
-  "photos": 1200,
-  "selected_products": 1200,
+  "products": 1800,
+  "photos": 1800,
+  "selected_products": 1800,
   "labeled_photos": 1198,
   "excluded_photos": 2,
-  "pending_photos": 0,
-  "status": "etiketli",
+  "pending_photos": 600,
+  "status": "pending_new600",
   "class_counts": {
-    "tshirt": 200,
-    "shirt": 200,
-    "trousers": 200,
+    "tshirt": 320,
+    "shirt": 320,
+    "trousers": 320,
     "sweatpants": 200,
-    "sweater": 200,
-    "sweatshirt": 200
+    "sweater": 320,
+    "sweatshirt": 320
   },
   "gender_counts": {
-    "women": 608,
-    "men": 592
+    "women": 908,
+    "men": 892
   },
   "labeled_class_counts": {
     "tshirt": 199,
@@ -33,17 +33,17 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "f77f6484f10c4f731cf359028e4e74515fb3d2fbc8ec454ad693ea29daca9114",
-  "task_sha256": "325be3c262b5ade20b092136124b3b5c691f29daf8adbc5952402fdb9fce2539",
-  "new_rows_start": 600,
+  "current_labels_sha256": "0e80ac34568b572d68915d6f2cc2d1647e5fecc0c711523b4a3664e514b5d1db",
+  "task_sha256": "6726929269ca2a4c9683acdd2d369af0a820633c1df9bdbc5257fd8e0a8b11cb",
+  "new_rows_start": 1200,
   "new_rows_count": 600,
-  "new_selection": "data/etiketlenecek/emir/selection.csv",
+  "new_selection": "data/etiketli/emir/selection.csv",
   "notes": [
-    "Common root labels are authoritative. Named files are synchronized cumulative views.",
-    "Rows 0-599 are the original selection, 600-1199 are the new addition.",
-    "ai_labels.csv preserves the first delivery; it is not the current 1200-row selection.",
-    "An unreviewed source seed is not a completed visual annotation.",
-    "Current source snapshots are in tasks.json; first-delivery metadata is in Git f040556e."
+    "Shared root is authoritative; this is a cumulative 1800-product view.",
+    "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
+    "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
+    "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
   ],
-  "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d"
+  "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d",
+  "current_round": "20261207"
 }

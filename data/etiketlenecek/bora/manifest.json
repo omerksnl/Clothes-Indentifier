@@ -1,0 +1,26 @@
+{
+  "batch_id": "bora_20261207",
+  "owner": "bora",
+  "round": "20261207",
+  "products": 600,
+  "photos": 600,
+  "status": "pending",
+  "new_rows_start": 1200,
+  "new_rows_count": 600,
+  "cumulative_selected": 1800,
+  "class_counts": {
+    "tshirt": 120,
+    "shirt": 120,
+    "trousers": 120,
+    "sweater": 120,
+    "sweatshirt": 120
+  },
+  "gender_counts": {
+    "women": 300,
+    "men": 300
+  },
+  "task_sha256": "8fd68f5d1e43ad2b19e4a6ff30d01149dde19ddb44abc32f4f172718c7c320d5",
+  "notes": [
+    "Retailer seeds are not visual annotations. No paid API authorized by this handoff."
+  ]
+}
