@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 5,400 distinct products allocated, 1,800 per teammate. All 5,392 labeled photos have valid team AI peer review; 8 photos are excluded.
+**Status:** 7,200 distinct products allocated, 2,400 per teammate. The previous 5,392 labeled photos retain valid team AI peer review; 8 photos are excluded and 1,800 new selections await annotation.
 
 ## What we are building
 
@@ -49,16 +49,16 @@ See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_
 
 The shared working set lives directly in `data/etiketli/`: `labels.csv`, `selection.csv`,
 `dataset_index.csv`, `excluded_photos.csv`, `review_queue.csv`, `scrape_corrections.csv`
-and `manifest.json`. It contains 5,400 unique products and preserves the initial
+and `manifest.json`. It contains 7,200 unique products and preserves the initial
 labeler, AI model and explicitly recorded reviewers. Edit this shared set.
 
-The `omer/`, `bora/` and `emir/` subfolders hold 1,800-product cumulative views.
+The `omer/`, `bora/` and `emir/` subfolders hold 2,400-product cumulative views.
 The shared root is authoritative; synchronize the relevant personal view after
 corrections. First-delivery AI snapshots remain unchanged. The old Zara training tables remain separate.
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-The 20261207 round adds 600 per person from existing stock: 120 each of five types, with no new sweatpants. Omer’s 597 new labels and 3 exclusions are ready for Bora’s review; Bora and Emir each have 600 pending tasks.
+The 20261208 round adds 600 per person from remaining stock; all 1,800 new tasks are pending. Source quotas vary because sweater/sweatshirt stock is scarce and no unused sweatpants remain. See `data/README.md` for the current allocation. New collection is planned after this annotation round.
 Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 

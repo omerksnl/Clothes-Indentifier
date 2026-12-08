@@ -2,47 +2,58 @@
 
 | Kişi | Seçilmiş | Etiketli | Dışlanmış | Etiketlenecek |
 | --- | ---: | ---: | ---: | ---: |
-| Ömer | 1.800 | 1.794 | 6 | 0 |
-| Bora | 1.800 | 1.800 | 0 | 0 |
-| Emir | 1.800 | 1.798 | 2 | 0 |
-| Toplam | 5.400 | 5.392 | 8 | 0 |
+| Ömer | 2.400 | 1.794 | 6 | 600 |
+| Bora | 2.400 | 1.800 | 0 | 600 |
+| Emir | 2.400 | 1.798 | 2 | 600 |
+| Toplam | 7.200 | 5.392 | 8 | 1.800 |
 
-20261207 turunda herkese mevcut stoktan yeni 600 ürün ayrıldı: tshirt, shirt,
-trousers, sweater ve sweatshirt türlerinden 120'şer; kadın/erkek 300/300.
-Kullanılmamış eşofman altı kalmadığından bu turdaki dağılım kullanıcı onayıyla değişti.
-Kişisel toplam kaynak seçimlerinde beş türden 320'şer, sweatpants türünden 200 ürün var.
-Bunlar kaynak sınıflarıdır; görsel etiketler kotayı korumak için değiştirilmez.
-Ürün ve görüntü SHA-256 çakışması yoktur. Emir'in önceki turdan gelen kümülatif
-kadın/erkek dağılımı 908/892; diğer kişilerin 900/900'dür.
+20261208 turunda herkese mevcut stoktan farklı yeni 600 ürün ayrıldı:
 
-Güncel ortak çalışma `data/etiketli/` kökündedir:
+| Kaynak türü | Ömer | Bora | Emir |
+| --- | ---: | ---: | ---: |
+| tshirt | 146 | 146 | 146 |
+| shirt | 146 | 146 | 146 |
+| trousers | 146 | 146 | 147 |
+| sweater | 67 | 67 | 66 |
+| sweatshirt | 95 | 95 | 95 |
+| sweatpants | 0 | 0 | 0 |
+| Toplam | 600 | 600 | 600 |
+
+Her yeni seçimde kadın/erkek 300/300. Kalan kazak stoğu yalnız kadın kaynaklıdır.
+Eşofman altı yoktu; kalan 200 kazak ve 285 sweatshirt bu turda paylaştırıldı.
+Bu turdan sonra aynı filtreyle 173 tshirt, 313 shirt ve 1.690 trousers kalır;
+diğer üç türde stok yoktur. Yeni toplama bu 1.800'lük turdan sonra planlanır;
+bu teslimde yeni scrape/API yapılmadı.
+
+Bunlar kaynak seçim sınıflarıdır; görsel etiketler sırf kotayı korumak için değiştirilmez.
+Ürün ve görüntü SHA-256 çakışması yoktur. Kümülatif kadın/erkek dağılımı
+Emir'de 1.208/1.192; diğer kişilerde 1.200/1.200'dür.
+
+Güncel ortak kaynak `data/etiketli/` kökündedir:
 
 - `labels.csv`: etiketler; ilk beş sütun `photo_id,feature,label,coords,status`.
-  `source,product_id,labeler,annotator,model,reviewer` alanları kökeni korur.
+  `source,product_id,labeler,annotator,model,reviewer` ilk kökeni ve incelemeyi korur.
 - `selection.csv`: seçilmiş ürünler, fotoğraf yolları ve SHA-256 değerleri.
 - `dataset_index.csv`, `excluded_photos.csv`: etiketli/dışlanmış/bekleyen hesabı.
 - `review_queue.csv`, `scrape_corrections.csv`: belirsizlikler ve otomatik uygulanmayan kaynak önerileri.
-- `manifest.json`: güncel sayılar ve LF-normalize metin hash'leri.
-- `review_status.json`: önceki 3.595 fotoğrafın ekip AI incelemesini bağlayan kayıt;
-  fotoğraf bazlı parmak izleri yeni ekler yüzünden eski incelemeyi kaybettirmez.
+- `manifest.json`: güncel sayılar, tur geçmişi ve LF-normalize metin hash'leri.
+- `review_status.json`: önceki 5.392 fotoğrafın geçerli ekip AI incelemesi;
+  fotoğraf bazlı parmak izleri yeni seçimler yüzünden eski incelemeyi kaybettirmez.
 
-`etiketli/omer/`, `bora/`, `emir/` kişilerin 1.800'er seçim/görev görünümünü tutar.
-Ortak kök günceldir; değişiklik sonrası kişisel CSV, Label Studio görünümü ve manifest eşitlenir.
-İlk 1.200 eski teslimdir; 1200:1800 aralığı yeni turdur (Python dilimleme).
-`ai_labels.csv` ve `new600_ai_labels.csv` geçmiş ilk çıktılardır; değiştirilmez.
-Ömer'in bu turdaki ilk çıktısı `omer/ai_labels_20261207.csv`, Bora'nın ilk çıktısı
-`bora/ai_labels_20261207.csv` içindedir. Ömer'in yeni 597 fotoğrafı Bora tarafından
-incelendi. Emir'in yeni 600'ü Ömer tarafından 8 Aralık'ta incelendi; toplam 4.792
-geçerli AI inceleme parmak izi var. Bora'nın yeni 600 AI etiketi
-Emir'in incelemesini bekler; etiketli olmak insan doğrulaması değildir.
+`etiketli/omer/`, `bora/`, `emir/` kişilerin 2.400'er seçim/görev görünümünü tutar.
+Ortak kök günceldir; düzeltmeler sonrası kişisel CSV/Label Studio/manifest eşitlenir.
+İlk 1.800 önceki teslimdir; **1800:2400** aralığı yeni turdur (Python dilimleme).
+Geçmiş `ai_labels.csv`, `new600_ai_labels.csv`, `ai_labels_20261207.csv` korunur.
+Yeni ilk AI çıktısı ileride `ai_labels_20261208.csv` olarak ayrı kaydedilir.
 
-İlk etiketleme paketleri tamamlandı; `etiketlenecek/` altında bekleyen görev yoktur.
-Kaynak görevleri kişisel `tasks.json` dosyalarında korunur. Mevcut seçimlere tekrar ürün ekleme.
+Yeni 600'er görev `etiketlenecek/omer/`, `bora/`, `emir/` altındadır.
+Kişisel `tasks.json` dosyaları da tüm 2.400 görevi tutar. Kaynak tahminleri
+`retailer-seed-unreviewed` işaretlidir; ortak labels.csv'ye sahte etiket eklenmedi.
+Önceki etiket dosyaları ve tamamlanmış 5.392 inceleme kaydı değiştirilmedi.
+Yeni 1.800 ürün henüz etiketlenmiş/AI veya insan tarafından incelenmiş sayılmaz.
+ZIP paketleri Git'e eklenmez; repo üzerinden modelle çalışmak ZIP gerektirmez.
 
-İnceleme kayıtları `inceleme/` altındadır. Güncel geçişler
-`inceleme/omer/ozet_20261207.md`, `inceleme/bora/ozet_20261207.md` ve ilgili `round_20261207_summary.json` dosyalarında açıklanır.
-`raw/` mağaza kayıtları/fotoğraflardır. `annotations/`, `combined/` ve
-`snapshots/pilot_v1/` eski pilotun eğitim/sonuç doğrulama kayıtlarıdır.
-Talimat: `docs/annotation_review_prompt.md`.
-8 Aralık Ömer incelemesi: `inceleme/omer/gorev_20261208.md` ve fotoğraf bazlı
-`kapsam_20261208.csv`. Eksik köken alanlarının Emir tarafından onarımı ayrı görevdir.
+İnceleme geçmişi `inceleme/` altındadır. `raw/` mağaza kayıtları/fotoğraflardır.
+`annotations/`, `combined/`, `snapshots/pilot_v1/` eski pilotun eğitim doğrulama kayıtlarıdır.
+Rehber: `docs/data_labeling.md` ve `docs/etiketleme_rehberi.png`.
+Eski ekip promptları önceki tura aittir; bu turun kapsamı 1800:2400'dür.

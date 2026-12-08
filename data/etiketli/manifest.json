@@ -1,44 +1,43 @@
 {
   "schema_version": 1,
   "source_commit": "f040556e",
-  "selected_products": 5400,
+  "selected_products": 7200,
   "labeled_photos": 5392,
   "excluded_photos": 8,
   "label_rows": 94871,
-  "status": "all_5400_annotated_and_peer_reviewed_needs_review",
+  "status": "new1800_pending",
   "deliveries": {
     "omer": {
-      "selected": 1800,
+      "selected": 2400,
       "labeled": 1794,
       "excluded": 6,
-      "label_rows": 31009,
-      "pending": 0
+      "pending": 600,
+      "label_rows": 31009
     },
     "bora": {
-      "selected": 1800,
+      "selected": 2400,
       "labeled": 1800,
       "excluded": 0,
-      "label_rows": 31350,
-      "pending": 0
+      "pending": 600,
+      "label_rows": 31350
     },
     "emir": {
-      "selected": 1800,
+      "selected": 2400,
       "labeled": 1798,
       "excluded": 2,
-      "label_rows": 32512,
-      "pending": 0
+      "pending": 600,
+      "label_rows": 32512
     }
   },
   "labels_sha256": "64ba2c6b6957deaedfeaee74f2262b02809b679fb53701b43bf1f92e147817a2",
   "notes": [
-    "5400 unique products; cumulative 1800 per person.",
-    "All 5400 products are accounted for: Omer (1794 labeled, 6 excluded), Bora (1800 labeled, 0 excluded), Emir (1798 labeled, 2 excluded).",
-    "Emir reviewed Bora 20261207 (scoped visual check + 1 color fix) and completed direct-visual labeling of Emir 20261207 (600 labeled, 0 excluded).",
-    "Emir 20261207 annotations await peer review; original AI files preserve provenance.",
-    "Omer visually reviewed Emir round 20261207 on 2026-12-08; full coverage and corrections recorded under data/inceleme/omer/."
+    "7200 distinct selected products; cumulative2400 perperson.",
+    "Current additions:600 perperson using existing stock, gender300/300; actual class quotas in personal/pending manifests.",
+    "5392 prior annotations and their completed AI review are preserved;1800 new tasks are source-seeded only.",
+    "Sweatpants inventory exhausted; sweater/sweatshirt stock used in this round. New collection planned after this round."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
-  "pending_photos": 0,
+  "pending_photos": 1800,
   "initial_delivery_sha256": {
     "data/etiketli/omer/labels.csv": "49c07f1da877f9c2d9b112ac3632715ec2545efdb96894c448b3cd1f457f65f1",
     "data/etiketli/omer/selection.csv": "e7cb8c8d093befc67500741b4c79097d8eece836fd7c84ce627abbccce4ecbde",
@@ -58,18 +57,34 @@
   },
   "input_sha256": {
     "data/etiketli/omer/labels.csv": "13fd73f50833740bb30ba5cf810117fa41affff382ef28e13cd300af4d67c83e",
-    "data/etiketli/omer/selection.csv": "fcd7cca8f3e66460b0502032f9e40678761f58b252a8b6c805cd665c3d34fdf4",
-    "data/etiketli/omer/dataset_index.csv": "b526db29d0ae521385e9eaf5b8986067e8c0ca2e0afd07eb4355d6a284b5a3ac",
-    "data/etiketli/omer/manifest.json": "59e55f6109156f448fee63598014d727ba99dbcadd4a3921a6688b857b26fdd2",
+    "data/etiketli/omer/selection.csv": "cbcd6e5750588757ea44e9d5f47e92de6cc852a90ccc012d78c4dd75a6527a0c",
+    "data/etiketli/omer/dataset_index.csv": "c24540d8b1631b052afdb5b64e005b1da278ef6f22f4f974a568358f0e89df17",
+    "data/etiketli/omer/manifest.json": "1603e52a13fb364354b657708cf7332ff117105227ab8c3ac5b000ee7d812e1f",
     "data/etiketli/bora/labels.csv": "bf1dd072d4a116f1d61652d0f41b8f429a025ed4460431597b3cd9fa6958ba13",
-    "data/etiketli/bora/selection.csv": "c32a44122cb655298bcb9651742e7ea43a5ef07bd8566c54a0f0f90b5b896e0e",
-    "data/etiketli/bora/dataset_index.csv": "7cde99aa97d67f6934bae474a55fb366a390074ecbc679393c0d09a70a579ee5",
-    "data/etiketli/bora/manifest.json": "1cc0b614993147392b56b4cc37e21a2b927d4fcb5674a0b2eea5b65881107908",
+    "data/etiketli/bora/selection.csv": "7ee822cc5efa3b7ae56f1a9db16b32e3741057b6ec483962a852ba476eb00dfc",
+    "data/etiketli/bora/dataset_index.csv": "56c4799e762516b6c1e699ebf9d96bbbec8f6ba39f4e95322e3aad6e03e67a98",
+    "data/etiketli/bora/manifest.json": "1663be1e851958f4f17a5dc6bf46ad4c9d5695477bb780d5db5455bac169689a",
     "data/etiketli/emir/labels.csv": "b2c37064e3a57b58cf27f9adfcc6cb3cb8668596ee075475895bf301823f3856",
-    "data/etiketli/emir/selection.csv": "d7d65a8f87e6c5548ddab5272f6ca15477c05083e1d0ee0d9a69b56e50b567d5",
-    "data/etiketli/emir/dataset_index.csv": "a473b3157cbf057653f362da13a7e6c7f5ef36287460a951c297109fbe9c5a59",
-    "data/etiketli/emir/manifest.json": "3aa5ca0b4bd2544b337e08846432ed4f3004b64f779790d129f94ed0714bd0f8"
+    "data/etiketli/emir/selection.csv": "36aa74053a7a7dac05f4d299819037a43b86c8d3996c459e6bf59727037d7c3d",
+    "data/etiketli/emir/dataset_index.csv": "e41ecfc0e29472573ff09020e0ef1f488e95dac75078226eeec3243d528beab6",
+    "data/etiketli/emir/manifest.json": "8b7af6b3ee71b1c87c26517b560f1e1c52a5b35259cf109cfe3a76d9d605557a"
   },
   "initial_delivery_source_commit": "f040556e",
-  "current_round": "20261207"
+  "current_round": "20261208",
+  "round_history": [
+    {
+      "current_round": "20261207",
+      "selected_products": 5400,
+      "labeled_photos": 5392,
+      "excluded_photos": 8,
+      "pending_photos": 0,
+      "notes": [
+        "5400 unique products; cumulative 1800 per person.",
+        "All 5400 products are accounted for: Omer (1794 labeled, 6 excluded), Bora (1800 labeled, 0 excluded), Emir (1798 labeled, 2 excluded).",
+        "Emir reviewed Bora 20261207 (scoped visual check + 1 color fix) and completed direct-visual labeling of Emir 20261207 (600 labeled, 0 excluded).",
+        "Emir 20261207 annotations await peer review; original AI files preserve provenance.",
+        "Omer visually reviewed Emir round 20261207 on 2026-12-08; full coverage and corrections recorded under data/inceleme/omer/."
+      ]
+    }
+  ]
 }

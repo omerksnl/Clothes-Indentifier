@@ -37,14 +37,9 @@ class BalancedBatchTests(unittest.TestCase):
 
     def test_round_class_quotas_and_gender_balance_without_duplicates(self):
         tasks = self.tasks
-        if self.manifest.get('round') == '20261207':
-            self.assertEqual(Counter(t['data']['source_snapshot']['scraped_type'] for t in tasks),
-                             {k: 120 for k in KINDS if k != 'sweatpants'})
-            self.assertEqual(Counter(t['data']['gender'] for t in tasks), {'women': 300, 'men': 300})
-        else:
-            self.assertEqual(Counter(t['data']['source_snapshot']['scraped_type'] for t in tasks), {k: 100 for k in KINDS})
-            self.assertEqual(Counter((t['data']['source_snapshot']['scraped_type'], t['data']['gender']) for t in tasks),
-                             {(k, g): 50 for k in KINDS for g in ('women', 'men')})
+        self.assertEqual(Counter(t['data']['source_snapshot']['scraped_type'] for t in tasks),
+                         self.manifest['class_counts'])
+        self.assertEqual(Counter(t['data']['gender'] for t in tasks), self.manifest['gender_counts'])
         self.assertEqual(len({(t['data']['source'], t['data']['product_id']) for t in tasks}), 600)
         self.assertEqual(len({t['data']['photo_id'] for t in tasks}), 600)
         self.assertTrue(all(t['data']['source'] in ('mango', 'lcw') for t in tasks))
@@ -60,11 +55,15 @@ class BalancedBatchTests(unittest.TestCase):
             products = {(r['source'], r['product_id']) for r in rows}
             hashes = {r['sha256'] for r in rows}
             manifest = json.loads((ROOT / 'data/etiketli' / person / 'manifest.json').read_text(encoding='utf-8'))
-            current = manifest.get('current_round') == '20261207'
-            self.assertEqual(len(products), 1800 if current else 1200)
-            self.assertEqual(len(hashes), 1800 if current else 1200)
-            self.assertEqual(Counter(r['garment_type'] for r in rows),
-                             {k: (200 if k == 'sweatpants' else 320) if current else 200 for k in KINDS})
+            self.assertEqual(len(rows), manifest['selected_products'])
+            self.assertEqual(len(products), manifest['selected_products'])
+            self.assertEqual(len(hashes), manifest['selected_products'])
+            self.assertEqual(Counter(r['garment_type'] for r in rows), manifest['class_counts'])
+            if 'current_round_class_counts' in manifest:
+                start, count = manifest['new_rows_start'], manifest['new_rows_count']
+                self.assertEqual(count, 600)
+                self.assertEqual(Counter(r['garment_type'] for r in rows[start:start + count]),
+                                 manifest['current_round_class_counts'])
             self.assertFalse(seen_products & products)
             self.assertFalse(seen_hashes & hashes)
             seen_products.update(products)

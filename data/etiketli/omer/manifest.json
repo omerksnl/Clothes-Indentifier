@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "owner": "omer",
-  "products": 1800,
-  "photos": 1800,
-  "selected_products": 1800,
+  "products": 2400,
+  "photos": 2400,
+  "selected_products": 2400,
   "labeled_photos": 1794,
   "excluded_photos": 6,
-  "pending_photos": 0,
-  "status": "needs_review",
+  "pending_photos": 600,
+  "status": "pending_new600",
   "class_counts": {
-    "tshirt": 320,
-    "shirt": 320,
-    "trousers": 320,
+    "tshirt": 466,
+    "shirt": 466,
+    "trousers": 466,
     "sweatpants": 200,
-    "sweater": 320,
-    "sweatshirt": 320
+    "sweater": 387,
+    "sweatshirt": 415
   },
   "gender_counts": {
-    "women": 900,
-    "men": 900
+    "women": 1200,
+    "men": 1200
   },
   "labeled_class_counts": {
     "tshirt": 325,
@@ -35,15 +35,35 @@
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
   "current_labels_sha256": "13fd73f50833740bb30ba5cf810117fa41affff382ef28e13cd300af4d67c83e",
-  "task_sha256": "79aae1aa32e33ef3312dfc694c855f63a2b690cfe2fbba19f19fb5fc26cda6b3",
-  "new_rows_start": 1200,
+  "task_sha256": "25688d415d59a555a1872ddbf3289c8e6600ce280a42b5179d8a9cccd6406fff",
+  "new_rows_start": 1800,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
-    "Shared root is authoritative; this is a cumulative 1800-product view.",
-    "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
-    "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
-    "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
+    "Shared root is authoritative; cumulative 2400 selections.",
+    "Previous 1800 selections and annotations are preserved. Rows1800:2400 are round20261208 and pending.",
+    "Current source quotas follow remaining inventory; no new sweatpants. New600 are300women/300men.",
+    "Retailer predictions are unreviewed seeds, not visual annotations."
   ],
-  "current_round": "20261207"
+  "current_round": "20261208",
+  "round_history": [
+    {
+      "current_round": "20261207",
+      "new_rows_start": 1200,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; this is a cumulative 1800-product view.",
+        "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
+        "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
+        "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
+      ]
+    }
+  ],
+  "current_round_class_counts": {
+    "tshirt": 146,
+    "shirt": 146,
+    "trousers": 146,
+    "sweater": 67,
+    "sweatshirt": 95
+  }
 }

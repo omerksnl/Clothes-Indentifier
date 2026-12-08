@@ -1,5 +1,22 @@
 # Dört yaklaşımın Colab deneyleri
 
+## Hocanın geri bildirimi — final rapor ve sunum
+
+8 Aralık'ta paylaşılan geri bildirim için iki açık teslim koşulu:
+
+- Final raporda farklı hiperparametrelerin performansa etkisi analiz edilecek.
+  Classical alpha karşılaştırması mevcut; ResNet için kontrollü karşılaştırmalar
+  henüz tamamlanmış sayılmaz. Veri/split/seed sabitken seçilen LR, weight decay veya
+  fine-tune kapsamı gibi ayarlar doğrulama kümesinde karşılaştırılacak; süre ve kaynak
+  maliyeti de raporlanacak. Epoch eğrisi veya yalnız 3K–5K karşılaştırması bunun yerine geçmez.
+  Final test sonuçlarıyla yeniden ayar seçilmeyecek.
+- Sunumda Ömer, Bora ve Emir'in katkıları ayrı ve somut açıklanacak. Veri toplama,
+  etiketleme/inceleme, modelleme, analiz ve sunum işleri gerçek commit/dosya/inceleme
+  kayıtlarıyla ilişkilendirilecek. Görev ataması yapılmış işi kanıtlamaz; AI yardımıyla
+  üretilen etiketler insan tarafından tek tek doğrulanmış gibi sunulmayacak.
+
+Bu gereksinimler not edildi; yeni 1.800 seçim turunda eğitim veya tarama başlatılmadı.
+
 ## 3K arşivi ve güncel 5K deneyi
 
 - `notebooks/Training_Colab_3K.ipynb`: 3K veri/kod sürümü `2dbe107a` ve eski

@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "owner": "bora",
-  "products": 1800,
-  "photos": 1800,
-  "selected_products": 1800,
+  "products": 2400,
+  "photos": 2400,
+  "selected_products": 2400,
   "labeled_photos": 1800,
   "excluded_photos": 0,
-  "pending_photos": 0,
-  "status": "needs_review",
+  "pending_photos": 600,
+  "status": "pending_new600",
   "class_counts": {
-    "tshirt": 320,
-    "shirt": 320,
-    "trousers": 320,
+    "tshirt": 466,
+    "shirt": 466,
+    "trousers": 466,
     "sweatpants": 200,
-    "sweater": 320,
-    "sweatshirt": 320
+    "sweater": 387,
+    "sweatshirt": 415
   },
   "gender_counts": {
-    "women": 900,
-    "men": 900
+    "women": 1200,
+    "men": 1200
   },
   "labeled_class_counts": {
     "tshirt": 319,
@@ -36,17 +36,37 @@
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
   "current_labels_sha256": "bf1dd072d4a116f1d61652d0f41b8f429a025ed4460431597b3cd9fa6958ba13",
-  "task_sha256": "4904472df9968a735147baee5beccd9fe5c225f72579774d9e7821da32b4af8b",
-  "new_rows_start": 1200,
+  "task_sha256": "38d58866e27c4331db2b33b9e6fead956703cea3d79df7f94203455aecd3476a",
+  "new_rows_start": 1800,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/bora/selection.csv",
   "notes": [
-    "Shared root is authoritative; this is a cumulative 1800-product view.",
-    "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
-    "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
-    "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
+    "Shared root is authoritative; cumulative 2400 selections.",
+    "Previous 1800 selections and annotations are preserved. Rows1800:2400 are round20261208 and pending.",
+    "Current source quotas follow remaining inventory; no new sweatpants. New600 are300women/300men.",
+    "Retailer predictions are unreviewed seeds, not visual annotations."
   ],
   "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693",
-  "current_round": "20261207",
-  "ai_labels_20261207_sha256": "8aec944fb0f135603aed46737d3fdca9c82495515fc325ff387c42a052c1c238"
+  "current_round": "20261208",
+  "ai_labels_20261207_sha256": "8aec944fb0f135603aed46737d3fdca9c82495515fc325ff387c42a052c1c238",
+  "round_history": [
+    {
+      "current_round": "20261207",
+      "new_rows_start": 1200,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; this is a cumulative 1800-product view.",
+        "Rows 0-1199 are previous deliveries; 1200-1799 are round 20261207.",
+        "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
+        "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
+      ]
+    }
+  ],
+  "current_round_class_counts": {
+    "tshirt": 146,
+    "shirt": 146,
+    "trousers": 146,
+    "sweater": 67,
+    "sweatshirt": 95
+  }
 }
