@@ -1,0 +1,2 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6im24z8_2ffec955e5,color,"bora/labels.csv reviewer="""" (label={""priority"":1,""rgb"":[27,25,39]}, coords={""type"":""point"",""point"":[46.0,34.0]})","bora/labels.csv reviewer=""emir"" (label={""priority"":1,""rgb"":[27,25,39]}, coords={""type"":""point"",""point"":[46.0,34.0]})","Metadata sync: propagated authoritative reviewer=emir from shared data/etiketli/labels.csv and data/inceleme/emir/degisiklikler_20261207.csv to personal data/etiketli/bora/labels.csv without changing RGB or coordinates.",emir

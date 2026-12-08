@@ -35,7 +35,7 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
-  "current_labels_sha256": "50bed3f80152f14d55d69ae4aede777fd51b2e122b5c7f566ce1388b97084f03",
+  "current_labels_sha256": "0ee278020245c79d4d32b3962af79ac54e88bbb1fa6d51af430c2ea15537ce35",
   "task_sha256": "4904472df9968a735147baee5beccd9fe5c225f72579774d9e7821da32b4af8b",
   "new_rows_start": 1200,
   "new_rows_count": 600,
