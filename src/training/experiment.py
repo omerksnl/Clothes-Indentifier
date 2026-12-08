@@ -14,6 +14,14 @@ from src.annotation.schema import ROOT
 from src.annotation.review import write_csv, write_json
 from .experiment_data import CATEGORIES, MULTILABEL, digest, distribution, prepare, subsets
 
+# Verified identical training modules in 0fb52f2f and f1f1b565.
+LEGACY_CODE_SIGNATURES = {
+    'd55c380cebb7de91badcaf0ba2eeb4421a2509ec80753598db88ef52bacaba8a':
+        'bedb7ff75ea2ea63769e1761aab3a7ab1cb432c2d19f9d2ae8b54965b43d5aff',
+    '9b8100fd56c4884dac59d2b302ff2a174cdfa0a0d7ec78e09fcd4015ca7eb269':
+        'bedb7ff75ea2ea63769e1761aab3a7ab1cb432c2d19f9d2ae8b54965b43d5aff',
+}
+
 
 def run_path(args):
     if not re.fullmatch(r'[A-Za-z0-9_-]+', args.tag):
@@ -29,7 +37,14 @@ def dataset_signature(records):
 def code_signature():
     folder = Path(__file__).parent
     return digest({name: (folder / name).read_text(encoding='utf-8') for name in
-                   ('experiment_data.py', 'experiment_models.py', 'experiment_metrics.py', 'experiment.py')})
+                   ('experiment_data.py', 'experiment_models.py', 'experiment_metrics.py')})
+
+
+def compatible_code_signature(previous, current):
+    if not all(isinstance(value, str) and re.fullmatch(r'[a-f0-9]{64}', value)
+               for value in (previous, current)):
+        return False
+    return previous == current or LEGACY_CODE_SIGNATURES.get(previous) == current
 
 
 def config_differences(previous, current, prefix=''):
@@ -56,15 +71,19 @@ def prepare_run_config(run, config):
             return
         details = '\n'.join(f"  {key}: {str(value['previous'])[:120]} -> {str(value['current'])[:120]}"
                             for key, value in changes.items())
-        if protected:
+        compatible_migration = set(changes) == {'code_sha256'} and compatible_code_signature(
+            previous.get('code_sha256'), config.get('code_sha256'))
+        if protected and not compatible_migration:
             raise ValueError('Run configuration changed:\n' + details + '\nExisting trained/unknown files are preserved: '
                              + ', '.join(protected) + '. Use a new --tag for a new run.')
         history_path = run / 'run_config_history.json'
         history = json.loads(history_path.read_text()) if history_path.exists() else []
+        reason = ('Verified metadata-only code migration; learned state unchanged.' if compatible_migration
+                  else 'No learned state exists; reinitializing run metadata.')
         history.append({'time_utc': datetime.now(timezone.utc).isoformat(), 'previous_config': previous,
-                        'changed_fields': changes, 'reason': 'No learned state exists; reinitializing run metadata.'})
+                        'changed_fields': changes, 'reason': reason})
         write_json(history_path, history)
-        print('No checkpoint/model exists; refreshing unstarted run configuration:\n' + details, flush=True)
+        print(reason + '\n' + details, flush=True)
     elif protected:
         raise ValueError('Existing trained/unknown files have no run.json; preserve them and use a new --tag.')
     write_json(path, config)
@@ -114,7 +133,9 @@ def test(args):
     run = run_path(args)
     config = json.loads((run / 'run.json').read_text())
     records = subsets(args.output, args.train_size, args.root, args.allow_unverified_eval, args.max_shortfall)
-    if dataset_signature(records) != config['dataset_sha256'] or code_signature() != config['code_sha256']:
+    if (dataset_signature(records) != config['dataset_sha256']
+            or not compatible_code_signature(config['code_sha256'], code_signature())
+            or config['classes'] != CATEGORIES or config['multilabel'] != MULTILABEL):
         raise ValueError('Training/validation data or code changed since this run; test comparison would not be reproducible.')
     ids = json.loads((run / 'photo_ids.json').read_text())
     if ids['test'] != [r['photo_id'] for r in records['test']]:

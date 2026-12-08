@@ -29,6 +29,13 @@ kaydı farklı kalırsa başlangıç metadata'sı yenilenir; eski ayarlar
 otomatik yenileme yapılmaz: hata hangi veri/kod/paket/ayar alanlarının değiştiğini
 gösterir ve ayrı TAG ister. Checkpoint güvenlik kontrolü kaldırılmaz.
 
+Eğitim kodu imzası veri işleme, model ve metrik modüllerini kapsar; CLI kayıt/log
+yardımcıları algoritma imzasına dahil değildir. `0fb52f2f` ve `f1f1b565` sürümlerinin
+eğitim modülleri bire bir karşılaştırılarak aynı bulunmuştur. Yalnız bu iki eski tam
+imzadan doğrulanmış algoritma imzasına geçiş, diğer tüm koşu ayarları aynıysa kabul
+edilir ve geçmişe kaydedilir. Model/checkpoint yeniden yazılmaz. Bilinmeyen imza,
+değişmiş algoritma, veri, paket veya parametre farkı otomatik kabul edilmez.
+
 `src/training/experiment_analysis.py` yalnız kayıtlı tahminleri ve referansları okur.
 Her karşılaştırmada bütün yöntemlerin fotoğraf kimlikleri bire bir aynı olmalıdır.
 Notebook önce üç yerel modeli tam 300 testte, sonra dört yaklaşımı mevcut GPT

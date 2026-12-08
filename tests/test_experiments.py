@@ -7,6 +7,32 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_verified_metadata_only_code_change_preserves_completed_model(self):
+        import json
+        from src.training.experiment import prepare_run_config, code_signature
+        old = {'code_sha256': 'd55c380cebb7de91badcaf0ba2eeb4421a2509ec80753598db88ef52bacaba8a',
+               'dataset_sha256': 'same-data', 'epochs': 25}
+        current = dict(old, code_sha256=code_signature())
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            (folder / 'run.json').write_text(json.dumps(old))
+            (folder / 'best.pt').write_bytes(b'keep-completed-model')
+            (folder / 'training_summary.json').write_text('{}')
+            prepare_run_config(folder, current)
+            self.assertEqual((folder / 'best.pt').read_bytes(), b'keep-completed-model')
+            self.assertEqual(json.loads((folder / 'run.json').read_text()), current)
+            history = json.loads((folder / 'run_config_history.json').read_text())
+            self.assertEqual(history[-1]['previous_config'], old)
+            for changed in (dict(current, dataset_sha256='different-data'), dict(current, epochs=26)):
+                with self.assertRaises(ValueError):prepare_run_config(folder, changed)
+
+    def test_legacy_code_compatibility_requires_exact_verified_algorithm(self):
+        from src.training.experiment import code_signature, compatible_code_signature
+        old = '9b8100fd56c4884dac59d2b302ff2a174cdfa0a0d7ec78e09fcd4015ca7eb269'
+        self.assertTrue(compatible_code_signature(old, code_signature()))
+        self.assertFalse(compatible_code_signature(old, 'different-training-algorithm'))
+        self.assertFalse(compatible_code_signature('unknown-old-code', code_signature()))
+
     def test_unstarted_run_refreshes_metadata_and_keeps_previous_config(self):
         import json
         from src.training.experiment import prepare_run_config
