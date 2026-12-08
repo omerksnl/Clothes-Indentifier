@@ -4,14 +4,16 @@ Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
 Güncel ortak çalışma `data/etiketli/` kökündedir: 5.400 farklı ürün,
-4.192 etiketli fotoğraf, 8 dışlama ve 1.200 bekleyen fotoğraf. Kişi başına 1.800 seçim var.
+5.392 etiketli fotoğraf, 8 dışlama ve 0 bekleyen etiketleme. Kişi başına 1.800 seçim var.
 20261207 yeni 600'ler mevcut stoktan beş tür × 120 ürün içerir; yeni sweatpants yoktur.
 Kişisel seçimde 1200:1800 aralığı bu turdur; etiketlenmeyene sahte satır eklenmez.
 `labels.csv` ilk beş sütuna ek `source,product_id,labeler,annotator,model,reviewer` kökenini korur.
 Ortak kök güncel kaynaktır; kişisel CSV/Label Studio görünümü değişiklik sonrası eşitlenir.
 Geçmiş `ai_labels.csv` ve `new600_ai_labels.csv` korunur; yeni ilk çıktı
 `ai_labels_20261207.csv` adını taşır. Önceki 3.595 fotoğrafın AI ekip incelemesi
-fotoğraf bazlı parmak izleriyle korunur; yeni 597 etiket sonraki incelemeyi bekler.
+fotoğraf bazlı parmak izleriyle korunur. Ömer'in 597 yeni fotoğrafını Bora, Emir'in
+600 yeni fotoğrafını Ömer inceledi; toplam 4.792 geçerli AI incelemesi var.
+Bora'nın yeni 600'ünün tam görsel incelemesi Emir'in görevinde kalır.
 Etiketli olmak insan onayı değildir. Talimat: [ekip promptu](annotation_review_prompt.md).
 
 ## Tabloların görevleri

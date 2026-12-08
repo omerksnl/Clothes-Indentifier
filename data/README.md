@@ -32,14 +32,17 @@ Ortak kök günceldir; değişiklik sonrası kişisel CSV, Label Studio görün�
 `ai_labels.csv` ve `new600_ai_labels.csv` geçmiş ilk çıktılardır; değiştirilmez.
 Ömer'in bu turdaki ilk çıktısı `omer/ai_labels_20261207.csv`, Bora'nın ilk çıktısı
 `bora/ai_labels_20261207.csv` içindedir. Ömer'in yeni 597 fotoğrafı Bora tarafından
-incelendi (toplam 4.192 incelenmiş fotoğraf parmak izi); Bora'nın yeni 600 AI etiketi
+incelendi. Emir'in yeni 600'ü Ömer tarafından 8 Aralık'ta incelendi; toplam 4.792
+geçerli AI inceleme parmak izi var. Bora'nın yeni 600 AI etiketi
 Emir'in incelemesini bekler; etiketli olmak insan doğrulaması değildir.
 
-Emir'in bu turdaki 600 görevi `etiketlenecek/emir/` altındadır. Kaynak önerileri görsel etiket değildir. ZIP paketleri Git tarafından yok sayılır;
-repo üzerinden modelle çalışmak ZIP gerektirmez. Mevcut seçimlere tekrar ürün ekleme.
+İlk etiketleme paketleri tamamlandı; `etiketlenecek/` altında bekleyen görev yoktur.
+Kaynak görevleri kişisel `tasks.json` dosyalarında korunur. Mevcut seçimlere tekrar ürün ekleme.
 
 İnceleme kayıtları `inceleme/` altındadır. Güncel geçişler
 `inceleme/omer/ozet_20261207.md`, `inceleme/bora/ozet_20261207.md` ve ilgili `round_20261207_summary.json` dosyalarında açıklanır.
 `raw/` mağaza kayıtları/fotoğraflardır. `annotations/`, `combined/` ve
 `snapshots/pilot_v1/` eski pilotun eğitim/sonuç doğrulama kayıtlarıdır.
 Talimat: `docs/annotation_review_prompt.md`.
+8 Aralık Ömer incelemesi: `inceleme/omer/gorev_20261208.md` ve fotoğraf bazlı
+`kapsam_20261208.csv`. Eksik köken alanlarının Emir tarafından onarımı ayrı görevdir.

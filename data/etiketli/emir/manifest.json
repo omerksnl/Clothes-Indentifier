@@ -33,8 +33,8 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "ddfe1fa84d2a0df371a06ba85d03afa273101749a3b231397207f316ca2fedf3",
-  "task_sha256": "6726929269ca2a4c9683acdd2d369af0a820633c1df9bdbc5257fd8e0a8b11cb",
+  "current_labels_sha256": "b2c37064e3a57b58cf27f9adfcc6cb3cb8668596ee075475895bf301823f3856",
+  "task_sha256": "474f49b8aadf1301d17cb7862739873b939898de19dde888ca7ab45ba9d55d7d",
   "new_rows_start": 1200,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/emir/selection.csv",
@@ -46,5 +46,11 @@
   ],
   "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d",
   "current_round": "20261207",
-  "ai_labels_20261207_sha256": "2e203f0fe08dea4edecff35782c844ab68641f68d41c6ec00ca927e5a0a4fe0b"
+  "ai_labels_20261207_sha256": "2e203f0fe08dea4edecff35782c844ab68641f68d41c6ec00ca927e5a0a4fe0b",
+  "review_20261208": {
+    "reviewer": "omer_codex_ai_review_20261208",
+    "photos": 600,
+    "excluded": 0,
+    "human_verified": false
+  }
 }

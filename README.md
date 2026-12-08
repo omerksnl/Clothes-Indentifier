@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 5,400 distinct products allocated, 1,800 per teammate. 4,192 photos have AI labels, 8 are excluded and 1,200 await labeling. The previous 3,595 photos retain team AI peer review; the new 597 annotations await the next review cycle.
+**Status:** 5,400 distinct products allocated, 1,800 per teammate. 5,392 photos have AI labels and 8 are excluded; no labeling tasks remain. Valid team AI peer review covers 4,792 photos after Omer's review of Emir's latest 600. Bora's latest 600 still await complete visual peer review.
 
 ## What we are building
 
