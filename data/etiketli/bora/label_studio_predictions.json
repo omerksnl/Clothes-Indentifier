@@ -629275,8 +629275,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 48.0,
-              "y": 46.0
+              "x": 50.0,
+              "y": 36.0
             }
           },
           {
@@ -635091,8 +635091,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 48.0
+              "x": 44.0,
+              "y": 42.0
             }
           },
           {
@@ -640483,8 +640483,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 48.0,
-              "y": 48.0
+              "x": 56.0,
+              "y": 26.0
             }
           },
           {
@@ -644064,7 +644064,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "none"
+                "graphic_other"
               ]
             }
           },
@@ -646299,8 +646299,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 48.0
+              "x": 40.0,
+              "y": 30.0
             }
           },
           {
@@ -651106,7 +651106,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "short"
+                "sleeveless"
               ]
             }
           },
@@ -676748,7 +676748,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "three_quarter"
+                "long"
               ]
             }
           },
@@ -686287,7 +686287,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "long"
+                "three_quarter"
               ]
             }
           },
@@ -709844,7 +709844,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "long"
+                "not_visible"
               ]
             }
           },
@@ -711492,7 +711492,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "short"
               ]
             }
           },
@@ -724539,8 +724539,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 46.0,
-              "y": 62.0
+              "x": 41.0,
+              "y": 65.0
             }
           },
           {
@@ -737717,8 +737717,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 48.0,
-              "y": 66.0
+              "x": 44.0,
+              "y": 65.0
             }
           },
           {
@@ -741425,7 +741425,7 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 46.0,
+              "x": 40.0,
               "y": 62.0
             }
           },
@@ -744309,8 +744309,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 48.0
+              "x": 40.0,
+              "y": 50.0
             }
           },
           {
@@ -745133,8 +745133,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 45.0,
-              "y": 52.0
+              "x": 36.0,
+              "y": 50.0
             }
           },
           {
@@ -747941,7 +747941,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "absent"
+                "present"
               ]
             }
           },
@@ -749247,7 +749247,7 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 46.0,
+              "x": 42.0,
               "y": 66.0
             }
           },
@@ -768581,8 +768581,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 46.0,
-              "y": 68.0
+              "x": 42.0,
+              "y": 70.0
             }
           },
           {
@@ -775041,7 +775041,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "round_crew"
+                "other"
               ]
             }
           },
@@ -778584,8 +778584,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 52.0,
-              "y": 44.0
+              "x": 48.0,
+              "y": 32.0
             }
           },
           {
@@ -779820,8 +779820,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 62.0,
-              "y": 52.0
+              "x": 68.0,
+              "y": 38.0
             }
           },
           {
@@ -785053,7 +785053,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "polo_collar"
+                "collarless"
               ]
             }
           },
@@ -785233,8 +785233,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 52.0,
-              "y": 42.0
+              "x": 48.0,
+              "y": 32.0
             }
           },
           {
@@ -786057,8 +786057,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 42.0
+              "x": 48.0,
+              "y": 28.0
             }
           },
           {
@@ -790023,7 +790023,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "round_crew"
+                "v"
               ]
             }
           },
@@ -796044,8 +796044,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 52.0,
-              "y": 48.0
+              "x": 48.0,
+              "y": 40.0
             }
           },
           {
@@ -800919,7 +800919,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "product_only"
+                "model"
               ]
             }
           },
@@ -809968,7 +809968,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "not_visible"
               ]
             }
           },
@@ -820963,8 +820963,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 52.0,
-              "y": 42.0
+              "x": 48.0,
+              "y": 30.0
             }
           },
           {
@@ -824195,7 +824195,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "side"
+                "front"
               ]
             }
           },
@@ -829698,8 +829698,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 76.0,
-              "y": 68.0
+              "x": 85.0,
+              "y": 65.0
             }
           },
           {
@@ -839894,7 +839894,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "long"
+                "not_visible"
               ]
             }
           },
@@ -840064,8 +840064,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 62.0
+              "x": 65.0,
+              "y": 65.0
             }
           },
           {
@@ -845029,8 +845029,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 56.0,
-              "y": 40.0
+              "x": 40.0,
+              "y": 35.0
             }
           },
           {
@@ -845854,8 +845854,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 44.0,
-              "y": 42.0
+              "x": 38.0,
+              "y": 45.0
             }
           },
           {
@@ -848583,7 +848583,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "long"
+                "not_visible"
               ]
             }
           },
@@ -857078,8 +857078,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 40.0,
-              "y": 48.0
+              "x": 50.0,
+              "y": 44.0
             }
           },
           {
@@ -863119,7 +863119,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "long"
+                "not_visible"
               ]
             }
           },

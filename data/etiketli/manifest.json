@@ -5,7 +5,7 @@
   "labeled_photos": 5392,
   "excluded_photos": 8,
   "label_rows": 94871,
-  "status": "all_5400_annotated_needs_review",
+  "status": "all_5400_annotated_and_peer_reviewed_needs_review",
   "deliveries": {
     "omer": {
       "selected": 1800,
@@ -29,7 +29,7 @@
       "pending": 0
     }
   },
-  "labels_sha256": "b9aba11f908c718a771f85f3df55888088f1af7bd70e745674c25409b4d4cdd9",
+  "labels_sha256": "64ba2c6b6957deaedfeaee74f2262b02809b679fb53701b43bf1f92e147817a2",
   "notes": [
     "5400 unique products; cumulative 1800 per person.",
     "All 5400 products are accounted for: Omer (1794 labeled, 6 excluded), Bora (1800 labeled, 0 excluded), Emir (1798 labeled, 2 excluded).",
@@ -61,10 +61,10 @@
     "data/etiketli/omer/selection.csv": "fcd7cca8f3e66460b0502032f9e40678761f58b252a8b6c805cd665c3d34fdf4",
     "data/etiketli/omer/dataset_index.csv": "b526db29d0ae521385e9eaf5b8986067e8c0ca2e0afd07eb4355d6a284b5a3ac",
     "data/etiketli/omer/manifest.json": "59e55f6109156f448fee63598014d727ba99dbcadd4a3921a6688b857b26fdd2",
-    "data/etiketli/bora/labels.csv": "0ee278020245c79d4d32b3962af79ac54e88bbb1fa6d51af430c2ea15537ce35",
+    "data/etiketli/bora/labels.csv": "bf1dd072d4a116f1d61652d0f41b8f429a025ed4460431597b3cd9fa6958ba13",
     "data/etiketli/bora/selection.csv": "c32a44122cb655298bcb9651742e7ea43a5ef07bd8566c54a0f0f90b5b896e0e",
     "data/etiketli/bora/dataset_index.csv": "7cde99aa97d67f6934bae474a55fb366a390074ecbc679393c0d09a70a579ee5",
-    "data/etiketli/bora/manifest.json": "8a35a494ca4c735b6b6e701002771b8d75372b6b84fa5c918763e5b393b2daed",
+    "data/etiketli/bora/manifest.json": "1cc0b614993147392b56b4cc37e21a2b927d4fcb5674a0b2eea5b65881107908",
     "data/etiketli/emir/labels.csv": "b2c37064e3a57b58cf27f9adfcc6cb3cb8668596ee075475895bf301823f3856",
     "data/etiketli/emir/selection.csv": "d7d65a8f87e6c5548ddab5272f6ca15477c05083e1d0ee0d9a69b56e50b567d5",
     "data/etiketli/emir/dataset_index.csv": "a473b3157cbf057653f362da13a7e6c7f5ef36287460a951c297109fbe9c5a59",
