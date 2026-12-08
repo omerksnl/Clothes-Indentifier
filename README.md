@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 5,400 distinct products allocated, 1,800 per teammate. 5,392 photos have AI labels and 8 are excluded; no labeling tasks remain. Valid team AI peer review covers 4,792 photos after Omer's review of Emir's latest 600. Bora's latest 600 still await complete visual peer review.
+**Status:** 5,400 distinct products allocated, 1,800 per teammate. All 5,392 labeled photos have valid team AI peer review; 8 photos are excluded.
 
 ## What we are building
 
@@ -74,11 +74,13 @@ We will compare:
 3. A fine-tuned image model with attribute-specific heads.
 4. A commercial GPT API image-only zero-shot baseline, using the fixed `gpt-5.4-mini-2026-03-17` snapshot as proposed in both course submissions.
 
-Use [Training_Colab.ipynb](notebooks/Training_Colab.ipynb) and the
+Use [Training_Colab_5K.ipynb](notebooks/Training_Colab_5K.ipynb), the archived
+[Training_Colab_3K.ipynb](notebooks/Training_Colab_3K.ipynb), and the
 [training protocol](docs/training.md) for the current Mango/LCW data.
 The fixed evaluation set has 300 validation and 300 test products: 50 of each
 garment type in each split. The initial training pool has 2,995 products;
-later 6k/9k runs preserve the same evaluation IDs. Paid API execution is off by default.
+the 5K experiment uses all eligible training products (at most 4,792) and preserves
+the same evaluation IDs. Its GPT baseline reuses existing v2 answers and sends no new API requests.
 
 The [first 3k experiment report](reports/experiments_3k_20261207/README.md) verifies
 all three 300-photo tests and compares all four approaches on the same 100 test

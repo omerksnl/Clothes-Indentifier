@@ -1,5 +1,51 @@
 # Dört yaklaşımın Colab deneyleri
 
+## 3K arşivi ve güncel 5K deneyi
+
+- `notebooks/Training_Colab_3K.ipynb`: 3K veri/kod sürümü `2dbe107a` ve eski
+  `experiments_v1` klasörü. Eğitim kodu rapordaki `9c0b2d55` ile aynıdır; GPT v2 düzeltmesi vardır.
+- `notebooks/Training_Colab_5K.ipynb`: `experiments_5k_v1`, `TAG=5k_reviewed_v1`.
+  Eski Drive split dosyası kopyalanır; aynı 300 doğrulama ve 300 test kimliği korunur.
+  Eski split yoksa yeni değerlendirme seçmek yerine işlem durur.
+- 5K bir deney adıdır: 5.392 etiketli fotoğraf eksi 600 değerlendirme, en fazla
+  4.792 eğitim ürünü. `--train-size all` kopya/akrabalık kontrolünden sonra eğitim
+  havuzunun tamamını alır. Gerçek sayı, kaynak/tür dağılımı ve maskelenen alanlar kaydedilir.
+- Dört yöntem ve eğitim parametreleri aynıdır. Üç yerel model yeniden eğitilir;
+  GPT eğitilmez ve **tekrar çağrılmaz**. `--api-cache-output` eski v2 ledger'ını
+  okurken yeni metrikleri 5K çıktısına yazar; eski skorları ve harcama kaydını ezmez.
+  Cache eksikse notebook yeni API isteği göndermeden GPT karşılaştırmasını atlar.
+- 8 Aralık teslimiyle 5.392 fotoğrafın tamamının ekip AI inceleme fingerprint'i geçerlidir.
+  Ham `needs_review` kökeni insan onayı gibi değiştirilmez.
+
+Uygulama: ayrı notebook ve çıktı klasörleri; bütün eğitim havuzu desteği; paylaşılan
+GPT v2 cache ile yeni skorları ayırma; aynı fotoğraf kümesini zorunlu tutan analiz;
+sınırlı sentetik kontroller. Yerelde eğitim veya API çalıştırılmaz.
+
+## 5K hata analizi
+
+`src/training/experiment_analysis.py` yalnız kayıtlı tahminleri ve referansları okur.
+Her karşılaştırmada bütün yöntemlerin fotoğraf kimlikleri bire bir aynı olmalıdır.
+Notebook önce üç yerel modeli tam 300 testte, sonra dört yaklaşımı mevcut GPT
+cevaplarının ortak alt kümesinde (varsayılan 100) ayrı ayrı karşılaştırır.
+
+`analysis_TAG/` altında özellik bazında accuracy/macro/micro F1 ve kapsama,
+sınıf bazında precision/recall/F1/destek, karışıklık matrisleri, uygulanabilirlik
+başarısı, referans maskeleri, fotoğraf bazında ayrık hatalar ve sıralı renk hataları
+CSV/JSON olarak çıkar. Kaynak, kıyafet türü, sunum ve kaynak cinsiyet kategorilerine
+göre özellik sonuçları da kaydedilir. Küçük gruplar işaretlenir; destekleri farklı
+grupların macro-F1 değerleri kesin neden/üstünlük kanıtı sayılmaz.
+
+Notebook öğrenme eğrileri, özellik F1 ısı haritası, sınıf karışıklıkları, yanlış
+tahmin galerileri, RGB hata dağılımı, eğitim süresi ve test VRAM/süre tablolarını
+gösterir ve PNG/CSV olarak Drive'a kaydeder. RGB MAE algısal renk uzaklığı değildir.
+Unknown/not_visible ve çelişkili referanslar maske olarak kalır, doğru negatif sayılmaz.
+Eski 3K tahminleri varsa aynı güncel test referanslarına karşı yeniden skorlanabilir;
+bu, eski raporu veya modelleri değiştirmez. Referans/koşul farkları ayrıca belirtilir.
+
+Test yalnız final rapor içindir; test hata örnekleriyle tekrar ayar/prompt seçilmez.
+Yerel model GPT-5.4 mini referansını geçerse fark ortak fotoğraflarda raporlanır;
+daha güçlü API modeli gelecekte ayrı protokol/bütçe ile eklenebilir. Otomatik çağrı yoktur.
+
 ## Tasarım ve uygulama planı
 
 Onaylanan yaklaşımlar: HSV/HOG/LBP + doğrusal SVM (SGD), dondurulmuş ResNet-50,
@@ -90,7 +136,8 @@ Kaynaklar: [ResNet-50](https://docs.pytorch.org/vision/stable/models/generated/t
 
 ## Çalıştırma
 
-`notebooks/Training_Colab.ipynb` ana giriş noktasıdır. Çıktıları Drive'a yazın.
+`notebooks/Training_Colab_5K.ipynb` güncel giriş noktasıdır; 3K arşivi
+`notebooks/Training_Colab_3K.ipynb` içindedir. Çıktıları Drive'a yazın.
 İlk hücre mevcut Colab repo klasörünü de origin/main'den günceller;
 yerel takipli dosya değişikliği varsa bunları ezmeden durur.
 CLI eşdeğeri repo kökünden:

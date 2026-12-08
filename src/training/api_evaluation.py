@@ -131,7 +131,7 @@ def normalize_response(value, protocol_version='v2'):
             'rgb': target['rgb'], 'present': target['present'] if target['color_known'] else [0, 0, 0]}
 
 
-def evaluate_api(records, root, output, execute=False, max_usd=1., limit=None, split='test', protocol_version='v2'):
+def evaluate_api(records, root, output, execute=False, max_usd=1., limit=None, split='test', protocol_version='v2', cache_output=None):
     from .experiment_metrics import empty_prediction, score
     if limit is not None and limit <= 0:
         raise ValueError('Limit must be positive.')
@@ -145,14 +145,18 @@ def evaluate_api(records, root, output, execute=False, max_usd=1., limit=None, s
     if protocol_version != 'v1':
         folder = folder / protocol_version
     folder.mkdir(parents=True, exist_ok=True)
-    lock = folder / '.lock'
+    cache_folder = Path(cache_output) / 'api' if cache_output is not None else folder
+    if cache_output is not None and protocol_version != 'v1':
+        cache_folder = cache_folder / protocol_version
+    cache_folder.mkdir(parents=True, exist_ok=True)
+    lock = cache_folder / '.lock'
     try:
         fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
     except FileExistsError:
         raise ValueError('API folder is locked. If a process crashed, inspect ledger before manually removing .lock.') from None
     os.close(fd)
     try:
-        ledger_path = folder / 'ledger.json'
+        ledger_path = cache_folder / 'ledger.json'
         ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {'entries': {}}
         prompt = PROMPT_V1 if protocol_version == 'v1' else PROMPT
         schema = response_schema(protocol_version)

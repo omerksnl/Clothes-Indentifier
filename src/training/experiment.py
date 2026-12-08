@@ -34,7 +34,7 @@ def code_signature():
 def train(args):
     records = subsets(args.output, args.train_size, args.root, args.allow_unverified_eval, args.max_shortfall)
     actual = len(records['train'])
-    if actual != args.train_size:
+    if args.train_size != 'all' and actual != args.train_size:
         print(f'Explicit shortfall allowance: requested {args.train_size}, actual {actual}.', flush=True)
     if not 1 <= args.epochs <= 100 or args.patience < 1:
         raise ValueError('Epochs must be 1..100 and patience positive.')
@@ -121,7 +121,8 @@ def main(argv=None):
     parser.add_argument('--root', type=Path, default=ROOT)
     parser.add_argument('--output', type=Path, default=ROOT / 'runs/clothing')
     parser.add_argument('--method', choices=['classical', 'frozen', 'finetune'], default='frozen')
-    parser.add_argument('--train-size', type=int, choices=[3000, 6000, 9000], default=3000)
+    parser.add_argument('--train-size', type=lambda v: v if v == 'all' else int(v),
+                        choices=[3000, 5000, 6000, 9000, 'all'], default=3000)
     parser.add_argument('--seed', type=int, default=423)
     parser.add_argument('--tag', default='v1')
     parser.add_argument('--epochs', type=int, default=25)
@@ -133,6 +134,8 @@ def main(argv=None):
     parser.add_argument('--execute', action='store_true', help='Explicitly permit paid API requests.')
     parser.add_argument('--max-usd', type=float, default=1.)
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--api-cache-output', type=Path,
+                        help='Reuse the API ledger/cache under this experiment root; write new metrics to --output.')
     args = parser.parse_args(argv)
     args.root, args.output = args.root.resolve(), args.output.resolve()
     if args.max_shortfall < 0:
@@ -147,7 +150,8 @@ def main(argv=None):
         from .api_evaluation import evaluate_api
         records = subsets(args.output, args.train_size, args.root,
                           args.allow_unverified_eval or not args.execute, args.max_shortfall)
-        evaluate_api(records[args.split], args.root, args.output, args.execute, args.max_usd, args.limit, args.split)
+        evaluate_api(records[args.split], args.root, args.output, args.execute, args.max_usd, args.limit,
+                     args.split, cache_output=args.api_cache_output)
 
 
 if __name__ == '__main__':

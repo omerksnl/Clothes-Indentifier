@@ -7,6 +7,46 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_all_training_pool_keeps_fixed_holdouts(self):
+        import json
+        from unittest.mock import patch
+        from src.training.experiment_data import subsets
+        records = [{'photo_id': p, 'sha256': p, 'team_reviewed': True, 'verified': False}
+                   for p in ('a', 'b', 'validation', 'test')]
+        split = {'inventory_sha256': 'inventory', 'images': {r['photo_id']: r['sha256'] for r in records},
+                 'train_order': ['a', 'b'],
+                 'assignments': {'a': 'pool', 'b': 'pool', 'validation': 'validation', 'test': 'test'}}
+        with tempfile.TemporaryDirectory() as directory:
+            (Path(directory) / 'splits.json').write_text(json.dumps(split))
+            with patch('src.training.experiment_data.load_records', return_value=records), \
+                 patch('src.training.experiment_data.inventory_signature', return_value='inventory'):
+                result = subsets(directory, 'all')
+        self.assertEqual([r['photo_id'] for r in result['train']], ['a', 'b'])
+        self.assertEqual([r['photo_id'] for r in result['test']], ['test'])
+
+    def test_shared_api_cache_is_read_without_overwriting_old_results(self):
+        import json
+        from unittest.mock import patch
+        from src.training.api_evaluation import evaluate_api
+        records = [{'photo_id': 'photo'}]
+        with tempfile.TemporaryDirectory() as directory:
+            old, new = Path(directory) / 'old', Path(directory) / 'new'
+            folder = old / 'api/v2'; folder.mkdir(parents=True)
+            ledger = {'entries': {'cached': {'state': 'done', 'reserved_usd': .2,
+                                            'charged_usd': .1, 'prediction': {'cached': True}}}}
+            (folder / 'ledger.json').write_text(json.dumps(ledger))
+            (folder / 'test_metrics.json').write_text('historical')
+            before = (folder / 'ledger.json').read_bytes()
+            with patch('src.training.api_evaluation.balanced_order', return_value=['photo']), \
+                 patch('src.training.api_evaluation.request_plan', return_value=('cached', b'', .2)), \
+                 patch('src.training.experiment_metrics.score', return_value={'photos': 1}), \
+                 patch('openai.OpenAI', side_effect=AssertionError('Cached evaluation sent an API request')):
+                result = evaluate_api(records, Path(directory), new, cache_output=old)
+            self.assertEqual(result['failed_or_unresolved'], 0)
+            self.assertEqual((folder / 'ledger.json').read_bytes(), before)
+            self.assertEqual((folder / 'test_metrics.json').read_text(), 'historical')
+            self.assertTrue((new / 'api/v2/test_metrics.json').exists())
+
     def test_old_photo_review_survives_new_deliveries_without_approving_them(self):
         from src.training.experiment_data import digest, photo_team_reviewed
         target = {'known': 'shirt'}

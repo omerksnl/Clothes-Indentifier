@@ -328,6 +328,8 @@ def subsets(output, train_size, root=ROOT, allow_unverified=False, max_shortfall
     for p, sha in split['images'].items():
         if p not in records or records[p]['sha256'] != sha:
             raise ValueError(f'Split image missing/changed; resolve before training: {p}')
+    if train_size == 'all':
+        train_size = len(split['train_order'])
     if train_size <= 0 or len(split['train_order']) < train_size - max_shortfall:
         raise ValueError(f"Requested {train_size} products, available pool {len(split['train_order'])}.")
     result = {'train': [records[p] for p in split['train_order'][:train_size]]}
