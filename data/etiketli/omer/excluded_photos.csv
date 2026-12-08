@@ -5,3 +5,4 @@ lcw_w6cg34z8_09d49129cf,lcw_w6cg34z8,lcw,sweatpants,excluded,multiple_garments_n
 lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,tshirt,excluded,Multiple garments; no unique target.
 lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,sweater,excluded,No unique target garment in multi-garment stack.
 lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,sweatshirt,excluded,Multiple folded garments; target cannot be distinguished.
+lcw_w5l478z8_53a37ded3e,lcw_w5l478z8,lcw,sweater,excluded,Ambiguous target: sleeveless black inner top and draped black outer knit both visible; cannot reliably identify which is the source sweater.

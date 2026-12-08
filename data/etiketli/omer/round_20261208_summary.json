@@ -1,0 +1,20 @@
+{
+  "round": "20261208",
+  "selected": 600,
+  "labeled": 599,
+  "excluded": 1,
+  "label_rows": 10321,
+  "all_images_viewed": true,
+  "pages": 30,
+  "original_zooms": 64,
+  "paid_api_calls": 0,
+  "model": "codex-direct-visual",
+  "peer_review": "pending_bora",
+  "elapsed_per_photo_measured": false,
+  "geometry": "No boxes or polygons drawn; missing or uncertain regions remain queued. No generated templates.",
+  "color_qa_pages": 30,
+  "parent_color_audit_photos": 60,
+  "total_labeled": 5991,
+  "total_excluded": 9,
+  "total_pending": 1200
+}

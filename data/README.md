@@ -2,10 +2,10 @@
 
 | Kişi | Seçilmiş | Etiketli | Dışlanmış | Etiketlenecek |
 | --- | ---: | ---: | ---: | ---: |
-| Ömer | 2.400 | 1.794 | 6 | 600 |
+| Ömer | 2.400 | 2.393 | 7 | 0 |
 | Bora | 2.400 | 1.800 | 0 | 600 |
 | Emir | 2.400 | 1.798 | 2 | 600 |
-| Toplam | 7.200 | 5.392 | 8 | 1.800 |
+| Toplam | 7.200 | 5.991 | 9 | 1.200 |
 
 20261208 turunda herkese mevcut stoktan farklı yeni 600 ürün ayrıldı:
 
@@ -44,13 +44,16 @@ Güncel ortak kaynak `data/etiketli/` kökündedir:
 Ortak kök günceldir; düzeltmeler sonrası kişisel CSV/Label Studio/manifest eşitlenir.
 İlk 1.800 önceki teslimdir; **1800:2400** aralığı yeni turdur (Python dilimleme).
 Geçmiş `ai_labels.csv`, `new600_ai_labels.csv`, `ai_labels_20261207.csv` korunur.
-Yeni ilk AI çıktısı ileride `ai_labels_20261208.csv` olarak ayrı kaydedilir.
+Ömer'in bu tur ilk AI çıktısı `omer/ai_labels_20261208.csv` içinde korunur.
+Bora ve Emir'in ilk çıktıları da kendi klasörlerinde aynı tur adıyla ayrı kaydedilmelidir.
 
-Yeni 600'er görev `etiketlenecek/omer/`, `bora/`, `emir/` altındadır.
+Yeni 600'er bekleyen görev `etiketlenecek/bora/` ve `emir/` altındadır.
 Kişisel `tasks.json` dosyaları da tüm 2.400 görevi tutar. Kaynak tahminleri
 `retailer-seed-unreviewed` işaretlidir; ortak labels.csv'ye sahte etiket eklenmedi.
-Önceki etiket dosyaları ve tamamlanmış 5.392 inceleme kaydı değiştirilmedi.
-Yeni 1.800 ürün henüz etiketlenmiş/AI veya insan tarafından incelenmiş sayılmaz.
+Önceki etiketler ve tamamlanmış 5.392 inceleme kaydı değiştirilmedi.
+Ömer'in 600'ü görüntülendi: 599 etiketli, 1 gerekçeli dışlama. Yeni 599 AI etiketi
+Bora'nın çapraz incelemesini bekler; Bora/Emir'in 1.200 görevi henüz kaynak önerisidir.
+Görsel geçiş raporu: `inceleme/omer/ozet_etiketleme_20261208.md`.
 ZIP paketleri Git'e eklenmez; repo üzerinden modelle çalışmak ZIP gerektirmez.
 
 İnceleme geçmişi `inceleme/` altındadır. `raw/` mağaza kayıtları/fotoğraflardır.
