@@ -23,6 +23,12 @@ sınırlı sentetik kontroller. Yerelde eğitim veya API çalıştırılmaz.
 
 ## 5K hata analizi
 
+Colab ortamı değişip henüz model/checkpoint üretilmemiş bir koşunun `run.json`
+kaydı farklı kalırsa başlangıç metadata'sı yenilenir; eski ayarlar
+`run_config_history.json` içinde korunur. Öğrenilmiş veya tanınmayan bir dosya varsa
+otomatik yenileme yapılmaz: hata hangi veri/kod/paket/ayar alanlarının değiştiğini
+gösterir ve ayrı TAG ister. Checkpoint güvenlik kontrolü kaldırılmaz.
+
 `src/training/experiment_analysis.py` yalnız kayıtlı tahminleri ve referansları okur.
 Her karşılaştırmada bütün yöntemlerin fotoğraf kimlikleri bire bir aynı olmalıdır.
 Notebook önce üç yerel modeli tam 300 testte, sonra dört yaklaşımı mevcut GPT

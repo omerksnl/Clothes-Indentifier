@@ -7,6 +7,38 @@ from src.training.api_evaluation import reserve_request
 
 
 class ExperimentSafetyTests(unittest.TestCase):
+    def test_unstarted_run_refreshes_metadata_and_keeps_previous_config(self):
+        import json
+        from src.training.experiment import prepare_run_config
+        before = {'code_sha256': 'old', 'packages': {'torch': 'cpu'}}
+        current = {'code_sha256': 'new', 'packages': {'torch': 'cuda'}}
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            (folder / 'run.json').write_text(json.dumps(before))
+            (folder / 'photo_ids.json').write_text('{}')
+            (folder / 'distribution.csv').write_text('split,feature,label,count\n')
+            prepare_run_config(folder, current)
+            self.assertEqual(json.loads((folder / 'run.json').read_text()), current)
+            history = json.loads((folder / 'run_config_history.json').read_text())
+            self.assertEqual(history[0]['previous_config'], before)
+            self.assertIn('packages.torch', history[0]['changed_fields'])
+
+    def test_changed_config_never_overwrites_trained_or_unknown_state(self):
+        import json
+        from src.training.experiment import prepare_run_config
+        before = {'packages': {'torch': 'cpu'}}
+        current = {'packages': {'torch': 'cuda'}}
+        for artifact in ('classical.joblib', 'heads_alpha0.0001.joblib', 'last.pt',
+                         'training_summary.json', 'unrecognized.bin'):
+            with self.subTest(artifact=artifact), tempfile.TemporaryDirectory() as directory:
+                folder = Path(directory)
+                (folder / 'run.json').write_text(json.dumps(before))
+                (folder / artifact).write_bytes(b'keep')
+                with self.assertRaisesRegex(ValueError, 'packages.torch'):
+                    prepare_run_config(folder, current)
+                self.assertEqual(json.loads((folder / 'run.json').read_text()), before)
+                self.assertEqual((folder / artifact).read_bytes(), b'keep')
+
     def test_all_training_pool_keeps_fixed_holdouts(self):
         import json
         from unittest.mock import patch

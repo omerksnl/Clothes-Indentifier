@@ -7,6 +7,7 @@ import json
 import re
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 from src.annotation.schema import ROOT
@@ -31,6 +32,44 @@ def code_signature():
                    ('experiment_data.py', 'experiment_models.py', 'experiment_metrics.py', 'experiment.py')})
 
 
+def config_differences(previous, current, prefix=''):
+    changed = {}
+    for key in sorted(set(previous) | set(current)):
+        path = f'{prefix}.{key}' if prefix else key
+        before, after = previous.get(key, '<missing>'), current.get(key, '<missing>')
+        if isinstance(before, dict) and isinstance(after, dict):
+            changed.update(config_differences(before, after, path))
+        elif before != after:
+            changed[path] = {'previous': before, 'current': after}
+    return changed
+
+
+def prepare_run_config(run, config):
+    run = Path(run)
+    path = run / 'run.json'
+    metadata = {'run.json', 'photo_ids.json', 'distribution.csv', 'hardware.json', 'run_config_history.json'}
+    protected = sorted(p.name for p in run.iterdir() if p.name not in metadata or not p.is_file())
+    if path.exists():
+        previous = json.loads(path.read_text())
+        changes = config_differences(previous, config)
+        if not changes:
+            return
+        details = '\n'.join(f"  {key}: {str(value['previous'])[:120]} -> {str(value['current'])[:120]}"
+                            for key, value in changes.items())
+        if protected:
+            raise ValueError('Run configuration changed:\n' + details + '\nExisting trained/unknown files are preserved: '
+                             + ', '.join(protected) + '. Use a new --tag for a new run.')
+        history_path = run / 'run_config_history.json'
+        history = json.loads(history_path.read_text()) if history_path.exists() else []
+        history.append({'time_utc': datetime.now(timezone.utc).isoformat(), 'previous_config': previous,
+                        'changed_fields': changes, 'reason': 'No learned state exists; reinitializing run metadata.'})
+        write_json(history_path, history)
+        print('No checkpoint/model exists; refreshing unstarted run configuration:\n' + details, flush=True)
+    elif protected:
+        raise ValueError('Existing trained/unknown files have no run.json; preserve them and use a new --tag.')
+    write_json(path, config)
+
+
 def train(args):
     records = subsets(args.output, args.train_size, args.root, args.allow_unverified_eval, args.max_shortfall)
     actual = len(records['train'])
@@ -51,10 +90,7 @@ def train(args):
     config['packages'] = {name: importlib.metadata.version(name) for name in
                           ('torch', 'torchvision', 'numpy', 'scikit-learn', 'Pillow')}
     config['python'] = sys.version
-    config_path = run / 'run.json'
-    if config_path.exists() and json.loads(config_path.read_text()) != config:
-        raise ValueError('Data/code/settings changed; use a new --tag instead of overwriting this run.')
-    write_json(config_path, config)
+    prepare_run_config(run, config)
     # Test labels are not inspected during model selection.
     report = distribution({s: records[s] for s in ('train', 'validation')})
     write_csv(run / 'distribution.csv', ['split', 'feature', 'label', 'count'], report)
