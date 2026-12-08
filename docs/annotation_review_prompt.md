@@ -1,5 +1,10 @@
 # Ortak veri için ekip promptu
 
+> **8 Aralık güncellemesi:** Yeni 600'lerin etiketlemesi tamamlandı. Şu anki görevler
+> [Ömer](inceleme_gorevleri/omer.md), [Bora](inceleme_gorevleri/bora.md) ve
+> [Emir](inceleme_gorevleri/emir.md) için ayrı yazıldı. Bu aşamada kendi kişi promptunu
+> kullan. Aşağıdaki 20261207 ilk teslim promptu süreç geçmişidir; bitmiş etiketlemeyi tekrar başlatma.
+
 Bora `BEN = bora`, Emir `BEN = emir` seçerek aşağıdaki metni modeline verir.
 
 ---
