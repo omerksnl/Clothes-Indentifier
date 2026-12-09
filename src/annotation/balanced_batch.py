@@ -8,6 +8,7 @@ import random
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from PIL import Image
 
@@ -15,6 +16,7 @@ from .schema import ROOT, SOURCE, VOCAB, MULTI_FEATURES, TITLES_TR, VALUES_TR, r
 from .review import write_csv, write_json, validate_value
 
 KINDS = ('tshirt', 'shirt', 'trousers', 'sweatpants', 'sweater', 'sweatshirt')
+BRANDS = ('mango', 'lcw', 'koton', 'defacto', 'loft')
 BATCH = 'bora'
 
 
@@ -33,6 +35,11 @@ def reserved(root):
                         hashes.add(row['sha256'])
                     elif row.get('image_path') and (root / row['image_path']).is_file():
                         hashes.add(digest(root / row['image_path']))
+    for brand in BRANDS:
+        path = root / 'data/raw' / brand / 'photos.csv'
+        for photo in read_csv(path) if path.exists() else []:
+            if (brand, photo['product_id']) in products and photo.get('sha256'):
+                hashes.add(photo['sha256'])
     return products, hashes
 
 
@@ -42,8 +49,10 @@ def digest(path):
 
 def candidates(root):
     groups = defaultdict(list)
-    for brand in ('mango', 'lcw'):
+    for brand in BRANDS:
         folder = root / 'data/raw' / brand
+        if not all((folder / name).exists() for name in ('source_metadata.json', 'photos.csv', 'scraped_products.csv')):
+            continue
         metadata = json.loads((folder / 'source_metadata.json').read_text(encoding='utf-8'))
         photos = defaultdict(list)
         for photo in read_csv(folder / 'photos.csv'):
@@ -55,82 +64,76 @@ def candidates(root):
             kind = product['scraped_type']
             if gender not in ('women', 'men') or kind not in KINDS or not photos[product['product_id']]:
                 continue
-            # Prefer a source-declared front; gallery order breaks ties. Do not infer view.
-            gallery = sorted(photos[product['product_id']], key=lambda p: {'front': 0, 'unknown': 1, 'side': 2, 'back': 3}.get(p['image_view'], 1))
+            urls = [u for u in meta.get('gallery', []) if isinstance(u, str)]
+            order = {urlsplit(u).path.rsplit('/', 1)[-1]: i for i, u in enumerate(urls)}
+            gallery = sorted(photos[product['product_id']], key=lambda p: (
+                {'front': 0, 'unknown': 1, 'side': 2, 'back': 3}.get(p['image_view'], 1),
+                order.get(urlsplit(p['image_url']).path.rsplit('/', 1)[-1], len(order))))
             groups[kind, gender, brand].append((product, gallery, meta))
     return groups
 
 
-def select(root, seed=423):
-    pools = candidates(root)
-    used_products, used_hashes = reserved(root)
-    for key in pools:
-        pools[key] = [item for item in pools[key]
-                      if (key[2], item[0]['product_id']) not in used_products
-                      and item[1][0].get('sha256') not in used_hashes]
+def select(root, seed=423, *, pools=None, used_products=None, used_hashes=None):
+    pools = candidates(root) if pools is None else pools
+    if used_products is None or used_hashes is None:
+        used_products, used_hashes = reserved(root)
+    pools = {key: [item for item in entries
+                   if (key[2], item[0]['product_id']) not in used_products
+                   and not ({p['sha256'] for p in item[1]} & used_hashes)]
+             for key, entries in pools.items()}
     selected = []
     rng = random.Random(seed)
-    # Existing Zara labels are excluded: this is a new annotation round.
-    for kind in KINDS:
-        sizes = {gender: len({item[1][0]['sha256'] for brand in ('mango', 'lcw')
-                              for item in pools[kind, gender, brand]})
-                 for gender in ('women', 'men')}
+    for kind in sorted(KINDS, key=lambda k: sum(len(v) for key, v in pools.items() if key[0] == k)):
+        sizes = {g: len({item[1][0]['sha256'] for key, entries in pools.items()
+                         if key[:2] == (kind, g) for item in entries}) for g in ('women', 'men')}
         if sum(sizes.values()) < 100:
             raise ValueError(f'Cannot select 100 distinct {kind} products.')
-        women_quota = min(50, sizes['women'])
-        women_quota = max(women_quota, 100 - sizes['men'])
-        gender_quotas = {'women': women_quota, 'men': 100 - women_quota}
-        frequencies = Counter()
-        for gender in ('women', 'men'):
-            for brand in ('mango', 'lcw'):
-                for row, _, _ in pools[kind, gender, brand]:
-                    frequencies.update((key, row.get(key)) for key in SOURCE.values()
-                                       if row.get(key) not in (None, '', 'unknown', 'not_applicable'))
-        for gender in ('women', 'men'):
-            mango_quota = min(25, len(pools[kind, gender, 'mango']))
-            mango_quota = min(mango_quota, gender_quotas[gender])
-            for brand, quota in (('mango', mango_quota), ('lcw', gender_quotas[gender] - mango_quota)):
-                available = list(pools[kind, gender, brand])
-                rng.shuffle(available)
-                covered = Counter()
-                for _ in range(quota):
-                    def score(item):
-                        row = item[0]
-                        return sum(1 / ((1 + covered[key, value]) * frequencies[key, value] ** 0.5)
-                                   for key in SOURCE.values()
-                                   if (value := row.get(key)) not in (None, '', 'unknown', 'not_applicable'))
-                    available.sort(key=score, reverse=True)
-                    chosen = None
-                    while available:
-                        item = available.pop(0)
-                        row, gallery, meta = item
-                        if (brand, row['product_id']) in used_products:
-                            continue
-                        photo = gallery[0]
-                        image = root / photo['image_path']
-                        sha = digest(image)
-                        if sha in used_hashes:
-                            continue
-                        with Image.open(image) as im:
-                            im.load()
-                            if im.mode != 'RGB' or max(im.size) > 512:
-                                raise ValueError(f'Unexpected image format: {image}')
-                        if photo.get('sha256') and sha != photo['sha256']:
-                            raise ValueError(f'Image changed: {image}')
-                        chosen = (row, gallery, meta, gender, sha)
-                        break
-                    if chosen is None:
-                        raise ValueError(f'Cannot fill {kind}/{gender}/{brand} without duplicates.')
-                    selected.append(chosen)
-                    used_products.add((brand, row['product_id']))
-                    used_hashes.add(sha)
-                    covered.update((key, value) for key, value in row.items())
+        women = max(min(50, sizes['women']), 100 - sizes['men'])
+        for gender, quota in [('women', women), ('men', 100 - women)]:
+            available = [(key[2], item) for key, entries in pools.items()
+                         if key[:2] == (kind, gender) for item in entries]
+            rng.shuffle(available)
+            covered, brands = Counter(), Counter()
+            for _ in range(quota):
+                def score(entry):
+                    brand, (row, _, _) = entry
+                    diversity = sum(1 / (1 + covered[key, value]) for key in SOURCE.values()
+                                    if (value := row.get(key)) not in (None, '', 'unknown', 'not_applicable'))
+                    return -brands[brand], diversity
+                available.sort(key=score, reverse=True)
+                chosen = None
+                while available:
+                    brand, item = available.pop(0)
+                    row, gallery, meta = item
+                    hashes = {p['sha256'] for p in gallery}
+                    if (brand, row['product_id']) in used_products or hashes & used_hashes:
+                        continue
+                    photo = gallery[0]
+                    image = root / photo['image_path']
+                    sha = digest(image)
+                    if sha != photo['sha256']:
+                        raise ValueError(f'Image changed: {image}')
+                    with Image.open(image) as im:
+                        im.load()
+                        if im.mode != 'RGB' or max(im.size) > 512:
+                            raise ValueError(f'Unexpected image format: {image}')
+                    chosen = (row, gallery, meta, gender, sha)
+                    break
+                if chosen is None:
+                    raise ValueError(f'Cannot fill {kind}/{gender} without shared gallery images.')
+                selected.append(chosen)
+                used_products.add((brand, row['product_id']))
+                used_hashes.update(hashes)
+                covered.update((key, value) for key, value in row.items())
+                brands[brand] += 1
     return selected
 
 
 def task_for(product, gallery, metadata, gender):
     photo = gallery[0]
     source = {**product, 'photo_id': photo['photo_id'], 'image_url': photo['image_url'], 'image_path': photo['image_path']}
+    if source.get('scraped_colors') in (None, '', '[]'):
+        source['scraped_colors'] = 'unknown'
     values = {}
     for feature in VOCAB:
         raw = source.get(SOURCE.get(feature, ''), 'unknown')

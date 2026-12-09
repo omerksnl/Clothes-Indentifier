@@ -1,0 +1,35 @@
+{
+  "batch_id": "bora_20261209",
+  "owner": "bora",
+  "round": "20261209",
+  "products": 600,
+  "photos": 600,
+  "status": "pending",
+  "new_rows_start": 2400,
+  "new_rows_count": 600,
+  "cumulative_selected": 3000,
+  "class_counts": {
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
+  },
+  "gender_counts": {
+    "women": 300,
+    "men": 300
+  },
+  "source_counts": {
+    "koton": 192,
+    "loft": 108,
+    "defacto": 153,
+    "lcw": 122,
+    "mango": 25
+  },
+  "task_sha256": "6c0d6957481854766c98fa0d13868d7773da34bf879758bcb8f30a926e063e7a",
+  "notes": [
+    "One selected photo per model; alternative gallery views remain available.",
+    "No image or product reuse across owners or previous rounds. Source seeds require visual labeling."
+  ]
+}

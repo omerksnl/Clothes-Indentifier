@@ -1,0 +1,35 @@
+{
+  "batch_id": "omer_20261209",
+  "owner": "omer",
+  "round": "20261209",
+  "products": 600,
+  "photos": 600,
+  "status": "pending",
+  "new_rows_start": 2400,
+  "new_rows_count": 600,
+  "cumulative_selected": 3000,
+  "class_counts": {
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
+  },
+  "gender_counts": {
+    "women": 300,
+    "men": 300
+  },
+  "source_counts": {
+    "defacto": 165,
+    "koton": 168,
+    "loft": 120,
+    "lcw": 122,
+    "mango": 25
+  },
+  "task_sha256": "cfc29f3c3004d56a19dfbbb19fc9f6d3a42b404ac3b94e0fc199a9fc6e1b509f",
+  "notes": [
+    "One selected photo per model; alternative gallery views remain available.",
+    "No image or product reuse across owners or previous rounds. Source seeds require visual labeling."
+  ]
+}

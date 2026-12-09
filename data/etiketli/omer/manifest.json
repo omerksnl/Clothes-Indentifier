@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
   "owner": "omer",
-  "products": 2400,
-  "photos": 2400,
-  "selected_products": 2400,
+  "products": 3000,
+  "photos": 3000,
+  "selected_products": 3000,
   "labeled_photos": 2394,
   "excluded_photos": 6,
-  "pending_photos": 0,
-  "status": "needs_review",
+  "pending_photos": 600,
+  "status": "pending_new600",
   "class_counts": {
-    "tshirt": 466,
-    "shirt": 466,
-    "trousers": 466,
-    "sweatpants": 200,
-    "sweater": 387,
-    "sweatshirt": 415
+    "tshirt": 566,
+    "shirt": 566,
+    "trousers": 566,
+    "sweatpants": 300,
+    "sweater": 487,
+    "sweatshirt": 515
   },
   "gender_counts": {
-    "women": 1200,
-    "men": 1200
+    "women": 1500,
+    "men": 1500
   },
   "labeled_class_counts": {
     "tshirt": 459,
@@ -36,18 +36,17 @@
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
   "current_labels_sha256": "6e94217caf066aa21f89937826e609f1084a39cb696d1d0aebf75d0906c94f4a",
-  "task_sha256": "b1087e873bcfd2e6180baac0a8a26d842dc78cb550fbd7179f7b16abf198c2d9",
-  "new_rows_start": 1800,
+  "task_sha256": "500fcf2204b0430d8e79616652cea6a11d72f8d5e0c082285dfa274be60ebf84",
+  "new_rows_start": 2400,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
-    "Shared root is authoritative; cumulative 2400 selections.",
-    "Previous 1800 selections and annotations are preserved. Rows 1800:2400 are round 20261208: 600 labeled (599 peer-reviewed by Bora + 1 false exclusion lcw_w5l478z8_53a37ded3e reversed & labeled by Bora), 0 excluded, 0 pending.",
-    "Current source quotas follow remaining inventory; no new sweatpants. New 600 are 300 women / 300 men.",
-    "Source contexts and immutable ai_labels_20261208.csv snapshot are preserved. No boxes or polygons were drawn; missing regions remain queued.",
-    "Round 20261208 Omer 599 peer-reviewed by Bora (bora_ai_review_tur20261208); unexcluded item awaits second peer review."
+    "Shared root is authoritative; cumulative 3000 selections.",
+    "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
+    "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
+    "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
   ],
-  "current_round": "20261208",
+  "current_round": "20261209",
   "round_history": [
     {
       "current_round": "20261207",
@@ -59,14 +58,27 @@
         "This round uses 120 each of five available types, no new sweatpants; user-approved inventory distribution.",
         "Earlier AI snapshots are preserved; annotation and peer-review provenance remain separate."
       ]
+    },
+    {
+      "current_round": "20261208",
+      "new_rows_start": 1800,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; cumulative 2400 selections.",
+        "Previous 1800 selections and annotations are preserved. Rows 1800:2400 are round 20261208: 600 labeled (599 peer-reviewed by Bora + 1 false exclusion lcw_w5l478z8_53a37ded3e reversed & labeled by Bora), 0 excluded, 0 pending.",
+        "Current source quotas follow remaining inventory; no new sweatpants. New 600 are 300 women / 300 men.",
+        "Source contexts and immutable ai_labels_20261208.csv snapshot are preserved. No boxes or polygons were drawn; missing regions remain queued.",
+        "Round 20261208 Omer 599 peer-reviewed by Bora (bora_ai_review_tur20261208); unexcluded item awaits second peer review."
+      ]
     }
   ],
   "current_round_class_counts": {
-    "tshirt": 146,
-    "shirt": 146,
-    "trousers": 146,
-    "sweater": 67,
-    "sweatshirt": 95
+    "tshirt": 100,
+    "shirt": 100,
+    "trousers": 100,
+    "sweatpants": 100,
+    "sweater": 100,
+    "sweatshirt": 100
   },
   "ai_labels_20261208_sha256": "b7aadfab84a9349116e8fdde669f50cef910de43616143bf756b2da7a3e1bd45"
 }

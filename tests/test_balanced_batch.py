@@ -11,7 +11,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from PIL import Image
-from src.annotation.balanced_batch import BATCH, KINDS, SESSION_CLASS, build, reserved, package
+from src.annotation.balanced_batch import BATCH, KINDS, BRANDS, SESSION_CLASS, build, reserved, package
 from src.annotation.schema import ROOT, label_config, read_csv
 from src.annotation.review import export_bundle, write_csv
 
@@ -42,7 +42,7 @@ class BalancedBatchTests(unittest.TestCase):
         self.assertEqual(Counter(t['data']['gender'] for t in tasks), self.manifest['gender_counts'])
         self.assertEqual(len({(t['data']['source'], t['data']['product_id']) for t in tasks}), 600)
         self.assertEqual(len({t['data']['photo_id'] for t in tasks}), 600)
-        self.assertTrue(all(t['data']['source'] in ('mango', 'lcw') for t in tasks))
+        self.assertTrue(all(t['data']['source'] in BRANDS for t in tasks))
 
     def test_named_selections_do_not_reuse_previous_products_or_images(self):
         seen_products, seen_hashes = set(), set()
@@ -134,7 +134,7 @@ class BalancedBatchTests(unittest.TestCase):
         session.tasks = self.tasks
         self.assertEqual(session._start('temporary'), 42)
         registered = [kwargs['json'] for method, path, kwargs in calls if method == 'POST']
-        self.assertEqual({Path(r['path']).name for r in registered}, {'mango', 'lcw'})
+        self.assertEqual({Path(r['path']).name for r in registered}, {t['data']['source'] for t in self.tasks})
         self.assertTrue(all(not r['recursive_scan'] for r in registered))
         self.assertFalse(any('/sync' in path or '/import' in path for _, path, _ in calls))
 

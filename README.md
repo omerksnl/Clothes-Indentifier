@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 7,200 distinct products allocated, 2,400 per teammate. 5,991 photos are labeled, 9 excluded and 1,200 await annotation. The previous 5,392 photos retain team AI peer review; Omer's 599 new AI annotations await Bora's review.
+**Status:** 9,000 distinct products allocated, 3,000 per teammate. 7,192 photos are labeled, 8 excluded and 1,800 await annotation. 6,591 existing AI peer reviews are preserved. Round 20261209 adds 600 per person: 100 per type, each split 50 women / 50 men. The raw pool contains 17,000 products.
 
 ## What we are building
 
@@ -58,7 +58,7 @@ corrections. First-delivery AI snapshots remain unchanged. The old Zara training
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-The 20261208 round adds 600 per person from remaining stock. Omer's first pass has 599 annotations and 1 exclusion; Bora and Emir each have 600 pending tasks. Source quotas vary because sweater/sweatshirt stock is scarce and no unused sweatpants remain. See `data/README.md` for the current allocation. New collection is planned after this annotation round.
+Round 20261209 adds 600 per person from the expanded raw pool: 100 per type and 50 women / 50 men per type. New tasks are source-seeded and unreviewed; previous labels and reviews are preserved. See `data/README.md` for scope and source counts.
 Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 

@@ -1,13 +1,15 @@
 # Güncel ortak veri
 
-7.200 benzersiz ürün; Ömer, Bora ve Emir'in her birine 2.400 seçim.
-6.592 fotoğraf etiketli, 8 dışlanmış; Emir'de 600 fotoğraf etiketleme bekliyor.
-20261208 stok dağılımı ve kişi kotaları `data/README.md` içindedir.
+9.000 seçilmiş ürün; Ömer, Bora ve Emir'in her birinde 3.000 seçim.
+7.192 etiketli, 8 dışlanmış ve 1.800 yeni etiketleme bekleyen fotoğraf var.
 
-Ortak kök güncel kaynaktır; kişisel alt klasörler 2.400'er seçim/görev görünümüdür.
-Etiketlenmeyen fotoğraflara sahte etiket satırı eklenmez. Değişiklik sonrası
-ilgili kişisel CSV/Label Studio görünümü ve manifest eşitlenir.
-Geçmiş AI teslimleri değiştirilmez; bu turun ilk çıktısı `ai_labels_20261208.csv` olur.
-Önceki 5.392 ve Bora'nın incelediği Ömer 20261208 (599) dahil 5.991 fotoğrafın ekip AI incelemesi korunur;
-Bora'nın yeni 600 AI etiketi ile Ömer'de dışlamadan geri alınan `lcw_w5l478z8_53a37ded3e` inceleme bekler.
-Yeni tur aralığı **1800:2400**; bekleyen Emir paketi `data/etiketlenecek/emir/` altındadır.
+20261209 turunun kişisel aralığı **2400:3000**: 6 tür × 100;
+her türde 50 kadın / 50 erkek. Yeni paketler `data/etiketlenecek/KISI/` altındadır.
+Ortak kök güncel kaynaktır; kişisel CSV ve Label Studio görünümleri onunla eşitlenir.
+Kaynak önerileri görsel etiket değildir; yeni görevlere sahte label satırı eklenmedi.
+
+Önceki etiketler ve 6.591 geçerli ekip AI incelemesi korunur. Emir'in önceki
+600'ü ile Ömer'de geri alınan `lcw_w5l478z8_53a37ded3e` inceleme bekler.
+Geçmiş ilk AI çıktıları değişmez; bu turun ilk çıktısı `ai_labels_20261209.csv` olmalıdır.
+
+Seçim ve kaynak ayrıntıları: `data/README.md`. İnsan doğrulaması iddia edilmez.
