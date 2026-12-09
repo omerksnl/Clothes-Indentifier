@@ -31365,7 +31365,7 @@ lcw_s76287z8_0f0e3e2cb4,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s76287z8_0f0e3e2cb4,pleats,not_applicable,null,needs_review,lcw,lcw_s76287z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s76287z8_0f0e3e2cb4,waist_closure,not_applicable,null,needs_review,lcw,lcw_s76287z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s76287z8_0f0e3e2cb4,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s76287z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s76287z8_0f0e3e2cb4,color,"{""priority"":1,""rgb"":[33,8,3]}","{""type"":""point"",""point"":[58.0,25.0]}",needs_review,lcw,lcw_s76287z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s76287z8_0f0e3e2cb4,color,"{""priority"":1,""rgb"":[57,50,57]}","{""type"":""point"",""point"":[65.0,42.0]}",needs_review,lcw,lcw_s76287z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6h303z8_7ad9bd5e1e,garment_type,tshirt,null,needs_review,lcw,lcw_w6h303z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h303z8_7ad9bd5e1e,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6h303z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h303z8_7ad9bd5e1e,collar_shape,collarless,null,needs_review,lcw,lcw_w6h303z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31439,7 +31439,7 @@ lcw_s6ou36z8_548ac86832,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6ou
 lcw_s6ou36z8_548ac86832,collar_shape,collarless,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ou36z8_548ac86832,sleeve_length,short,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ou36z8_548ac86832,pattern,solid,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6ou36z8_548ac86832,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6ou36z8_548ac86832,decoration,"[""none""]",null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ou36z8_548ac86832,hood,not_visible,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ou36z8_548ac86832,fit,loose,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ou36z8_548ac86832,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6ou36z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31554,16 +31554,16 @@ lcw_w6cr97z8_243b54ae3e,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6cr97z8_243b54ae3e,material_composition,"[{""fiber"": ""viscose"", ""percent"": 97}, {""fiber"": ""elastane"", ""percent"": 3}]",null,needs_review,lcw,lcw_w6cr97z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cr97z8_243b54ae3e,color,"{""priority"":1,""rgb"":[100,125,119]}","{""type"":""point"",""point"":[42.0,65.0]}",needs_review,lcw,lcw_w6cr97z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,garment_type,tshirt,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6fj09z8_70b588217f,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6fj09z8_70b588217f,neckline_shape,not_visible,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6fj09z8_70b588217f,collar_shape,collarless,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,sleeve_length,short,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,pattern,solid,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6fj09z8_70b588217f,hood,not_visible,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6fj09z8_70b588217f,hood,absent,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6fj09z8_70b588217f,fit,regular,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6fj09z8_70b588217f,image_view,front,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6fj09z8_70b588217f,image_view,back,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6fj09z8_70b588217f,presentation,model,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fj09z8_70b588217f,pleats,not_applicable,null,needs_review,lcw,lcw_w6fj09z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31730,17 +31730,17 @@ lcw_s6qm43z8_02d2b5ffcd,collar_shape,collarless,null,needs_review,lcw,lcw_s6qm43
 lcw_s6qm43z8_02d2b5ffcd,sleeve_length,short,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,pattern,solid,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,decoration,"[""text"",""graphic_other""]",null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6qm43z8_02d2b5ffcd,hood,absent,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6qm43z8_02d2b5ffcd,hood,not_visible,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6qm43z8_02d2b5ffcd,fit,oversized,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,image_view,front,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6qm43z8_02d2b5ffcd,presentation,product_only,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6qm43z8_02d2b5ffcd,presentation,model,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6qm43z8_02d2b5ffcd,trouser_length,not_applicable,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,pleats,not_applicable,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qm43z8_02d2b5ffcd,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6qm43z8_02d2b5ffcd,color,"{""priority"":1,""rgb"":[249,234,239]}","{""type"":""point"",""point"":[48.0,72.0]}",needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6qm43z8_02d2b5ffcd,color,"{""priority"":1,""rgb"":[240,239,244]}","{""type"":""point"",""point"":[30.0,35.0]}",needs_review,lcw,lcw_s6qm43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6cy10z8_05f731edf9,garment_type,tshirt,null,needs_review,lcw,lcw_w6cy10z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cy10z8_05f731edf9,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6cy10z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cy10z8_05f731edf9,collar_shape,collarless,null,needs_review,lcw,lcw_w6cy10z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31827,7 +31827,7 @@ lcw_w6jk23z8_30310394ee,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6jk23z8_30310394ee,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6jk23z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6jk23z8_30310394ee,color,"{""priority"":1,""rgb"":[236,234,245]}","{""type"":""point"",""point"":[48.0,35.0]}",needs_review,lcw,lcw_w6jk23z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fe53z8_12c34b4f74,garment_type,tshirt,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6fe53z8_12c34b4f74,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6fe53z8_12c34b4f74,neckline_shape,v,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6fe53z8_12c34b4f74,collar_shape,collarless,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fe53z8_12c34b4f74,sleeve_length,short,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6fe53z8_12c34b4f74,pattern,solid,null,needs_review,lcw,lcw_w6fe53z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31913,7 +31913,7 @@ lcw_w6u681z8_48faf4dad5,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6u681z8_48faf4dad5,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6u681z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6u681z8_48faf4dad5,color,"{""priority"":1,""rgb"":[123,111,113]}","{""type"":""point"",""point"":[48.0,45.0]}",needs_review,lcw,lcw_w6u681z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6pi81z8_0629435c24,garment_type,tshirt,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6pi81z8_0629435c24,neckline_shape,v,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6pi81z8_0629435c24,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6pi81z8_0629435c24,collar_shape,collarless,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6pi81z8_0629435c24,sleeve_length,short,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6pi81z8_0629435c24,pattern,solid,null,needs_review,lcw,lcw_s6pi81z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -31945,7 +31945,7 @@ lcw_s6n274z8_1885587fa5,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6n274z8_1885587fa5,pleats,not_applicable,null,needs_review,lcw,lcw_s6n274z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6n274z8_1885587fa5,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6n274z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6n274z8_1885587fa5,material_composition,"[{""fiber"": ""viscose"", ""percent"": 56}, {""fiber"": ""polyester"", ""percent"": 38}, {""fiber"": ""elastane"", ""percent"": 6}]",null,needs_review,lcw,lcw_s6n274z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6n274z8_1885587fa5,color,"{""priority"":1,""rgb"":[160,163,146]}","{""type"":""point"",""point"":[46.0,30.0]}",needs_review,lcw,lcw_s6n274z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6n274z8_1885587fa5,color,"{""priority"":1,""rgb"":[142,141,123]}","{""type"":""point"",""point"":[54.0,34.0]}",needs_review,lcw,lcw_s6n274z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ld12z8_296b2f8a5f,garment_type,tshirt,null,needs_review,lcw,lcw_s6ld12z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ld12z8_296b2f8a5f,neckline_shape,not_visible,null,needs_review,lcw,lcw_s6ld12z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ld12z8_296b2f8a5f,collar_shape,collarless,null,needs_review,lcw,lcw_s6ld12z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32020,12 +32020,12 @@ lcw_s6qs41z8_1755b65d5c,collar_shape,collarless,null,needs_review,lcw,lcw_s6qs41
 lcw_s6qs41z8_1755b65d5c,sleeve_length,not_visible,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,pattern,solid,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,decoration,"[""none""]",null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6qs41z8_1755b65d5c,hood,absent,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6qs41z8_1755b65d5c,hood,not_visible,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6qs41z8_1755b65d5c,fit,oversized,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,image_view,front,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6qs41z8_1755b65d5c,presentation,product_only,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6qs41z8_1755b65d5c,presentation,model,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6qs41z8_1755b65d5c,trouser_length,not_applicable,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,pleats,not_applicable,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6qs41z8_1755b65d5c,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6qs41z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32036,7 +32036,7 @@ lcw_s6f658z8_284c482d62,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6f6
 lcw_s6f658z8_284c482d62,collar_shape,collarless,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6f658z8_284c482d62,sleeve_length,short,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6f658z8_284c482d62,pattern,solid,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6f658z8_284c482d62,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6f658z8_284c482d62,decoration,"[""none""]",null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6f658z8_284c482d62,hood,not_visible,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6f658z8_284c482d62,fit,loose,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6f658z8_284c482d62,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6f658z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32117,16 +32117,16 @@ lcw_w6k562z8_07ae30b1ea,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6k562z8_07ae30b1ea,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review,lcw,lcw_w6k562z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6k562z8_07ae30b1ea,color,"{""priority"":1,""rgb"":[58,42,43]}","{""type"":""point"",""point"":[48.0,30.0]}",needs_review,lcw,lcw_w6k562z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,garment_type,tshirt,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hc61z8_0bd55290af,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6hc61z8_0bd55290af,neckline_shape,not_visible,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6hc61z8_0bd55290af,collar_shape,collarless,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,sleeve_length,short,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,pattern,solid,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hc61z8_0bd55290af,hood,not_visible,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6hc61z8_0bd55290af,hood,absent,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6hc61z8_0bd55290af,fit,relaxed,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hc61z8_0bd55290af,image_view,front,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6hc61z8_0bd55290af,image_view,back,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6hc61z8_0bd55290af,presentation,model,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hc61z8_0bd55290af,pleats,not_applicable,null,needs_review,lcw,lcw_w6hc61z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32303,7 +32303,7 @@ lcw_s6kr91z8_01afac8917,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6kr91z8_01afac8917,pleats,not_applicable,null,needs_review,lcw,lcw_s6kr91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kr91z8_01afac8917,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6kr91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kr91z8_01afac8917,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6kr91z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6kr91z8_01afac8917,color,"{""priority"":1,""rgb"":[152,113,108]}","{""type"":""point"",""point"":[48.0,22.0]}",needs_review,lcw,lcw_s6kr91z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6kr91z8_01afac8917,color,"{""priority"":1,""rgb"":[154,118,104]}","{""type"":""point"",""point"":[48.0,70.0]}",needs_review,lcw,lcw_s6kr91z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6ai96z8_47ead3cd83,garment_type,tshirt,null,needs_review,lcw,lcw_w6ai96z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ai96z8_47ead3cd83,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6ai96z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ai96z8_47ead3cd83,collar_shape,collarless,null,needs_review,lcw,lcw_w6ai96z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32405,7 +32405,7 @@ lcw_s6pg26z8_1bc29e68b1,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6pg26z8_1bc29e68b1,pleats,not_applicable,null,needs_review,lcw,lcw_s6pg26z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6pg26z8_1bc29e68b1,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6pg26z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6pg26z8_1bc29e68b1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6pg26z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6pg26z8_1bc29e68b1,color,"{""priority"":1,""rgb"":[107,98,91]}","{""type"":""point"",""point"":[52.0,48.0]}",needs_review,lcw,lcw_s6pg26z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6pg26z8_1bc29e68b1,color,"{""priority"":1,""rgb"":[182,179,186]}","{""type"":""point"",""point"":[42.0,36.0]}",needs_review,lcw,lcw_s6pg26z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w5i138z8_30243e54cd,garment_type,tshirt,null,needs_review,lcw,lcw_w5i138z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5i138z8_30243e54cd,neckline_shape,round_crew,null,needs_review,lcw,lcw_w5i138z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5i138z8_30243e54cd,collar_shape,collarless,null,needs_review,lcw,lcw_w5i138z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32464,12 +32464,12 @@ lcw_s6kt57z8_23e0491273,collar_shape,collarless,null,needs_review,lcw,lcw_s6kt57
 lcw_s6kt57z8_23e0491273,sleeve_length,short,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,pattern,solid,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,decoration,"[""none""]",null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6kt57z8_23e0491273,hood,not_visible,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6kt57z8_23e0491273,hood,absent,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6kt57z8_23e0491273,fit,regular,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,image_view,front,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6kt57z8_23e0491273,presentation,model,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6kt57z8_23e0491273,presentation,product_only,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6kt57z8_23e0491273,trouser_length,not_applicable,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,pleats,not_applicable,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6kt57z8_23e0491273,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6kt57z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32852,7 +32852,7 @@ lcw_s6cc32z8_0186383e0e,waist_closure,not_applicable,null,needs_review,lcw,lcw_s
 lcw_s6cc32z8_0186383e0e,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6cc32z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6cc32z8_0186383e0e,color,"{""priority"":1,""rgb"":[25,23,28]}","{""type"":""point"",""point"":[52.0,72.0]}",needs_review,lcw,lcw_s6cc32z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,garment_type,tshirt,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6gn54z8_02ba6a0614,neckline_shape,other,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6gn54z8_02ba6a0614,neckline_shape,not_visible,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6gn54z8_02ba6a0614,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,sleeve_length,short,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,pattern,solid,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32861,8 +32861,8 @@ lcw_w6gn54z8_02ba6a0614,hood,absent,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,g
 lcw_w6gn54z8_02ba6a0614,fit,regular,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6gn54z8_02ba6a0614,image_view,front,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6gn54z8_02ba6a0614,presentation,product_only,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6gn54z8_02ba6a0614,image_view,back,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
+lcw_w6gn54z8_02ba6a0614,presentation,model,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6gn54z8_02ba6a0614,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,pleats,not_applicable,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6gn54z8_02ba6a0614,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6gn54z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32874,12 +32874,12 @@ lcw_w6is71z8_408c1b66ad,collar_shape,collarless,null,needs_review,lcw,lcw_w6is71
 lcw_w6is71z8_408c1b66ad,sleeve_length,long,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,pattern,solid,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,decoration,"[""none""]",null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6is71z8_408c1b66ad,hood,absent,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6is71z8_408c1b66ad,hood,not_visible,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6is71z8_408c1b66ad,fit,relaxed,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,image_view,front,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6is71z8_408c1b66ad,presentation,product_only,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6is71z8_408c1b66ad,presentation,model,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6is71z8_408c1b66ad,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,pleats,not_applicable,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is71z8_408c1b66ad,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6is71z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -32901,7 +32901,7 @@ lcw_w6hl00z8_448a257bfa,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6hl00z8_448a257bfa,pleats,not_applicable,null,needs_review,lcw,lcw_w6hl00z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hl00z8_448a257bfa,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6hl00z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hl00z8_448a257bfa,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6hl00z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hl00z8_448a257bfa,color,"{""priority"":1,""rgb"":[178,131,75]}","{""type"":""point"",""point"":[52.0,48.0]}",needs_review,lcw,lcw_w6hl00z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6hl00z8_448a257bfa,color,"{""priority"":1,""rgb"":[115,55,63]}","{""type"":""point"",""point"":[48.0,65.0]}",needs_review,lcw,lcw_w6hl00z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ha89z8_42ae70dadf,garment_type,tshirt,null,needs_review,lcw,lcw_s6ha89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ha89z8_42ae70dadf,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6ha89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ha89z8_42ae70dadf,collar_shape,collarless,null,needs_review,lcw,lcw_s6ha89z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33107,7 +33107,7 @@ lcw_w65122z8_1f1bfc20d7,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w65122z8_1f1bfc20d7,pleats,not_applicable,null,needs_review,lcw,lcw_w65122z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w65122z8_1f1bfc20d7,waist_closure,not_applicable,null,needs_review,lcw,lcw_w65122z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w65122z8_1f1bfc20d7,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w65122z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w65122z8_1f1bfc20d7,color,"{""priority"":1,""rgb"":[235,232,239]}","{""type"":""point"",""point"":[50.0,32.0]}",needs_review,lcw,lcw_w65122z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w65122z8_1f1bfc20d7,color,"{""priority"":1,""rgb"":[228,228,230]}","{""type"":""point"",""point"":[48.0,65.0]}",needs_review,lcw,lcw_w65122z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6q035z8_245a3c4ae3,garment_type,sweater,null,needs_review,lcw,lcw_w6q035z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6q035z8_245a3c4ae3,neckline_shape,v,null,needs_review,lcw,lcw_w6q035z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6q035z8_245a3c4ae3,collar_shape,polo_collar,null,needs_review,lcw,lcw_w6q035z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33175,7 +33175,7 @@ lcw_s6hl58z8_88a10ff95f,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6hl58z8_88a10ff95f,pleats,not_applicable,null,needs_review,lcw,lcw_s6hl58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6hl58z8_88a10ff95f,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6hl58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6hl58z8_88a10ff95f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6hl58z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6hl58z8_88a10ff95f,color,"{""priority"":1,""rgb"":[171,169,174]}","{""type"":""point"",""point"":[45.0,25.0]}",needs_review,lcw,lcw_s6hl58z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6hl58z8_88a10ff95f,color,"{""priority"":1,""rgb"":[236,232,231]}","{""type"":""point"",""point"":[48.0,42.0]}",needs_review,lcw,lcw_s6hl58z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6k046z8_8ca1fdb959,garment_type,tshirt,null,needs_review,lcw,lcw_s6k046z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6k046z8_8ca1fdb959,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6k046z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6k046z8_8ca1fdb959,collar_shape,collarless,null,needs_review,lcw,lcw_s6k046z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33364,7 +33364,7 @@ lcw_s6li70z8_1e9fe01612,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6li70z8_1e9fe01612,pleats,not_applicable,null,needs_review,lcw,lcw_s6li70z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6li70z8_1e9fe01612,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6li70z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6li70z8_1e9fe01612,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6li70z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6li70z8_1e9fe01612,color,"{""priority"":1,""rgb"":[232,234,231]}","{""type"":""point"",""point"":[50.0,64.0]}",needs_review,lcw,lcw_s6li70z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6li70z8_1e9fe01612,color,"{""priority"":1,""rgb"":[245,245,247]}","{""type"":""point"",""point"":[48.0,44.0]}",needs_review,lcw,lcw_s6li70z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s7oh43z8_119b9cd433,garment_type,tshirt,null,needs_review,lcw,lcw_s7oh43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7oh43z8_119b9cd433,neckline_shape,round_crew,null,needs_review,lcw,lcw_s7oh43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7oh43z8_119b9cd433,collar_shape,collarless,null,needs_review,lcw,lcw_s7oh43z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33744,7 +33744,7 @@ lcw_w52040z8_11eefd9ace,color,"{""priority"":1,""rgb"":[111,129,153]}","{""type"
 lcw_w5k124z8_315acc96e1,garment_type,tshirt,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k124z8_315acc96e1,neckline_shape,round_crew,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k124z8_315acc96e1,collar_shape,collarless,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w5k124z8_315acc96e1,sleeve_length,short,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w5k124z8_315acc96e1,sleeve_length,not_visible,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w5k124z8_315acc96e1,pattern,solid,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k124z8_315acc96e1,decoration,"[""none""]",null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k124z8_315acc96e1,hood,not_visible,null,needs_review,lcw,lcw_w5k124z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33794,7 +33794,7 @@ lcw_w6ie33z8_7973d92440,material_composition,"[{""fiber"": ""cotton"", ""percent
 lcw_w6ie33z8_7973d92440,color,"{""priority"":1,""rgb"":[66,61,81]}","{""type"":""point"",""point"":[50.0,31.0]}",needs_review,lcw,lcw_w6ie33z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ie33z8_7973d92440,color,"{""priority"":2,""rgb"":[245,233,243]}","{""type"":""point"",""point"":[48.0,34.0]}",needs_review,lcw,lcw_w6ie33z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6j085z8_26f6bf2276,garment_type,tshirt,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6j085z8_26f6bf2276,neckline_shape,round_crew,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6j085z8_26f6bf2276,neckline_shape,v,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6j085z8_26f6bf2276,collar_shape,collarless,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6j085z8_26f6bf2276,sleeve_length,short,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6j085z8_26f6bf2276,pattern,solid,null,needs_review,lcw,lcw_s6j085z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -33948,7 +33948,7 @@ lcw_w6s713z8_2bc3f7a1dc,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6s713z8_2bc3f7a1dc,material_composition,"[{""fiber"": ""viscose"", ""percent"": 84}, {""fiber"": ""polyamide"", ""percent"": 16}]",null,needs_review,lcw,lcw_w6s713z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6s713z8_2bc3f7a1dc,color,"{""priority"":1,""rgb"":[54,36,32]}","{""type"":""point"",""point"":[52.0,65.0]}",needs_review,lcw,lcw_w6s713z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cy16z8_06d9466f63,garment_type,shirt,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6cy16z8_06d9466f63,neckline_shape,v,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6cy16z8_06d9466f63,neckline_shape,other,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6cy16z8_06d9466f63,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cy16z8_06d9466f63,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cy16z8_06d9466f63,pattern,striped,null,needs_review,lcw,lcw_w6cy16z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -34031,8 +34031,8 @@ lcw_w4js16z8_1b96be4d5e,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w4js16z8_1b96be4d5e,pleats,not_applicable,null,needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w4js16z8_1b96be4d5e,waist_closure,not_applicable,null,needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w4js16z8_1b96be4d5e,material_composition,"[{""fiber"": ""cotton"", ""percent"": 52}, {""fiber"": ""polyester"", ""percent"": 48}]",null,needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w4js16z8_1b96be4d5e,color,"{""priority"":1,""rgb"":[142,143,161]}","{""type"":""point"",""point"":[52.0,42.0]}",needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w4js16z8_1b96be4d5e,color,"{""priority"":2,""rgb"":[236,239,248]}","{""type"":""point"",""point"":[50.0,44.0]}",needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w4js16z8_1b96be4d5e,color,"{""priority"":1,""rgb"":[191,191,193]}","{""type"":""point"",""point"":[34.0,52.0]}",needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
+lcw_w4js16z8_1b96be4d5e,color,"{""priority"":2,""rgb"":[228,226,229]}","{""type"":""point"",""point"":[36.0,52.0]}",needs_review,lcw,lcw_w4js16z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6a621z8_606fdaf65b,garment_type,shirt,null,needs_review,lcw,lcw_w6a621z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6a621z8_606fdaf65b,neckline_shape,other,null,needs_review,lcw,lcw_w6a621z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6a621z8_606fdaf65b,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w6a621z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -34313,7 +34313,7 @@ lcw_w6is11z8_7b08917e4c,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6is11z8_7b08917e4c,material_composition,"[{""fiber"": ""viscose"", ""percent"": 84}, {""fiber"": ""polyamide"", ""percent"": 16}]",null,needs_review,lcw,lcw_w6is11z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6is11z8_7b08917e4c,color,"{""priority"":1,""rgb"":[18,17,22]}","{""type"":""point"",""point"":[48.0,72.0]}",needs_review,lcw,lcw_w6is11z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5m545z8_7357b6709d,garment_type,shirt,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w5m545z8_7357b6709d,neckline_shape,other,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w5m545z8_7357b6709d,neckline_shape,v,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w5m545z8_7357b6709d,collar_shape,shirt_collar,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5m545z8_7357b6709d,sleeve_length,not_visible,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5m545z8_7357b6709d,pattern,striped,null,needs_review,lcw,lcw_w5m545z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -35057,7 +35057,7 @@ lcw_w6ch25z8_27c0dc02c3,color,"{""priority"":2,""rgb"":[25,30,49]}","{""type"":"
 lcw_s7ue54z8_2e0126d64e,garment_type,shirt,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7ue54z8_2e0126d64e,neckline_shape,other,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7ue54z8_2e0126d64e,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s7ue54z8_2e0126d64e,sleeve_length,long,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s7ue54z8_2e0126d64e,sleeve_length,short,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s7ue54z8_2e0126d64e,pattern,solid,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7ue54z8_2e0126d64e,decoration,"[""none""]",null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s7ue54z8_2e0126d64e,hood,absent,null,needs_review,lcw,lcw_s7ue54z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -35157,7 +35157,7 @@ lcw_w66785z8_7526137cc1,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w66785z8_7526137cc1,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w66785z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w66785z8_7526137cc1,color,"{""priority"":1,""rgb"":[189,180,181]}","{""type"":""point"",""point"":[44.0,28.0]}",needs_review,lcw,lcw_w66785z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,garment_type,shirt,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6ab29z8_8489b5a707,neckline_shape,other,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6ab29z8_8489b5a707,neckline_shape,not_visible,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ab29z8_8489b5a707,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,sleeve_length,short,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,pattern,solid,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -35166,7 +35166,7 @@ lcw_s6ab29z8_8489b5a707,hood,absent,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,g
 lcw_s6ab29z8_8489b5a707,fit,loose,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6ab29z8_8489b5a707,image_view,front,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6ab29z8_8489b5a707,image_view,back,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ab29z8_8489b5a707,presentation,product_only,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,trouser_length,not_applicable,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ab29z8_8489b5a707,pleats,not_applicable,null,needs_review,lcw,lcw_s6ab29z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -35690,7 +35690,7 @@ lcw_w6p776z8_285d4749a4,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6p776z8_285d4749a4,pleats,not_applicable,null,needs_review,lcw,lcw_w6p776z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6p776z8_285d4749a4,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6p776z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6p776z8_285d4749a4,material_composition,"[{""fiber"": ""modal"", ""percent"": 80}, {""fiber"": ""polyester"", ""percent"": 20}]",null,needs_review,lcw,lcw_w6p776z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6p776z8_285d4749a4,color,"{""priority"":1,""rgb"":[153,98,78]}","{""type"":""point"",""point"":[42.0,34.0]}",needs_review,lcw,lcw_w6p776z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6p776z8_285d4749a4,color,"{""priority"":1,""rgb"":[237,234,225]}","{""type"":""point"",""point"":[42.0,50.0]}",needs_review,lcw,lcw_w6p776z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6ae34z8_0d070c1085,garment_type,shirt,null,needs_review,lcw,lcw_s6ae34z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ae34z8_0d070c1085,neckline_shape,other,null,needs_review,lcw,lcw_s6ae34z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ae34z8_0d070c1085,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s6ae34z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -35923,7 +35923,7 @@ lcw_s6jp58z8_2a557f45f1,fit,regular,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,g
 lcw_s6jp58z8_2a557f45f1,fabric_appearance,smooth,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6jp58z8_2a557f45f1,leg_shape,not_applicable,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6jp58z8_2a557f45f1,image_view,front,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6jp58z8_2a557f45f1,presentation,product_only,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6jp58z8_2a557f45f1,presentation,model,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6jp58z8_2a557f45f1,trouser_length,not_applicable,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6jp58z8_2a557f45f1,pleats,not_applicable,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6jp58z8_2a557f45f1,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6jp58z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36015,11 +36015,11 @@ lcw_s6ep33z8_579c51798d,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6ep33z8_579c51798d,pleats,not_applicable,null,needs_review,lcw,lcw_s6ep33z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ep33z8_579c51798d,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6ep33z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6ep33z8_579c51798d,material_composition,"[{""fiber"": ""linen"", ""percent"": 100}]",null,needs_review,lcw,lcw_s6ep33z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6ep33z8_579c51798d,color,"{""priority"":1,""rgb"":[228,191,173]}","{""type"":""point"",""point"":[44.0,30.0]}",needs_review,lcw,lcw_s6ep33z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6ep33z8_579c51798d,color,"{""priority"":1,""rgb"":[62,48,39]}","{""type"":""point"",""point"":[42.0,48.0]}",needs_review,lcw,lcw_s6ep33z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s5pj57z8_2055aa6973,garment_type,shirt,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s5pj57z8_2055aa6973,neckline_shape,other,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s5pj57z8_2055aa6973,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s5pj57z8_2055aa6973,sleeve_length,long,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s5pj57z8_2055aa6973,sleeve_length,short,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s5pj57z8_2055aa6973,pattern,checked,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s5pj57z8_2055aa6973,decoration,"[""none""]",null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s5pj57z8_2055aa6973,hood,absent,null,needs_review,lcw,lcw_s5pj57z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36204,7 +36204,7 @@ lcw_w6d649z8_7dfb8117af,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6d649z8_7dfb8117af,pleats,not_applicable,null,needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6d649z8_7dfb8117af,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6d649z8_7dfb8117af,material_composition,"[{""fiber"": ""cotton"", ""percent"": 60}, {""fiber"": ""polyester"", ""percent"": 40}]",null,needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6d649z8_7dfb8117af,color,"{""priority"":1,""rgb"":[222,181,161]}","{""type"":""point"",""point"":[44.0,28.0]}",needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6d649z8_7dfb8117af,color,"{""priority"":1,""rgb"":[120,111,106]}","{""type"":""point"",""point"":[44.0,48.0]}",needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6d649z8_7dfb8117af,color,"{""priority"":2,""rgb"":[134,91,75]}","{""type"":""point"",""point"":[48.0,32.0]}",needs_review,lcw,lcw_w6d649z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5i463z8_217a687317,garment_type,shirt,null,needs_review,lcw,lcw_w5i463z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5i463z8_217a687317,neckline_shape,other,null,needs_review,lcw,lcw_w5i463z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36240,7 +36240,7 @@ lcw_w6kq84z8_bc4000d391,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6kq84z8_bc4000d391,pleats,not_applicable,null,needs_review,lcw,lcw_w6kq84z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6kq84z8_bc4000d391,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6kq84z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6kq84z8_bc4000d391,material_composition,"[{""fiber"": ""cotton"", ""percent"": 55}, {""fiber"": ""polyester"", ""percent"": 45}]",null,needs_review,lcw,lcw_w6kq84z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6kq84z8_bc4000d391,color,"{""priority"":1,""rgb"":[222,181,159]}","{""type"":""point"",""point"":[44.0,28.0]}",needs_review,lcw,lcw_w6kq84z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6kq84z8_bc4000d391,color,"{""priority"":1,""rgb"":[173,170,163]}","{""type"":""point"",""point"":[45.0,48.0]}",needs_review,lcw,lcw_w6kq84z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w5k320z8_563a39806d,garment_type,shirt,null,needs_review,lcw,lcw_w5k320z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k320z8_563a39806d,neckline_shape,other,null,needs_review,lcw,lcw_w5k320z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5k320z8_563a39806d,collar_shape,stand_collar,null,needs_review,lcw,lcw_w5k320z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36291,7 +36291,7 @@ lcw_s6di08z8_4446675bfe,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_s6di08z8_4446675bfe,pleats,not_applicable,null,needs_review,lcw,lcw_s6di08z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6di08z8_4446675bfe,waist_closure,not_applicable,null,needs_review,lcw,lcw_s6di08z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6di08z8_4446675bfe,material_composition,"[{""fiber"": ""polyester"", ""percent"": 98}, {""fiber"": ""elastane"", ""percent"": 2}]",null,needs_review,lcw,lcw_s6di08z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6di08z8_4446675bfe,color,"{""priority"":1,""rgb"":[143,101,76]}","{""type"":""point"",""point"":[45.0,28.0]}",needs_review,lcw,lcw_s6di08z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6di08z8_4446675bfe,color,"{""priority"":1,""rgb"":[243,243,243]}","{""type"":""point"",""point"":[48.0,48.0]}",needs_review,lcw,lcw_s6di08z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6bd78z8_097ab67eef,garment_type,shirt,null,needs_review,lcw,lcw_s6bd78z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6bd78z8_097ab67eef,neckline_shape,other,null,needs_review,lcw,lcw_s6bd78z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6bd78z8_097ab67eef,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s6bd78z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36530,7 +36530,7 @@ mango_37087898_6563f1aaa4,trouser_length,full_length,null,needs_review,mango,man
 mango_37087898_6563f1aaa4,pleats,present,null,needs_review,mango,mango_37087898,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37087898_6563f1aaa4,waist_closure,not_visible,null,needs_review,mango,mango_37087898,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37087898_6563f1aaa4,material_composition,"[{""fiber"": ""polyester"", ""percent"": 67}, {""fiber"": ""viscose"", ""percent"": 28}, {""fiber"": ""elastane"", ""percent"": 5}]",null,needs_review,mango,mango_37087898,bora,ai,gemini-4-hydrogen-direct-visual,
-mango_37087898_6563f1aaa4,color,"{""priority"":1,""rgb"":[2,4,3]}","{""type"":""point"",""point"":[42.0,60.0]}",needs_review,mango,mango_37087898,bora,ai,gemini-4-hydrogen-direct-visual,
+mango_37087898_6563f1aaa4,color,"{""priority"":1,""rgb"":[2,4,3]}","{""type"":""point"",""point"":[38.0,58.0]}",needs_review,mango,mango_37087898,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 mango_37034114_396035121b,garment_type,trousers,null,needs_review,mango,mango_37034114,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37034114_396035121b,neckline_shape,not_applicable,null,needs_review,mango,mango_37034114,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37034114_396035121b,collar_shape,not_applicable,null,needs_review,mango,mango_37034114,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36592,7 +36592,7 @@ mango_37015175_c7eda3de93,hood,not_applicable,null,needs_review,mango,mango_3701
 mango_37015175_c7eda3de93,fit,unknown,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37015175_c7eda3de93,fabric_appearance,denim,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37015175_c7eda3de93,leg_shape,wide,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
-mango_37015175_c7eda3de93,image_view,front,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
+mango_37015175_c7eda3de93,image_view,back,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 mango_37015175_c7eda3de93,presentation,model,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37015175_c7eda3de93,trouser_length,full_length,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37015175_c7eda3de93,pleats,not_visible,null,needs_review,mango,mango_37015175,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36700,7 +36700,7 @@ mango_37054422_388fef4614,trouser_length,full_length,null,needs_review,mango,man
 mango_37054422_388fef4614,pleats,present,null,needs_review,mango,mango_37054422,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37054422_388fef4614,waist_closure,not_visible,null,needs_review,mango,mango_37054422,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37054422_388fef4614,material_composition,"[{""fiber"": ""polyester"", ""percent"": 67}, {""fiber"": ""viscose"", ""percent"": 28}, {""fiber"": ""elastane"", ""percent"": 5}]",null,needs_review,mango,mango_37054422,bora,ai,gemini-4-hydrogen-direct-visual,
-mango_37054422_388fef4614,color,"{""priority"":1,""rgb"":[17,21,24]}","{""type"":""point"",""point"":[45.0,62.0]}",needs_review,mango,mango_37054422,bora,ai,gemini-4-hydrogen-direct-visual,
+mango_37054422_388fef4614,color,"{""priority"":1,""rgb"":[28,32,33]}","{""type"":""point"",""point"":[38.0,58.0]}",needs_review,mango,mango_37054422,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 mango_37027793_3867eb59ad,garment_type,trousers,null,needs_review,mango,mango_37027793,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37027793_3867eb59ad,neckline_shape,not_applicable,null,needs_review,mango,mango_37027793,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37027793_3867eb59ad,collar_shape,not_applicable,null,needs_review,mango,mango_37027793,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36785,7 +36785,7 @@ mango_37039119_722453ed76,trouser_length,full_length,null,needs_review,mango,man
 mango_37039119_722453ed76,pleats,absent,null,needs_review,mango,mango_37039119,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37039119_722453ed76,waist_closure,"[""button_zip""]",null,needs_review,mango,mango_37039119,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37039119_722453ed76,material_composition,unknown,null,needs_review,mango,mango_37039119,bora,ai,gemini-4-hydrogen-direct-visual,
-mango_37039119_722453ed76,color,"{""priority"":1,""rgb"":[243,244,248]}","{""type"":""point"",""point"":[45.0,58.0]}",needs_review,mango,mango_37039119,bora,ai,gemini-4-hydrogen-direct-visual,
+mango_37039119_722453ed76,color,"{""priority"":1,""rgb"":[11,15,18]}","{""type"":""point"",""point"":[40.0,62.0]}",needs_review,mango,mango_37039119,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 mango_37037789_39a3bb0327,garment_type,trousers,null,needs_review,mango,mango_37037789,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37037789_39a3bb0327,neckline_shape,not_applicable,null,needs_review,mango,mango_37037789,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37037789_39a3bb0327,collar_shape,not_applicable,null,needs_review,mango,mango_37037789,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -36876,7 +36876,7 @@ mango_37059144_47b81120ca,neckline_shape,not_applicable,null,needs_review,mango,
 mango_37059144_47b81120ca,collar_shape,not_applicable,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37059144_47b81120ca,sleeve_length,not_applicable,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37059144_47b81120ca,pattern,solid,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
-mango_37059144_47b81120ca,decoration,"[""graphic_other""]",null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
+mango_37059144_47b81120ca,decoration,"[""none""]",null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 mango_37059144_47b81120ca,hood,not_applicable,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37059144_47b81120ca,fit,unknown,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
 mango_37059144_47b81120ca,fabric_appearance,denim,null,needs_review,mango,mango_37059144,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -37618,7 +37618,7 @@ lcw_s6a800z8_063e62eff5,image_view,front,null,needs_review,lcw,lcw_s6a800z8,bora
 lcw_s6a800z8_063e62eff5,presentation,model,null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6a800z8_063e62eff5,trouser_length,full_length,null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6a800z8_063e62eff5,pleats,absent,null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_s6a800z8_063e62eff5,waist_closure,"[""pull_on""]",null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_s6a800z8_063e62eff5,waist_closure,"[""drawstring""]",null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_s6a800z8_063e62eff5,material_composition,"[{""fiber"": ""viscose"", ""percent"": 87}, {""fiber"": ""polyamide"", ""percent"": 13}]",null,needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6a800z8_063e62eff5,color,"{""priority"":1,""rgb"":[215,204,208]}","{""type"":""point"",""point"":[44.0,55.0]}",needs_review,lcw,lcw_s6a800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_s6b459z8_009a87b19b,garment_type,trousers,null,needs_review,lcw,lcw_s6b459z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -38177,7 +38177,7 @@ lcw_w5mq37z8_25827cdacc,fit,unknown,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,g
 lcw_w5mq37z8_25827cdacc,fabric_appearance,denim,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5mq37z8_25827cdacc,leg_shape,straight,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5mq37z8_25827cdacc,image_view,front,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w5mq37z8_25827cdacc,presentation,product_only,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w5mq37z8_25827cdacc,presentation,model,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w5mq37z8_25827cdacc,trouser_length,full_length,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5mq37z8_25827cdacc,pleats,absent,null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w5mq37z8_25827cdacc,waist_closure,"[""button_zip""]",null,needs_review,lcw,lcw_w5mq37z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -38350,7 +38350,7 @@ lcw_w6i291z8_2804b51469,image_view,front,null,needs_review,lcw,lcw_w6i291z8,bora
 lcw_w6i291z8_2804b51469,presentation,model,null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6i291z8_2804b51469,trouser_length,full_length,null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6i291z8_2804b51469,pleats,absent,null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6i291z8_2804b51469,waist_closure,not_visible,null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6i291z8_2804b51469,waist_closure,"[""drawstring""]",null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6i291z8_2804b51469,material_composition,"[{""fiber"": ""cotton"", ""percent"": 100}]",null,needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6i291z8_2804b51469,color,"{""priority"":1,""rgb"":[118,145,164]}","{""type"":""point"",""point"":[44.0,55.0]}",needs_review,lcw,lcw_w6i291z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ec43z8_1e69de0ad8,garment_type,trousers,null,needs_review,lcw,lcw_w6ec43z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -39062,7 +39062,7 @@ lcw_w6df55z8_095e4d5d39,hood,not_visible,null,needs_review,lcw,lcw_w6df55z8,bora
 lcw_w6df55z8_095e4d5d39,fit,loose,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6df55z8_095e4d5d39,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6df55z8_095e4d5d39,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6df55z8_095e4d5d39,image_view,front,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6df55z8_095e4d5d39,image_view,back,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6df55z8_095e4d5d39,presentation,model,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6df55z8_095e4d5d39,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6df55z8_095e4d5d39,pleats,not_applicable,null,needs_review,lcw,lcw_w6df55z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -39115,7 +39115,7 @@ lcw_w6ej91z8_486a790246,fit,regular,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,g
 lcw_w6ej91z8_486a790246,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ej91z8_486a790246,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ej91z8_486a790246,image_view,front,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6ej91z8_486a790246,presentation,flat_lay,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6ej91z8_486a790246,presentation,model,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6ej91z8_486a790246,trouser_length,not_applicable,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ej91z8_486a790246,pleats,not_applicable,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ej91z8_486a790246,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6ej91z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -39477,7 +39477,7 @@ lcw_w6v800z8_25376fc731,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6v800z8_25376fc731,pleats,not_applicable,null,needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6v800z8_25376fc731,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6v800z8_25376fc731,material_composition,"[{""fiber"": ""viscose"", ""percent"": 72}, {""fiber"": ""polyamide"", ""percent"": 28}]",null,needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6v800z8_25376fc731,color,"{""priority"":1,""rgb"":[128,127,132]}","{""type"":""point"",""point"":[46.0,43.5]}",needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6v800z8_25376fc731,color,"{""priority"":1,""rgb"":[236,235,240]}","{""type"":""point"",""point"":[48.0,34.0]}",needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6v800z8_25376fc731,color,"{""priority"":2,""rgb"":[231,230,235]}","{""type"":""point"",""point"":[48.0,32.0]}",needs_review,lcw,lcw_w6v800z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6y088z8_4f9c7dd6cd,garment_type,sweater,null,needs_review,lcw,lcw_w6y088z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6y088z8_4f9c7dd6cd,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6y088z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -39603,7 +39603,7 @@ lcw_w6h625z8_607a6c4e21,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6h6
 lcw_w6h625z8_607a6c4e21,collar_shape,collarless,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h625z8_607a6c4e21,sleeve_length,long,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h625z8_607a6c4e21,pattern,solid,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6h625z8_607a6c4e21,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6h625z8_607a6c4e21,decoration,"[""none""]",null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6h625z8_607a6c4e21,hood,not_visible,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h625z8_607a6c4e21,fit,loose,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6h625z8_607a6c4e21,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6h625z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -39931,7 +39931,7 @@ lcw_w6ky43z8_601748039c,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6ky
 lcw_w6ky43z8_601748039c,collar_shape,collarless,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ky43z8_601748039c,sleeve_length,short,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ky43z8_601748039c,pattern,solid,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6ky43z8_601748039c,decoration,"[""graphic_other""]",null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6ky43z8_601748039c,decoration,"[""none""]",null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6ky43z8_601748039c,hood,not_visible,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ky43z8_601748039c,fit,slim,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ky43z8_601748039c,fabric_appearance,knitted,null,needs_review,lcw,lcw_w6ky43z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -40044,7 +40044,7 @@ lcw_w6en21z8_0bcb32563d,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w6en21z8_0bcb32563d,pleats,not_applicable,null,needs_review,lcw,lcw_w6en21z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6en21z8_0bcb32563d,waist_closure,not_applicable,null,needs_review,lcw,lcw_w6en21z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6en21z8_0bcb32563d,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review,lcw,lcw_w6en21z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6en21z8_0bcb32563d,color,"{""priority"":1,""rgb"":[86,81,85]}","{""type"":""point"",""point"":[47.0,46.0]}",needs_review,lcw,lcw_w6en21z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6en21z8_0bcb32563d,color,"{""priority"":1,""rgb"":[43,38,42]}","{""type"":""point"",""point"":[37.0,45.0]}",needs_review,lcw,lcw_w6en21z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6km52z8_06894dc666,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6km52z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6km52z8_06894dc666,neckline_shape,high_neck,null,needs_review,lcw,lcw_w6km52z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6km52z8_06894dc666,collar_shape,stand_collar,null,needs_review,lcw,lcw_w6km52z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -40097,8 +40097,8 @@ lcw_w6hj42z8_4b4452797a,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6hj42z8_4b4452797a,material_composition,"[{""fiber"": ""viscose"", ""percent"": 51}, {""fiber"": ""polyester"", ""percent"": 45}, {""fiber"": ""elastane"", ""percent"": 4}]",null,needs_review,lcw,lcw_w6hj42z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hj42z8_4b4452797a,color,"{""priority"":1,""rgb"":[87,67,60]}","{""type"":""point"",""point"":[50.0,68.0]}",needs_review,lcw,lcw_w6hj42z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hr43z8_03d1d8c3b3,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hr43z8_03d1d8c3b3,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6hr43z8_03d1d8c3b3,collar_shape,collarless,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6hr43z8_03d1d8c3b3,neckline_shape,not_visible,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
+lcw_w6hr43z8_03d1d8c3b3,collar_shape,not_visible,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6hr43z8_03d1d8c3b3,sleeve_length,not_visible,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hr43z8_03d1d8c3b3,pattern,heathered,null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6hr43z8_03d1d8c3b3,decoration,"[""none""]",null,needs_review,lcw,lcw_w6hr43z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -40556,16 +40556,16 @@ lcw_w6ev93z8_074111e2d5,waist_closure,not_applicable,null,needs_review,lcw,lcw_w
 lcw_w6ev93z8_074111e2d5,material_composition,"[{""fiber"": ""cotton"", ""percent"": 65}, {""fiber"": ""polyester"", ""percent"": 35}]",null,needs_review,lcw,lcw_w6ev93z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6ev93z8_074111e2d5,color,"{""priority"":1,""rgb"":[81,31,42]}","{""type"":""point"",""point"":[50.0,44.0]}",needs_review,lcw,lcw_w6ev93z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,garment_type,sweatshirt,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w63599z8_04a46566b7,neckline_shape,round_crew,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w63599z8_04a46566b7,collar_shape,collarless,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w63599z8_04a46566b7,neckline_shape,not_visible,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,collar_shape,not_visible,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w63599z8_04a46566b7,sleeve_length,long,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,pattern,patterned_other,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w63599z8_04a46566b7,decoration,"[""none""]",null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w63599z8_04a46566b7,hood,not_visible,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w63599z8_04a46566b7,decoration,"[""not_visible""]",null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,hood,absent,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w63599z8_04a46566b7,fit,regular,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,fabric_appearance,smooth,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,leg_shape,not_applicable,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w63599z8_04a46566b7,image_view,front,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w63599z8_04a46566b7,image_view,back,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w63599z8_04a46566b7,presentation,model,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,trouser_length,not_applicable,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w63599z8_04a46566b7,pleats,not_applicable,null,needs_review,lcw,lcw_w63599z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -41110,7 +41110,7 @@ lcw_w6cs89z8_5280235636,collar_shape,collarless,null,needs_review,lcw,lcw_w6cs89
 lcw_w6cs89z8_5280235636,sleeve_length,long,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cs89z8_5280235636,pattern,solid,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cs89z8_5280235636,decoration,"[""text"",""logo""]",null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w6cs89z8_5280235636,hood,present,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w6cs89z8_5280235636,hood,not_visible,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6cs89z8_5280235636,fit,loose,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cs89z8_5280235636,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6cs89z8_5280235636,leg_shape,not_applicable,null,needs_review,lcw,lcw_w6cs89z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -41305,7 +41305,7 @@ lcw_w7i311z8_25ea48a2dc,fit,relaxed,null,needs_review,lcw,lcw_w7i311z8,bora,ai,g
 lcw_w7i311z8_25ea48a2dc,fabric_appearance,smooth,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w7i311z8_25ea48a2dc,leg_shape,not_applicable,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w7i311z8_25ea48a2dc,image_view,front,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w7i311z8_25ea48a2dc,presentation,flat_lay,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w7i311z8_25ea48a2dc,presentation,model,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w7i311z8_25ea48a2dc,trouser_length,not_applicable,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w7i311z8_25ea48a2dc,pleats,not_applicable,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w7i311z8_25ea48a2dc,waist_closure,not_applicable,null,needs_review,lcw,lcw_w7i311z8,bora,ai,gemini-4-hydrogen-direct-visual,
@@ -41412,7 +41412,7 @@ lcw_w54472z8_455dc9544c,trouser_length,not_applicable,null,needs_review,lcw,lcw_
 lcw_w54472z8_455dc9544c,pleats,not_applicable,null,needs_review,lcw,lcw_w54472z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w54472z8_455dc9544c,waist_closure,not_applicable,null,needs_review,lcw,lcw_w54472z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w54472z8_455dc9544c,material_composition,"[{""fiber"": ""cotton"", ""percent"": 64}, {""fiber"": ""polyester"", ""percent"": 36}]",null,needs_review,lcw,lcw_w54472z8,bora,ai,gemini-4-hydrogen-direct-visual,
-lcw_w54472z8_455dc9544c,color,"{""priority"":1,""rgb"":[26,29,38]}","{""type"":""point"",""point"":[44.0,40.0]}",needs_review,lcw,lcw_w54472z8,bora,ai,gemini-4-hydrogen-direct-visual,
+lcw_w54472z8_455dc9544c,color,"{""priority"":1,""rgb"":[26,28,40]}","{""type"":""point"",""point"":[36.0,55.0]}",needs_review,lcw,lcw_w54472z8,bora,ai,gemini-4-hydrogen-direct-visual,emir_ai_review_tur20261208
 lcw_w6k875z8_0a76508a81,garment_type,sweatshirt,null,needs_review,lcw,lcw_w6k875z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6k875z8_0a76508a81,neckline_shape,round_crew,null,needs_review,lcw,lcw_w6k875z8,bora,ai,gemini-4-hydrogen-direct-visual,
 lcw_w6k875z8_0a76508a81,collar_shape,collarless,null,needs_review,lcw,lcw_w6k875z8,bora,ai,gemini-4-hydrogen-direct-visual,

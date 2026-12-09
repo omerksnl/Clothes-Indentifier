@@ -1,0 +1,71 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_s76287z8_0f0e3e2cb4,color,"{""priority"":1,""rgb"":[33,8,3]} coords={""type"":""point"",""point"":[58.0,25.0]}","{""priority"":1,""rgb"":[57,50,57]} coords={""type"":""point"",""point"":[65.0,42.0]}",C1 lands on hair/neck edge at collar; move to clean dark grey tshirt body,emir_ai_review_tur20261208
+lcw_s6ou36z8_548ac86832,decoration,"[""graphic_other""]","[""none""]",Plain solid burgundy tshirt with no graphic,emir_ai_review_tur20261208
+lcw_w6fj09z8_70b588217f,neckline_shape,round_crew,not_visible,Back view of model; front neckline is not visible,emir_ai_review_tur20261208
+lcw_w6fj09z8_70b588217f,hood,not_visible,absent,Back view clearly shows no hood,emir_ai_review_tur20261208
+lcw_w6fj09z8_70b588217f,image_view,front,back,Model is photographed from the back,emir_ai_review_tur20261208
+lcw_s6qm43z8_02d2b5ffcd,hood,absent,not_visible,Front-only model view; hood is not visible,emir_ai_review_tur20261208
+lcw_s6qm43z8_02d2b5ffcd,presentation,product_only,model,"Tshirt is worn on a live model (chin, neck, and arms visible)",emir_ai_review_tur20261208
+lcw_s6qm43z8_02d2b5ffcd,color,"{""priority"":1,""rgb"":[249,234,239]} coords={""type"":""point"",""point"":[48.0,72.0]}","{""priority"":1,""rgb"":[240,239,244]} coords={""type"":""point"",""point"":[30.0,35.0]}",C1 lands on red heart/text graphic; move to clean white tshirt fabric,emir_ai_review_tur20261208
+lcw_w6fe53z8_12c34b4f74,neckline_shape,round_crew,v,"Clearly has a pink V-neck collar, not round_crew",emir_ai_review_tur20261208
+lcw_s6pi81z8_0629435c24,neckline_shape,v,round_crew,"Round/crew neckline, not a V-neck",emir_ai_review_tur20261208
+lcw_s6n274z8_1885587fa5,color,"{""priority"":1,""rgb"":[160,163,146]} coords={""type"":""point"",""point"":[46.0,30.0]}","{""priority"":1,""rgb"":[142,141,123]} coords={""type"":""point"",""point"":[54.0,34.0]}",C1 lands on skin/placket edge at V-neck; move to clean sage green fabric,emir_ai_review_tur20261208
+lcw_s6qs41z8_1755b65d5c,hood,absent,not_visible,Front-only model view; hood is not visible,emir_ai_review_tur20261208
+lcw_s6qs41z8_1755b65d5c,presentation,product_only,model,"Tshirt is worn on a live model (neck, chest skin, and hair visible)",emir_ai_review_tur20261208
+lcw_s6f658z8_284c482d62,decoration,"[""graphic_other""]","[""none""]",Plain solid pale yellow tshirt with no graphic,emir_ai_review_tur20261208
+lcw_w6hc61z8_0bd55290af,neckline_shape,round_crew,not_visible,Back view of model; front neckline is not visible,emir_ai_review_tur20261208
+lcw_w6hc61z8_0bd55290af,hood,not_visible,absent,Back view clearly shows no hood,emir_ai_review_tur20261208
+lcw_w6hc61z8_0bd55290af,image_view,front,back,Model is photographed from the back,emir_ai_review_tur20261208
+lcw_s6kr91z8_01afac8917,color,"{""priority"":1,""rgb"":[152,113,108]} coords={""type"":""point"",""point"":[48.0,22.0]}","{""priority"":1,""rgb"":[154,118,104]} coords={""type"":""point"",""point"":[48.0,70.0]}",C1 lands on the graphic print; move to clean brown tshirt fabric,emir_ai_review_tur20261208
+lcw_s6pg26z8_1bc29e68b1,color,"{""priority"":1,""rgb"":[107,98,91]} coords={""type"":""point"",""point"":[52.0,48.0]}","{""priority"":1,""rgb"":[182,179,186]} coords={""type"":""point"",""point"":[42.0,36.0]}",C1 lands on trousers waistband; move to heathered grey tank top fabric,emir_ai_review_tur20261208
+lcw_s6kt57z8_23e0491273,hood,not_visible,absent,Flat-lay product-only photo clearly shows no hood,emir_ai_review_tur20261208
+lcw_s6kt57z8_23e0491273,presentation,model,product_only,"Flat-lay product-only photo, not worn on a model",emir_ai_review_tur20261208
+lcw_w6gn54z8_02ba6a0614,neckline_shape,other,not_visible,Back view of model; front neckline is not visible,emir_ai_review_tur20261208
+lcw_w6gn54z8_02ba6a0614,image_view,front,back,Model is photographed from the back,emir_ai_review_tur20261208
+lcw_w6gn54z8_02ba6a0614,presentation,product_only,model,"Garment is worn on a live model, not product_only",emir_ai_review_tur20261208
+lcw_w6is71z8_408c1b66ad,hood,absent,not_visible,Front-only model view; hood is not visible,emir_ai_review_tur20261208
+lcw_w6is71z8_408c1b66ad,presentation,product_only,model,Tshirt is worn on a live model (neck/skin visible at top),emir_ai_review_tur20261208
+lcw_w6hl00z8_448a257bfa,color,"{""priority"":1,""rgb"":[178,131,75]} coords={""type"":""point"",""point"":[52.0,48.0]}","{""priority"":1,""rgb"":[115,55,63]} coords={""type"":""point"",""point"":[48.0,65.0]}",C1 lands on yellow text graphic; move to clean burgundy tshirt fabric,emir_ai_review_tur20261208
+lcw_w65122z8_1f1bfc20d7,color,"{""priority"":1,""rgb"":[235,232,239]} coords={""type"":""point"",""point"":[50.0,32.0]}","{""priority"":1,""rgb"":[228,228,230]} coords={""type"":""point"",""point"":[48.0,65.0]}",C1 lands on dark ringer collar trim/skin edge; move to clean white tshirt body,emir_ai_review_tur20261208
+lcw_s6hl58z8_88a10ff95f,color,"{""priority"":1,""rgb"":[171,169,174]} coords={""type"":""point"",""point"":[45.0,25.0]}","{""priority"":1,""rgb"":[236,232,231]} coords={""type"":""point"",""point"":[48.0,42.0]}",C1 lands on model's neck/collar edge; move to clean white tshirt fabric,emir_ai_review_tur20261208
+lcw_s6li70z8_1e9fe01612,color,"{""priority"":1,""rgb"":[232,234,231]} coords={""type"":""point"",""point"":[50.0,64.0]}","{""priority"":1,""rgb"":[245,245,247]} coords={""type"":""point"",""point"":[48.0,44.0]}",C1 lands on blue jeans instead of the white tshirt; move to white tshirt body,emir_ai_review_tur20261208
+lcw_w5k124z8_315acc96e1,sleeve_length,short,not_visible,Tight chest/neck crop; sleeves are not visible in the frame.,emir_ai_review_tur20261208
+lcw_s6j085z8_26f6bf2276,neckline_shape,round_crew,v,"Clearly a V-neck t-shirt, not round_crew.",emir_ai_review_tur20261208
+lcw_w6cy16z8_06d9466f63,neckline_shape,v,other,"Shirt is buttoned all the way up to the collar, not a V-neck.",emir_ai_review_tur20261208
+lcw_w4js16z8_1b96be4d5e,color,"{""priority"":1,""rgb"":[142,143,161]} coords={""type"":""point"",""point"":[52.0,42.0]}","{""priority"":1,""rgb"":[191,191,193]} coords={""type"":""point"",""point"":[34.0,52.0]}",C1 is on the white inner t-shirt instead of the striped outer shirt.,emir_ai_review_tur20261208
+lcw_w4js16z8_1b96be4d5e,color,"{""priority"":2,""rgb"":[236,239,248]} coords={""type"":""point"",""point"":[50.0,44.0]}","{""priority"":2,""rgb"":[228,226,229]} coords={""type"":""point"",""point"":[36.0,52.0]}",C2 is on the white inner t-shirt instead of the striped outer shirt.,emir_ai_review_tur20261208
+lcw_w5m545z8_7357b6709d,neckline_shape,other,v,Shirt is unbuttoned into a clear V-neck.,emir_ai_review_tur20261208
+lcw_s7ue54z8_2e0126d64e,sleeve_length,long,short,"Clearly a short-sleeve denim shirt, not long-sleeve.",emir_ai_review_tur20261208
+lcw_s6ab29z8_8489b5a707,neckline_shape,other,not_visible,Back view of shirt; neckline is not visible.,emir_ai_review_tur20261208
+lcw_s6ab29z8_8489b5a707,image_view,front,back,Back view of short-sleeve shirt (no front placket or buttons visible).,emir_ai_review_tur20261208
+lcw_w6p776z8_285d4749a4,color,"{""priority"":1,""rgb"":[153,98,78]} coords={""type"":""point"",""point"":[42.0,34.0]}","{""priority"":1,""rgb"":[237,234,225]} coords={""type"":""point"",""point"":[42.0,50.0]}",C1 point is on the model's neck skin instead of the striped shirt,emir_ai_review_tur20261208
+lcw_s6jp58z8_2a557f45f1,presentation,product_only,model,"Shirt is worn by a model (neck and chest visible), not product_only",emir_ai_review_tur20261208
+lcw_s6ep33z8_579c51798d,color,"{""priority"":1,""rgb"":[228,191,173]} coords={""type"":""point"",""point"":[44.0,30.0]}","{""priority"":1,""rgb"":[62,48,39]} coords={""type"":""point"",""point"":[42.0,48.0]}",C1 point is on the model's neck skin at the collar opening instead of the dark brown shirt,emir_ai_review_tur20261208
+lcw_s5pj57z8_2055aa6973,sleeve_length,long,short,"Clearly a short-sleeve checked shirt, not long",emir_ai_review_tur20261208
+lcw_w6d649z8_7dfb8117af,color,"{""priority"":1,""rgb"":[222,181,161]} coords={""type"":""point"",""point"":[44.0,28.0]}","{""priority"":1,""rgb"":[120,111,106]} coords={""type"":""point"",""point"":[44.0,48.0]}",C1 point is on the model's neck/collar edge instead of the checked shirt body,emir_ai_review_tur20261208
+lcw_w6kq84z8_bc4000d391,color,"{""priority"":1,""rgb"":[222,181,159]} coords={""type"":""point"",""point"":[44.0,28.0]}","{""priority"":1,""rgb"":[173,170,163]} coords={""type"":""point"",""point"":[45.0,48.0]}",C1 point is on the model's neck skin instead of the striped shirt body,emir_ai_review_tur20261208
+lcw_s6di08z8_4446675bfe,color,"{""priority"":1,""rgb"":[143,101,76]} coords={""type"":""point"",""point"":[45.0,28.0]}","{""priority"":1,""rgb"":[243,243,243]} coords={""type"":""point"",""point"":[48.0,48.0]}",C1 point is on the model's neck/collar edge instead of the white shirt body,emir_ai_review_tur20261208
+mango_37087898_6563f1aaa4,color,"{""priority"":1,""rgb"":[2,4,3]} coords={""type"":""point"",""point"":[42.0,60.0]}","{""priority"":1,""rgb"":[2,4,3]} coords={""type"":""point"",""point"":[38.0,58.0]}",C1 point lands in the gap between the trouser legs instead of on the black fabric,emir_ai_review_tur20261208
+mango_37015175_c7eda3de93,image_view,front,back,Model is facing away from the camera showing the back of the jeans,emir_ai_review_tur20261208
+mango_37054422_388fef4614,color,"{""priority"":1,""rgb"":[17,21,24]} coords={""type"":""point"",""point"":[45.0,62.0]}","{""priority"":1,""rgb"":[28,32,33]} coords={""type"":""point"",""point"":[38.0,58.0]}",C1 point lands in the background gap between the trouser legs instead of on the trousers,emir_ai_review_tur20261208
+mango_37039119_722453ed76,color,"{""priority"":1,""rgb"":[243,244,248]} coords={""type"":""point"",""point"":[45.0,58.0]}","{""priority"":1,""rgb"":[11,15,18]} coords={""type"":""point"",""point"":[40.0,62.0]}",C1 point lands on the white background between the legs instead of on the black trousers,emir_ai_review_tur20261208
+mango_37059144_47b81120ca,decoration,"[""graphic_other""]","[""none""]",Plain solid blue jeans with no graphic decoration,emir_ai_review_tur20261208
+lcw_s6a800z8_063e62eff5,waist_closure,"[""pull_on""]","[""drawstring""]",Clearly visible drawstring bow tied at the front waist (currently labeled pull_on),emir_ai_review_tur20261208
+lcw_w5mq37z8_25827cdacc,presentation,product_only,model,"Model is wearing the jeans with hands, torso, and shoes visible (currently labeled product_only)",emir_ai_review_tur20261208
+lcw_w6i291z8_2804b51469,waist_closure,not_visible,"[""drawstring""]",White drawstring is clearly visible at the front waist (currently labeled not_visible),emir_ai_review_tur20261208
+lcw_w6df55z8_095e4d5d39,image_view,front,back,Model is facing away from the camera showing the back of her head and hair (currently labeled front),emir_ai_review_tur20261208
+lcw_w6ej91z8_486a790246,presentation,flat_lay,model,"Model is wearing the sweater with face, neck, and hair visible (currently labeled flat_lay)",emir_ai_review_tur20261208
+lcw_w6v800z8_25376fc731,color,"{""priority"":1,""rgb"":[128,127,132]} coords={""type"":""point"",""point"":[46.0,43.5]}","{""priority"":1,""rgb"":[236,235,240]} coords={""type"":""point"",""point"":[48.0,34.0]}",C1 is on the dark jeans waistband below the sweater hem; moved onto the navy stripe of the polo sweater,emir_ai_review_tur20261208
+lcw_w6h625z8_607a6c4e21,decoration,"[""graphic_other""]","[""none""]",Plain cream knitted sweater with no graphic,emir_ai_review_tur20261208
+lcw_w6ky43z8_601748039c,decoration,"[""graphic_other""]","[""none""]",Plain solid brown knitted sweater with no graphic,emir_ai_review_tur20261208
+lcw_w6en21z8_0bcb32563d,color,"{""priority"":1,""rgb"":[86,81,85]} coords={""type"":""point"",""point"":[47.0,46.0]}","{""priority"":1,""rgb"":[43,38,42]} coords={""type"":""point"",""point"":[37.0,45.0]}",C1 was placed on the blue/white Stitch graphic instead of the charcoal grey hoodie fabric,emir_ai_review_tur20261208
+lcw_w6hr43z8_03d1d8c3b3,neckline_shape,round_crew,not_visible,Close-up of zipper on grey fabric; neckline is not visible,emir_ai_review_tur20261208
+lcw_w6hr43z8_03d1d8c3b3,collar_shape,collarless,not_visible,Close-up of zipper on grey fabric; collar is not visible,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,neckline_shape,round_crew,not_visible,Back view; front neckline is not visible,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,collar_shape,collarless,not_visible,Back view; collar is not visible,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,decoration,"[""none""]","[""not_visible""]",Back view; front decoration is not visible,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,hood,not_visible,absent,Back of neck clearly visible with no hood,emir_ai_review_tur20261208
+lcw_w63599z8_04a46566b7,image_view,front,back,Back view of model (back of head clearly visible),emir_ai_review_tur20261208
+lcw_w6cs89z8_5280235636,hood,present,not_visible,"Sweatshirt has a polo/stand collar, no hood is present",emir_ai_review_tur20261208
+lcw_w7i311z8_25ea48a2dc,presentation,flat_lay,model,"Garment is worn by a model, not a flat_lay",emir_ai_review_tur20261208
+lcw_w54472z8_455dc9544c,color,"{""priority"":1,""rgb"":[26,29,38]} coords={""type"":""point"",""point"":[44.0,40.0]}","{""priority"":1,""rgb"":[26,28,40]} coords={""type"":""point"",""point"":[36.0,55.0]}",C1 was placed on the inner light-colored shirt/zipper edge instead of the navy hoodie fabric,emir_ai_review_tur20261208
