@@ -4,10 +4,10 @@
   "products": 3000,
   "photos": 3000,
   "selected_products": 3000,
-  "labeled_photos": 2394,
-  "excluded_photos": 6,
-  "pending_photos": 600,
-  "status": "pending_new600",
+  "labeled_photos": 2991,
+  "excluded_photos": 9,
+  "pending_photos": 0,
+  "status": "needs_review",
   "class_counts": {
     "tshirt": 566,
     "shirt": 566,
@@ -21,30 +21,30 @@
     "men": 1500
   },
   "labeled_class_counts": {
-    "tshirt": 459,
-    "shirt": 456,
-    "sweater": 396,
+    "tshirt": 550,
+    "shirt": 557,
+    "sweater": 502,
     "unknown": 8,
-    "trousers": 465,
-    "sweatpants": 199,
-    "sweatshirt": 411
+    "trousers": 567,
+    "sweatpants": 297,
+    "sweatshirt": 510
   },
   "models": [
     "codex-direct-visual",
+    "codex-gpt-6.2-sol-visual",
     "gemini-4-hydrogen-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
-  "current_labels_sha256": "6e94217caf066aa21f89937826e609f1084a39cb696d1d0aebf75d0906c94f4a",
-  "task_sha256": "500fcf2204b0430d8e79616652cea6a11d72f8d5e0c082285dfa274be60ebf84",
+  "current_labels_sha256": "f1eccd2e01ede91d16310be1ee0dc8208d09ab3dd415551b2e36b7fb22a44909",
+  "task_sha256": "52b68817c6a3b7e5a270adac751b50d504e71792050ac7b470a58ee445092831",
   "new_rows_start": 2400,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
-    "Shared root is authoritative; cumulative 3000 selections.",
-    "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
-    "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
-    "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
+    "Shared root is authoritative; cumulative3000 selections.",
+    "Round20261209 first pass:597 labeled,3 excluded,0pending labeling; all600 await Bora cross-review including exclusion decisions.",
+    "Prior reviews preserved. Regions not exhaustively localized; missing regions remain queued."
   ],
   "current_round": "20261209",
   "round_history": [
@@ -80,5 +80,11 @@
     "sweater": 100,
     "sweatshirt": 100
   },
-  "ai_labels_20261208_sha256": "b7aadfab84a9349116e8fdde669f50cef910de43616143bf756b2da7a3e1bd45"
+  "ai_labels_20261208_sha256": "b7aadfab84a9349116e8fdde669f50cef910de43616143bf756b2da7a3e1bd45",
+  "reinstated_review_20261209": {
+    "photo_id": "lcw_w5l478z8_53a37ded3e",
+    "reviewer": "omer_ai_review_reinstated_20261209",
+    "human_verified": false
+  },
+  "ai_labels_20261209_sha256": "64b560a3cfb3fffe44b78cbe3927ee23e845079f21431a667fb9c1b4888011c2"
 }

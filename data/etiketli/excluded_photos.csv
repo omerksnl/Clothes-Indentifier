@@ -7,3 +7,6 @@ lcw_w6di72z8_1c65bf2677,lcw_w6di72z8,lcw,sweatpants,excluded,multiple folded gar
 lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,tshirt,excluded,Multiple garments; no unique target.,omer
 lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,sweater,excluded,No unique target garment in multi-garment stack.,omer
 lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,sweatshirt,excluded,Multiple folded garments; target cannot be distinguished.,omer
+koton_7wal10491ik_b58ce895c7,koton_7wal10491ik,koton,sweatshirt,excluded,All three gallery views show a dog sweatshirt. The zip shape and high curved underbody opening are for a pet garment outside the human-apparel categories.,omer
+koton_4wak10001ek_0be5680184,koton_4wak10001ek,koton,sweatshirt,excluded,The gallery identifies a bright blue mock-neck sweatshirt. The selected outdoor image covers its body with a coat and exposes too little of the target for annotation.,omer
+loft_lf2044117_ae95a4960d,loft_lf2044117,loft,sweater,excluded,"The only available gallery frame is a full-frame textile macro. It shows no identifiable garment outline, neckline, or sleeve.",omer

@@ -33,8 +33,8 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "db8b9968e80851ade23401bf083fcb0405d9f46c0374e53e294406d69708bb6f",
-  "task_sha256": "40cc54a443e5d82b7956a05aba7ffd531c62b7b836f9717a225a2978bc615dca",
+  "current_labels_sha256": "352a50c40917a5273a00da0295c012a389db1f8a84c39cde75b2eaba0912d30f",
+  "task_sha256": "54452dffc866eb480b4d2dc8b2e4b7c3abb29287ec21ed5bdd53eafa6c7a3bca",
   "new_rows_start": 2400,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/emir/selection.csv",
@@ -85,5 +85,11 @@
     "sweater": 100,
     "sweatshirt": 100
   },
-  "ai_labels_20261208_sha256": "8969d20d7d2b5bd96246c2af148c2d42f5a4a5872ec8501cbfc8fabeede33a2b"
+  "ai_labels_20261208_sha256": "8969d20d7d2b5bd96246c2af148c2d42f5a4a5872ec8501cbfc8fabeede33a2b",
+  "review_20261209_tur20261208": {
+    "reviewer": "omer_ai_review_tur20261208",
+    "photos": 600,
+    "excluded": 0,
+    "human_verified": false
+  }
 }

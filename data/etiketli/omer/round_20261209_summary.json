@@ -1,0 +1,22 @@
+{
+  "round": "20261209",
+  "selected": 600,
+  "labeled": 597,
+  "excluded": 3,
+  "label_rows": 10370,
+  "all_images_viewed": true,
+  "pages": 30,
+  "original_zooms": 281,
+  "paid_api_calls": 0,
+  "model": "codex-gpt-6.2-sol-visual",
+  "peer_review": "pending_bora",
+  "elapsed_per_photo_measured": false,
+  "geometry": "Only explicitly localized regions; no generated templates. Undrawn/uncertain features remain queued.",
+  "total_labeled": 7789,
+  "total_excluded": 11,
+  "total_pending": 1200,
+  "noncolor_regions": 440,
+  "color_points": 818,
+  "geometry_complete": false,
+  "parent_schema_pixel_roundtrip_checks_passed": true
+}

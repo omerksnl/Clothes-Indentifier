@@ -2,17 +2,17 @@
   "schema_version": 1,
   "source_commit": "f040556e",
   "selected_products": 9000,
-  "labeled_photos": 7192,
-  "excluded_photos": 8,
-  "label_rows": 126287,
-  "status": "new1800_pending",
+  "labeled_photos": 7789,
+  "excluded_photos": 11,
+  "label_rows": 136191,
+  "status": "omer_20261209_annotated_buddies_pending",
   "deliveries": {
     "omer": {
       "selected": 3000,
-      "labeled": 2394,
-      "excluded": 6,
-      "pending": 600,
-      "label_rows": 41344
+      "labeled": 2991,
+      "excluded": 9,
+      "pending": 0,
+      "label_rows": 51714
     },
     "bora": {
       "selected": 3000,
@@ -26,18 +26,17 @@
       "labeled": 2398,
       "excluded": 2,
       "pending": 600,
-      "label_rows": 43322
+      "label_rows": 42856
     }
   },
-  "labels_sha256": "6a4e3c5f29fad4ee8728798437c1931d241cede4784630091553be0ae0509a28",
+  "labels_sha256": "3cd7b31252514fc65a29b0bb07b1bb49d9122a0a55f9aa63bfa3c9837e51f663",
   "notes": [
-    "9000 distinct source products; cumulative3000 perperson.",
-    "Round20261209 adds600perperson, six types x100; each type50women/50men. New retailer pools are included.",
-    "7192 labels,8 exclusions and6591 valid review fingerprints are preserved;1800 new tasks are source seeds only.",
-    "Emir round20261208 and the one reintroduced Omer photo still await peer review."
+    "9000 selections;7789 labeled,11excluded,1200 pending labeling.",
+    "7192 prior labeled photos have valid AI cross-review fingerprints; new597 Omer annotations await Bora.",
+    "Bora and Emir each have600 round20261209 pending tasks. No human verification claim."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
-  "pending_photos": 1800,
+  "pending_photos": 1200,
   "initial_delivery_sha256": {
     "data/etiketli/omer/labels.csv": "49c07f1da877f9c2d9b112ac3632715ec2545efdb96894c448b3cd1f457f65f1",
     "data/etiketli/omer/selection.csv": "e7cb8c8d093befc67500741b4c79097d8eece836fd7c84ce627abbccce4ecbde",
@@ -56,18 +55,18 @@
     "data/etiketli/emir/manifest.json": "d5c798adc6c3bc342c6f987584d727b73b5ae4c32bcd790bf78b54a67c99619d"
   },
   "input_sha256": {
-    "data/etiketli/omer/labels.csv": "6e94217caf066aa21f89937826e609f1084a39cb696d1d0aebf75d0906c94f4a",
+    "data/etiketli/omer/labels.csv": "f1eccd2e01ede91d16310be1ee0dc8208d09ab3dd415551b2e36b7fb22a44909",
     "data/etiketli/omer/selection.csv": "ed80edca4dfe017c57a1b793501c36b86a5c13ba7779ea386e02a231f6abfb8b",
-    "data/etiketli/omer/dataset_index.csv": "519c70e2723cdd6a95a0e38c49820092ba199845d518ffbf8f703985465f7d7f",
-    "data/etiketli/omer/manifest.json": "b8a340ed3d12049b468015188599ae07e5de06741f7e1ff7367a78c3b3aa06de",
+    "data/etiketli/omer/dataset_index.csv": "3ad07a0beefe446dbcb4408ddb52f3fab219a6853e96275c6b90b58a8ae0307f",
+    "data/etiketli/omer/manifest.json": "e2c188287225e3b7611f21c8779ca9daf71986c7420e1bb7c7c629db7ba9f068",
     "data/etiketli/bora/labels.csv": "b1336f029fe218b13615643e08abbe2191ee0abea746abbe4be4998836675a08",
     "data/etiketli/bora/selection.csv": "b96d7757ebc55b0f5c93de890e4cf40c23a406ec962e207f6c8556e38f36c101",
     "data/etiketli/bora/dataset_index.csv": "3002b8fc277c61c754bbb0fb11a50fd1bbced602ff01bea5db943e31b1bd06ed",
     "data/etiketli/bora/manifest.json": "6f4aa096eda9b1eb6f7ffe5756d68b8d11060d1f89d2266962e6e19c318b3e34",
-    "data/etiketli/emir/labels.csv": "db8b9968e80851ade23401bf083fcb0405d9f46c0374e53e294406d69708bb6f",
+    "data/etiketli/emir/labels.csv": "352a50c40917a5273a00da0295c012a389db1f8a84c39cde75b2eaba0912d30f",
     "data/etiketli/emir/selection.csv": "8beabc11a4648f9a2a72b1cc1518d98876ace04aa79ff99727302dafbc5533d5",
     "data/etiketli/emir/dataset_index.csv": "1030f5998e89fdf2cb6e8f71c3ef2af236852f56825c5853a918d786ca443e37",
-    "data/etiketli/emir/manifest.json": "716ab7bf5e4ffe72a5ae65ba0d4e8360039e72db8d70f4004f2bb2645aa48dd3"
+    "data/etiketli/emir/manifest.json": "c71162e7586c13735243dff2f7783233658b3267401a8977b327eb0e2601a196"
   },
   "initial_delivery_source_commit": "f040556e",
   "current_round": "20261209",
