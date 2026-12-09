@@ -1,0 +1,307 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6gp40z8_a3ab741092,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6cs35z8_1ae28af16d,color,"{""priority"":1,""rgb"":[192,176,161]} coords={""type"":""point"",""point"":[55,44]}; {""priority"":2,""rgb"":[237,230,222]} coords={""type"":""point"",""point"":[50,46]}; {""priority"":3,""rgb"":[230,210,219]} coords={""type"":""point"",""point"":[31,38]}","{""priority"":1,""rgb"":[192,176,161]} coords={""type"":""point"",""point"":[55.0,44.0]}; {""priority"":2,""rgb"":[237,230,222]} coords={""type"":""point"",""point"":[50.0,46.0]}",drop C3 on small pink back text causing RGB-CLOSE; keep beige+cream stripes,bora_ai_review_tur20261208
+lcw_w69813z8_02f0f8d98e,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6mj36z8_35bbc36c74,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off lemon embroidery onto clean white fabric,bora_ai_review_tur20261208
+lcw_s6mj36z8_35bbc36c74,color,"{""priority"":1,""rgb"":[218,218,218]} coords={""type"":""point"",""point"":[52,42]}","{""priority"":1,""rgb"":[233,233,233]} coords={""type"":""point"",""point"":[50.0,48.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off lemon embroidery onto clean white fabric,bora_ai_review_tur20261208
+lcw_w6fg21z8_2144251f12,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6nl62z8_316df50573,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off chest graphic onto clean white fabric,bora_ai_review_tur20261208
+lcw_s6nl62z8_316df50573,color,"{""priority"":1,""rgb"":[195,187,185]} coords={""type"":""point"",""point"":[53,34]}","{""priority"":1,""rgb"":[204,201,196]} coords={""type"":""point"",""point"":[52.0,41.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off chest graphic onto clean white fabric,bora_ai_review_tur20261208
+lcw_w6jk30z8_6a605cb64e,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6io31z8_1f56b3b17d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6fj02z8_3d9076d29f,hood,absent,not_visible,"front+model without visible hood/drawstrings -> hood=not_visible; move C1 off armhole shadow onto clean brown torso, drop C3 on small graphic",bora_ai_review_tur20261208
+lcw_w6fj02z8_3d9076d29f,color,"{""priority"":1,""rgb"":[143,97,74]} coords={""type"":""point"",""point"":[39,41]}; {""priority"":2,""rgb"":[252,243,238]} coords={""type"":""point"",""point"":[48,28]}; {""priority"":3,""rgb"":[189,186,181]} coords={""type"":""point"",""point"":[51,33]}","{""priority"":1,""rgb"":[93,63,53]} coords={""type"":""point"",""point"":[46.0,46.0]}; {""priority"":2,""rgb"":[252,243,238]} coords={""type"":""point"",""point"":[48.0,28.0]}","front+model without visible hood/drawstrings -> hood=not_visible; move C1 off armhole shadow onto clean brown torso, drop C3 on small graphic",bora_ai_review_tur20261208
+lcw_w6y981z8_57f1293721,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6u541z8_4c09582467,color,"{""priority"":1,""rgb"":[238,237,242]} coords={""type"":""point"",""point"":[53,65]}","{""priority"":1,""rgb"":[228,227,232]} coords={""type"":""point"",""point"":[65.0,72.0]}",move C1 off embossed text onto clean white fabric,bora_ai_review_tur20261208
+lcw_w6ft01z8_235a6c669a,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6gm09z8_17daa66d05,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1/C2 onto clean pink/white stripes and C3 off sailboat print onto blue collar,bora_ai_review_tur20261208
+lcw_w6gm09z8_17daa66d05,color,"{""priority"":1,""rgb"":[223,201,204]} coords={""type"":""point"",""point"":[55,67]}; {""priority"":2,""rgb"":[237,231,231]} coords={""type"":""point"",""point"":[55,69]}; {""priority"":3,""rgb"":[159,161,184]} coords={""type"":""point"",""point"":[50,56]}","{""priority"":1,""rgb"":[201,166,173]} coords={""type"":""point"",""point"":[56.0,64.5]}; {""priority"":2,""rgb"":[242,236,236]} coords={""type"":""point"",""point"":[56.0,67.5]}; {""priority"":3,""rgb"":[92,145,195]} coords={""type"":""point"",""point"":[56.0,32.5]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1/C2 onto clean pink/white stripes and C3 off sailboat print onto blue collar,bora_ai_review_tur20261208
+lcw_w6ib58z8_28c10a4892,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6dk59z8_167177e9cb,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6hq62z8_1614248584,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6en86z8_07bee434e4,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off LONDON text onto clean white fabric,bora_ai_review_tur20261208
+lcw_w6en86z8_07bee434e4,color,"{""priority"":1,""rgb"":[240,236,237]} coords={""type"":""point"",""point"":[52,43]}","{""priority"":1,""rgb"":[210,209,214]} coords={""type"":""point"",""point"":[52.0,56.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off LONDON text onto clean white fabric,bora_ai_review_tur20261208
+lcw_w5lm59z8_42cfaa8d2b,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6q484z8_37d4afd92a,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6dv92z8_12c8b3c51f,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off shoulder shadow/band onto clean brown chest,bora_ai_review_tur20261208
+lcw_w6dv92z8_12c8b3c51f,color,"{""priority"":1,""rgb"":[147,122,125]} coords={""type"":""point"",""point"":[43,40]}","{""priority"":1,""rgb"":[98,78,71]} coords={""type"":""point"",""point"":[52.0,42.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off shoulder shadow/band onto clean brown chest,bora_ai_review_tur20261208
+lcw_w6v314z8_0b2d652783,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off heart/PARIS print onto clean ecru fabric,bora_ai_review_tur20261208
+lcw_w6v314z8_0b2d652783,color,"{""priority"":1,""rgb"":[230,220,219]} coords={""type"":""point"",""point"":[51,44]}","{""priority"":1,""rgb"":[236,226,225]} coords={""type"":""point"",""point"":[38.0,46.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off heart/PARIS print onto clean ecru fabric,bora_ai_review_tur20261208
+lcw_s6e932z8_00ba8caa57,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6nu90z8_5789fa85fd,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6v694z8_5b814575f5,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6gm13z8_4987717b96,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; drop redundant light-grey C3 near collar/print; keep white+black stripes,bora_ai_review_tur20261208
+lcw_w6gm13z8_4987717b96,color,"{""priority"":1,""rgb"":[248,243,240]} coords={""type"":""point"",""point"":[57,34]}; {""priority"":2,""rgb"":[34,29,26]} coords={""type"":""point"",""point"":[57,36]}; {""priority"":3,""rgb"":[215,221,221]} coords={""type"":""point"",""point"":[44,27]}","{""priority"":1,""rgb"":[248,243,240]} coords={""type"":""point"",""point"":[57.0,34.0]}; {""priority"":2,""rgb"":[34,29,26]} coords={""type"":""point"",""point"":[57.0,36.0]}",front+model without visible hood/drawstrings -> hood=not_visible; drop redundant light-grey C3 near collar/print; keep white+black stripes,bora_ai_review_tur20261208
+lcw_w6ek12z8_39c12b5762,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6pg58z8_01d0f80089,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s73040z8_000a966a12,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6fd66z8_6d982a7931,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6i858z8_9c6b016a4a,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6id22z8_120cbeec36,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6id42z8_3f16d36275,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6l722z8_46b11f7595,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6jr94z8_2be368d822,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms V-neck (matches v-yaka),bora_ai_review_tur20261208
+lcw_s6jr94z8_2be368d822,neckline_shape,round_crew,v,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms V-neck (matches v-yaka),bora_ai_review_tur20261208
+lcw_s6i292z8_4ffeefae40,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_s6i292z8_4ffeefae40,garment_type,tshirt,sweater,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_s6i292z8_4ffeefae40,fabric_appearance,smooth,knitted,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_s6oj10z8_7b1afcef35,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6by92z8_163c133759,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6v494z8_4a11e113cf,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6hr62z8_1abd70c0b1,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5l803z8_5fd20a7a61,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ks11z8_1525140171,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6gu59z8_642227c3e5,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6k910z8_8b6c91f12a,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s63559z8_1fcebb5f14,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ec18z8_3cd0ca5441,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6y765z8_79527cd891,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6hk99z8_2c10827fbb,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6hu94z8_55854f2b4f,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s63813z8_6cf235842c,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5ms93z8_1cc5d3d4e4,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5i126z8_3b00470382,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6s841z8_a5ea147f0e,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ca44z8_0168533a04,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ba17z8_1703dbd4d0,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s68338z8_24e4d41190,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w50161z8_21a09d1f5e,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6u917z8_3079e5ba35,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6dy96z8_1c1e4a790f,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6qi00z8_9d0b451650,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ji37z8_1db0cbf1cb,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6l165z8_3ef7638491,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6le79z8_328a87decc,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6cc63z8_2abedb4e10,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6rb61z8_5749b5fc52,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6s836z8_307e05a1ec,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s67198z8_6cc9ccccda,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5l765z8_48529c82ba,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5is14z8_0bccb9667c,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ec17z8_275a7f4ec8,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6fc85z8_26ab3fcf15,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w66548z8_3f19789133,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5qf97z8_3f2638d966,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5ko98z8_60beb73de1,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6gj66z8_251f80b3cb,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w50588z8_2876713067,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w53304z8_42262deb7d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w51115z8_274cd40a1d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s63809z8_05558532e5,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6h580z8_462c871528,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ks14z8_33047db000,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6kb27z8_9f28ab2201,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6fg96z8_2ea642e198,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom shows small white chest print,bora_ai_review_tur20261208
+lcw_s6fg96z8_2ea642e198,decoration,"[""none""]","[""graphic_other""]",front+model without visible hood/drawstrings -> hood=not_visible; zoom shows small white chest print,bora_ai_review_tur20261208
+lcw_s6fu40z8_1fcd0f5882,color,"{""priority"":1,""rgb"":[201,210,217]} coords={""type"":""point"",""point"":[52,53]}; {""priority"":2,""rgb"":[53,97,96]} coords={""type"":""point"",""point"":[52,61]}; {""priority"":3,""rgb"":[225,224,222]} coords={""type"":""point"",""point"":[52,51]}","{""priority"":1,""rgb"":[207,218,224]} coords={""type"":""point"",""point"":[36.0,55.0]}; {""priority"":2,""rgb"":[53,97,96]} coords={""type"":""point"",""point"":[52.0,61.0]}; {""priority"":3,""rgb"":[240,240,238]} coords={""type"":""point"",""point"":[45.0,26.0]}","fix RGB-CLOSE by sampling clean light-blue, dark-teal, and bright off-white collar",bora_ai_review_tur20261208
+lcw_s6cp27z8_36e8fbdf70,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ql89z8_2711f23609,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6y041z8_772b0081c4,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6oc39z8_6fde48ece2,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6cc06z8_3c7f241d78,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ha44z8_8c373ab181,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms V-neck (matches v-yaka),bora_ai_review_tur20261208
+lcw_s6ha44z8_8c373ab181,neckline_shape,round_crew,v,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms V-neck (matches v-yaka),bora_ai_review_tur20261208
+lcw_w6f083z8_9df87fc691,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms fine-gauge knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_w6f083z8_9df87fc691,garment_type,tshirt,sweater,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms fine-gauge knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_w6f083z8_9df87fc691,fabric_appearance,smooth,knitted,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms fine-gauge knit polo with ribbed hem/cuffs (triko),bora_ai_review_tur20261208
+lcw_s6ha53z8_44f5d77763,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6e256z8_1c5bd63d3e,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6cc68z8_012c744201,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6fe83z8_1501b4a3f2,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6qq13z8_15cb4cb6e6,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w63571z8_059deef49d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6s729z8_0ba0774840,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6a579z8_307c74bed2,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6je49z8_04f6475112,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5kr42z8_61223c382a,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7an72z8_3644f2b959,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6rf95z8_2ae306814f,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6gc63z8_288969b096,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6v250z8_59812bbe3d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5i983z8_77a76b73c0,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; move C1 off dark collar shadow onto sunlit light-blue fabric,bora_ai_review_tur20261208
+lcw_w5i983z8_77a76b73c0,color,"{""priority"":1,""rgb"":[130,144,171]} coords={""type"":""point"",""point"":[40,46]}","{""priority"":1,""rgb"":[189,205,231]} coords={""type"":""point"",""point"":[39.0,64.0]}",front+model without visible hood/drawstrings -> hood=not_visible; move C1 off dark collar shadow onto sunlit light-blue fabric,bora_ai_review_tur20261208
+lcw_w6cj04z8_1f354d2b74,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7y791z8_0bb9f86dea,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6e726z8_2a55813c86,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5j686z8_0ff47ccdac,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5in14z8_09d8f4314d,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7l548z8_1767859ba6,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ct63z8_34625a22bb,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6d284z8_53de40cded,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5r884z8_1fa0d29158,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7pr47z8_311d3ed2b5,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5bt23z8_0212dbbb68,color,"{""priority"":1,""rgb"":[248,247,253]} coords={""type"":""point"",""point"":[62,73]}","{""priority"":1,""rgb"":[215,214,220]} coords={""type"":""point"",""point"":[38.0,60.0]}",move C1 off near-white bright highlight onto clean white shirt fabric,bora_ai_review_tur20261208
+lcw_w6cv02z8_4ec93f4f58,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms vertical pink/white stripes,bora_ai_review_tur20261208
+lcw_w6cv02z8_4ec93f4f58,pattern,solid,striped,front+model without visible hood/drawstrings -> hood=not_visible; zoom confirms vertical pink/white stripes,bora_ai_review_tur20261208
+lcw_w5kk02z8_6bfb753a1b,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6hn65z8_6d0a5d57cd,color,"{""priority"":1,""rgb"":[18,31,63]} coords={""type"":""point"",""point"":[60,80]}","{""priority"":1,""rgb"":[41,53,93]} coords={""type"":""point"",""point"":[45.0,70.0]}",move C1 off deep shadow fold onto clean mid-navy fabric,bora_ai_review_tur20261208
+lcw_s7hc23z8_34dbd5434a,color,"{""priority"":1,""rgb"":[201,200,206]} coords={""type"":""point"",""point"":[53,53]}; {""priority"":2,""rgb"":[222,221,227]} coords={""type"":""point"",""point"":[54,53]}","{""priority"":1,""rgb"":[237,237,239]} coords={""type"":""point"",""point"":[50.0,60.0]}; {""priority"":2,""rgb"":[200,200,202]} coords={""type"":""point"",""point"":[50.0,62.0]}",move C1/C2 off frog button onto clean white and blue-grey stripes,bora_ai_review_tur20261208
+lcw_w6hj74z8_1c149ce410,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ft28z8_4b8f8f56f8,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6v056z8_2d23150999,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6fh64z8_07f06fa294,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6fr95z8_a97233ecea,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6c627z8_1277109753,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6jh44z8_15ba5c397b,image_view,unknown,front,zoom confirms close-up front flat_lay with front button placket and V-opening,bora_ai_review_tur20261208
+lcw_w6jh44z8_15ba5c397b,presentation,model,flat_lay,zoom confirms close-up front flat_lay with front button placket and V-opening,bora_ai_review_tur20261208
+lcw_w6jh44z8_15ba5c397b,neckline_shape,not_visible,v,zoom confirms close-up front flat_lay with front button placket and V-opening,bora_ai_review_tur20261208
+lcw_w6r719z8_1622138573,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6jk80z8_158cc016ad,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6kp94z8_1fe8e175af,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5ol82z8_59af93f646,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6r995z8_0771b480a7,hood,absent,not_visible,front+model without visible hood/drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6jb90z8_465b13aa76,sleeve_length,long,not_visible,close-up crop cuts off sleeves above hem/cuff,bora_ai_review_tur20261208
+lcw_w6r725z8_1500e41d49,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6em08z8_5434243639,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6cn73z8_11560222a9,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6jo34z8_4f0f02ee66,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5mg42z8_6f01ec7e91,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6y868z8_4036c9c8f4,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7qk82z8_1b6c2d7a10,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6io47z8_61932b4bec,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6hv56z8_485cc68f78,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5om00z8_042258c9eb,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6v955z8_394a2acb4e,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w62642z8_77c09b59d5,neckline_shape,v,other,Zoom inspection confirms top collar button is fastened (not open V-neckline),bora_ai_review_tur20261208
+lcw_s6k026z8_1913edf5d5,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ai33z8_10296018fc,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5ka83z8_07ce238924,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6aq95z8_0a13b48680,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6lq25z8_06240917a9,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5q778z8_1638a5e194,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6s434z8_1547c36379,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5ka51z8_3769c112c9,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5gv60z8_19cd0fc14e,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6ji28z8_a97fd4eb7a,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w63392z8_18100c58fc,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w66784z8_3ffdaa96d7,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5ej20z8_2ba738bd63,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6s782z8_03eef8ad52,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w53926z8_0ff66a9ae4,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s61850z8_126ef16169,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6p293z8_3e910cf6b3,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6le41z8_0de88f7114,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6q052z8_0fff2d5617,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5l723z8_4ae0ca5874,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s75630z8_1f2258e683,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6u987z8_3283869df0,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6ki58z8_be2327f652,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6g876z8_15eb2b8acd,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s7sd17z8_83c03af1d5,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s53519z8_0e57a6fa6d,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6q054z8_641d70e759,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6r846z8_059de3ccda,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w66798z8_10f7852d29,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w66797z8_2cdd11ee20,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5p535z8_38c56112cb,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5io64z8_0ff2a06559,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s5q339z8_0a7fdddcfd,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w6v351z8_24c0bbaf04,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6u182z8_4a2dd0b96e,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w5l928z8_06b8a68315,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6l786z8_46366e1c3b,hood,absent,not_visible,front+model upper garment with no visible hood/drawstrings; moved C1 slightly off center placket/button shadow onto clean striped shirt fabric,bora_ai_review_tur20261208
+lcw_s6l786z8_46366e1c3b,color,"{""priority"":1,""rgb"":[132,138,160]} coords={""type"":""point"",""point"":[50.0,45.0]}","{""priority"":1,""rgb"":[133,133,141]} coords={""type"":""point"",""point"":[46.0,52.0]}",front+model upper garment with no visible hood/drawstrings; moved C1 slightly off center placket/button shadow onto clean striped shirt fabric,bora_ai_review_tur20261208
+lcw_w5ei30z8_09cfa515c9,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6my50z8_2da7ec86f7,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_s6y882z8_18850c53fc,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+lcw_w66403z8_3ed2357604,hood,absent,not_visible,front+model upper garment with no visible hood or drawstrings -> hood=not_visible,bora_ai_review_tur20261208
+mango_17041166_6e6fa5f921,pleats,present,absent,"Zoom inspection shows elasticated/paperbag gathered waist with tied sash belt covering front closure (not tailored pleats, closure not visible)",bora_ai_review_tur20261208
+mango_17041166_6e6fa5f921,waist_closure,"[""button_zip""]",not_visible,"Zoom inspection shows elasticated/paperbag gathered waist with tied sash belt covering front closure (not tailored pleats, closure not visible)",bora_ai_review_tur20261208
+mango_87087162_c0b3b9c294,waist_closure,unknown,"[""button_zip""]",Zoom inspection shows structured waistband with front button/zip fly seam,bora_ai_review_tur20261208
+mango_17081154_73fd05f544,waist_closure,unknown,"[""button_zip""]",Zoom inspection shows structured waistband with front fly and tucked open pleats below waistband on both sides,bora_ai_review_tur20261208
+mango_17081154_73fd05f544,pleats,absent,present,Zoom inspection shows structured waistband with front fly and tucked open pleats below waistband on both sides,bora_ai_review_tur20261208
+mango_17021268_0fd9146b1d,waist_closure,unknown,"[""button_zip""]",Zoom inspection shows structured waistband with front fly and tucked open pleats below waistband on both sides,bora_ai_review_tur20261208
+mango_17021268_0fd9146b1d,pleats,absent,present,Zoom inspection shows structured waistband with front fly and tucked open pleats below waistband on both sides,bora_ai_review_tur20261208
+mango_37041472_6ba8de5597,waist_closure,unknown,not_visible,Zoom inspection shows top covers waist closure (not_visible) and asymmetric folded front pleat below waist,bora_ai_review_tur20261208
+mango_37041472_6ba8de5597,pleats,absent,present,Zoom inspection shows top covers waist closure (not_visible) and asymmetric folded front pleat below waist,bora_ai_review_tur20261208
+mango_37067808_16ba539351,pattern,solid,patterned_other,"Zoom inspection shows all-over small repeating white motif on dark indigo denim, not solid",bora_ai_review_tur20261208
+lcw_w6ku52z8_6c9fe1cb25,waist_closure,unknown,"[""pull_on""]",Zoom inspection shows elasticated pull-on waistband with no button/zip or drawstring,bora_ai_review_tur20261208
+lcw_w5bd21z8_1cb050f501,pleats,not_visible,absent,"Close-up front view clearly shows waistband top button, zip fly stitch, and flat front without pleats.",bora_ai_review_tur20261208
+lcw_w5bd21z8_1cb050f501,waist_closure,not_visible,"[""button_zip""]","Close-up front view clearly shows waistband top button, zip fly stitch, and flat front without pleats.",bora_ai_review_tur20261208
+lcw_w6n491z8_26b51f5a30,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ja06z8_1e50403e37,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6v944z8_2a75880465,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ea43z8_72eb289df9,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hh92z8_253e325e2e,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6j564z8_488a933568,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6bs56z8_2497ee8783,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6p443z8_441db8653c,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5my76z8_27a3ff9a97,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w67957z8_2415cb795d,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5mr62z8_23004f3eed,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w7i756z8_4fb3e75b61,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6k287z8_4f32d161e2,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w4la14z8_23510cc52f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ke76z8_27a0e96caf,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6t694z8_080f9c660f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5dd66z8_00b094be66,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ia26z8_2a85635c69,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5df36z8_0dbf3aefcd,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6jt12z8_0a7c122421,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6jc31z8_0d5a6afe6d,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6gj02z8_3c5b0b596f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5my93z8_52ac1f43bd,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6cm03z8_04007ddc38,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w7i758z8_3a77b5b5c4,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hv96z8_8007c6eb4c,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6k276z8_17785a66ff,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6fk56z8_8c69f7b2b7,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6b655z8_16bed72796,neckline_shape,round_crew,high_neck,Front+model turtleneck/folded-collar knit sweater (not crew/collarless) with no visible hood.,bora_ai_review_tur20261208
+lcw_w6b655z8_16bed72796,collar_shape,collarless,turtleneck,Front+model turtleneck/folded-collar knit sweater (not crew/collarless) with no visible hood.,bora_ai_review_tur20261208
+lcw_w6b655z8_16bed72796,hood,absent,not_visible,Front+model turtleneck/folded-collar knit sweater (not crew/collarless) with no visible hood.,bora_ai_review_tur20261208
+lcw_w6el73z8_01b1b4f679,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hr47z8_32f427a640,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6cv70z8_116a305521,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ji49z8_23d49951c6,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6h596z8_00dbedb687,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5ko76z8_093a36e048,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5oh07z8_20b3bc0f5a,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6iy47z8_1162c7c7b9,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6m757z8_2f9d2fbb76,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6cy06z8_75546c93fd,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6b635z8_2a9dd514b2,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5l478z8_53a37ded3e,exclusion_status,excluded (Ambiguous target: sleeveless black inner top and draped black outer knit both visible; cannot reliably identify which is the source sweater.),"needs_review (garment_type=sweater, sleeve_length=sleeveless, color=[21, 21, 23]@[48.0, 36.0])",Sibling gallery image lcw_w5l478z8_54ce2d0ba2 and source_snapshot confirm target is the worn sleeveless black crew-neck knit sweater (draped shawl/cardigan is separate).,bora_ai_review_tur20261208
+lcw_w6jg61z8_16feb415ef,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ks45z8_1d8ee35dd7,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6dt57z8_139d1d7caf,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6m680z8_0503684690,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6jf41z8_261db78507,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5kr57z8_014d647020,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_s6of45z8_2df84ee1a5,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6fg28z8_40e1a99b3b,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w5dc35z8_3bc0f9bb10,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ge50z8_36d21791a2,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6eg81z8_478effdfbc,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hr70z8_264fa8e698,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6le80z8_45b546d331,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y748z8_3c2d0a111f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y909z8_4ce742e12d,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hn63z8_02698ab22f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hk50z8_4f53f7a289,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6v284z8_00075b614b,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6gf15z8_27eb1177e8,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6eo78z8_147c0a8bd9,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y772z8_44e903d01c,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6kl42z8_0d1f84d06f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6q317z8_4d1c756d07,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6ct54z8_18ec5501ea,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6hm40z8_89ccd91ce2,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6kh57z8_2bfe1e8854,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w63600z8_0d622ee2cc,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_s75173z8_1504f06e33,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y315z8_39f12f2e5b,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6t097z8_02871aab47,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6cm32z8_6b42886845,color,"{""priority"":1,""rgb"":[211,199,183]} coords={""type"":""point"",""point"":[49,35]}","{""priority"":1,""rgb"":[211,199,183]} coords={""type"":""point"",""point"":[49.0,35.0]}; {""priority"":2,""rgb"":[70,58,42]} coords={""type"":""point"",""point"":[49.0,31.84]}",Striped sweatshirt had only 1 color; add C2 on the dark chest stripe while keeping C1 on cream.,bora_ai_review_tur20261208
+lcw_w63598z8_1699072453,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w7i397z8_2e117beb9d,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6s555z8_34405e87d8,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_s5m817z8_9272bd4e71,color,"{""priority"":1,""rgb"":[29,33,45]} coords={""type"":""point"",""point"":[49,52]}; {""priority"":2,""rgb"":[247,247,247]} coords={""type"":""point"",""point"":[43,20]}","{""priority"":1,""rgb"":[29,33,45]} coords={""type"":""point"",""point"":[49.0,52.0]}","Solid sweatshirt with decoration=none had near-white C2 [247,247,247] on contrast collar; keep single dominant navy C1.",bora_ai_review_tur20261208
+lcw_w6i859z8_9fe11b855e,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y404z8_2cca4ad429,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6lb29z8_84dc711d11,fabric_appearance,smooth,fleece_fuzzy,"Visibly brushed/fuzzy polar fleece texture (matches source scraped_fabric=fleece_fuzzy), not smooth.",bora_ai_review_tur20261208
+lcw_w6i856z8_0c9e09882e,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6jm35z8_4472295946,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6y368z8_0567590780,color,"{""priority"":1,""rgb"":[77,21,30]} coords={""type"":""point"",""point"":[48,50]}; {""priority"":2,""rgb"":[227,222,218]} coords={""type"":""point"",""point"":[48,83]}; {""priority"":3,""rgb"":[29,31,52]} coords={""type"":""point"",""point"":[10.677,98.242]}","{""priority"":1,""rgb"":[77,21,30]} coords={""type"":""point"",""point"":[48.0,50.0]}; {""priority"":2,""rgb"":[227,222,218]} coords={""type"":""point"",""point"":[48.0,83.0]}; {""priority"":3,""rgb"":[41,37,62]} coords={""type"":""point"",""point"":[82.0,96.5]}","Move C3 away from extreme bottom-left corner [10.677, 98.242] to cleaner interior navy panel [82.0, 96.5].",bora_ai_review_tur20261208
+lcw_w54598z8_08d178ae46,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6h487z8_048c65429f,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208
+lcw_w6e716z8_0df4094c9e,hood,absent,not_visible,Front+model upper garment with no visible hood or drawstrings; use not_visible instead of absent.,bora_ai_review_tur20261208

@@ -420901,9 +420901,8 @@
         }
       ],
       "round_id": "20261208",
-      "annotation_status": "excluded",
-      "direct_status": "rejected",
-      "exclusion_reason": "Ambiguous target: sleeveless black inner top and draped black outer knit both visible; cannot reliably identify which is the source sweater."
+      "annotation_status": "needs_review",
+      "direct_status": "needs_review"
     }
   },
   {

@@ -4,10 +4,10 @@
   "products": 2400,
   "photos": 2400,
   "selected_products": 2400,
-  "labeled_photos": 1800,
+  "labeled_photos": 2400,
   "excluded_photos": 0,
-  "pending_photos": 600,
-  "status": "pending_new600",
+  "pending_photos": 0,
+  "status": "needs_review",
   "class_counts": {
     "tshirt": 466,
     "shirt": 466,
@@ -21,30 +21,32 @@
     "men": 1200
   },
   "labeled_class_counts": {
-    "tshirt": 319,
-    "shirt": 318,
-    "trousers": 320,
+    "tshirt": 460,
+    "shirt": 464,
+    "trousers": 466,
     "sweatpants": 200,
-    "sweater": 319,
-    "sweatshirt": 320,
+    "sweater": 392,
+    "sweatshirt": 414,
     "unknown": 4
   },
   "models": [
     "gemini-4-neon-direct-visual",
-    "gemini-4-carbon-direct-visual"
+    "gemini-4-carbon-direct-visual",
+    "gemini-4-hydrogen-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
-  "current_labels_sha256": "bf1dd072d4a116f1d61652d0f41b8f429a025ed4460431597b3cd9fa6958ba13",
-  "task_sha256": "38d58866e27c4331db2b33b9e6fead956703cea3d79df7f94203455aecd3476a",
+  "current_labels_sha256": "21bae973a7afe427c0860f6a5c94e5151cd7d5e8d22bb8f10dc68912e60828ea",
+  "task_sha256": "628544c3730d5ef039d5333b9045b773abc51483dab5851a4afeb179a04e0793",
   "new_rows_start": 1800,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/bora/selection.csv",
   "notes": [
     "Shared root is authoritative; cumulative 2400 selections.",
-    "Previous 1800 selections and annotations are preserved. Rows1800:2400 are round20261208 and pending.",
-    "Current source quotas follow remaining inventory; no new sweatpants. New600 are300women/300men.",
-    "Retailer predictions are unreviewed seeds, not visual annotations."
+    "Previous 1800 selections and annotations are preserved. Rows 1800:2400 are round 20261208: 600 labeled, 0 excluded, 0 pending annotation.",
+    "Current source quotas follow remaining inventory; no new sweatpants. New 600 are 300 women / 300 men.",
+    "Source contexts and the immutable ai_labels_20261208.csv first-pass snapshot are preserved. No boxes or polygons were drawn; missing regions remain queued.",
+    "Round 20261208 Bora visual first pass completed; awaits Emir peer review."
   ],
   "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693",
   "current_round": "20261208",
@@ -68,5 +70,6 @@
     "trousers": 146,
     "sweater": 67,
     "sweatshirt": 95
-  }
+  },
+  "ai_labels_20261208_sha256": "a45fdda84a87d63a6876cc8d0d9cbb574bef526fd9a8229e0ab305e88677676e"
 }

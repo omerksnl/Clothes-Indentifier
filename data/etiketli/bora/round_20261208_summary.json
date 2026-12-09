@@ -1,0 +1,20 @@
+{
+  "round": "20261208",
+  "selected": 600,
+  "labeled": 600,
+  "excluded": 0,
+  "label_rows": 10271,
+  "all_images_viewed": true,
+  "pages": 30,
+  "original_zooms": 378,
+  "paid_api_calls": 0,
+  "model": "gemini-4-hydrogen-direct-visual",
+  "peer_review": "pending_emir",
+  "elapsed_per_photo_measured": false,
+  "geometry": "No boxes or polygons drawn; missing or uncertain regions remain queued. No generated templates.",
+  "color_qa_grids": 6,
+  "color_flag_sheets": 3,
+  "total_labeled": 6592,
+  "total_excluded": 8,
+  "total_pending": 600
+}

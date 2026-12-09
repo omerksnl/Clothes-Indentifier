@@ -2,24 +2,24 @@
   "schema_version": 1,
   "source_commit": "f040556e",
   "selected_products": 7200,
-  "labeled_photos": 5991,
-  "excluded_photos": 9,
-  "label_rows": 105192,
-  "status": "omer_20261208_annotated_buddies_pending",
+  "labeled_photos": 6592,
+  "excluded_photos": 8,
+  "label_rows": 115477,
+  "status": "omer_and_bora_20261208_done_emir_pending",
   "deliveries": {
     "omer": {
       "selected": 2400,
-      "labeled": 2393,
-      "excluded": 7,
+      "labeled": 2394,
+      "excluded": 6,
       "pending": 0,
-      "label_rows": 41330
+      "label_rows": 41344
     },
     "bora": {
       "selected": 2400,
-      "labeled": 1800,
+      "labeled": 2400,
       "excluded": 0,
-      "pending": 600,
-      "label_rows": 31350
+      "pending": 0,
+      "label_rows": 41621
     },
     "emir": {
       "selected": 2400,
@@ -29,16 +29,16 @@
       "label_rows": 32512
     }
   },
-  "labels_sha256": "4c7d17aee3c8e5617a44343b28865d4f83843cd9c18aff00cfd9c17f9de9b072",
+  "labels_sha256": "15aa033a5f786c3aa4c8a3045cbf5b5c2133ac4c7eeb11fe96f6c8ddb59943ba",
   "notes": [
-    "7200 distinct selected products; cumulative2400 perperson.",
-    "Current additions:600 perperson using existing stock, gender300/300; actual class quotas in personal/pending manifests.",
-    "5392 prior annotations and their completed AI review are preserved; Bora and Emir each have 600 source-seeded tasks pending annotation.",
+    "7200 distinct selected products; cumulative 2400 per person.",
+    "Current additions: 600 per person using existing stock, gender 300/300; actual class quotas in personal/pending manifests.",
+    "5392 prior annotations and completed AI reviews preserved; Bora reviewed Omer 20261208 (599 cross-reviewed + 1 unexcluded lcw_w5l478z8_53a37ded3e) and labeled Bora 20261208 (600 labeled, 0 excluded).",
     "Sweatpants inventory exhausted; sweater/sweatshirt stock used in this round. New collection planned after this round.",
-    "Omer new600 visually checked: 599 annotated, 1 excluded. Prior review fingerprints remain unchanged; new AI labels await Bora cross-review."
+    "Current totals: 6592 labeled, 8 excluded, 600 pending annotation. Bora 20261208 awaits Emir peer review; 5991 valid AI cross-review fingerprints."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
-  "pending_photos": 1200,
+  "pending_photos": 600,
   "initial_delivery_sha256": {
     "data/etiketli/omer/labels.csv": "49c07f1da877f9c2d9b112ac3632715ec2545efdb96894c448b3cd1f457f65f1",
     "data/etiketli/omer/selection.csv": "e7cb8c8d093befc67500741b4c79097d8eece836fd7c84ce627abbccce4ecbde",
@@ -57,14 +57,14 @@
     "data/etiketli/emir/manifest.json": "d5c798adc6c3bc342c6f987584d727b73b5ae4c32bcd790bf78b54a67c99619d"
   },
   "input_sha256": {
-    "data/etiketli/omer/labels.csv": "e555f87324f9c42f5699adced616829a0b57662cca9ae05c6cb4544f71dd0498",
+    "data/etiketli/omer/labels.csv": "6e94217caf066aa21f89937826e609f1084a39cb696d1d0aebf75d0906c94f4a",
     "data/etiketli/omer/selection.csv": "cbcd6e5750588757ea44e9d5f47e92de6cc852a90ccc012d78c4dd75a6527a0c",
-    "data/etiketli/omer/dataset_index.csv": "be17c6b6c89500ce4d457930f7284a90646a554aade394b13bfa4881d62d8125",
-    "data/etiketli/omer/manifest.json": "5299413dd9dbcbf273fbf0364b18f65b723909ca29eed309bae41a4585606c38",
-    "data/etiketli/bora/labels.csv": "bf1dd072d4a116f1d61652d0f41b8f429a025ed4460431597b3cd9fa6958ba13",
+    "data/etiketli/omer/dataset_index.csv": "cc8c018052e3d0fe5ceccc04b0396b100fc1d61793b1a6adb6731c723633fd18",
+    "data/etiketli/omer/manifest.json": "c92925b30b20e302cdd894588662a019a941583b3f138aecd210bff117d1228b",
+    "data/etiketli/bora/labels.csv": "21bae973a7afe427c0860f6a5c94e5151cd7d5e8d22bb8f10dc68912e60828ea",
     "data/etiketli/bora/selection.csv": "7ee822cc5efa3b7ae56f1a9db16b32e3741057b6ec483962a852ba476eb00dfc",
-    "data/etiketli/bora/dataset_index.csv": "56c4799e762516b6c1e699ebf9d96bbbec8f6ba39f4e95322e3aad6e03e67a98",
-    "data/etiketli/bora/manifest.json": "1663be1e851958f4f17a5dc6bf46ad4c9d5695477bb780d5db5455bac169689a",
+    "data/etiketli/bora/dataset_index.csv": "68b4b97f6cf0eba4ba8387facd1edc778ab011f357e8f98fb462758266f6b8fc",
+    "data/etiketli/bora/manifest.json": "e86e3b7409c799e97036054b50dda810ca3f59286b35eccfd1c73bbbad1c84c6",
     "data/etiketli/emir/labels.csv": "b2c37064e3a57b58cf27f9adfcc6cb3cb8668596ee075475895bf301823f3856",
     "data/etiketli/emir/selection.csv": "36aa74053a7a7dac05f4d299819037a43b86c8d3996c459e6bf59727037d7c3d",
     "data/etiketli/emir/dataset_index.csv": "e41ecfc0e29472573ff09020e0ef1f488e95dac75078226eeec3243d528beab6",
