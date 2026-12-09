@@ -1,0 +1,1271 @@
+{
+  "collected_on": "2026-12-09T14:07:32.875129+00:00",
+  "source": "defacto",
+  "status": "collected_unreviewed",
+  "products": 1872,
+  "photos": 7304,
+  "class_counts": {
+    "tshirt": 846,
+    "sweatpants": 97,
+    "sweater": 351,
+    "shirt": 338,
+    "sweatshirt": 240
+  },
+  "gender_counts": {
+    "women": 1315,
+    "men": 557
+  },
+  "candidate_models": 2096,
+  "selected_candidates": 1184,
+  "coverage": [
+    {
+      "gender": "women",
+      "requested_type": "sweatpants",
+      "url": "https://www.defacto.com.tr/kadin-esofman-alti",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 7,
+          "new_variants": 7
+        },
+        {
+          "page": 9,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatpants",
+      "url": "https://www.defacto.com.tr/erkek-esofman-alti",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 1,
+          "new_variants": 1
+        },
+        {
+          "page": 7,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweater",
+      "url": "https://www.defacto.com.tr/kadin-kazak",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 11,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 12,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 13,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 14,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 15,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 16,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 17,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 18,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 19,
+          "cards": 7,
+          "new_variants": 7
+        },
+        {
+          "page": 20,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweater",
+      "url": "https://www.defacto.com.tr/erkek-kazak",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 11,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 12,
+          "cards": 6,
+          "new_variants": 6
+        },
+        {
+          "page": 13,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweatshirt",
+      "url": "https://www.defacto.com.tr/kadin-sweatshirt",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 2,
+          "new_variants": 2
+        },
+        {
+          "page": 11,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatshirt",
+      "url": "https://www.defacto.com.tr/erkek-sweatshirt",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 22,
+          "new_variants": 22
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 20,
+          "new_variants": 20
+        },
+        {
+          "page": 11,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "tshirt",
+      "url": "https://www.defacto.com.tr/kadin-t-shirt",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 11,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 12,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 13,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 14,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 15,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 16,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 17,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 18,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 19,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 20,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 21,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 22,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 23,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 24,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 25,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 26,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 27,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 28,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 29,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 30,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 31,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 32,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 33,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 34,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 35,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 36,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 37,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 38,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 39,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 40,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 41,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 42,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 43,
+          "cards": 20,
+          "new_variants": 20
+        },
+        {
+          "page": 44,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "tshirt",
+      "url": "https://www.defacto.com.tr/erkek-t-shirt",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 23,
+          "new_variants": 23
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 11,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 12,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 13,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 14,
+          "cards": 13,
+          "new_variants": 13
+        },
+        {
+          "page": 15,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "shirt",
+      "url": "https://www.defacto.com.tr/kadin-gomlek",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 10,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 11,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 12,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 13,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 14,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 15,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 16,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 17,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 18,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 19,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 20,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 21,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 22,
+          "cards": 16,
+          "new_variants": 16
+        },
+        {
+          "page": 23,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "shirt",
+      "url": "https://www.defacto.com.tr/erkek-gomlek",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 23,
+          "new_variants": 23
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 22,
+          "new_variants": 22
+        },
+        {
+          "page": 7,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "trousers",
+      "url": "https://www.defacto.com.tr/kadin-pantolon",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 15,
+          "new_variants": 15
+        },
+        {
+          "page": 7,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "trousers",
+      "url": "https://www.defacto.com.tr/erkek-pantolon",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 23,
+          "new_variants": 23
+        },
+        {
+          "page": 2,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 3,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 4,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 5,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 6,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 7,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 8,
+          "cards": 24,
+          "new_variants": 24
+        },
+        {
+          "page": 9,
+          "cards": 7,
+          "new_variants": 7
+        },
+        {
+          "page": 10,
+          "cards": 0,
+          "new_variants": 0
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/B4844AX_26AU_BK81_06_01.jpg",
+      "product_id": "defacto_b4844ax",
+      "stage": "image",
+      "error": "404 Client Error: Not Found for url: https://dfcdn.defacto.com.tr/410/B4844AX_26AU_BK81_06_01.jpg"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/F2770AX_26SP_NV240_04_02.jpg",
+      "product_id": "defacto_f2770ax",
+      "stage": "image",
+      "error": "[WinError 5] Erişim engellendi: 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_f2770ax_eb24cf4b80.download.tmp' -> 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_f2770ax_eb24cf4b80.download'"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/G0714AX_26SP_ER105_08_01.jpg",
+      "product_id": "defacto_g0714ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/G5903AX_26SP_BE772_06_03.jpg",
+      "product_id": "defacto_g5903ax",
+      "stage": "image",
+      "error": "[WinError 5] Erişim engellendi: 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_g5903ax_9d50cd8b6e.download.tmp' -> 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_g5903ax_9d50cd8b6e.download'"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H3126AX_26SM_YL495_07_02.jpg",
+      "product_id": "defacto_h3126ax",
+      "stage": "image",
+      "error": "[WinError 5] Erişim engellendi: 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_h3126ax_3e0bf54730.download.tmp' -> 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_h3126ax_3e0bf54730.download'"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H7182AX_26AU_BK81_06_01.jpg",
+      "product_id": "defacto_h7182ax",
+      "stage": "image",
+      "error": "[WinError 5] Erişim engellendi: 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_h7182ax_06fb2bb7bf.download.tmp' -> 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\defacto\\\\defacto_h7182ax_06fb2bb7bf.download'"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H5530AX_26AU_BK81_05_01.jpg",
+      "product_id": "defacto_h5530ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H9866AX_26WN_BK81_07_02.jpg",
+      "product_id": "defacto_h9866ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H9869AX_26WN_BK81_07_02.jpg",
+      "product_id": "defacto_h9869ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0568AX_26WN_BK81_08_01.jpg",
+      "product_id": "defacto_i0568ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0571AX_26WN_BK81_07_01.jpg",
+      "product_id": "defacto_i0571ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0819AX_26WN_NV42_06_02.jpg",
+      "product_id": "defacto_i0819ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H7863AX_26WN_BE46_05_01.jpg",
+      "product_id": "defacto_h7863ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/H7863AX_26WN_BE46_07_01.jpg",
+      "product_id": "defacto_h7863ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0876AX_26WN_PR529_05_03.jpg",
+      "product_id": "defacto_i0876ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I1421AX_26WN_GN1079_07_01.jpg",
+      "product_id": "defacto_i1421ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2038AX_26WN_BN550_05_01.jpg",
+      "product_id": "defacto_i2038ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2418AX_26AU_NV241_06_01.jpg",
+      "product_id": "defacto_i2418ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0878AX_26WN_NV42_05_02.jpg",
+      "product_id": "defacto_i0878ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0878AX_26WN_NV42_07_01.jpg",
+      "product_id": "defacto_i0878ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0874AX_26WN_ER105_06_01.jpg",
+      "product_id": "defacto_i0874ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0874AX_26WN_ER105_07_01.jpg",
+      "product_id": "defacto_i0874ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2039AX_26WN_KH538_07_01.jpg",
+      "product_id": "defacto_i2039ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2960AX_26AU_BG759_05_01.jpg",
+      "product_id": "defacto_i2960ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2037AX_26WN_BN304_05_01.jpg",
+      "product_id": "defacto_i2037ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0579AX_26WN_BK81_06_01.jpg",
+      "product_id": "defacto_i0579ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I0579AX_26WN_BK81_07_01.jpg",
+      "product_id": "defacto_i0579ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2734AX_26WN_BK81_06_01.jpg",
+      "product_id": "defacto_i2734ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2628AX_26WN_BK81_05_01.jpg",
+      "product_id": "defacto_i2628ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2056AX_26WN_NV143_06_02.jpg",
+      "product_id": "defacto_i2056ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I2056AX_26WN_NV143_08_01.jpg",
+      "product_id": "defacto_i2056ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/I3337AX_26WN_BK81_05_01.jpg",
+      "product_id": "defacto_i3337ax",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='dfcdn.defacto.com.tr', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://dfcdn.defacto.com.tr/7/B4844AX_26AU_BK81_06_01.jpg",
+      "product_id": "defacto_b4844ax",
+      "stage": "image",
+      "error": "404 Client Error: Not Found for url: https://dfcdn.defacto.com.tr/410/B4844AX_26AU_BK81_06_01.jpg"
+    }
+  ],
+  "detail_policy": "Listing-derived attributes; selected-colour full gallery for Koton/DeFacto, public product schema for Loft. Material composition remains unknown.",
+  "deduplication": "One selected colour per base model; unique bytes within each product; shared frames retained for split grouping.",
+  "max_images": 4,
+  "max_images_per_model": 4,
+  "blocked_hosts": [
+    "www.loft.com.tr"
+  ],
+  "gallery_refresh_processed": 1872,
+  "photo_selection_policy": "First view plus gallery-tail alternatives. Model/flat-lay preference; no automatic presentation labels or guaranteed pair.",
+  "global_raw_product_cap": 17000,
+  "initial_raw_product_count": 9649,
+  "historical_failures_retained": true,
+  "validation": {
+    "checked_at": "2026-12-09T14:13:36.125047+00:00",
+    "passed": true,
+    "products": 1872,
+    "photos": 7304,
+    "verified_images": 7304,
+    "pending_images": 0,
+    "active_image_bytes": 182001518,
+    "max_photos_per_product": 4,
+    "products_without_photos": 0,
+    "composition_known": 0,
+    "detail_verified": 0,
+    "counts": {
+      "tshirt": 846,
+      "sweatpants": 97,
+      "sweater": 351,
+      "shirt": 338,
+      "sweatshirt": 240
+    },
+    "all_catalogues_complete": false,
+    "duplicate_product_photo_bytes": 0,
+    "unique_image_hashes": 7302,
+    "shared_image_groups": 2,
+    "shared_frame_type_groups": 1,
+    "identical_gallery_group_count": 0,
+    "cross_product_duplicate_groups": [
+      [
+        {
+          "photo_id": "defacto_h1453ax_400a9fd8df",
+          "product_id": "defacto_h1453ax"
+        },
+        {
+          "photo_id": "defacto_h6515ax_719aee49d1",
+          "product_id": "defacto_h6515ax"
+        }
+      ],
+      [
+        {
+          "photo_id": "defacto_j1215ax_122c129da5",
+          "product_id": "defacto_j1215ax"
+        },
+        {
+          "photo_id": "defacto_j1648ax_33c0d6bb22",
+          "product_id": "defacto_j1648ax"
+        }
+      ]
+    ],
+    "identical_gallery_groups": [],
+    "shared_frames_different_garment_types": [
+      [
+        {
+          "photo_id": "defacto_j1215ax_122c129da5",
+          "product_id": "defacto_j1215ax"
+        },
+        {
+          "photo_id": "defacto_j1648ax_33c0d6bb22",
+          "product_id": "defacto_j1648ax"
+        }
+      ]
+    ],
+    "issues": [],
+    "issue_count": 0,
+    "table_hashes": {
+      "scraped_products.csv": "f4f0c4bdafd9ead4e6e91cf35cbb5f503e19545159f3dec857c95c970b3eee87",
+      "photos.csv": "1e348e920e687d9e9c41edb6768368744ac97448956bbf1b885309da927478ce",
+      "source_metadata.json": "19690a3030ffa3a0cfa21ade8e7fe36ed6999cd48cbffa744d12f71eb39ffb7e"
+    }
+  }
+}

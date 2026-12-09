@@ -65,6 +65,25 @@ Desktop.ini
 !/data/raw/images/lcw/
 /data/raw/images/lcw/*
 !/data/raw/images/lcw/*.jpg
+# Supplemental retailer collections.
+!/data/raw/koton/photos.csv
+!/data/raw/koton/source_metadata.json
+!/data/raw/koton/collection_report.json
+!/data/raw/defacto/photos.csv
+!/data/raw/defacto/source_metadata.json
+!/data/raw/defacto/collection_report.json
+!/data/raw/loft/photos.csv
+!/data/raw/loft/source_metadata.json
+!/data/raw/loft/collection_report.json
+!/data/raw/images/koton/
+/data/raw/images/koton/*
+!/data/raw/images/koton/*.jpg
+!/data/raw/images/defacto/
+/data/raw/images/defacto/*
+!/data/raw/images/defacto/*.jpg
+!/data/raw/images/loft/
+/data/raw/images/loft/*
+!/data/raw/images/loft/*.jpg
 /data/interim/*
 !/data/interim/.gitkeep
 /data/annotations/*

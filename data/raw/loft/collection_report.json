@@ -1,0 +1,3376 @@
+{
+  "collected_on": "2026-12-09T14:07:33.009073+00:00",
+  "source": "loft",
+  "status": "collected_unreviewed",
+  "products": 729,
+  "photos": 2861,
+  "class_counts": {
+    "sweatshirt": 377,
+    "tshirt": 207,
+    "sweatpants": 51,
+    "sweater": 94
+  },
+  "gender_counts": {
+    "women": 389,
+    "men": 340
+  },
+  "candidate_models": 769,
+  "selected_candidates": 586,
+  "coverage": [
+    {
+      "gender": "women",
+      "requested_type": "sweatpants",
+      "url": "https://www.loft.com.tr/c/kadin-esofman-alti-82",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 16,
+          "new_variants": 16
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweatpants",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-esofman-alti-638",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 43,
+          "new_variants": 43
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatpants",
+      "url": "https://www.loft.com.tr/c/erkek-esofman-alti-677",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 15,
+          "new_variants": 15
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatpants",
+      "url": "https://www.loft.com.tr/c/outlet-erkek-esofman-alti-565",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 6,
+          "new_variants": 6
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweater",
+      "url": "https://www.loft.com.tr/c/kadin-kazak-136",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 47,
+          "new_variants": 47
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweater",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-kazak-700",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 21,
+          "new_variants": 21
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweater",
+      "url": "https://www.loft.com.tr/c/erkek-kazak-675",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 10,
+          "new_variants": 10
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweater",
+      "url": "https://www.loft.com.tr/c/outlet-erkek-kazak-568",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 36,
+          "new_variants": 36
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweatshirt",
+      "url": "https://www.loft.com.tr/c/kadin-sweatshirt-59",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 4,
+          "cards": 38,
+          "new_variants": 38
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweatshirt",
+      "url": "https://www.loft.com.tr/c/kadin-sweatshirt-976",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 21,
+          "new_variants": 21
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "sweatshirt",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-sweatshirt-630",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 17,
+          "new_variants": 17
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatshirt",
+      "url": "https://www.loft.com.tr/c/erkek-sweatshirt-25",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 4,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 5,
+          "cards": 44,
+          "new_variants": 44
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "sweatshirt",
+      "url": "https://www.loft.com.tr/c/outlet-erkek-sweatshirt-574",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 4,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 5,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 6,
+          "cards": 13,
+          "new_variants": 13
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "tshirt",
+      "url": "https://www.loft.com.tr/c/kadin-tisort-682",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 14,
+          "new_variants": 14
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "tshirt",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-tisort-632",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 4,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 5,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 6,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 7,
+          "cards": 48,
+          "new_variants": 48
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "tshirt",
+      "url": "https://www.loft.com.tr/c/erkek-tisort-378",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 2,
+          "cards": 48,
+          "new_variants": 48
+        },
+        {
+          "page": 3,
+          "cards": 14,
+          "new_variants": 14
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "shirt",
+      "url": "https://www.loft.com.tr/c/kadin-gomlek-666",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 11,
+          "new_variants": 11
+        }
+      ]
+    },
+    {
+      "gender": "women",
+      "requested_type": "shirt",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-gomlek-631",
+      "pages": [
+        {
+          "page": 1,
+          "cards": 48,
+          "new_variants": 48
+        }
+      ]
+    },
+    {
+      "gender": "men",
+      "requested_type": "shirt",
+      "url": "https://www.loft.com.tr/c/erkek-gomlek-392",
+      "pages": []
+    },
+    {
+      "gender": "men",
+      "requested_type": "shirt",
+      "url": "https://www.loft.com.tr/c/outlet-erkek-gomlek-566",
+      "pages": []
+    },
+    {
+      "gender": "women",
+      "requested_type": "trousers",
+      "url": "https://www.loft.com.tr/c/kadin-pantolon-651",
+      "pages": []
+    },
+    {
+      "gender": "women",
+      "requested_type": "trousers",
+      "url": "https://www.loft.com.tr/c/outlet-kadin-pantolon-629",
+      "pages": []
+    },
+    {
+      "gender": "men",
+      "requested_type": "trousers",
+      "url": "https://www.loft.com.tr/c/erkek-pantolon-649",
+      "pages": []
+    },
+    {
+      "gender": "men",
+      "requested_type": "trousers",
+      "url": "https://www.loft.com.tr/c/outlet-erkek-pantolon-570",
+      "pages": []
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14091",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185910033636"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-4320",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185932857552"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-852",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185941607795"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-5823",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185949733036"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-185",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185943170313"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4256",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185963645743"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-1281",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185967864794"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-14020",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185972708584"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11687",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185977864886"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-1117",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324185978958839"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14359",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-12004",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4361",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12155",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12385",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-12823",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-11678",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-12407",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-817",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-11658",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4566",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11744",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14243",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-1908",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-5432",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10858",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11758",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11681",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-14023",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14644",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-11853",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14490",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-11707",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-12269",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10867",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11752",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11686",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-7291",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10859",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14264",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14269",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14462",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14111",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11659",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14497",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14238",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-5986",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-14466",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14455",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-3629",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-375",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-7545",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-364",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-5391",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-15098",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-7287",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14498",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14643",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14096",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14351",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-7546",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-14022",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14228",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-1125",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14374",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-2032",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10869",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-9377",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11697",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-13017",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10871",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-2884",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12157",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14090",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14456",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-159",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-2470",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-11701",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-1904",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14779",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-12840",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-226",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-7550",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-120",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-80",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-2885",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-1949",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-3273",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4255",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-5582",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-5963",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10865",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-2248",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12073",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-363",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-12163",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-14136",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-ukol-16374",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-ukol-15589",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-14007",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-12320",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15908",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-kadin-tshirt-kkol-164",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13571",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-13462",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15907",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13572",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-ukol-12483",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-671",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-1928",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-3621",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-5386",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6668",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/box-fit-kadin-tshirt-kkol-11961",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-847",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-178",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-6492",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-12749",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-675",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13051",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-6675",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-6687",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6654",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6735",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12895",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13070",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-tshirt-kkol-13064",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-13057",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-13040",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13039",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12731",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12819",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-ukol-15750",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-13071",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13076",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-15658",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13081",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-13108",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-2113",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-ukol-15751",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-11580",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6714",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12820",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-5730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-14697",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-6592",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-ukol-2433",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14522",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-ukol-842",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/box-fit-kadin-tshirt-kkol-13069",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-4594",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14655",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-14484",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-15659",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-14145",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6664",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6734",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-13056",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-12259",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14681",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13038",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6659",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13037",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13048",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-tshirt-kkol-6709",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-kkol-14673",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14524",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6679",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14519",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6723",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6436",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-3149",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12855",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13031",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-13106",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12960",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6702",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-14444",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6662",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13060",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14829",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-6672",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-12321",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13035",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-12701",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13080",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-long-crop-kadin-tshirt-kkol-13079",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14503",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-708",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-sweatshirt-656",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-578",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-5018",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-3219",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-3672",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6680",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-kadin-tshirt-kkol-6682",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-2080",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13102",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-288",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-6725",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12930",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-15686",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12853",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-2432",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-4796",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-11577",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6435",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6705",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15655",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6653",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6449",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6692",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-11585",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-11582",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-12736",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13001",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-2091",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-700",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13094",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-3398",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-11643",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6717",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6716",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15723",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-12792",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13054",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-15628",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-15673",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6669",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-1927",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-4534",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-12834",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12838",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-12709",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13103",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6683",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-ukol-12837",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13042",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13050",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-5727",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15936",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-16481",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12241",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14389",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16489",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-12669",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16491",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16490",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14387",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12221",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15150",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15959",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-13206",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14388",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-16317",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15161",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14392",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16322",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12272",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12394",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12396",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15153",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-14920",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15156",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15159",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-15530",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15558",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15579",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15564",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15350",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-erkek-tshirt-kkol-15130",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15137",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-15420",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-erkek-tshirt-kkol-14915",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15394",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-14982",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-gomlek-ukol-14450",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-15970",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-gomlek-ukol-14431",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-ukol-12189",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-13616",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-kadin-gomlek-ukol-12431",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-gomlek-ukol-13645",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-ukol-12198",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-long-crop-kadin-gomlek-ukol-12433",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-gomlek-ukol-7391",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-12190",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-13247",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-kkol-7023",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-gomlek-kkol-13244",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-gomlek-ukol-7383",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-7040",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-12426",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-7041",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-kkol-7032",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-kadin-gomlek-631?pagenumber=2",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/erkek-gomlek-392",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-erkek-gomlek-566",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/kadin-pantolon-651",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-kadin-pantolon-629",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/erkek-pantolon-649",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-erkek-pantolon-570",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/38363.mp4?v=1731571297",
+      "product_id": "loft_lf2033680",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000021C9551BF10>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32571.mp4?v=1731664812",
+      "product_id": "loft_lf2033120",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000021C9327E200>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32591.mp4?v=1731668439",
+      "product_id": "loft_lf2033895",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000021C97BEB8D0>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32630.mp4?v=1731667033",
+      "product_id": "loft_lf2033521",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000021C97BEB5B0>"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14091",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199130443954"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-4320",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199135912910"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-185",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199144194405"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-1281",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199155132185"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14359",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199168726150"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12155",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199181382565"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12385",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199184508098"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-12407",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199194982260"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4566",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199200920501"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-1908",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199208732388"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-5432",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199210508392"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10858",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199213789512"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11681",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199219883426"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-14023",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199223321332"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-sweatshirt-11853",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199228477345"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-11707",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199234571078"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-12269",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199237540011"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11686",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199246602681"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10859",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199253022847"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14264",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199255679199"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14462",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199261935644"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14111",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199265060645"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14238",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199286479348"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14455",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199289760591"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-3629",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199292270472"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-364",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199299301594"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-5391",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199301489163"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14643",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199313833312"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14351",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199319946752"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10869",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199347292309"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-11697",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199359167545"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12157",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199363699203"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-14090",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199365730526"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-159",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199371668081"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-erkek-sweatshirt-14779",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199384480706"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-erkek-sweatshirt-12840",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199386980658"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-erkek-sweatshirt-7550",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199392918379"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-3273",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199408074975"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-4255",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199411200209"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-5963",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199424876841"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-10865",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199427846011"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-2248",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199430658431"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-sweatshirt-12073",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199433939673"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-14136",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199453796945"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-14007",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199460203168"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13571",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199478797465"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15907",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199484783319"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-ukol-12483",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199486189499"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-671",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199489295932"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-1928",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199493202112"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-3621",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199495233380"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-5386",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199498670746"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6668",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199502733510"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/box-fit-kadin-tshirt-kkol-11961",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199505389866"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-847",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199508358622"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-178",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199511327338"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-6492",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199514296441"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-12749",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199517733743"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-675",
+      "stage": "detail",
+      "error": "500 Server Error: Internal Server Error for url: https://www.loft.com.tr/Static/ErrorPage.aspx?err=639324199520546269"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13051",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-6675",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-6687",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6654",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6735",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12895",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13070",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-tshirt-kkol-13064",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-13057",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-13040",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13039",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12731",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12819",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-ukol-15750",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-13071",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13076",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-15658",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13081",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-13108",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-2113",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-ukol-15751",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-11580",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6714",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12820",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-5730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-14697",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-6592",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-ukol-2433",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14522",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-ukol-842",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/box-fit-kadin-tshirt-kkol-13069",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-4594",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14655",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-14484",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-15659",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-14145",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6664",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6734",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-13056",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-12259",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14681",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13038",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6659",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13037",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13048",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-tshirt-kkol-6709",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-crop-fit-kadin-tshirt-kkol-14673",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14524",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6679",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-ukol-14519",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6723",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6436",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-3149",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12855",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13031",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-13106",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12960",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6702",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-14444",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6662",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13060",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14829",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-6672",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-12321",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13035",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-12701",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-13080",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-long-crop-kadin-tshirt-kkol-13079",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-14503",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-708",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-sweatshirt-656",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-578",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-5018",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-3219",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-3672",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6680",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-kadin-tshirt-kkol-6682",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-2080",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13102",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-ukol-288",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-tshirt-kkol-6725",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12930",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-15686",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12853",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-2432",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-4796",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-11577",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6435",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6705",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15655",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6653",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-730",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6449",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6692",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-11585",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-11582",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-tshirt-kkol-12736",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13001",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-2091",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/slim-fit-kadin-tshirt-kkol-700",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-13094",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-tshirt-kkol-3398",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-11643",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-6717",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6716",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-kadin-tshirt-kkol-15723",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-12792",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13054",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-15628",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-15673",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6669",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-1927",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-4534",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/fitted-kadin-tshirt-kkol-12834",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-12838",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-tshirt-kkol-12709",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13103",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-6683",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-ukol-12837",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13042",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-tshirt-kkol-13050",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-crop-kadin-tshirt-kkol-5727",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15936",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-16481",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12241",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14389",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16489",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-12669",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16491",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16490",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14387",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12221",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15150",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15959",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-13206",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14388",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-16317",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15161",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-14392",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-ukol-16322",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12272",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12394",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-12396",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15153",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-14920",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15156",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15159",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-15530",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15558",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15579",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15564",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15350",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-erkek-tshirt-kkol-15130",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15137",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-erkek-tshirt-kkol-15420",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/boxy-fit-erkek-tshirt-kkol-14915",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-15394",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-erkek-tshirt-kkol-14982",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/long-crop-kadin-gomlek-ukol-14450",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-15970",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-gomlek-ukol-14431",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-ukol-12189",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-13616",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-fit-kadin-gomlek-ukol-12431",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/crop-kadin-gomlek-ukol-13645",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-ukol-12198",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-long-crop-kadin-gomlek-ukol-12433",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-gomlek-ukol-7391",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-12190",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-13247",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-kkol-7023",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/oversize-kadin-gomlek-kkol-13244",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/relax-fit-kadin-gomlek-ukol-7383",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-7040",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-ukol-12426",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/regular-fit-kadin-gomlek-kkol-7041",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/p/loose-fit-kadin-gomlek-kkol-7032",
+      "stage": "detail",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-kadin-gomlek-631?pagenumber=2",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/erkek-gomlek-392",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-erkek-gomlek-566",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/kadin-pantolon-651",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-kadin-pantolon-629",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/erkek-pantolon-649",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://www.loft.com.tr/c/outlet-erkek-pantolon-570",
+      "stage": "catalogue",
+      "error": "Host stopped after denial, rate limit or repeated server errors: www.loft.com.tr"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32565.mp4?v=1731664621",
+      "product_id": "loft_lf2033105",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732997560>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32603.mp4?v=1731668160",
+      "product_id": "loft_lf2033859",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732994220>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32598.mp4?v=1731668128",
+      "product_id": "loft_lf2033852",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732997DD0>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32631.mp4?v=1731668842",
+      "product_id": "loft_lf2034046",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019729F81080>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32633.mp4?v=1731668907",
+      "product_id": "loft_lf2034049",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD4180>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32629.mp4?v=1731669519",
+      "product_id": "loft_lf2034228",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD5350>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32233.mp4?v=1731671353",
+      "product_id": "loft_lf2034910",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD4040>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/31895.mp4?v=1717262430",
+      "product_id": "loft_lf2035549",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019729F12D40>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32523.mp4?v=1731672954",
+      "product_id": "loft_lf2035377",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019729F10B80>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/31842.mp4?v=1731673148",
+      "product_id": "loft_lf2035405",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019729F11710>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32608.mp4?v=1731669404",
+      "product_id": "loft_lf2034195",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD5C10>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32600.mp4?v=1731669335",
+      "product_id": "loft_lf2034192",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD4F40>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32635.mp4?v=1731668934",
+      "product_id": "loft_lf2034078",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019735AD4D60>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/46691.mp4?v=1744791972",
+      "product_id": "loft_lf2040172",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019729F12700>"
+    },
+    {
+      "url": "https://img-loft-tr.mncdn.com/Assets/LoftBranch/Originals/52502_0.jpeg?v=1772707883",
+      "product_id": "loft_lf2041117",
+      "stage": "image",
+      "error": "[WinError 5] Erişim engellendi: 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\loft\\\\loft_lf2041117_a81d93f901.download.tmp' -> 'C:\\\\Users\\\\EXCALIBUR\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\CS466 - CS 423\\\\CS423\\\\project\\\\data\\\\raw\\\\images\\\\loft\\\\loft_lf2041117_a81d93f901.download'"
+    },
+    {
+      "url": "https://img-loft-tr.mncdn.com/Assets/LoftBranch/Originals/47547_0.jpeg?v=1786007146",
+      "product_id": "loft_lf2041184",
+      "stage": "image",
+      "error": "HTTPSConnectionPool(host='img-loft-tr.mncdn.com', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32261.mp4?v=1731671654",
+      "product_id": "loft_lf2035119",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732E2F4C0>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32262.mp4?v=1731671674",
+      "product_id": "loft_lf2035126",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732E2CF90>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32563.mp4?v=1731676493",
+      "product_id": "loft_lf2036294",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732E2EC50>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/32648.mp4?v=1717699961",
+      "product_id": "loft_lf2036538",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x000001972AC071F0>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/46721.mp4?v=1744797175",
+      "product_id": "loft_lf2037621",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x000001972AC05DF0>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/31951.mp4?v=1717356863",
+      "product_id": "loft_lf2035670",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x0000019732E2C220>"
+    },
+    {
+      "url": "https://vid-loft-tr.mncdn.com/44046.mp4?v=1744792504",
+      "product_id": "loft_lf2039225",
+      "stage": "image",
+      "error": "cannot identify image file <_io.BytesIO object at 0x000001972B66F9C0>"
+    }
+  ],
+  "detail_policy": "Listing-derived attributes; selected-colour full gallery for Koton/DeFacto, public product schema for Loft. Material composition remains unknown.",
+  "deduplication": "One selected colour per base model; unique bytes within each product; shared frames retained for split grouping.",
+  "max_images": 4,
+  "max_images_per_model": 4,
+  "blocked_hosts": [
+    "www.loft.com.tr"
+  ],
+  "cap_fill_added": 4,
+  "global_raw_product_cap": 17000,
+  "initial_raw_product_count": 9649,
+  "historical_failures_retained": true,
+  "photo_selection_policy": "First view plus gallery-tail alternatives. Model/flat-lay preference; no automatic presentation labels or guaranteed pair.",
+  "validation": {
+    "checked_at": "2026-12-09T14:13:21.467508+00:00",
+    "passed": true,
+    "products": 729,
+    "photos": 2861,
+    "verified_images": 2861,
+    "pending_images": 0,
+    "active_image_bytes": 70117478,
+    "max_photos_per_product": 4,
+    "products_without_photos": 0,
+    "composition_known": 0,
+    "detail_verified": 0,
+    "counts": {
+      "sweatshirt": 377,
+      "tshirt": 207,
+      "sweatpants": 51,
+      "sweater": 94
+    },
+    "all_catalogues_complete": false,
+    "duplicate_product_photo_bytes": 0,
+    "unique_image_hashes": 2859,
+    "shared_image_groups": 2,
+    "shared_frame_type_groups": 1,
+    "identical_gallery_group_count": 0,
+    "cross_product_duplicate_groups": [
+      [
+        {
+          "photo_id": "loft_lf2042206_78d49b7653",
+          "product_id": "loft_lf2042206"
+        },
+        {
+          "photo_id": "loft_lf2042987_8f2999db05",
+          "product_id": "loft_lf2042987"
+        }
+      ],
+      [
+        {
+          "photo_id": "loft_lf2042270_0f4b354f49",
+          "product_id": "loft_lf2042270"
+        },
+        {
+          "photo_id": "loft_lf2042618_8c4b868e5f",
+          "product_id": "loft_lf2042618"
+        }
+      ]
+    ],
+    "identical_gallery_groups": [],
+    "shared_frames_different_garment_types": [
+      [
+        {
+          "photo_id": "loft_lf2042270_0f4b354f49",
+          "product_id": "loft_lf2042270"
+        },
+        {
+          "photo_id": "loft_lf2042618_8c4b868e5f",
+          "product_id": "loft_lf2042618"
+        }
+      ]
+    ],
+    "issues": [],
+    "issue_count": 0,
+    "table_hashes": {
+      "scraped_products.csv": "2354d2caf1debdb9e2bb457f5c530fce9d1247d30dcb4f90554203bcb036bf28",
+      "photos.csv": "68eefbfb81553296fb0593da886363f09a76ec61152b1e8fd4e4a3b1464426d8",
+      "source_metadata.json": "f56811b762f32d6357c6c2c3b3a7fa89da9524565d92c524416c32c541564202"
+    }
+  }
+}

@@ -114,7 +114,8 @@ def validate_collection(root=ROOT, brand='lcw'):
                       composition_known=sum(r['material_composition']!='unknown' for r in products),
                       detail_verified=sum(bool(r.get('detail_verified')) for r in metadata.values()),
                       counts=dict(Counter(r['scraped_type'] for r in products)),
-                      all_catalogues_complete=all(r.get('coverage_complete',False) for r in report['categories']),
+                      all_catalogues_complete=bool(report.get('categories',report.get('coverage'))) and all(
+                          r.get('coverage_complete',False) for r in report.get('categories',report.get('coverage',[]))),
                       duplicate_product_photo_bytes=within_product,
                       unique_image_hashes=len(by_hash),shared_image_groups=len(duplicate_groups),
                       shared_frame_type_groups=len(target_groups),identical_gallery_group_count=len(identical_galleries),
@@ -130,7 +131,7 @@ def validate_collection(root=ROOT, brand='lcw'):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--brand',choices=['lcw','mango'],default='lcw')
+    parser.add_argument('--brand',choices=['lcw','mango','koton','defacto','loft'],default='lcw')
     args=parser.parse_args()
     result=validate_collection(brand=args.brand)
     hidden=['cross_product_duplicate_groups','table_hashes','identical_gallery_groups','shared_frames_different_garment_types']
