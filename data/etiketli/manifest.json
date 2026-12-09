@@ -2,10 +2,10 @@
   "schema_version": 1,
   "source_commit": "f040556e",
   "selected_products": 9000,
-  "labeled_photos": 7789,
-  "excluded_photos": 11,
-  "label_rows": 136191,
-  "status": "omer_20261209_annotated_buddies_pending",
+  "labeled_photos": 8388,
+  "excluded_photos": 12,
+  "label_rows": 146989,
+  "status": "omer_and_bora_20261209_done_emir_pending",
   "deliveries": {
     "omer": {
       "selected": 3000,
@@ -16,10 +16,10 @@
     },
     "bora": {
       "selected": 3000,
-      "labeled": 2400,
-      "excluded": 0,
-      "pending": 600,
-      "label_rows": 41621
+      "labeled": 2999,
+      "excluded": 1,
+      "pending": 0,
+      "label_rows": 52419
     },
     "emir": {
       "selected": 3000,
@@ -29,14 +29,14 @@
       "label_rows": 42856
     }
   },
-  "labels_sha256": "3cd7b31252514fc65a29b0bb07b1bb49d9122a0a55f9aa63bfa3c9837e51f663",
+  "labels_sha256": "519a7c17ba13b228cfa837858b4242d4a789e051cf7302410bc09457d8730387",
   "notes": [
-    "9000 selections;7789 labeled,11excluded,1200 pending labeling.",
-    "7192 prior labeled photos have valid AI cross-review fingerprints; new597 Omer annotations await Bora.",
-    "Bora and Emir each have600 round20261209 pending tasks. No human verification claim."
+    "9000 selections; 8388 labeled, 12 excluded, 600 pending labeling (Emir 20261209).",
+    "7789 prior labeled photos have valid AI cross-review fingerprints (including Omer 20261209 597 reviewed by Bora).",
+    "Bora 20261209 (599 labeled, 1 excluded) awaits Emir peer review. No human verification claim."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
-  "pending_photos": 1200,
+  "pending_photos": 600,
   "initial_delivery_sha256": {
     "data/etiketli/omer/labels.csv": "49c07f1da877f9c2d9b112ac3632715ec2545efdb96894c448b3cd1f457f65f1",
     "data/etiketli/omer/selection.csv": "e7cb8c8d093befc67500741b4c79097d8eece836fd7c84ce627abbccce4ecbde",
@@ -55,14 +55,14 @@
     "data/etiketli/emir/manifest.json": "d5c798adc6c3bc342c6f987584d727b73b5ae4c32bcd790bf78b54a67c99619d"
   },
   "input_sha256": {
-    "data/etiketli/omer/labels.csv": "f1eccd2e01ede91d16310be1ee0dc8208d09ab3dd415551b2e36b7fb22a44909",
+    "data/etiketli/omer/labels.csv": "32d456980755b252402401fc18817ca37bac1098d6ed3ac66b5e31090d926184",
     "data/etiketli/omer/selection.csv": "ed80edca4dfe017c57a1b793501c36b86a5c13ba7779ea386e02a231f6abfb8b",
     "data/etiketli/omer/dataset_index.csv": "3ad07a0beefe446dbcb4408ddb52f3fab219a6853e96275c6b90b58a8ae0307f",
-    "data/etiketli/omer/manifest.json": "e2c188287225e3b7611f21c8779ca9daf71986c7420e1bb7c7c629db7ba9f068",
-    "data/etiketli/bora/labels.csv": "b1336f029fe218b13615643e08abbe2191ee0abea746abbe4be4998836675a08",
+    "data/etiketli/omer/manifest.json": "dbcd36445120067b8a5c462914cb5740d5a8246d57aa9d37ea70bb827788df8c",
+    "data/etiketli/bora/labels.csv": "50530505776823ca59e35f07491ac3848143af0df251fc9d759df6700ed86a9e",
     "data/etiketli/bora/selection.csv": "b96d7757ebc55b0f5c93de890e4cf40c23a406ec962e207f6c8556e38f36c101",
-    "data/etiketli/bora/dataset_index.csv": "3002b8fc277c61c754bbb0fb11a50fd1bbced602ff01bea5db943e31b1bd06ed",
-    "data/etiketli/bora/manifest.json": "6f4aa096eda9b1eb6f7ffe5756d68b8d11060d1f89d2266962e6e19c318b3e34",
+    "data/etiketli/bora/dataset_index.csv": "c5ee28fe60d570e93a2b7794ed226748c0cb9694e1343eda80444fc795f0f8a2",
+    "data/etiketli/bora/manifest.json": "e5ec09ee5ed7f0251014c434c5bbd13d93266d050379e9d57366f60e83d93c25",
     "data/etiketli/emir/labels.csv": "352a50c40917a5273a00da0295c012a389db1f8a84c39cde75b2eaba0912d30f",
     "data/etiketli/emir/selection.csv": "8beabc11a4648f9a2a72b1cc1518d98876ace04aa79ff99727302dafbc5533d5",
     "data/etiketli/emir/dataset_index.csv": "1030f5998e89fdf2cb6e8f71c3ef2af236852f56825c5853a918d786ca443e37",

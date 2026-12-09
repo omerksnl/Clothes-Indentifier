@@ -1125708,7 +1125708,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "striped"
+                "solid"
               ]
             }
           },
@@ -1133249,7 +1133249,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "striped"
+                "solid"
               ]
             }
           },
@@ -1140422,7 +1140422,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "geometric"
+                "none"
               ]
             }
           },
@@ -1154457,7 +1154457,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "patterned_other"
+                "solid"
               ]
             }
           },
@@ -1163765,7 +1163765,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "checked"
+                "solid"
               ]
             }
           },
@@ -1171044,7 +1171044,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "striped"
+                "solid"
               ]
             }
           },
@@ -1185131,7 +1185131,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "not_visible"
+                "long"
               ]
             }
           },

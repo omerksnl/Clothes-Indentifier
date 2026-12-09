@@ -42462,7 +42462,7 @@ koton_7wam40059mk_21840c9244,garment_type,sweatpants,null,needs_review,koton,kot
 koton_7wam40059mk_21840c9244,neckline_shape,not_applicable,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40059mk_21840c9244,collar_shape,not_applicable,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40059mk_21840c9244,sleeve_length,not_applicable,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
-koton_7wam40059mk_21840c9244,pattern,striped,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
+koton_7wam40059mk_21840c9244,pattern,solid,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 koton_7wam40059mk_21840c9244,decoration,"[""none""]",null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40059mk_21840c9244,hood,not_applicable,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40059mk_21840c9244,fit,regular,null,needs_review,koton,koton_7wam40059mk,omer,ai,codex-gpt-6.2-sol-visual,
@@ -42770,7 +42770,7 @@ koton_7wam40007mk_093be34f30,garment_type,sweatpants,null,needs_review,koton,kot
 koton_7wam40007mk_093be34f30,neckline_shape,not_applicable,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40007mk_093be34f30,collar_shape,not_applicable,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40007mk_093be34f30,sleeve_length,not_applicable,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
-koton_7wam40007mk_093be34f30,pattern,striped,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
+koton_7wam40007mk_093be34f30,pattern,solid,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 koton_7wam40007mk_093be34f30,decoration,"[""none""]",null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40007mk_093be34f30,hood,not_applicable,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
 koton_7wam40007mk_093be34f30,fit,unknown,null,needs_review,koton,koton_7wam40007mk,omer,ai,codex-gpt-6.2-sol-visual,
@@ -43062,7 +43062,7 @@ lcw_w6gl43z8_69c635cf17,neckline_shape,other,null,needs_review,lcw,lcw_w6gl43z8,
 lcw_w6gl43z8_69c635cf17,collar_shape,shirt_collar,"{""type"":""rectangle"",""bbox"":[34.67153,25.47945,10.94891,8.21918]}",needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_w6gl43z8_69c635cf17,sleeve_length,long,null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_w6gl43z8_69c635cf17,pattern,solid,null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
-lcw_w6gl43z8_69c635cf17,decoration,"[""geometric""]",null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
+lcw_w6gl43z8_69c635cf17,decoration,"[""none""]",null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 lcw_w6gl43z8_69c635cf17,hood,not_visible,null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_w6gl43z8_69c635cf17,fit,loose,null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_w6gl43z8_69c635cf17,fabric_appearance,denim,null,needs_review,lcw,lcw_w6gl43z8,omer,ai,codex-gpt-6.2-sol-visual,
@@ -43638,7 +43638,7 @@ lcw_s6i567z8_1259902755,garment_type,shirt,null,needs_review,lcw,lcw_s6i567z8,om
 lcw_s6i567z8_1259902755,neckline_shape,other,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_s6i567z8_1259902755,collar_shape,shirt_collar,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_s6i567z8_1259902755,sleeve_length,three_quarter,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
-lcw_s6i567z8_1259902755,pattern,patterned_other,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
+lcw_s6i567z8_1259902755,pattern,solid,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 lcw_s6i567z8_1259902755,decoration,"[""none""]",null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_s6i567z8_1259902755,hood,not_visible,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
 lcw_s6i567z8_1259902755,fit,loose,null,needs_review,lcw,lcw_s6i567z8,omer,ai,codex-gpt-6.2-sol-visual,
@@ -44022,7 +44022,7 @@ koton_4sam60055hw_c9fc3ed4d3,garment_type,shirt,null,needs_review,koton,koton_4s
 koton_4sam60055hw_c9fc3ed4d3,neckline_shape,other,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
 koton_4sam60055hw_c9fc3ed4d3,collar_shape,other,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
 koton_4sam60055hw_c9fc3ed4d3,sleeve_length,short,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
-koton_4sam60055hw_c9fc3ed4d3,pattern,checked,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
+koton_4sam60055hw_c9fc3ed4d3,pattern,solid,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 koton_4sam60055hw_c9fc3ed4d3,decoration,"[""none""]",null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
 koton_4sam60055hw_c9fc3ed4d3,hood,not_visible,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
 koton_4sam60055hw_c9fc3ed4d3,fit,slim,null,needs_review,koton,koton_4sam60055hw,omer,ai,codex-gpt-6.2-sol-visual,
@@ -44320,7 +44320,7 @@ defacto_h9818ax_a8ea338de6,garment_type,shirt,null,needs_review,defacto,defacto_
 defacto_h9818ax_a8ea338de6,neckline_shape,other,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
 defacto_h9818ax_a8ea338de6,collar_shape,shirt_collar,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
 defacto_h9818ax_a8ea338de6,sleeve_length,three_quarter,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
-defacto_h9818ax_a8ea338de6,pattern,striped,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
+defacto_h9818ax_a8ea338de6,pattern,solid,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 defacto_h9818ax_a8ea338de6,decoration,"[""none""]",null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
 defacto_h9818ax_a8ea338de6,hood,not_visible,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
 defacto_h9818ax_a8ea338de6,fit,oversized,null,needs_review,defacto,defacto_h9818ax,omer,ai,codex-gpt-6.2-sol-visual,
@@ -44898,7 +44898,7 @@ defacto_i2412ax_36d591529e,color,"{""priority"":1,""rgb"":[43,42,47]}","{""type"
 loft_lf2040720_97665da7af,garment_type,sweatshirt,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
 loft_lf2040720_97665da7af,neckline_shape,v,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
 loft_lf2040720_97665da7af,collar_shape,collarless,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
-loft_lf2040720_97665da7af,sleeve_length,not_visible,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
+loft_lf2040720_97665da7af,sleeve_length,long,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,bora_ai_review_tur20261209
 loft_lf2040720_97665da7af,pattern,solid,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
 loft_lf2040720_97665da7af,decoration,"[""none""]",null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,
 loft_lf2040720_97665da7af,hood,not_visible,null,needs_review,loft,loft_lf2040720,omer,ai,codex-gpt-6.2-sol-visual,

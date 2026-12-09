@@ -3,9 +3,9 @@
 | Kişi | Seçilmiş | Etiketli | Dışlanmış | Yeni etiketlenecek |
 | --- | ---: | ---: | ---: | ---: |
 | Ömer | 3.000 | 2.991 | 9 | 0 |
-| Bora | 3.000 | 2.400 | 0 | 600 |
+| Bora | 3.000 | 2.999 | 1 | 0 |
 | Emir | 3.000 | 2.398 | 2 | 600 |
-| Toplam | 9.000 | 7.789 | 11 | 1.200 |
+| Toplam | 9.000 | 8.388 | 12 | 600 |
 
 20261209 turu: herkese **6 tür × 100 yeni ürün**. Her türde **50 kadın / 50 erkek**;
 kişi başına yeni 300 kadın / 300 erkek. Türler: tshirt, shirt, trousers,
