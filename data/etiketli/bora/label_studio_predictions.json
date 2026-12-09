@@ -1126549,7 +1126549,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1127839,7 +1127839,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1133013,7 +1133013,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1136905,7 +1136905,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1138201,7 +1138201,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1143801,7 +1143801,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1148989,7 +1148989,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1149841,7 +1149841,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1159771,7 +1159771,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1161061,7 +1161061,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1161487,7 +1161487,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1163641,7 +1163641,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1179151,8 +1179151,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 22.0,
-              "y": 45.0
+              "x": 15.0,
+              "y": 50.0
             }
           },
           {
@@ -1197075,7 +1197075,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "other"
+                "v"
               ]
             }
           },
@@ -1197085,7 +1197085,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "shirt_collar"
+                "collarless"
               ]
             }
           },
@@ -1215753,7 +1215753,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "back"
               ]
             }
           },
@@ -1241205,7 +1241205,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "back"
               ]
             }
           },
@@ -1245087,7 +1245087,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "back"
               ]
             }
           },
@@ -1250247,7 +1250247,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "back"
               ]
             }
           },
@@ -1257114,195 +1257114,15 @@
     },
     "predictions": [
       {
-        "model_version": "gemini-4-neon-direct-visual",
+        "model_version": "emir_ai_review_tur20261209",
         "result": [
-          {
-            "from_name": "review_garment_type",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "sweater"
-              ]
-            }
-          },
-          {
-            "from_name": "review_neckline_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_collar_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_sleeve_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "long"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pattern",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "solid"
-              ]
-            }
-          },
-          {
-            "from_name": "review_decoration",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "none"
-              ]
-            }
-          },
-          {
-            "from_name": "review_hood",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "present"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fit",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fabric_appearance",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "smooth"
-              ]
-            }
-          },
-          {
-            "from_name": "review_leg_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_image_view",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "front"
-              ]
-            }
-          },
-          {
-            "from_name": "review_presentation",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "model"
-              ]
-            }
-          },
-          {
-            "from_name": "review_trouser_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pleats",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_waist_closure",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_source_colors",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "[\"SİYAH DESENLİ\"]"
-              ]
-            }
-          },
-          {
-            "from_name": "review_material_composition",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "unknown"
-              ]
-            }
-          },
           {
             "from_name": "review_status",
             "to_name": "image",
             "type": "choices",
             "value": {
               "choices": [
-                "needs_review"
-              ]
-            }
-          },
-          {
-            "from_name": "review_color_state",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
+                "rejected"
               ]
             }
           },
@@ -1257312,7 +1257132,7 @@
             "type": "textarea",
             "value": {
               "text": [
-                "AI gemini-4-neon-direct-visual (bora 20261209):"
+                "Excluded in Emir review: Ski campaign photo with two models in ski jackets; target sweater is not visible and no color points exist."
               ]
             }
           }
@@ -1267592,7 +1267412,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "present"
+                "not_visible"
               ]
             }
           },
@@ -1271454,195 +1271274,15 @@
     },
     "predictions": [
       {
-        "model_version": "gemini-4-neon-direct-visual",
+        "model_version": "emir_ai_review_tur20261209",
         "result": [
-          {
-            "from_name": "review_garment_type",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "sweater"
-              ]
-            }
-          },
-          {
-            "from_name": "review_neckline_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_collar_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_sleeve_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "sleeveless"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pattern",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "solid"
-              ]
-            }
-          },
-          {
-            "from_name": "review_decoration",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "none"
-              ]
-            }
-          },
-          {
-            "from_name": "review_hood",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "absent"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fit",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fabric_appearance",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "smooth"
-              ]
-            }
-          },
-          {
-            "from_name": "review_leg_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_image_view",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "front"
-              ]
-            }
-          },
-          {
-            "from_name": "review_presentation",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "flat_lay"
-              ]
-            }
-          },
-          {
-            "from_name": "review_trouser_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pleats",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_waist_closure",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_source_colors",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "[\"KAHVERENGİ\"]"
-              ]
-            }
-          },
-          {
-            "from_name": "review_material_composition",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "unknown"
-              ]
-            }
-          },
           {
             "from_name": "review_status",
             "to_name": "image",
             "type": "choices",
             "value": {
               "choices": [
-                "needs_review"
-              ]
-            }
-          },
-          {
-            "from_name": "review_color_state",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
+                "rejected"
               ]
             }
           },
@@ -1271652,7 +1271292,7 @@
             "type": "textarea",
             "value": {
               "text": [
-                "AI gemini-4-neon-direct-visual (bora 20261209):"
+                "Excluded in Emir review: Pet garment (dog wearing a brown floral knit dog sweater)."
               ]
             }
           }
@@ -1277109,7 +1276749,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1278897,7 +1278537,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1282806,7 +1282446,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1283178,7 +1282818,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1287534,7 +1287174,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1290129,7 +1289769,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1293627,7 +1293267,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1294512,7 +1294152,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "striped"
               ]
             }
           },
@@ -1294582,7 +1294222,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1295376,7 +1295016,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "striped"
               ]
             }
           },
@@ -1297174,7 +1296814,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1298038,7 +1297678,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1298896,7 +1298536,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1299690,7 +1299330,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "striped"
               ]
             }
           },
@@ -1300624,7 +1300264,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1302352,7 +1301992,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1303216,7 +1302856,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1303638,7 +1303278,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1304010,7 +1303650,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "striped"
               ]
             }
           },
@@ -1304080,7 +1303720,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1307536,7 +1307176,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1309264,7 +1308904,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1309626,7 +1309266,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1310010,195 +1309650,15 @@
     },
     "predictions": [
       {
-        "model_version": "gemini-4-neon-direct-visual",
+        "model_version": "emir_ai_review_tur20261209",
         "result": [
-          {
-            "from_name": "review_garment_type",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "trousers"
-              ]
-            }
-          },
-          {
-            "from_name": "review_neckline_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_collar_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_sleeve_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pattern",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "solid"
-              ]
-            }
-          },
-          {
-            "from_name": "review_decoration",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "none"
-              ]
-            }
-          },
-          {
-            "from_name": "review_hood",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "not_applicable"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fit",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_fabric_appearance",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "smooth"
-              ]
-            }
-          },
-          {
-            "from_name": "review_leg_shape",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_image_view",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "front"
-              ]
-            }
-          },
-          {
-            "from_name": "review_presentation",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "model"
-              ]
-            }
-          },
-          {
-            "from_name": "review_trouser_length",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_pleats",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_waist_closure",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
-              ]
-            }
-          },
-          {
-            "from_name": "review_source_colors",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "[\"Beyaz\"]"
-              ]
-            }
-          },
-          {
-            "from_name": "review_material_composition",
-            "to_name": "image",
-            "type": "textarea",
-            "value": {
-              "text": [
-                "[{\"fiber\": \"cotton\", \"percent\": 97}, {\"fiber\": \"elastane\", \"percent\": 3}]"
-              ]
-            }
-          },
           {
             "from_name": "review_status",
             "to_name": "image",
             "type": "choices",
             "value": {
               "choices": [
-                "needs_review"
-              ]
-            }
-          },
-          {
-            "from_name": "review_color_state",
-            "to_name": "image",
-            "type": "choices",
-            "value": {
-              "choices": [
-                "unknown"
+                "rejected"
               ]
             }
           },
@@ -1310208,7 +1309668,7 @@
             "type": "textarea",
             "value": {
               "text": [
-                "AI gemini-4-neon-direct-visual (bora 20261209):"
+                "Excluded in Emir review: Unusable for trousers: close-up of upper body/black top with only the white waistband barely visible at the bottom edge"
               ]
             }
           }
@@ -1311814,7 +1311274,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1313472,7 +1312932,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "striped"
               ]
             }
           },
@@ -1313542,7 +1313002,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1314406,7 +1313866,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1315200,7 +1314660,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "checked"
               ]
             }
           },
@@ -1315270,7 +1314730,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "model"
+                "flat_lay"
               ]
             }
           },
@@ -1318284,7 +1317744,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "front"
+                "side"
               ]
             }
           },
@@ -1350338,7 +1349798,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1352964,7 +1352424,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "solid"
+                "patterned_other"
               ]
             }
           },
@@ -1366517,8 +1365977,8 @@
             "to_name": "image",
             "type": "keypoint",
             "value": {
-              "x": 50.0,
-              "y": 75.0
+              "x": 60.0,
+              "y": 56.0
             }
           },
           {

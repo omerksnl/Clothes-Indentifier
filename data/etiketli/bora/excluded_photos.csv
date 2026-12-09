@@ -1,2 +1,5 @@
 photo_id,product_id,source,selection_type,status,reason
 koton_5sam10363hk_2fa9825b20,koton_5sam10363hk,koton,tshirt,excluded,multiple_garments_no_unique_target
+koton_5wak90360ht_aef23612a6,koton_5wak90360ht,koton,sweater,excluded,Ski campaign photo with two models in ski jackets; target sweater is not visible and no color points exist.
+koton_7wal90210it_e220373f21,koton_7wal90210it,koton,sweater,excluded,Pet garment (dog wearing a brown floral knit dog sweater).
+mango_37081466_1058135e28,mango_37081466,mango,trousers,excluded,Unusable for trousers: close-up of upper body/black top with only the white waistband barely visible at the bottom edge

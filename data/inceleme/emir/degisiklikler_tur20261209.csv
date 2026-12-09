@@ -1,0 +1,57 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+koton_5wak90360ht_aef23612a6,photo,labeled,excluded,Ski campaign photo with two models in ski jackets; target sweater is not visible and no color points exist.,emir_ai_review_tur20261209
+koton_7wal90210it_e220373f21,photo,labeled,excluded,Pet garment (dog wearing a brown floral knit dog sweater).,emir_ai_review_tur20261209
+mango_37081466_1058135e28,photo,labeled,excluded,Unusable for trousers: close-up of upper body/black top with only the white waistband barely visible at the bottom edge,emir_ai_review_tur20261209
+koton_6wak40101nk_6ea662271a,presentation,model,flat_lay,"Product-only flat lay of black sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_6wak40125nk_bd9c40c9e8,presentation,model,flat_lay,"Product-only flat lay of tan sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_4wal40124ik_750626ac7a,image_view,front,side,Model is photographed in full side profile facing left.,emir_ai_review_tur20261209
+koton_5sak30016ek_469f931bb7,presentation,model,flat_lay,"Product-only flat lay of grey sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_6wal40051ik_1ffb3a2fa3,presentation,model,flat_lay,"Product-only flat lay of sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_6wam40046mk_f04ae43a5b,image_view,front,side,Model is photographed in full side profile facing left.,emir_ai_review_tur20261209
+koton_7sam40028mk_ee8653f7e2,presentation,model,flat_lay,"Product-only flat lay of navy sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_7wam40063mk_d15875912b,presentation,model,flat_lay,"Product-only flat lay of dark green sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_7sam40004mk_16cf9f2267,presentation,model,flat_lay,"Product-only flat lay of black sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_7wam40073mk_d8a060508d,presentation,model,flat_lay,"Product-only flat lay of light grey sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_7sam40005nk_b192f9d6cf,presentation,model,flat_lay,"Product-only flat lay of light grey jogger sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_7wam40013nk_aa9529c7d2,presentation,model,flat_lay,"Product-only flat lay of dark jogger sweatpants on white background, not worn by a model.",emir_ai_review_tur20261209
+koton_4sak60132ew_59ee2e0438,color,"{""priority"":1,""rgb"":[217,140,132]} coords={""type"":""point"",""point"":[22.0,45.0]}","{""priority"":1,""rgb"":[59,75,111]} coords={""type"":""point"",""point"":[15.0,50.0]}","C1 at [22.0, 45.0] sampled the coral/pink bikini (RGB [217, 140, 132]) instead of the blue-and-white striped shirt; moved to [15.0, 50.0] on the left shirt panel.",emir_ai_review_tur20261209
+defacto_j1491ax_aa3b2063c8,neckline_shape,other,v,Burgundy shirt clearly has an open V-neckline rather than 'other'.,emir_ai_review_tur20261209
+defacto_j1491ax_aa3b2063c8,collar_shape,shirt_collar,collarless,Burgundy V-neck shirt has no collar; labeled 'shirt_collar' erroneously.,emir_ai_review_tur20261209
+defacto_i0199ax_ef98100de7,image_view,front,back,"Model is facing away from the camera showing the back of the hoodie, not front.",emir_ai_review_tur20261209
+defacto_h9863ax_036735829c,image_view,front,back,"Model is facing away from the camera, showing the back view of the grey sweatshirt.",emir_ai_review_tur20261209
+defacto_h4186ax_afc84b1f8a,image_view,front,back,"Model is facing away from the camera, showing the back view of the purple hoodie.",emir_ai_review_tur20261209
+defacto_h2724ax_8772b16ebb,image_view,front,back,"Model is facing away from the camera, showing the back view of the dark green hoodie.",emir_ai_review_tur20261209
+koton_4wak90111ht_1b38a1cd5f,hood,present,not_visible,"Striped crewneck sweater with no hood visible, erroneously labeled present.",emir_ai_review_tur20261209
+loft_lf2034906_cdfc45dcaf,pattern,solid,patterned_other,"All-over black-and-white graphic/cartoon print sweater, not solid",emir_ai_review_tur20261209
+koton_4wam70063ht_bf2ea33068,image_view,front,side,"Model is standing in full side profile, not front view",emir_ai_review_tur20261209
+koton_4sam70005ht_6b5039d145,image_view,front,side,"Model is standing in full side profile, not front view",emir_ai_review_tur20261209
+defacto_g1118ax_4d9f553b25,pattern,solid,patterned_other,"Holiday/Fair Isle patterned sweater with reindeer, snowflakes, and trees, not solid",emir_ai_review_tur20261209
+loft_lf2037255_5c7e8bbe97,pattern,solid,patterned_other,"Argyle/diamond patterned sweater in grey, black, and white, not solid",emir_ai_review_tur20261209
+loft_lf2037111_b07e772c98,pattern,solid,patterned_other,"Bold black-and-white abstract patterned sweater, not solid",emir_ai_review_tur20261209
+defacto_d5485ax_da5098fe65,pattern,solid,patterned_other,"Holiday/Fair Isle patterned sweater with trees and snowflakes, not solid",emir_ai_review_tur20261209
+mango_87188643_f14f01fb40,pattern,solid,striped,"Green-and-white vertical striped trousers, not solid",emir_ai_review_tur20261209
+mango_87188643_f14f01fb40,presentation,model,flat_lay,Flat-lay product photo of trousers with no model,emir_ai_review_tur20261209
+mango_37031377_1a40375f49,pattern,solid,striped,"Blue-and-white vertical striped trousers, not solid",emir_ai_review_tur20261209
+mango_37031364_442d22c021,presentation,model,flat_lay,Flat-lay product photo of white trousers with no model,emir_ai_review_tur20261209
+mango_27031286_fc2deb2c87,presentation,model,flat_lay,Flat-lay product photo of black trousers with no model,emir_ai_review_tur20261209
+mango_17076737_545e74b816,presentation,model,flat_lay,Flat-lay product photo of navy trousers with no model,emir_ai_review_tur20261209
+mango_37017142_00597baf7d,pattern,solid,striped,"Bold brown-and-white vertical striped trousers, not solid",emir_ai_review_tur20261209
+mango_37091347_1901f02ef7,presentation,model,flat_lay,Flat-lay product photo of navy trousers with no model,emir_ai_review_tur20261209
+mango_17021159_47f8182ca8,presentation,model,flat_lay,Flat-lay product photo of beige trousers with no model,emir_ai_review_tur20261209
+mango_37094791_1a72954774,presentation,model,flat_lay,Flat-lay product photo of navy trousers with no model,emir_ai_review_tur20261209
+lcw_s5ni11z8_fe12210a59,image_view,front,side,"Model is walking in full side profile, not front view",emir_ai_review_tur20261209
+mango_37081476_01ff8ed70b,pattern,solid,striped,"Pink-and-white vertical striped trousers, not solid",emir_ai_review_tur20261209
+mango_37081476_01ff8ed70b,presentation,model,flat_lay,Flat-lay product photo of pink striped trousers with no model,emir_ai_review_tur20261209
+mango_17015810_7cdd936b06,presentation,model,flat_lay,Flat-lay product photo of burgundy trousers with no model,emir_ai_review_tur20261209
+mango_47092541_ab00a2d1b0,presentation,model,flat_lay,Flat-lay product photo of cream trousers with no model,emir_ai_review_tur20261209
+lcw_w6at99z8_0c4df42eec,pattern,solid,patterned_other,"Black-and-white bold floral/botanical patterned trousers, not solid",emir_ai_review_tur20261209
+mango_27017943_2762a182ea,presentation,model,flat_lay,Flat-lay product photo of light blue trousers with no model,emir_ai_review_tur20261209
+mango_27039079_64c8b95177,pattern,solid,striped,"Beige vertical pinstriped trousers, not solid",emir_ai_review_tur20261209
+mango_27039079_64c8b95177,presentation,model,flat_lay,Flat-lay product photo of beige striped trousers with no model,emir_ai_review_tur20261209
+mango_17084095_c83c9976f2,presentation,model,flat_lay,Flat-lay product photo of cream trousers with no model,emir_ai_review_tur20261209
+mango_37094110_1fe6b3723c,pattern,solid,checked,"Dark navy plaid/checked trousers, not solid",emir_ai_review_tur20261209
+mango_37094110_1fe6b3723c,presentation,model,flat_lay,Flat-lay product photo of dark navy checked trousers with no model,emir_ai_review_tur20261209
+lcw_w5on92z8_5dd36fecb3,image_view,front,side,"Model is walking in full side profile, not front view",emir_ai_review_tur20261209
+koton_4sal11174ik_943a705675,pattern,solid,patterned_other,"All-over cherry/floral print on white fabric, labeled solid",emir_ai_review_tur20261209
+koton_7wak50448ek_8c7d11f7f7,pattern,solid,patterned_other,"All-over leopard animal print, labeled solid",emir_ai_review_tur20261209
+koton_3sam10960hk_732be91956,color,"{""priority"":2,""rgb"":[232,186,162]} coords={""type"":""point"",""point"":[50.0,75.0]}","{""priority"":2,""rgb"":[31,35,36]} coords={""type"":""point"",""point"":[60.0,56.0]}",C2 point lands on the model's hand/skin instead of the black t-shirt,emir_ai_review_tur20261209

@@ -4,10 +4,10 @@
   "products": 3000,
   "photos": 3000,
   "selected_products": 3000,
-  "labeled_photos": 2398,
-  "excluded_photos": 2,
-  "pending_photos": 600,
-  "status": "pending_new600",
+  "labeled_photos": 2996,
+  "excluded_photos": 4,
+  "pending_photos": 0,
+  "status": "etiketli",
   "class_counts": {
     "tshirt": 566,
     "shirt": 566,
@@ -21,19 +21,20 @@
     "men": 1492
   },
   "labeled_class_counts": {
-    "tshirt": 462,
-    "shirt": 466,
-    "trousers": 467,
-    "sweatpants": 199,
-    "sweater": 389,
-    "sweatshirt": 415
+    "tshirt": 561,
+    "shirt": 565,
+    "trousers": 567,
+    "sweatpants": 299,
+    "sweater": 487,
+    "sweatshirt": 516,
+    "unknown": 1
   },
   "models": [
     "gemini-4-neon-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "352a50c40917a5273a00da0295c012a389db1f8a84c39cde75b2eaba0912d30f",
+  "current_labels_sha256": "682a46844186ccffd6f413e05f28cd8faaa5e182574ad4249afa3424110403ba",
   "task_sha256": "54452dffc866eb480b4d2dc8b2e4b7c3abb29287ec21ed5bdd53eafa6c7a3bca",
   "new_rows_start": 2400,
   "new_rows_count": 600,
@@ -91,5 +92,6 @@
     "photos": 600,
     "excluded": 0,
     "human_verified": false
-  }
+  },
+  "ai_labels_20261209_sha256": "0a035b42769594eb702a254389ab18117b325eed8d451d2f73283baa4bbac086"
 }
