@@ -25,17 +25,16 @@
     "shirt": 565,
     "trousers": 567,
     "sweatpants": 299,
-    "sweater": 487,
-    "sweatshirt": 516,
-    "unknown": 1
+    "sweater": 488,
+    "sweatshirt": 516
   },
   "models": [
     "gemini-4-neon-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "682a46844186ccffd6f413e05f28cd8faaa5e182574ad4249afa3424110403ba",
-  "task_sha256": "54452dffc866eb480b4d2dc8b2e4b7c3abb29287ec21ed5bdd53eafa6c7a3bca",
+  "current_labels_sha256": "cdb782a9cbd4604dc7c4ea1ce55f2dc04f17e705b131c43ef2fa18b699ceef67",
+  "task_sha256": "f9248e5d7dc3093b7a8f502d6fad59bc26257a70e9305caf23b0819376b03347",
   "new_rows_start": 2400,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/emir/selection.csv",
@@ -93,5 +92,11 @@
     "excluded": 0,
     "human_verified": false
   },
-  "ai_labels_20261209_sha256": "0a035b42769594eb702a254389ab18117b325eed8d451d2f73283baa4bbac086"
+  "ai_labels_20261209_sha256": "0a035b42769594eb702a254389ab18117b325eed8d451d2f73283baa4bbac086",
+  "review_20261210_tur20261209": {
+    "reviewer": "omer_codex_ai_review_20261210",
+    "photos": 598,
+    "excluded": 2,
+    "human_verified": false
+  }
 }

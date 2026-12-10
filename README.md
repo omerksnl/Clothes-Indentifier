@@ -74,13 +74,16 @@ We will compare:
 3. A fine-tuned image model with attribute-specific heads.
 4. A commercial GPT API image-only zero-shot baseline, using the fixed `gpt-5.4-mini-2026-03-17` snapshot as proposed in both course submissions.
 
-Use [Training_Colab_5K.ipynb](notebooks/Training_Colab_5K.ipynb), the archived
-[Training_Colab_3K.ipynb](notebooks/Training_Colab_3K.ipynb), and the
-[training protocol](docs/training.md) for the current Mango/LCW data.
+Use [Training_Colab_8K.ipynb](notebooks/Training_Colab_8K.ipynb), the archived
+[5K](notebooks/Training_Colab_5K.ipynb) and [3K](notebooks/Training_Colab_3K.ipynb)
+notebooks, and the [training protocol](docs/training.md).
 The fixed evaluation set has 300 validation and 300 test products: 50 of each
 garment type in each split. The initial training pool has 2,995 products;
-the 5K experiment uses all eligible training products (at most 4,792) and preserves
-the same evaluation IDs. Its GPT baseline reuses existing v2 answers and sends no new API requests.
+the 5K archive uses at most 4,792 training products. The new 8K experiment uses
+the expanded eligible pool, keeps the same evaluation IDs, and reports its actual
+size after duplicate controls. Controlled validation-only learning-rate and
+weight-decay trials address the instructor's feedback; test data do not select settings.
+Its GPT baseline reuses existing v2 answers and sends no new API requests.
 
 The [first 3k experiment report](reports/experiments_3k_20261207/README.md) verifies
 all three 300-photo tests and compares all four approaches on the same 100 test

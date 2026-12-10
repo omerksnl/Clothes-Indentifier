@@ -12,7 +12,7 @@ class ExperimentSafetyTests(unittest.TestCase):
         from src.training.experiment import prepare_run_config, code_signature
         old = {'code_sha256': 'd55c380cebb7de91badcaf0ba2eeb4421a2509ec80753598db88ef52bacaba8a',
                'dataset_sha256': 'same-data', 'epochs': 25}
-        current = dict(old, code_sha256=code_signature())
+        current = dict(old, code_sha256='bedb7ff75ea2ea63769e1761aab3a7ab1cb432c2d19f9d2ae8b54965b43d5aff')
         with tempfile.TemporaryDirectory() as directory:
             folder = Path(directory)
             (folder / 'run.json').write_text(json.dumps(old))
@@ -29,7 +29,10 @@ class ExperimentSafetyTests(unittest.TestCase):
     def test_legacy_code_compatibility_requires_exact_verified_algorithm(self):
         from src.training.experiment import code_signature, compatible_code_signature
         old = '9b8100fd56c4884dac59d2b302ff2a174cdfa0a0d7ec78e09fcd4015ca7eb269'
-        self.assertTrue(compatible_code_signature(old, code_signature()))
+        verified = 'bedb7ff75ea2ea63769e1761aab3a7ab1cb432c2d19f9d2ae8b54965b43d5aff'
+        self.assertTrue(compatible_code_signature(old, verified))
+        if code_signature() != verified:
+            self.assertFalse(compatible_code_signature(old, code_signature()))
         self.assertFalse(compatible_code_signature(old, 'different-training-algorithm'))
         self.assertFalse(compatible_code_signature('unknown-old-code', code_signature()))
 

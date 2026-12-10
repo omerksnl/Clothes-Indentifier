@@ -17,7 +17,65 @@
 
 Bu gereksinimler not edildi; yeni 1.800 seçim turunda eğitim veya tarama başlatılmadı.
 
-## 3K arşivi ve güncel 5K deneyi
+## 8K akışı — 10 Aralık
+
+`notebooks/Training_Colab_8K.ipynb` yeni `experiments_8k_v1` Drive klasörünü ve
+`8k_reviewed_v1` tag'ini kullanır. Eski 5K notebook'u veri/kod arşivi `6a1780f3`
+sürümüne sabitlendi; 3K arşivi korunur. 8K adı yaklaşık eğitim havuzunu ifade eder;
+gerçek sayı split ve ürün ailesi kontrollerinden sonra notebook'ta kaydedilir.
+Mevcut 3K/5K split dosyası zorunludur; aynı 300 doğrulama ve 300 test korunur.
+Yeni akış eski ağırlıkları kopyalamaz; kendi tamamlanmış koşusunu tekrar kullanır,
+kesilmiş koşuda sonraki epoch'u açıkça yazdırarak devam eder.
+Kesilmiş neural koşunun GPU/precision/micro-batch'i değişmişse özellik çıkarımı veya
+eğitim başlamadan durur. Aynı donanımla devam edilir ya da yeni TAG ile ayrı koşu
+başlatılır; donanım kanıtları ezilmez. Tamamlanmış model yeniden eğitilmez.
+
+Ana modellerin parametreleri önceki deneylerle aynıdır. Ek doğrulama deneyleri:
+
+| Yöntem | Değişen parametre | Referans | Aday |
+|---|---|---|---|
+| Frozen ResNet-50 | head learning rate | 1e-3 | 3e-4 |
+| Frozen ResNet-50 | weight decay | 1e-4 | 1e-3 |
+| Fine-tuned ResNet-50 | encoder learning rate | 1e-5 | 3e-5 |
+
+Her kıyasta yalnız bu parametre değişir. Veri, split, seed=423, model, 25 epoch
+üst sınırı ve patience=5 sabittir. Donanım/precision/micro-batch eşleşmesi kontrol
+edilir; sonuçlar validation macro-F1, fark, süre, epoch ve VRAM ile Drive'daki
+`hyperparameters/` klasörüne yazılır. İki frozen koşu ortak özellik cache'ini kullanır;
+bir ek fine-tune koşusu GPU süresini artırır. `RUN_HP_STUDY` bunu açıkça kontrol eder.
+Referans süre/VRAM ilk cache dolumunu içerebilir; adaylar sıcak cache kullanır.
+`timing_context` bunu belirtir; bu sürelerden saf LR hız etkisi çıkarılmaz.
+Classical alpha kıyası da mevcut `classical_trials.json` içinde korunur.
+
+Bu deneyler henüz çalıştırılmadı; etki/iyileşme sonucu iddia edilmiyor. İlk seed ön
+bulgudur; final raporda ek seed'lerle tekrarlama ve varyasyon gerekir. HP adayları
+testte değerlendirilmez. Ana modellerin sabit test analizi ve 3K/5K/8K veri büyümesi
+kıyası önceden belirlenen varsayılan ayarlarla yapılır; testle ayar seçilmez.
+
+T4 için FP16, L4/A100 için yerel destek varsa BF16 seçilir. BF16 emülasyonu T4'te
+yerel destek sayılmaz ([PyTorch](https://docs.pytorch.org/docs/stable/generated/torch.cuda.is_bf16_supported.html)).
+Bu düzeltme algoritma imzasını değiştirir; eski ağırlıklara uyumluymuş gibi hash
+eşlemesi eklenmedi. 5K arşivi eski koduyla açılır. Veri büyümesi analizinde eski
+koşuların GPU/precision farkları da sınırlama olarak belirtilmelidir.
+
+GPT yalnız eski `experiments_v1/api/v2` cache'inden okunur; eksikse atlanır.
+Yeni API isteği veya key girişi yoktur. Ana test 300 fotoğrafta, dört yaklaşım
+kıyası aynı önbellekli 100 fotoğrafta yapılır. Sınıf/özellik F1, destek, kaynak ve
+sunum alt grupları, RGB hatası, karışıklık ve örnek hata galerileri korunur.
+
+### Sunum için katkı kanıtları
+
+| Kişi | Kayıtlı iş | Kanıt |
+|---|---|---|
+| Ömer | Repo/eğitim akışı geliştirmeleri; kendi AI destekli etiketleme teslimleri; Emir çapraz incelemeleri | Git geçmişi, `data/inceleme/omer/`, `data/etiketli/omer/ai_labels_*.csv` |
+| Bora | Kendi AI destekli etiketleme teslimleri; Ömer çapraz incelemeleri | `b966b44b6`, `data/inceleme/bora/ozet_tur20261209.md` |
+| Emir | Kendi AI destekli etiketleme teslimleri; Bora çapraz incelemeleri | `10f9b634f`, `data/inceleme/emir/ozet_tur20261209.md` |
+
+Bunlar dosya/commit kanıtlarıdır; kişilerin insan olarak yaptığı tasarım, kontrol,
+analiz ve sunum katkıları ekipçe ayrıca netleştirilmeli. Görev verilmiş olması veya
+AI çıktısı, insanın tüm fotoğrafları tek tek doğruladığı anlamına gelmez.
+
+## 3K ve 5K deney arşivleri
 
 - `notebooks/Training_Colab_3K.ipynb`: 3K veri/kod sürümü `2dbe107a` ve eski
   `experiments_v1` klasörü. Eğitim kodu rapordaki `9c0b2d55` ile aynıdır; GPT v2 düzeltmesi vardır.
@@ -166,10 +224,13 @@ Kaynaklar: [ResNet-50](https://docs.pytorch.org/vision/stable/models/generated/t
 
 ## Çalıştırma
 
-`notebooks/Training_Colab_5K.ipynb` güncel giriş noktasıdır; 3K arşivi
-`notebooks/Training_Colab_3K.ipynb` içindedir. Çıktıları Drive'a yazın.
-İlk hücre mevcut Colab repo klasörünü de origin/main'den günceller;
+`notebooks/Training_Colab_8K.ipynb` güncel giriş noktasıdır; 3K ve 5K notebook'ları
+arşivdir. Çıktıları Drive'a yazın. İlk hücre mevcut Colab repo klasörünü de
+notebook'ta belirtilen sabit commit'e günceller;
 yerel takipli dosya değişikliği varsa bunları ezmeden durur.
+İlk çalışmanın tam paket sürümleri (CUDA build dahil) Drive'a kilitlenir.
+Sonraki runtime aynı Python sürümünü kullanmalı; farklı ortamla yeniden deney
+için ilk hücrede ayrı OUTPUT seçilir. Checkpoint kontrolü atlanmaz.
 CLI eşdeğeri repo kökünden:
 
 ```bash

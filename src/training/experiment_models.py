@@ -4,6 +4,7 @@ from __future__ import annotations
 import math
 import hashlib
 import inspect
+import json
 import random
 import time
 from pathlib import Path
@@ -35,7 +36,7 @@ def gpu_profile(micro_batch=None):
         return {'device': 'cpu', 'micro_batch': micro_batch or 4, 'precision': 'float32'}
     name = torch.cuda.get_device_name().upper()
     batch = 32 if 'A100' in name else 16 if 'L4' in name else 8
-    bf16 = torch.cuda.is_bf16_supported()
+    bf16 = torch.cuda.get_device_capability()[0] >= 8 and torch.cuda.is_bf16_supported()
     return {'device': 'cuda', 'gpu': name, 'memory_gib': torch.cuda.get_device_properties(0).total_memory / 2**30,
             'micro_batch': micro_batch or batch, 'precision': 'bfloat16' if bf16 else 'float16'}
 
@@ -179,6 +180,34 @@ def predict_neural(model, records, root, device, batch_size, cache=None):
     return result
 
 
+def neural_optimizer(model, config):
+    return torch.optim.AdamW([
+        {'params': model.heads.parameters(), 'lr': config['head_lr']},
+        {'params': model.encoder.parameters(), 'lr': config['encoder_lr']},
+    ], weight_decay=config['weight_decay'])
+
+
+def prepare_hardware(run, profile):
+    path = run / 'hardware.json'
+    if (run / 'last.pt').exists():
+        if not path.exists():
+            raise ValueError('Checkpoint hardware evidence missing; preserve this run and use a new --tag.')
+        saved = json.loads(path.read_text())
+        history = json.loads((run / 'history.json').read_text()) if (run / 'history.json').exists() else []
+        for previous in [saved] + history:
+            if any(previous.get(k, 'cpu' if k == 'gpu' else None) != profile.get(k, 'cpu' if k == 'gpu' else None)
+                   for k in ('gpu', 'precision', 'micro_batch')):
+                raise ValueError('Checkpoint hardware changed (GPU/precision/micro-batch). '
+                                 'Resume on the original hardware or use a new --tag. Existing files are preserved.')
+    write_json(path, profile)
+
+
+def schedule_learning_rates(optimizer, config, epoch):
+    factor = .1 + .9 * (1 + math.cos(math.pi * epoch / config['epochs'])) / 2
+    for group, key in zip(optimizer.param_groups, ('head_lr', 'encoder_lr')):
+        group['lr'] = config[key] * factor
+
+
 def train_neural(records, root, output, run, config):
     if (run / 'training_summary.json').exists():
         print('Completed neural run exists; reusing. Select a new --tag to repeat.')
@@ -197,7 +226,7 @@ def train_neural(records, root, output, run, config):
     if not 1 <= micro <= 32 or 32 % micro:
         raise ValueError('Micro batch must divide effective batch 32: 1,2,4,8,16,32.')
     device = torch.device(profile['device'])
-    write_json(run / 'hardware.json', profile)
+    prepare_hardware(run, profile)
     print(profile, flush=True)
     if device.type == 'cuda':
         torch.cuda.reset_peak_memory_stats()
@@ -205,10 +234,7 @@ def train_neural(records, root, output, run, config):
     cache = frozen_features(records['train'] + records['validation'], root, output, device, micro) if frozen else None
     last = run / 'last.pt'
     model = AttributeModel(encoder=not frozen, pretrained=not last.exists()).to(device)
-    optimizer = torch.optim.AdamW([
-        {'params': model.heads.parameters(), 'lr': 1e-3},
-        {'params': model.encoder.parameters(), 'lr': 1e-5},
-    ], weight_decay=1e-4)
+    optimizer = neural_optimizer(model, config)
     amp = device.type == 'cuda'
     dtype = torch.bfloat16 if profile['precision'] == 'bfloat16' else torch.float16
     scaler = torch.amp.GradScaler('cuda', enabled=amp and dtype == torch.float16)
@@ -228,6 +254,7 @@ def train_neural(records, root, output, run, config):
         torch.set_rng_state(state['torch_rng'])
         if amp and state.get('cuda_rng') is not None:
             torch.cuda.set_rng_state_all(state['cuda_rng'])
+        print(f'Resuming checkpoint at epoch {epoch + 1}; best validation F1={best:.4f}.', flush=True)
     for ep in range(epoch, config['epochs']):
         if not frozen and ep in (2, 5):
             stale = 0
@@ -240,9 +267,7 @@ def train_neural(records, root, output, run, config):
             for module in model.encoder.modules():
                 if isinstance(module, nn.BatchNorm2d):
                     module.eval()
-        factor = .1 + .9 * (1 + math.cos(math.pi * ep / config['epochs'])) / 2
-        optimizer.param_groups[0]['lr'] = 1e-3 * factor
-        optimizer.param_groups[1]['lr'] = 1e-5 * factor
+        schedule_learning_rates(optimizer, config, ep)
         generator = torch.Generator().manual_seed(seed + ep)
         dataset = ImageDataset(records['train'], root, augment=True, cache=cache)
         loader = DataLoader(dataset, batch_size=micro, shuffle=True, generator=generator, num_workers=0,

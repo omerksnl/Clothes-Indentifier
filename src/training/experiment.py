@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import importlib.metadata
 import json
+import math
 import re
 import sys
 import time
@@ -101,7 +102,7 @@ def train(args):
     config = {'method': args.method, 'seed': args.seed, 'requested_train_size': args.train_size,
               'actual_train_size': actual, 'epochs': args.epochs, 'patience': args.patience,
               'micro_batch': args.micro_batch, 'effective_batch': 32, 'image_size': 384,
-              'head_lr': .001, 'encoder_lr': .00001, 'weight_decay': .0001,
+              'head_lr': args.head_lr, 'encoder_lr': args.encoder_lr, 'weight_decay': args.weight_decay,
               'warmup_epochs': 2, 'layer4_until_epoch': 5, 'dropout': .2,
               'threshold': .5, 'allow_unverified_eval': args.allow_unverified_eval,
               'classes': CATEGORIES, 'multilabel': MULTILABEL,
@@ -185,6 +186,9 @@ def main(argv=None):
     parser.add_argument('--epochs', type=int, default=25)
     parser.add_argument('--patience', type=int, default=5)
     parser.add_argument('--micro-batch', type=int)
+    parser.add_argument('--head-lr', type=float, default=1e-3)
+    parser.add_argument('--encoder-lr', type=float, default=1e-5)
+    parser.add_argument('--weight-decay', type=float, default=1e-4)
     parser.add_argument('--max-shortfall', type=int, default=5)
     parser.add_argument('--allow-unreviewed-eval', '--allow-unverified-eval', dest='allow_unverified_eval', action='store_true')
     parser.add_argument('--split', choices=['validation', 'test'], default='test')
@@ -194,6 +198,11 @@ def main(argv=None):
     parser.add_argument('--api-cache-output', type=Path,
                         help='Reuse the API ledger/cache under this experiment root; write new metrics to --output.')
     args = parser.parse_args(argv)
+    for name in ('head_lr', 'encoder_lr', 'weight_decay'):
+        value = getattr(args, name)
+        if not math.isfinite(value) or value < 0 or (name != 'weight_decay' and value == 0):
+            parser.error(f'--{name.replace("_", "-")} must be finite and ' +
+                         ('nonnegative.' if name == 'weight_decay' else 'positive.'))
     args.root, args.output = args.root.resolve(), args.output.resolve()
     if args.max_shortfall < 0:
         parser.error('--max-shortfall cannot be negative.')

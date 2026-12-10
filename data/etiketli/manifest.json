@@ -4,8 +4,8 @@
   "selected_products": 9000,
   "labeled_photos": 8983,
   "excluded_photos": 17,
-  "label_rows": 157238,
-  "status": "all_9000_annotated_emir_20261209_awaiting_omer_review",
+  "label_rows": 157295,
+  "status": "all_9000_processed_team_ai_cross_review_complete",
   "deliveries": {
     "omer": {
       "selected": 3000,
@@ -26,14 +26,13 @@
       "labeled": 2996,
       "excluded": 4,
       "pending": 0,
-      "label_rows": 53156
+      "label_rows": 53213
     }
   },
-  "labels_sha256": "28dfad04b4ee2f544777481a076d831468c47ff1e88e725232a7a25e20dd677c",
+  "labels_sha256": "c1bcc99d121cc3af55c5376c314462df1037d4ef9a4ddeea057e3cac37eed948",
   "notes": [
     "9000 selections; 8983 labeled, 17 excluded, 0 pending labeling.",
-    "8385 labeled photos have valid AI cross-review fingerprints (including Bora 20261209 596 reviewed by Emir).",
-    "Emir 20261209 (598 labeled, 2 excluded) awaits Omer peer review. No human verification claim."
+    "All 8983 labeled photos have matching team AI cross-review fingerprints through Emir round20261209, reviewed by Omer on2026-12-10. No human verification claim."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
   "pending_photos": 0,
@@ -63,10 +62,10 @@
     "data/etiketli/bora/selection.csv": "b96d7757ebc55b0f5c93de890e4cf40c23a406ec962e207f6c8556e38f36c101",
     "data/etiketli/bora/dataset_index.csv": "5b56798f60daac5184d5dd7f4c21e25d65c5bc5ffd7654caec2861083fc5b60f",
     "data/etiketli/bora/manifest.json": "b6b43495e91fedbed61f26fd7c3a0c86d1187eccc4f37e6d260b22eda0af48da",
-    "data/etiketli/emir/labels.csv": "682a46844186ccffd6f413e05f28cd8faaa5e182574ad4249afa3424110403ba",
+    "data/etiketli/emir/labels.csv": "cdb782a9cbd4604dc7c4ea1ce55f2dc04f17e705b131c43ef2fa18b699ceef67",
     "data/etiketli/emir/selection.csv": "8beabc11a4648f9a2a72b1cc1518d98876ace04aa79ff99727302dafbc5533d5",
     "data/etiketli/emir/dataset_index.csv": "d922899e98b22985ada15ec6aa3ab3e50faab95a3a8345731406b59a22d9a4e3",
-    "data/etiketli/emir/manifest.json": "1904081f611edd8e7a2424930ff07cb389620d17be6f8cb43feadd50bf6d16b1"
+    "data/etiketli/emir/manifest.json": "9b39dfb49728f1493a6ea0c8b752e234278e1ac63f4963a3c49d5031ea87deec"
   },
   "initial_delivery_source_commit": "f040556e",
   "current_round": "20261209",
