@@ -42,28 +42,15 @@ doğrulamadan daha kolay olabilir. Bu ilk prototipin sınırıdır; eğitimdeki 
 doğruluğu genelleme başarısı olarak sunulmaz. İlk aşamanın hataları final test
 sonucunda korunur; gerçek türle hedef kutu seçimi yapılmaz.
 
-## Uygulama planı
+## Kesintiden devam
 
-Notebook artık `pipeline_resume` katmanını kullanır; PNG dosyasının baytları yerine
-doğrulanmış RGB piksel manifesti saklanır. Mevcut `crop_v1` kesintisini kurtarmak için
-ayrı TAG=`crop_v1_resume_t4`, RESUME_FROM_TAG=`crop_v1`, RECOVER_LEGACY_INPUTS=True
-ve ALLOW_HARDWARE_TRANSITION=True kullanılır. Eski koşu değiştirilmez; optimizer,
-epoch ve RNG durumu aktarılır. İlk hazırlık/kutu çıkarımı tekrar yapılmaz.
-Eski per-image piksel kanıtı olmadığı ve L4→T4 precision/micro-batch değiştiği için
-bu, açıkça kaydedilmiş devam deneyidir. Kaynak best/stale ve tarihsel skorlar korunur.
-Yeni koşuların varsayılan TAG'i `crop_pixels_v2` olur.
+Notebook `pipeline_resume` katmanında RGB piksel manifestini doğrular. Yeni koşu
+TAG'i `crop_pixels_v2` olur. Eski `crop_v1` kesintisini kurtarmak için:
 
-- [x] Kutu seçimi, sınırlar, belirsizlik ve cache koruma testlerini önce çalıştır.
-- [x] Ayrı `pipeline.py` modülünde hazırlama/eğitme/değerlendirme komutlarını yaz;
-  eski eğitim modüllerinin algoritma imzasını değiştirme.
-- [x] `Training_Colab_Pipeline_8K.ipynb`: ortam, eski 8K kontrolü, küçük doğrulama
-  önizlemesi, tüm eğitim/doğrulama kutuları, eğitim ve isteğe bağlı final analiz.
-- [x] Küçük sentetik kontroller ve bağımsız kod incelemesi; gerçek eğitim
-  notebook'u çalıştıracak kullanıcıya bırakılır. Eğitim yapılmadan iyileşme iddia edilmez.
+- `TAG="crop_v1_resume_t4"`, `RESUME_FROM_TAG="crop_v1"`
+- `RECOVER_LEGACY_INPUTS=True`, `ALLOW_HARDWARE_TRANSITION=True`
 
-Yerel kontrol: altı pipeline testi, mevcut 18 deney/analiz testi; gerçek dedektör
-ağırlığı tek görüntüde GPU inference ile çalıştı. Bu son kontrolde kullanılan tür
-önceliği sentetiktir; hedef seçim başarısı veya tam pipeline başarısı ölçülmüş değildir.
-Bağımsız incelemede gerçek processor ile koordinat/etiket dönüşümü ve sahte CUDA
-ile gerçek score/analyze üzerinden aynı kimlikli doğrulama/test raporları kontrol
-edildi. Tam Colab eğitimi ve iyileşme sonucu henüz yoktur.
+Ebeveyn değiştirilmez; optimizer, epoch, RNG ve best/stale durumu ayrı koşuya
+aktarılır. Tamamlanmış kutular yeniden hesaplanmaz. Eski piksel manifesti yoktur;
+L4→T4 geçişi precision/micro-batch'i de değiştirdiğinden bu kontrollü tekrar değil,
+kayıtlı bir devam deneyidir. Ayrıntılar: [eğitim sorunları](training_issues.md).

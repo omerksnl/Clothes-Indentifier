@@ -26,12 +26,10 @@ aynı dosya SHA'sı ve açık alias ilişkileri ayrıca korunur. Gruplama kural�
 durum yeni kodla uyumluymuş gibi gösterilmez. Bu 8K hata `prepare` aşamasında,
 eğitim başlamadan oluştu. Eski 3K/5K Drive dosyaları değiştirilmez.
 
-Doğrulama: 8.983 gerçek fotoğraf yeniden gruplandı; bildirilen beş farklı pantolon
-beş ayrı grupta kaldı. Sentetik siluet/piksel regresyonu ve 18 mevcut deney testi
-geçti. Git'teki tarihsel veriden yeniden oluşturulan split, 600 değerlendirme kimliği
-ve eski eğitim sırası korunarak genişledi. Bu yeniden oluşturma, kullanıcının gerçek
-Drive split dosyasının okunup doğrulandığı anlamına gelmez; Colab'da güncellemeden
-sonra hata alınan ön kontrol hücresi (`prepare`) tekrar çalıştırılmalıdır.
+Doğrulamada 8.983 fotoğraf yeniden gruplandı; bildirilen beş pantolon ayrı kaldı.
+600 değerlendirme kimliği ve eski eğitim sırası korunarak tarihsel split genişletildi.
+Bu kontrol gerçek Drive split'inin doğrulandığı anlamına gelmez; Colab'da `prepare`
+ön kontrolü ayrıca çalıştırılmalıdır.
 
 ## 10 Aralık — tamamlanmış 8K notebook incelemesi
 

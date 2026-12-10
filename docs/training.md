@@ -17,8 +17,6 @@ Karşılaşılan sorunlar, kök nedenleri ve önlemleri: [eğitim sorunları kay
   kayıtlarıyla ilişkilendirilecek. Görev ataması yapılmış işi kanıtlamaz; AI yardımıyla
   üretilen etiketler insan tarafından tek tek doğrulanmış gibi sunulmayacak.
 
-Bu gereksinimler not edildi; yeni 1.800 seçim turunda eğitim veya tarama başlatılmadı.
-
 ## 8K akışı — 10 Aralık
 
 `notebooks/Training_Colab_8K.ipynb` yeni `experiments_8k_v1` Drive klasörünü ve
@@ -98,10 +96,6 @@ AI çıktısı, insanın tüm fotoğrafları tek tek doğruladığı anlamına g
 - 8 Aralık teslimiyle 5.392 fotoğrafın tamamının ekip AI inceleme fingerprint'i geçerlidir.
   Ham `needs_review` kökeni insan onayı gibi değiştirilmez.
 
-Uygulama: ayrı notebook ve çıktı klasörleri; bütün eğitim havuzu desteği; paylaşılan
-GPT v2 cache ile yeni skorları ayırma; aynı fotoğraf kümesini zorunlu tutan analiz;
-sınırlı sentetik kontroller. Yerelde eğitim veya API çalıştırılmaz.
-
 ## 5K hata analizi
 
 Colab ortamı değişip henüz model/checkpoint üretilmemiş bir koşunun `run.json`
@@ -140,17 +134,11 @@ Test yalnız final rapor içindir; test hata örnekleriyle tekrar ayar/prompt se
 Yerel model GPT-5.4 mini referansını geçerse fark ortak fotoğraflarda raporlanır;
 daha güçlü API modeli gelecekte ayrı protokol/bütçe ile eklenebilir. Otomatik çağrı yoktur.
 
-## Tasarım ve uygulama planı
+## Model ve veri tasarımı
 
-Onaylanan yaklaşımlar: HSV/HOG/LBP + doğrusal SVM (SGD), dondurulmuş ResNet-50,
-aynı ResNet-50'nin fine-tune sürümü ve sabit GPT-5.4 mini zero-shot değerlendirmesi.
-EfficientNet/DINOv2 alternatifleri ana karşılaştırmaya eklenmedi; aynı encoder
-kullanmak fine-tuning etkisini ayırır. Eski Zara pilotu bu deneylere karıştırılmaz.
-
-- [x] Güncel CSV'lerden maskeli hedefler ve kalıcı, gruplu veri bölünmesi.
-- [x] Üç yerel yaklaşım, ortak metrikler, GPU profilleri ve devam checkpoint'i.
-- [x] Varsayılan kapalı API; ön maliyet hesabı, kalıcı harcama defteri ve cache.
-- [x] Colab notebook'u, kısa kullanım ve sınırlı yerel doğrulama.
+Ana karşılaştırma: HSV/HOG/LBP + doğrusal SVM (SGD), frozen ResNet-50,
+fine-tuned ResNet-50 ve GPT-5.4 mini zero-shot. İki ResNet aynı encoder'ı kullanır;
+eski Zara pilotu bu deneylere dahil değildir.
 
 Her ölçekte eğitim 3.000/6.000/9.000 **ayrı üründür**. İlk deneyde kullanıcının
 onayıyla en fazla 5 ürün eksik kabul edilir: 2.995 eğitim + 600 değerlendirme. Doğrulama 300,
@@ -302,15 +290,7 @@ Performans kontrolü sentetik 2.995 x 1.982 özellik matrisi üzerinde, iki CPU
 thread'iyle yapılır. Bu kontrol Colab uçtan uca süresini veya gerçek veri
 başarısını ölçmez. İki alpha denemesi sırasıyla 24,816 ve 31,959 saniye;
 toplam 56,795 saniye sürdü. Görsel çıkarımı, Drive I/O ve checkpoint yazımı
-bu sentetik çözücü ölçümüne dahil değildir. Colab uçtan uca süresi henüz ölçülmedi.
+bu sentetik çözücü ölçümüne dahil değildir. Bu sentetik ölçüm uçtan uca süre değildir; sonraki 8K L4 koşusunda classical yaklaşık 10,4 dakika sürdü.
 
 Kaynak: [SGDClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.SGDClassifier.html),
 [Ridge / LSQR](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html).
-
-### Önceki kısa kontroller
-
-Güncel veriyle hazırlık: 2.995 eğitim, 300 doğrulama, 300 test; her türden
-50 doğrulama + 50 test. Üç küçük güvenlik testi; sentetik girdide iki ResNet
-yolunun ileri/geri adımı, klasik özellik/öngörü ve tek epoch başlık eğitimi /
-checkpoint devamı kontrol edildi. Gerçek veriyle tam eğitim yapılmadı.
-20 istek için muhafazakâr API üst hesabı $0,1839; API çağrısı yapılmadı.
