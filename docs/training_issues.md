@@ -33,5 +33,28 @@ ve eski eğitim sırası korunarak genişledi. Bu yeniden oluşturma, kullanıc�
 Drive split dosyasının okunup doğrulandığı anlamına gelmez; Colab'da güncellemeden
 sonra hata alınan ön kontrol hücresi (`prepare`) tekrar çalıştırılmalıdır.
 
+## 10 Aralık — tamamlanmış 8K notebook incelemesi
+
+Kullanıcının indirdiği `Training_Colab_8K.ipynb` çıktılarında 8.383 eğitim,
+300 doğrulama, 300 test, L4/BF16 ve seed=423 görülüyor. Üç ana eğitim, üç ek HP
+koşusu ve test/analiz hücreleri sonuç üretmiş; kaydedilmiş hata çıktısı yok.
+Algoritma imzası `11f6a2483f6c7bf720bdd209c6d4c9e51e03835efb7cf437cc3883fca014db9b`.
+Classical uyarıları `ConvergenceWarning`: bazı başlıklar 100 iterasyon sınırına
+ulaşmış; çalışma çökmemiş. Bu, yakınsamanın tamamlandığı iddiasını sınırlar.
+
+**Açık yöntem sorunu — frozen HP başlangıç rastgeleliği:** `train_neural` seed'i
+özellik cache'i hazırlanmadan önce ayarlıyor. Cache boşsa `frozen_features` içindeki
+ResNet kurulumu ve DataLoader iteratorü Torch RNG durumunu tüketiyor; sıcak cache
+bu adımları atlıyor. Head'ler daha sonra kuruluyor. Dolayısıyla aynı seed, soğuk
+cache referansı ile sıcak cache HP adayında aynı başlangıç ağırlıklarını garanti
+etmiyor. Süre farkına ek olarak bu iki frozen HP kıyasının nedensel yorumu da
+sınırlı. Yalnız LR/weight decay etkisi ölçüldü diye raporlanmamalı.
+
+Sonraki deney sürümünde cache hazırlığının RNG'den izole edilmesi veya head
+kurulumundan önce durumun eşitlenmesi ve frozen referans/adayların birlikte yeniden
+koşulması gerekiyor. Mevcut tamamlanmış 8K algoritması/checkpoint'leri bu inceleme
+sırasında değiştirilmedi. Fine-tune encoder-LR koşuları frozen cache yolunu kullanmaz;
+orada doğrulama F1 0.644045 → 0.676854; tek seed ile sınırlı bir bulgudur.
+
 Yeni sorun kaydında hata mesajı, veri/kod sürümü, kullanılan GPU, kök neden,
 yapılan düzeltme ve gerçek doğrulama sonucu tutulmalı. Eksik bilgi tahminle doldurulmaz.

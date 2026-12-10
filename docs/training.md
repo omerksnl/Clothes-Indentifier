@@ -49,8 +49,12 @@ Referans süre/VRAM ilk cache dolumunu içerebilir; adaylar sıcak cache kullan�
 `timing_context` bunu belirtir; bu sürelerden saf LR hız etkisi çıkarılmaz.
 Classical alpha kıyası da mevcut `classical_trials.json` içinde korunur.
 
-Bu deneyler henüz çalıştırılmadı; etki/iyileşme sonucu iddia edilmiyor. İlk seed ön
-bulgudur; final raporda ek seed'lerle tekrarlama ve varyasyon gerekir. HP adayları
+10 Aralık'ta paylaşılan 8K notebook çıktıları bu üç deneyin seed=423 ile çalıştığını
+gösteriyor. Ancak frozen referans/aday başlangıçları cache durumundan etkilenebilir;
+bu iki kıyas tam kontrollü parametre etkisi olarak sunulmamalı
+([açık yöntem sorunu](training_issues.md)). Fine-tune encoder LR=3e-5 doğrulama
+macro-F1'i 0.644045'ten 0.676854'e yükseltti. İlk seed ön bulgudur;
+final raporda ek seed'lerle tekrarlama ve varyasyon gerekir. HP adayları
 testte değerlendirilmez. Ana modellerin sabit test analizi ve 3K/5K/8K veri büyümesi
 kıyası önceden belirlenen varsayılan ayarlarla yapılır; testle ayar seçilmez.
 

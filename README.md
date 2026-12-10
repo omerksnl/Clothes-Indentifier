@@ -85,6 +85,11 @@ size after duplicate controls. Controlled validation-only learning-rate and
 weight-decay trials address the instructor's feedback; test data do not select settings.
 Its GPT baseline reuses existing v2 answers and sends no new API requests.
 
+The separate [8K crop pipeline notebook](notebooks/Training_Colab_Pipeline_8K.ipynb)
+reuses the completed 8K type model, a fixed Grounding DINO detector, and trains a
+new cropped-image ResNet. It preserves all evaluation photos, includes full-image
+fallbacks, and compares presentation groups. See the [pipeline protocol](docs/pipeline.md).
+
 The [first 3k experiment report](reports/experiments_3k_20261207/README.md) verifies
 all three 300-photo tests and compares all four approaches on the same 100 test
 photos, including GPT token usage and attribute-level failure analysis.
