@@ -1,0 +1,9 @@
+photo_id,feature,old_value,new_value,reason,reviewer
+lcw_w6he39z8_133258b0a0,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece siyah kumaş üzeri yazı makrosu),emir_suitability_20261210
+lcw_w6hj83z8_59f5d580bd,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece bordo ajurlu örgü kumaş makrosu),emir_suitability_20261210
+lcw_w6jg58z8_6fe8ded3e5,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece krem fitilli kumaş makrosu),emir_suitability_20261210
+lcw_w6lg87z8_22d4774c7b,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece bordo arma/kumaş makrosu),emir_suitability_20261210
+lcw_w6hb08z8_6f7badd38a,dataset_status,needs_review,excluded,detail_macro_only_no_garment_shape (sadece katlanmış siyah manşet detayı),emir_suitability_20261210
+lcw_w6jo62z8_4b63ac1af4,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece siyah triko örgü kumaş makrosu),emir_suitability_20261210
+lcw_w6hr43z8_03d1d8c3b3,dataset_status,needs_review,excluded,fabric_macro_only_no_garment_shape (sadece gri fermuar/kumaş makrosu),emir_suitability_20261210
+mango_47071470_6ab2afca1a,dataset_status,needs_review,excluded,target_garment_not_visible (hedef pantolon kadrajın en altında neredeyse görünmüyor; odak siyah ceket),emir_suitability_20261210

@@ -647687,7 +647687,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -648128,7 +648128,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -648975,7 +648975,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -649387,7 +649387,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -650211,7 +650211,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -650623,7 +650623,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -651860,7 +651860,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -652684,7 +652684,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -653508,7 +653508,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -653920,7 +653920,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -654744,7 +654744,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -655163,7 +655163,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -655597,7 +655597,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -656010,7 +656010,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -656422,7 +656422,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -656834,7 +656834,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "other"
               ]
             }
           },
@@ -663898,7 +663898,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "round_crew"
+                "high_neck"
               ]
             }
           },
@@ -773439,7 +773439,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -774270,7 +774270,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -780227,7 +780227,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -786157,7 +786157,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -796193,7 +796193,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "smooth"
+                "knitted"
               ]
             }
           },
@@ -800453,7 +800453,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -815115,7 +815115,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -829246,7 +829246,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -884845,7 +884845,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "stand_collar"
+                "collarless"
               ]
             }
           },
@@ -1059763,7 +1059763,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1074221,7 +1074221,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1075507,7 +1075507,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1083544,7 +1083544,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1084809,7 +1084809,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1086507,7 +1086507,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1189309,7 +1189309,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1204416,7 +1204416,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1209913,7 +1209913,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
@@ -1234609,7 +1234609,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "stand_collar"
+                "collarless"
               ]
             }
           },
@@ -1262039,7 +1262039,7 @@
             "type": "choices",
             "value": {
               "choices": [
-                "v"
+                "high_neck"
               ]
             }
           },
