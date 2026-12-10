@@ -111,7 +111,6 @@ def train(args):
                           ('torch', 'torchvision', 'numpy', 'scikit-learn', 'Pillow')}
     config['python'] = sys.version
     prepare_run_config(run, config)
-    # Test labels are not inspected during model selection.
     report = distribution({s: records[s] for s in ('train', 'validation')})
     write_csv(run / 'distribution.csv', ['split', 'feature', 'label', 'count'], report)
     write_json(run / 'photo_ids.json', {s: [r['photo_id'] for r in members] for s, members in records.items()})
