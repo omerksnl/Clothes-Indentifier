@@ -1,5 +1,7 @@
 # Dört yaklaşımın Colab deneyleri
 
+Karşılaşılan sorunlar, kök nedenleri ve önlemleri: [eğitim sorunları kaydı](training_issues.md).
+
 ## Hocanın geri bildirimi — final rapor ve sunum
 
 8 Aralık'ta paylaşılan geri bildirim için iki açık teslim koşulu:
@@ -159,8 +161,10 @@ birlikte tutar; farklı kimlikli ürünleri otomatik olarak veri dışına çık
 Sonradan değerlendirmedeki bir ürüne benzeyen yeni ürün eğitimden ayrı tutulur.
 İlk split dosyası Drive'da saklanır; yeni teslimlerde aynı dosya genişletilir.
 
-Gruplama: kaynak + ürün kimliği, görsel SHA256, 64-bit pHash uzaklığı <= 2.
-Bu son kontrol muhafazakârdır ve benzer düz ürünleri de birleştirebilir.
+Gruplama: kaynak + ürün kimliği, görsel SHA256; pHash uzaklığı <= 2 yalnız aday bulur.
+10 Aralık düzeltmesiyle adaylar 64×64 RGB piksel doğrulamasından da geçer:
+ortalama mutlak fark <= 3 ve kanal farkı > 12 olan piksellerin oranı <= %1.
+Silueti benzer ama farklı renkteki ürünler bu nedenle kopya sayılmaz.
 Bilinen farklı kimlikli aynı ürün aileleri için isteğe bağlı
 `data/etiketli/group_overrides.csv` (`photo_id,group_id`) kullanılır.
 Bu kontroller tüm semantik kopyaların bulunduğunu garanti etmez.

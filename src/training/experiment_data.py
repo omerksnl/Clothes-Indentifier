@@ -158,6 +158,7 @@ def group_records(records, root=ROOT, perceptual=True):
         return x
 
     keys, buckets = {}, defaultdict(list)
+    thumbnails = {}
     alias_file = Path(root) / 'data/etiketli/group_overrides.csv'
     aliases = {}
     for row in read_csv(alias_file) if alias_file.exists() else []:
@@ -179,7 +180,9 @@ def group_records(records, root=ROOT, perceptual=True):
             keys[key] = photo
         if perceptual:
             with Image.open(Path(root) / r['image_path']) as im:
-                pixels = np.asarray(ImageOps.exif_transpose(im).convert('L').resize((32, 32)), dtype=float)
+                image = ImageOps.exif_transpose(im)
+                pixels = np.asarray(image.convert('L').resize((32, 32)), dtype=float)
+                thumbnails[photo] = np.asarray(image.convert('RGB').resize((64, 64)), dtype=np.uint8)
             low = (dct @ pixels @ dct.T)[:8, :8].flatten()
             bits = low > np.median(low[1:])
             h = sum(int(b) << i for i, b in enumerate(bits))
@@ -188,7 +191,10 @@ def group_records(records, root=ROOT, perceptual=True):
                 candidates.update(buckets[(part, (h >> (part * 22)) & ((1 << 22) - 1))])
             for old_photo, old_h in candidates:
                 if (h ^ old_h).bit_count() <= 2:
-                    union(photo, old_photo)
+                    error = np.abs(thumbnails[photo].astype(np.int16) - thumbnails[old_photo].astype(np.int16))
+                    # pHash proposes candidates; matching silhouettes alone are not duplicates.
+                    if error.mean() <= 3 and (error.max(axis=2) > 12).mean() <= .01:
+                        union(photo, old_photo)
             for part in range(3):
                 buckets[(part, (h >> (part * 22)) & ((1 << 22) - 1))].append((photo, h))
     members = defaultdict(list)
@@ -293,6 +299,7 @@ def prepare(output, root=ROOT):
     previous = json.loads(path.read_text()) if path.exists() else None
     records = group_records(load_records(root), root)
     split = make_split(records, previous)
+    split['perceptual_grouping'] = 'phash64_hamming2_rgb64_mae3_fraction_gt12_le0.01_v2'
     split['inventory_sha256'] = inventory_signature(records, root)
     write_json(path, split)
     write_csv(output / 'splits.csv', ['photo_id', 'split', 'train_rank', 'group'],
