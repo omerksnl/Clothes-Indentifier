@@ -44,6 +44,15 @@ sonucunda korunur; gerçek türle hedef kutu seçimi yapılmaz.
 
 ## Uygulama planı
 
+Notebook artık `pipeline_resume` katmanını kullanır; PNG dosyasının baytları yerine
+doğrulanmış RGB piksel manifesti saklanır. Mevcut `crop_v1` kesintisini kurtarmak için
+ayrı TAG=`crop_v1_resume_t4`, RESUME_FROM_TAG=`crop_v1`, RECOVER_LEGACY_INPUTS=True
+ve ALLOW_HARDWARE_TRANSITION=True kullanılır. Eski koşu değiştirilmez; optimizer,
+epoch ve RNG durumu aktarılır. İlk hazırlık/kutu çıkarımı tekrar yapılmaz.
+Eski per-image piksel kanıtı olmadığı ve L4→T4 precision/micro-batch değiştiği için
+bu, açıkça kaydedilmiş devam deneyidir. Kaynak best/stale ve tarihsel skorlar korunur.
+Yeni koşuların varsayılan TAG'i `crop_pixels_v2` olur.
+
 - [x] Kutu seçimi, sınırlar, belirsizlik ve cache koruma testlerini önce çalıştır.
 - [x] Ayrı `pipeline.py` modülünde hazırlama/eğitme/değerlendirme komutlarını yaz;
   eski eğitim modüllerinin algoritma imzasını değiştirme.

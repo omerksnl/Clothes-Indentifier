@@ -56,5 +56,30 @@ koşulması gerekiyor. Mevcut tamamlanmış 8K algoritması/checkpoint'leri bu i
 sırasında değiştirilmedi. Fine-tune encoder-LR koşuları frozen cache yolunu kullanmaz;
 orada doğrulama F1 0.644045 → 0.676854; tek seed ile sınırlı bir bulgudur.
 
+## 10 Aralık — pipeline kesintisi, girdi imzası ve L4 → T4
+
+Runtime yeniden başladıktan sonra kutu protokolü aynı ve yeni kutu sayısı 0 kaldı;
+son kayıtlı epoch 9. Eski koşu L4/BF16/micro-batch16, yeni runtime T4 idi.
+Eski imza PNG dosya baytlarını kullanıyordu. Aynı piksellerin farklı PNG
+metadata/sıkıştırmasıyla farklı hash alabildiği testte gösterildi; ancak eski
+koşunun per-image piksel kaydı olmadığı için kullanıcıdaki farkın kesin nedeni
+ve geçmiş piksellerin bire bir eşitliği sonradan kanıtlanamıyor.
+
+`pipeline_resume.py` bu nedenle ayrı bir devam koşusu açar. Ebeveyn dosyaları
+değişmez; doğrulanan best/last/history, optimizer ve RNG checkpoint durumu kopyalanır.
+Güncel girdiler orijinal görüntü ve kayıtlı kutuyla piksel düzeyinde doğrulanır;
+RGB boyut/piksel imzası ve sıralı girdi manifesti dondurulur. Gerçek piksel,
+kutu, sıra, etiket veya ayar değişikliği durdurulur. İlk kopyalamadan sonraki
+tekrarlar ebeveynden yeniden başlamaz; devam koşusunun kendi checkpoint'ini kullanır.
+
+L4→T4 geçişi yalnız açık `--allow-hardware-transition` ile devam katmanında
+izinlidir. Eski GPU geçmişi korunur; geçiş ayrıca yazılır. Eski eğitim modülleri
+ve 8K algoritma imzası değişmez. Etkin batch 32 olsa da micro-batch bazlı
+maskeli/ağırlıklı loss normalizasyonu ve precision değişimi gradyanları etkileyebilir.
+Bu, karışık donanımlı devam deneyidir; tek donanımlı tam kontrollü tekrar sayılmaz.
+Önceki best/stale ve doğrulama geçmişi aynen aktarılır; tarihsel skorlar yeni
+piksel manifestinde tekrar ölçülmüş gibi sunulmaz. Best/last/history tutarsızsa
+otomatik onarım yapılmaz; dosyalar korunur.
+
 Yeni sorun kaydında hata mesajı, veri/kod sürümü, kullanılan GPU, kök neden,
 yapılan düzeltme ve gerçek doğrulama sonucu tutulmalı. Eksik bilgi tahminle doldurulmaz.
