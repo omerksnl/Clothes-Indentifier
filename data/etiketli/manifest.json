@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source_commit": "f040556e",
   "selected_products": 9000,
-  "labeled_photos": 8983,
-  "excluded_photos": 17,
+  "labeled_photos": 8975,
+  "excluded_photos": 25,
   "label_rows": 157295,
   "status": "all_9000_processed_team_ai_cross_review_complete",
   "deliveries": {

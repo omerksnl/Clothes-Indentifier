@@ -4,8 +4,8 @@
   "products": 3000,
   "photos": 3000,
   "selected_products": 3000,
-  "labeled_photos": 2996,
-  "excluded_photos": 4,
+  "labeled_photos": 2988,
+  "excluded_photos": 12,
   "pending_photos": 0,
   "status": "etiketli",
   "class_counts": {
