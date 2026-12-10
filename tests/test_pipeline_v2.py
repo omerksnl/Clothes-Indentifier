@@ -10,7 +10,8 @@ def probabilities(kind):
 
 
 def detection(kind, box=None, label=None, crop_kind=None, score=.8):
-    return dict(box=box or [15, 10, 85, 60], score=score, label=label or old.QUERIES[kind],
+    return dict(box=box or [15, 10, 85, 60], score=score,
+                label=old.QUERIES[kind] if label is None else label,
                 query_kind=kind, crop_probabilities=probabilities(crop_kind or kind))
 
 
@@ -53,6 +54,31 @@ class RoutingV2Tests(unittest.TestCase):
     def test_negligible_alternative_in_same_family_is_not_selected(self):
         result=self.selector()([detection('sweater')],probabilities('shirt'),(100,100))
         self.assertEqual(result['status'],'fallback')
+
+    def test_empty_or_unrecognized_label_is_rejected(self):
+        for bad in ('', '.', 'sweat'):
+            result=self.selector()([detection('shirt',label=bad)],probabilities('shirt'),(100,100))
+            self.assertEqual(result['status'],'fallback')
+
+    def test_out_of_bounds_box_is_clamped_before_verification(self):
+        import torch
+        from types import SimpleNamespace
+        from src.training.pipeline_v2 import VerifiedDetector
+        class Inputs(dict):
+            input_ids=torch.tensor([[1,2]])
+            def to(self,device):return self
+        class Processor:
+            def __call__(self,**kwargs):return Inputs()
+            def post_process_grounded_object_detection(self,*args,**kwargs):
+                return [dict(boxes=torch.tensor([[-20,-10,120,80]]),scores=torch.tensor([.8]),text_labels=['shirt'])]
+        seen=[]
+        detector=VerifiedDetector.__new__(VerifiedDetector)
+        detector.processor=Processor();detector.model=lambda **kwargs:SimpleNamespace()
+        detector.padding=.15
+        detector.crop_probabilities=lambda image,boxes:(seen.extend(boxes) or [probabilities('shirt') for b in boxes])
+        result=detector(Image.new('RGB',(100,100)),probabilities('shirt'))
+        self.assertEqual(result[0]['box'],[0.,0.,100.,80.])
+        self.assertEqual(seen,[[0,0,100,92]])
 
     def test_separate_prompts_keep_query_provenance(self):
         import torch

@@ -53,7 +53,7 @@ def candidate_box(candidate, size, family):
     kind = candidate.get('query_kind')
     if FAMILIES.get(kind) != family:return None
     classes = legacy.phrase_classes(candidate.get('label',''))
-    if any(FAMILIES[k] != family for k in classes):return None
+    if not classes or any(FAMILIES[k] != family for k in classes):return None
     confidence = candidate.get('score',0.)
     if not math.isfinite(confidence) or not .30 <= confidence <= 1:return None
     return box
@@ -129,7 +129,10 @@ class VerifiedDetector(legacy.GarmentDetector):
         family=FAMILIES[kinds[0]]
         candidates=[]
         for kind in kinds:
-            valid=[c for c in self.detect_query(image,kind) if candidate_box(c,image.size,family) is not None]
+            valid=[]
+            for c in self.detect_query(image,kind):
+                box=candidate_box(c,image.size,family)
+                if box is not None:valid.append(dict(c,box=box))
             unique=[]
             for c in valid:
                 if all(legacy.overlap(c['box'],r['box']) < .85 for r in unique):unique.append(c)
