@@ -125,7 +125,7 @@ class AppInferenceTests(unittest.TestCase):
             swatch_html = demo.render_colors_html([{'rank': 1, 'rgb': [10, 20, 30], 'hex': '#0A141E'}])
             self.assertIn('model tahmini', swatch_html.lower())
             self.assertIn('RGB(10, 20, 30)', swatch_html)
-            self.assertEqual(demo.clear_outputs(), ('', None, None, [], '', ''))
+            self.assertEqual(demo.clear_outputs(), ('', None, None, [], demo.EMPTY_COLORS_HTML, ''))
 
             # GPU path check when CUDA is available
             if torch.cuda.is_available():
