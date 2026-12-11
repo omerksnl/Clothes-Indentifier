@@ -462,8 +462,10 @@ class ModelManager:
             try:
                 run, _, cfg = validate_run_dir(self.full_run_dir, expected_mode='full')
                 lines.append(f'- **Tam görüntü modeli:** Hazır (`{run.name}`, `{cfg["method"]}`)')
+            except FileNotFoundError:
+                lines.append(f'- **Tam görüntü modeli:** Eksik (`{self.full_run_dir.name}` içinde `run.json` ve `best.pt` gerekli)')
             except Exception as exc:
-                lines.append(f'- **Tam görüntü modeli:** Eksik/uyumsuz — {exc}')
+                lines.append(f'- **Tam görüntü modeli:** Uyumsuz (`{self.full_run_dir.name}`) — {exc}')
         else:
             lines.append('- **Tam görüntü modeli:** Ayarlanmadı (`--model-dir` veya `CLOTHES_MODEL_DIR`)')
 
@@ -471,8 +473,10 @@ class ModelManager:
             try:
                 run, _, cfg = validate_run_dir(self.crop_run_dir, expected_mode='crop_v2')
                 lines.append(f'- **Kırpma Pipeline v2:** Hazır (`{run.name}`, `{cfg["method"]}`)')
+            except FileNotFoundError:
+                lines.append(f'- **Kırpma Pipeline v2:** Eksik (`{self.crop_run_dir.name}` içinde `run.json` ve `best.pt` gerekli)')
             except Exception as exc:
-                lines.append(f'- **Kırpma Pipeline v2:** Eksik/uyumsuz — {exc}')
+                lines.append(f'- **Kırpma Pipeline v2:** Uyumsuz (`{self.crop_run_dir.name}`) — {exc}')
         else:
             lines.append('- **Kırpma Pipeline v2:** Devre dışı (yalnız tam görüntü modu aktif)')
         return '\n'.join(lines)
