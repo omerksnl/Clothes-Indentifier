@@ -31,8 +31,12 @@ html, body { overflow-x: hidden; }
   border: 1px solid #dc2626; background: #fef2f2; color: #991b1b;
   border-radius: 8px; padding: 10px 12px; font-size: 14px; line-height: 1.4;
 }
+.ci-table { max-width: 100%; overflow-x: auto; }
 .ci-table td, .ci-table th { word-break: normal !important; overflow-wrap: break-word !important; }
-.ci-table td:last-child, .ci-table th:last-child { white-space: nowrap !important; }
+.ci-table td:last-child { white-space: nowrap !important; }
+@media (max-width: 640px) {
+  .ci-table td, .ci-table th { font-size: 12.5px !important; padding: 6px 5px !important; }
+}
 """
 
 
@@ -179,7 +183,7 @@ def build_demo(manager: ModelManager, ui_preview: bool = False):
             gr.Markdown(manager.status_summary())
 
         with gr.Row():
-            with gr.Column(scale=5, min_width=280):
+            with gr.Column(scale=5, min_width=240):
                 image_input = gr.Image(type='filepath', label='Kıyafet fotoğrafı yükle', height=320)
                 mode_select = gr.Radio(
                     choices=mode_choices,
@@ -190,11 +194,11 @@ def build_demo(manager: ModelManager, ui_preview: bool = False):
                 analyze_btn = gr.Button('Analiz et', variant='primary')
                 error_box = gr.HTML('')
 
-            with gr.Column(scale=7, min_width=300):
+            with gr.Column(scale=7, min_width=240):
                 summary_md = gr.Markdown('')
                 with gr.Row():
-                    overlay_img = gr.Image(label='Orijinal / seçilen kutu', height=220, interactive=False, min_width=200)
-                    model_input_img = gr.Image(label='Modele verilen görüntü', height=220, interactive=False, min_width=200)
+                    overlay_img = gr.Image(label='Orijinal / seçilen kutu', height=220, interactive=False, min_width=140)
+                    model_input_img = gr.Image(label='Modele verilen görüntü', height=220, interactive=False, min_width=140)
                 attr_table = gr.Dataframe(
                     headers=['Özellik', 'Durum', 'Tahmin', 'Ham skor'],
                     datatype=['str', 'str', 'str', 'str'],
