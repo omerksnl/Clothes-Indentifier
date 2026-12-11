@@ -1,0 +1,205 @@
+import json
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import torch
+from PIL import Image
+
+from app import demo
+from app.inference import (
+    AttributePredictor,
+    ModelManager,
+    PipelineV2Predictor,
+    file_sha256,
+    load_rgb_image,
+    preprocess_pil,
+    validate_run_dir,
+)
+from src.training.experiment_data import CATEGORIES, FEATURES, MULTILABEL
+from src.training.experiment_models import AttributeModel, IMAGE_SIZE, ImageDataset
+
+
+def _write_synthetic_run(run_dir: Path, method: str = 'finetune', pipeline_meta=None):
+    run_dir.mkdir(parents=True, exist_ok=True)
+    frozen = method == 'frozen'
+    model = AttributeModel(encoder=not frozen, pretrained=False)
+    config = {
+        'method': method,
+        'image_size': IMAGE_SIZE,
+        'classes': CATEGORIES,
+        'multilabel': MULTILABEL,
+    }
+    if pipeline_meta is not None:
+        config['pipeline'] = pipeline_meta
+    (run_dir / 'run.json').write_text(json.dumps(config), encoding='utf-8')
+    torch.save({'model': model.state_dict(), 'epoch': 4}, run_dir / 'best.pt')
+    return run_dir
+
+
+class AppInferenceTests(unittest.TestCase):
+    def test_preprocessing_matches_training_image_dataset_exactly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            im_path = root / 'sample.jpg'
+            Image.new('RGB', (160, 240), (35, 110, 190)).save(im_path, quality=95)
+            ds = ImageDataset([{'image_path': 'sample.jpg', 'sha256': 'x'}], root, augment=False)
+            train_tensor, _ = ds[0]
+            app_tensor = preprocess_pil(load_rgb_image(im_path))
+            self.assertEqual(tuple(app_tensor.shape), (3, IMAGE_SIZE, IMAGE_SIZE))
+            self.assertTrue(torch.equal(train_tensor, app_tensor))
+
+    def test_missing_and_incompatible_checkpoints_raise_clear_errors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            empty = Path(tmp) / 'empty'
+            empty.mkdir()
+            with self.assertRaises(FileNotFoundError):
+                validate_run_dir(empty, expected_mode='full')
+
+            bad_cls = _write_synthetic_run(Path(tmp) / 'bad_classes')
+            cfg = json.loads((bad_cls / 'run.json').read_text(encoding='utf-8'))
+            cfg['classes']['garment_type'] = ['only_one']
+            (bad_cls / 'run.json').write_text(json.dumps(cfg), encoding='utf-8')
+            with self.assertRaises(ValueError):
+                validate_run_dir(bad_cls, expected_mode='full')
+
+            bad_weights = _write_synthetic_run(Path(tmp) / 'bad_weights')
+            torch.save({'model': {'unexpected.weight': torch.zeros(2, 2)}}, bad_weights / 'best.pt')
+            with self.assertRaises(ValueError):
+                AttributePredictor(bad_weights, device='cpu', expected_mode='full')
+
+        pilot_dir = Path(__file__).resolve().parents[1] / 'models' / 'efficientnetv2s_pilot_v1'
+        if pilot_dir.is_dir():
+            with self.assertRaises(ValueError):
+                validate_run_dir(pilot_dir, expected_mode='full')
+
+    def test_full_and_crop_checkpoints_cannot_be_mixed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            full_dir = _write_synthetic_run(Path(tmp) / 'full')
+            crop_dir = _write_synthetic_run(Path(tmp) / 'crop', pipeline_meta={'version': 2})
+            with self.assertRaises(ValueError):
+                validate_run_dir(crop_dir, expected_mode='full')
+            with self.assertRaises(ValueError):
+                validate_run_dir(full_dir, expected_mode='crop_v2')
+
+    def test_finetune_cpu_caching_reload_and_demo_formatting(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            run_dir = _write_synthetic_run(root / 'finetune_8k', method='finetune')
+            im_path = root / 'photo.png'
+            Image.new('RGB', (120, 180), (90, 120, 150)).save(im_path)
+
+            manager = ModelManager(full_run_dir=run_dir, device='cpu')
+            p1 = manager.get_full_predictor()
+            p2 = manager.get_full_predictor()
+            self.assertIs(p1, p2)
+
+            res = manager.predict(im_path, mode='full')
+            self.assertEqual(res['device'], 'cpu')
+            self.assertEqual(res['input_used'], 'Tam görüntü')
+            self.assertIn(res['garment_type_code'], CATEGORIES['garment_type'])
+            attr_names = {a['feature'] for a in res['attributes']}
+            self.assertEqual(attr_names, set(FEATURES) - {'garment_type'})
+            self.assertNotIn('fit', attr_names)
+            self.assertNotIn('presentation', attr_names)
+            self.assertNotIn('material_composition', attr_names)
+            self.assertLessEqual(len(res['colors']), 3)
+
+            # Touching checkpoint mtime forces eviction and reload.
+            ckpt = run_dir / 'best.pt'
+            st = ckpt.stat()
+            os.utime(ckpt, ns=(st.st_atime_ns, st.st_mtime_ns + 5_000_000))
+            p3 = manager.get_full_predictor()
+            self.assertIsNot(p1, p3)
+
+            # Demo helper outputs & clear_outputs
+            summary, overlay, model_in, rows, colors_html, err = demo.analyze_photo(manager, str(im_path), demo.MODE_FULL)
+            self.assertEqual(err, '')
+            self.assertIn('Tahmin edilen kıyafet türü', summary)
+            self.assertIsNotNone(overlay)
+            self.assertIsNotNone(model_in)
+            self.assertEqual(len(rows), len(FEATURES) - 1)
+            self.assertTrue(bool(colors_html))
+            swatch_html = demo.render_colors_html([{'rank': 1, 'rgb': [10, 20, 30], 'hex': '#0A141E'}])
+            self.assertIn('model tahmini', swatch_html.lower())
+            self.assertIn('RGB(10, 20, 30)', swatch_html)
+            self.assertEqual(demo.clear_outputs(), ('', None, None, [], '', ''))
+
+            # GPU path check when CUDA is available
+            if torch.cuda.is_available():
+                gpu_mgr = ModelManager(full_run_dir=run_dir, device='cuda')
+                gpu_res = gpu_mgr.predict(im_path, mode='full')
+                self.assertEqual(gpu_res['device'], 'cuda')
+
+    def test_frozen_model_loads_encoder_and_predicts_on_cpu(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            run_dir = _write_synthetic_run(root / 'frozen_8k', method='frozen')
+            im_path = root / 'photo.png'
+            Image.new('RGB', (100, 100), (20, 30, 40)).save(im_path)
+
+            class DummyEncoder(torch.nn.Module):
+                def __init__(self):
+                    super().__init__()
+                    self.fc = torch.nn.Linear(2048, 10)
+
+                def forward(self, x):
+                    return torch.zeros((x.shape[0], 2048), device=x.device)
+
+            with patch('torchvision.models.resnet50', return_value=DummyEncoder()):
+                predictor = AttributePredictor(run_dir, device='cpu', expected_mode='full')
+            res = predictor.predict_pil(load_rgb_image(im_path))
+            self.assertEqual(res['model_info']['method'], 'frozen')
+            self.assertIn(res['garment_type_code'], CATEGORIES['garment_type'])
+
+    def test_corrupt_and_unsupported_files_raise_clear_errors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bad_ext = root / 'file.txt'
+            bad_ext.write_text('hello', encoding='utf-8')
+            with self.assertRaises(ValueError):
+                load_rgb_image(bad_ext)
+
+            corrupt = root / 'broken.jpg'
+            corrupt.write_bytes(b'not a real jpeg')
+            with self.assertRaises(ValueError):
+                load_rgb_image(corrupt)
+
+    def test_pipeline_v2_predictor_cropped_and_fallback_paths(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source_dir = _write_synthetic_run(root / 'source_8k', method='finetune')
+            sha = file_sha256(source_dir / 'best.pt')
+            crop_dir = _write_synthetic_run(
+                root / 'v2_crop',
+                method='finetune',
+                pipeline_meta={'version': 2, 'checkpoint_sha256': sha, 'parameters': {'padding': 0.15, 'margin': 0.15}},
+            )
+            im = Image.new('RGB', (200, 200), (100, 100, 100))
+            v2 = PipelineV2Predictor(source_dir, crop_dir, device='cpu')
+
+            # Force confident shirt probabilities and one matching detection -> cropped
+            shirt_probs = {k: (0.9 if k == 'shirt' else 0.02) for k in CATEGORIES['garment_type']}
+            with patch.object(v2.router, 'predict_pil', return_value={
+                'garment_probabilities': shirt_probs, 'garment_type_tr': 'Gömlek'
+            }), patch.object(v2, '_detect_query', return_value=[
+                {'box': [30.0, 20.0, 170.0, 140.0], 'score': 0.85, 'label': 'shirt', 'query_kind': 'shirt'}
+            ]):
+                res = v2.predict_pil(im)
+            self.assertEqual(res['routing']['status'], 'cropped')
+            self.assertIn('Kırpılmış', res['input_used'])
+            self.assertNotEqual(res['input_image'].size, im.size)
+
+            # Force no detection -> fallback to full image
+            with patch.object(v2.router, 'predict_pil', return_value={
+                'garment_probabilities': shirt_probs, 'garment_type_tr': 'Gömlek'
+            }), patch.object(v2, '_detect_query', return_value=[]):
+                res_fb = v2.predict_pil(im)
+            self.assertEqual(res_fb['routing']['status'], 'fallback')
+            self.assertEqual(res_fb['input_image'].size, im.size)
+
+
+if __name__ == '__main__':
+    unittest.main()
