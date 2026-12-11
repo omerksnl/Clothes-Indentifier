@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9518101753421029,
+    "validation_macro_f1": 0.43133033044409014,
+    "head_lr": 0.001,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.7543907180423173,
+    "validation_macro_f1": 0.5180258760662644,
+    "head_lr": 0.000996451615591515,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5946520540509321,
+    "validation_macro_f1": 0.6064522626193504,
+    "head_lr": 0.000985862422507884,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.4890318835745432,
+    "validation_macro_f1": 0.6139289842046702,
+    "head_lr": 0.0009683994186497132,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.41981804173228215,
+    "validation_macro_f1": 0.6395336031697746,
+    "head_lr": 0.0009443380060197386,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3564779531223104,
+    "validation_macro_f1": 0.6450806049037706,
+    "head_lr": 0.0009140576474687263,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.3196262634481173,
+    "validation_macro_f1": 0.6465197395190231,
+    "head_lr": 0.0008780358823396352,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.28117901042624144,
+    "validation_macro_f1": 0.6612741878618354,
+    "head_lr": 0.0008368407953869104,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.24555362700786876,
+    "validation_macro_f1": 0.6530615873578288,
+    "head_lr": 0.0007911220577405485,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.21830743122043772,
+    "validation_macro_f1": 0.6626798721861701,
+    "head_lr": 0.0007416006812042827,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.19029957731701563,
+    "validation_macro_f1": 0.6534448392946717,
+    "head_lr": 0.0006890576474687264,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.16844677963521504,
+    "validation_macro_f1": 0.6664385989962552,
+    "head_lr": 0.0006343215915635762,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.14712979239489976,
+    "validation_macro_f1": 0.6559733256442406,
+    "head_lr": 0.0005782557337881911,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.13209970655459896,
+    "validation_macro_f1": 0.6538178947160876,
+    "head_lr": 0.0005217442662118091,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.11701361867143138,
+    "validation_macro_f1": 0.6694176405448399,
+    "head_lr": 0.000465678408436424,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.10453830712143704,
+    "validation_macro_f1": 0.6568171000014155,
+    "head_lr": 0.0004109423525312738,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.09465070611342999,
+    "validation_macro_f1": 0.6624311335148542,
+    "head_lr": 0.0003583993187957173,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.08478565504636136,
+    "validation_macro_f1": 0.66104680902199,
+    "head_lr": 0.00030887794225945144,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.07737356159710737,
+    "validation_macro_f1": 0.6588291659646833,
+    "head_lr": 0.0002631592046130896,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.07087798225381223,
+    "validation_macro_f1": 0.6620331851480938,
+    "head_lr": 0.00022196411766036488,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA GEFORCE RTX 4050 LAPTOP GPU"
+  }
+]

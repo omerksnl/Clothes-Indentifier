@@ -1,0 +1,189 @@
+{
+  "status": "partial_series_stopped_by_user",
+  "completed": [
+    "A_crop_lr1e5"
+  ],
+  "to_run": [
+    "B_crop_lr3e5",
+    "C_upper_only_lr3e5",
+    "D_full_image_lr3e5"
+  ],
+  "B_checkpoint": "ignored at user request",
+  "A": {
+    "training_summary": {
+      "epochs_completed": 20,
+      "best_validation_macro_f1": 0.6694176405448399,
+      "total_seconds_including_feature_extraction": 4340.863598700002,
+      "peak_vram_gib": 0.968228816986084,
+      "objective": "effective-batch masked means",
+      "effective_batch": 32
+    },
+    "best_epoch": 15,
+    "config": {
+      "method": "finetune",
+      "seed": 423,
+      "requested_train_size": "all",
+      "actual_train_size": 8383,
+      "epochs": 25,
+      "patience": 5,
+      "micro_batch": 4,
+      "effective_batch": 32,
+      "image_size": 384,
+      "head_lr": 0.001,
+      "encoder_lr": 1e-05,
+      "weight_decay": 0.0001,
+      "warmup_epochs": 2,
+      "layer4_until_epoch": 5,
+      "dropout": 0.2,
+      "threshold": 0.5,
+      "allow_unverified_eval": false,
+      "classes": {
+        "garment_type": [
+          "tshirt",
+          "shirt",
+          "trousers",
+          "sweatpants",
+          "sweater",
+          "sweatshirt"
+        ],
+        "neckline_shape": [
+          "round_crew",
+          "v",
+          "scoop_u",
+          "square",
+          "boat",
+          "high_neck",
+          "other"
+        ],
+        "collar_shape": [
+          "collarless",
+          "shirt_collar",
+          "polo_collar",
+          "stand_collar",
+          "turtleneck",
+          "mock_neck",
+          "shawl_collar",
+          "other",
+          "button_down"
+        ],
+        "sleeve_length": [
+          "sleeveless",
+          "short",
+          "elbow",
+          "three_quarter",
+          "long"
+        ],
+        "pattern": [
+          "solid",
+          "striped",
+          "checked",
+          "polka_dot",
+          "patterned_other",
+          "heathered"
+        ],
+        "hood": [
+          "present",
+          "absent"
+        ],
+        "fabric_appearance": [
+          "denim",
+          "knitted",
+          "ribbed",
+          "fleece_fuzzy",
+          "corduroy",
+          "velvet_like",
+          "leather_like",
+          "shiny_satin_like",
+          "smooth",
+          "terry",
+          "other"
+        ],
+        "leg_shape": [
+          "straight",
+          "tapered",
+          "wide",
+          "flared",
+          "barrel",
+          "cuffed",
+          "other"
+        ],
+        "trouser_length": [
+          "full_length",
+          "cropped"
+        ],
+        "pleats": [
+          "present",
+          "absent"
+        ]
+      },
+      "multilabel": {
+        "decoration": [
+          "text",
+          "floral",
+          "geometric",
+          "graphic_other",
+          "logo",
+          "none"
+        ],
+        "waist_closure": [
+          "button_zip",
+          "drawstring",
+          "pull_on",
+          "other"
+        ]
+      },
+      "dataset_sha256": "c473c554b15607d7e9d8e5f4d735c53f51311bf5f6a7ed88792e44d06e1765af",
+      "code_sha256": "11f6a2483f6c7bf720bdd209c6d4c9e51e03835efb7cf437cc3883fca014db9b",
+      "packages": {
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118",
+        "numpy": "2.2.6",
+        "scikit-learn": "1.7.2",
+        "Pillow": "12.0.0"
+      },
+      "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+      "pipeline": {
+        "version": 3,
+        "code_sha256": "8497146229760fae6fb95065ce308a13a1091adf880ce297f7c2caf2889e8561",
+        "dataset_sha256": "32c175cf63e7f1ddb4cef3e3668ad261ada939c0f715a6daf0a835d89cbc8576",
+        "split_sha256": "e93a8f2bd77a09bb0b2799da147be8ceb8ab1a7fa861be837b67b631f2211669",
+        "heldout_sha256": "6a140e2f4fbcb98718d437b96082e6867c7868976fcced89da617da034080ec6",
+        "source_config_sha256": "0c101cf38fc20fd58a5fa66316a7a824284beddbf1065f437c827f7884a025bd",
+        "checkpoint_sha256": "f33b6791d303baa1283670fa2d7273c4cc8d57bd7e24b9742c0b05d998fd412d",
+        "detector": "IDEA-Research/grounding-dino-tiny",
+        "detector_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "packages": {
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118",
+          "Pillow": "12.0.0",
+          "transformers": "4.57.3"
+        },
+        "parameters": {
+          "padding": 0.15,
+          "margin": 0.15,
+          "min_area": 0.05,
+          "coarse_threshold": 0.35,
+          "box_threshold": 0.3,
+          "text_threshold": 0.2,
+          "shortest_edge": 480,
+          "longest_edge": 800,
+          "family_threshold": 0.7,
+          "min_side_fraction": 0.15,
+          "queries": "top_two_in_predicted_family_separately",
+          "max_candidates_per_query": 3,
+          "min_relative_type_probability": 0.2,
+          "crop_verification": "source_8k_family_probability"
+        },
+        "routing_inputs": "image_and_predicted_type_probabilities_only",
+        "v3_policy": "v2",
+        "v3_policy_sha256": "bc0a1258ff963da242dc07b368bf618714ba41272401026ba40af22ec1247b6b",
+        "parent_boxes_sha256": "e423c64e2cf0566618d4688bb575791c4ef54ee51fd80cce094ea14c8146921a"
+      },
+      "training_v3_sha256": "ed39848546c57a14ee6c5d73e8c2113761d76b73fce8bd38c7db451857ad53fa",
+      "training_objective": "effective-batch-masked-means-v1",
+      "input_manifest_sha256": "df584ed3de747ab2f1cdc9fe090da8899ae6e735f68d02152b7d50e68c6004a9",
+      "input_schema": "rgb-pixels-v1",
+      "resume_wrapper_sha256": "ab1dd5d5cd8d95e9c79db72ebea045d741aa5609448a2a63957725ff7c27805e"
+    }
+  }
+}
