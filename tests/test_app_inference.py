@@ -79,10 +79,22 @@ class AppInferenceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             full_dir = _write_synthetic_run(Path(tmp) / 'full')
             crop_dir = _write_synthetic_run(Path(tmp) / 'crop', pipeline_meta={'version': 2})
+            v3_b_dir = _write_synthetic_run(Path(tmp) / 'v3_b', pipeline_meta={'version': 3, 'v3_policy': 'v2'})
+            v3_c_dir = _write_synthetic_run(Path(tmp) / 'v3_c', pipeline_meta={'version': 3, 'v3_policy': 'upper_only'})
+            v3_d_dir = _write_synthetic_run(Path(tmp) / 'v3_d', pipeline_meta={'version': 3, 'v3_policy': 'full_image'})
             with self.assertRaises(ValueError):
                 validate_run_dir(crop_dir, expected_mode='full')
             with self.assertRaises(ValueError):
+                validate_run_dir(v3_b_dir, expected_mode='full')
+            with self.assertRaises(ValueError):
                 validate_run_dir(full_dir, expected_mode='crop_v2')
+            with self.assertRaises(ValueError):
+                validate_run_dir(v3_c_dir, expected_mode='crop_v2')
+            with self.assertRaises(ValueError):
+                validate_run_dir(v3_d_dir, expected_mode='crop_v2')
+            # V3 B (v2 crop policy) is accepted in crop_v2 slot
+            run, _, cfg = validate_run_dir(v3_b_dir, expected_mode='crop_v2')
+            self.assertEqual(cfg['pipeline']['v3_policy'], 'v2')
 
     def test_finetune_cpu_caching_reload_and_demo_formatting(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -173,12 +185,15 @@ class AppInferenceTests(unittest.TestCase):
             source_dir = _write_synthetic_run(root / 'source_8k', method='finetune')
             sha = file_sha256(source_dir / 'best.pt')
             crop_dir = _write_synthetic_run(
-                root / 'v2_crop',
+                root / 'v3_b_crop',
                 method='finetune',
-                pipeline_meta={'version': 2, 'checkpoint_sha256': sha, 'parameters': {'padding': 0.15, 'margin': 0.15}},
+                pipeline_meta={'version': 3, 'v3_policy': 'v2', 'checkpoint_sha256': sha,
+                               'parameters': {'padding': 0.15, 'margin': 0.15}},
             )
             im = Image.new('RGB', (200, 200), (100, 100, 100))
-            v2 = PipelineV2Predictor(source_dir, crop_dir, device='cpu')
+            mgr = ModelManager(source_run_dir=source_dir, crop_run_dir=crop_dir, device='cpu')
+            v2 = mgr.get_v2_predictor()
+            self.assertIs(v2, mgr.get_v2_predictor())
 
             # Force confident shirt probabilities and one matching detection -> cropped
             shirt_probs = {k: (0.9 if k == 'shirt' else 0.02) for k in CATEGORIES['garment_type']}

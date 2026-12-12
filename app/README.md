@@ -23,19 +23,24 @@ pip install -r requirements-pipeline.txt
 
 ## 3. Yerelde Tek Komutla Çalıştırma
 
-### Yalnız tam görüntü 8K modeliyle (önerilen ilk adım)
+### Kazanan V3 B modeliyle (V2 yönlendirme + kırpım — önerilen)
+```bash
+pip install -r requirements-app.txt
+pip install -r requirements-pipeline.txt
+python -m app.demo \
+  --source-model-dir /yol/experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1 \
+  --crop-model-dir /yol/Clothes_Identifier_V3_BCD/finetune_seed423_v3_B_crop_lr3e5_colab
+```
+> B modeli V2 kırpımlarıyla eğitildiği için doğrudan `--model-dir` (tam görüntü) yuvasına verilmez; adaptör bunu bilinçli olarak reddeder. Hem B kırpım hem tam görüntü kıyas modunu birlikte açmak için `--model-dir` olarak kaynak 8K klasörünü ekleyebilirsiniz. Multilabel eşikleri varsayılan `0.5` olarak korunur (`crossfit` toplam F1'i iyileştirmedi).
+
+### Yalnız tam görüntü 8K modeliyle
 ```bash
 python -m app.demo --model-dir /yol/experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1
 ```
 
-### Tam görüntü + Kırpma Pipeline v2 birlikte
-```bash
-python -m app.demo \
-  --model-dir /yol/experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1 \
-  --crop-model-dir /yol/experiments_pipeline_8k_v2/finetune_seed423_verified_crop_v2
-```
-
 Ortam değişkenleriyle de çalıştırılabilir (`CLOTHES_MODEL_DIR`, `CLOTHES_PIPELINE_V2_DIR`, `CLOTHES_SOURCE_MODEL_DIR`, `CLOTHES_DEVICE=auto|cpu|cuda`). Uygulama varsayılan olarak yalnız yerelde `http://127.0.0.1:7860` adresinde açılır (`share=False`).
+
+- **GPU ve CPU davranışı:** Hem tam görüntü modu hem Kırpma Pipeline (V2 yönlendirme + Grounding DINO + B modeli) GPU (`cuda`) ve CPU (`cpu`) üzerinde çalışır; `DEVICE=auto` GPU varsa CUDA seçer. CPU'da tam görüntü çıkarımı hızlıdır, ancak Grounding DINO dedektör sorguları nedeniyle kırpma modu GPU'ya kıyasla belirgin biçimde yavaş çalışır.
 
 ## 4. Gereken Checkpoint ve Metadata Yerleşimi
 
@@ -48,7 +53,7 @@ Model ağırlıkları Git deposuna eklenmez. Her model klasöründe en az şu ik
 ```
 
 - **Tam görüntü yuvası (`--model-dir`):** `run.json` içinde `pipeline` anahtarı olmamalıdır (`finetune` veya `frozen` desteklenir).
-- **Kırpma Pipeline v2 yuvası (`--crop-model-dir`):** `run.json` içinde `pipeline.version == 2` olmalı ve `pipeline.checkpoint_sha256` değeri `--source-model-dir` (veya `--model-dir`) altındaki `best.pt` SHA-256'sıyla eşleşmelidir. Tam görüntü ve kırpım ağırlıkları karıştırılırsa adaptör işlemi reddeder.
+- **Kırpma Pipeline yuvası (`--crop-model-dir`):** `run.json` içinde `pipeline.version == 2` **veya** `pipeline.version == 3` + `pipeline.v3_policy == 'v2'` (kazanan V3 B modeli) olmalı ve `pipeline.checkpoint_sha256` değeri `--source-model-dir` altındaki kaynak 8K `best.pt` SHA-256'sıyla eşleşmelidir. `upper_only` (C), `full_image` (D) veya tam görüntü modelleri bu yuvada reddedilir; B modeli de tam görüntü yuvasında reddedilir.
 - Eski Zara pilotu (`models/efficientnetv2s_pilot_v1/`) farklı mimari (`EfficientNetV2-S`) ve eski şema kullandığından bu adaptör tarafından bilinçli olarak reddedilir.
 
 ## 5. Yeni Model Geldiğinde Güncelleme Talimatı
@@ -83,4 +88,4 @@ Her gözlem şu üç gruptan biriyle işaretlenip analiz arkadaşına kullanıla
   - `finetune` ve `frozen` checkpoint yükleme, CPU çıkarımı (ve varsa CUDA), ikinci istekte model önbellekleme (yeniden yüklememe), dosya/yol değişiminde eski modeli düşürme, eksik/uyumsuz checkpoint (eski pilot `efficientnetv2s_pilot_v1` dahil) ve bozuk dosya reddi test edildi.
   - Yeni fotoğraf yüklendiğinde önceki sonuçların temizlendiği ve Türkçe çıktı alanlarının kapsam dışı alan (`fit`, lif yüzdesi, `presentation`) üretmediği doğrulandı.
 - **Bekleyen (henüz tamamlanmayan):**
-  - Gerçek eğitilmiş 8K tam görüntü (`experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1/{run.json, best.pt}`) ve v2 kırpım (`.cache/local_pipeline_v2/finetune_seed423_verified_crop_v2/{run.json, best.pt}`) ağırlıkları bu yerel makinede bulunmadığından **gerçek eğitilmiş ağırlıkla uçtan uca demo doğrulaması henüz yapılmamıştır**. Bu dosyalar sağlandığında yukarıdaki 5 kategorilik nitel kontrol tamamlanacaktır.
+  - Kazanan V3 B ağırlıkları (`Clothes_Identifier_V3_BCD/finetune_seed423_v3_B_crop_lr3e5_colab/{run.json, best.pt}`) ve sabit kaynak 8K yönlendirici (`experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1/{run.json, best.pt}`) bu yerel makinede bulunmadığından **gerçek B ağırlığıyla uçtan uca tahmin ve gerçek ekran görüntüsü kontrolü** henüz yapılamamıştır. Bu iki klasör yerelde veya Colab Drive'da erişilebilir olduğunda yukarıdaki tek komutla veya `notebooks/Demo_Colab.ipynb` ile doğrudan çalıştırılabilir.

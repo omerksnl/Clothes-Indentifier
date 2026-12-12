@@ -113,10 +113,17 @@ def validate_run_dir(run_dir: str | Path, expected_mode: str | None = None) -> t
     pipeline_meta = config.get('pipeline')
     is_crop = isinstance(pipeline_meta, dict)
     if expected_mode == 'full' and is_crop:
-        raise ValueError('Tam görüntü yuvasına kırpılmış pipeline modeli verildi. Tam görüntü 8K model klasörünü seçin.')
+        raise ValueError('Tam görüntü yuvasına kırpılmış pipeline modeli verildi. B gibi V2 kırpım modelleri --crop-model-dir ile verilmelidir.')
     if expected_mode == 'crop_v2':
-        if not is_crop or pipeline_meta.get('version') != 2:
-            raise ValueError('Pipeline v2 yuvasına uygun v2 kırpım modeli (pipeline.version=2) verilmedi.')
+        version = pipeline_meta.get('version') if is_crop else None
+        v3_policy = pipeline_meta.get('v3_policy') if is_crop else None
+        valid_v2 = version == 2
+        valid_v3_b = version == 3 and v3_policy == 'v2'
+        if not (valid_v2 or valid_v3_b):
+            raise ValueError(
+                'Kırpma yuvası yalnız V2 kırpım politikasıyla eğitilmiş modelleri kabul eder '
+                f'(pipeline.version=2 veya version=3 + v3_policy=v2; verilen: version={version!r}, v3_policy={v3_policy!r}).'
+            )
     return run, run / 'best.pt', config
 
 
@@ -272,10 +279,11 @@ class AttributePredictor:
         result = _format_prediction(output, decoded)
         if self.loaded.device.type == 'cuda':
             torch.cuda.synchronize()
+        pipeline_meta = self.loaded.config.get('pipeline') if isinstance(self.loaded.config.get('pipeline'), dict) else None
         result.update({
             'elapsed_seconds': round(time.perf_counter() - started, 3),
             'device': str(self.loaded.device),
-            'mode': 'crop_v2' if isinstance(self.loaded.config.get('pipeline'), dict) else 'full_image',
+            'mode': 'crop_v2' if pipeline_meta else 'full_image',
             'input_used': 'Tam görüntü',
             'input_image': image,
             'overlay_image': image,
@@ -285,6 +293,8 @@ class AttributePredictor:
                 'method': self.loaded.config['method'],
                 'epoch': (self.loaded.epoch + 1) if isinstance(self.loaded.epoch, int) else None,
                 'checkpoint_sha256': self.loaded.checkpoint_sha256[:12],
+                'pipeline_version': pipeline_meta.get('version') if pipeline_meta else None,
+                'v3_policy': pipeline_meta.get('v3_policy') if pipeline_meta else None,
             },
         })
         return result
@@ -472,11 +482,13 @@ class ModelManager:
         if self.crop_run_dir and self.source_run_dir:
             try:
                 run, _, cfg = validate_run_dir(self.crop_run_dir, expected_mode='crop_v2')
-                lines.append(f'- **Kırpma Pipeline v2:** Hazır (`{run.name}`, `{cfg["method"]}`)')
+                pmeta = cfg.get('pipeline', {})
+                ver = f"v{pmeta.get('version')}/{pmeta.get('v3_policy')}" if pmeta.get('version') == 3 else 'v2'
+                lines.append(f'- **Kırpma Pipeline (V2 yönlendirme):** Hazır (`{run.name}`, `{cfg["method"]}`, `{ver}`, eşik `0.5`)')
             except FileNotFoundError:
-                lines.append(f'- **Kırpma Pipeline v2:** Eksik (`{self.crop_run_dir.name}` içinde `run.json` ve `best.pt` gerekli)')
+                lines.append(f'- **Kırpma Pipeline (V2 yönlendirme):** Eksik (`{self.crop_run_dir.name}` içinde `run.json` ve `best.pt` gerekli)')
             except Exception as exc:
-                lines.append(f'- **Kırpma Pipeline v2:** Uyumsuz (`{self.crop_run_dir.name}`) — {exc}')
+                lines.append(f'- **Kırpma Pipeline (V2 yönlendirme):** Uyumsuz (`{self.crop_run_dir.name}`) — {exc}')
         else:
-            lines.append('- **Kırpma Pipeline v2:** Devre dışı (yalnız tam görüntü modu aktif)')
+            lines.append('- **Kırpma Pipeline (V2 yönlendirme):** Devre dışı (`--source-model-dir` ve `--crop-model-dir` gerekir)')
         return '\n'.join(lines)

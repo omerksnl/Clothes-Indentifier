@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 from app.inference import ModelManager, load_rgb_image
 
 MODE_FULL = 'Tam görüntü (8K model)'
-MODE_V2 = 'Kırpma Pipeline v2'
+MODE_V2 = 'Kırpma Pipeline (V2 yönlendirme)'
 
 EMPTY_COLORS_HTML = (
     '<div style="border:1px solid var(--border-color-primary,#ddd);border-radius:8px;padding:12px;">'
@@ -141,12 +141,17 @@ def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str
 
     info = result['model_info']
     epoch_txt = f"epoch {info['epoch']}" if info['epoch'] is not None else 'epoch bilinmiyor'
+    policy_txt = ''
+    if info.get('pipeline_version') == 3:
+        policy_txt = f" · v3/{info.get('v3_policy')}"
+    elif info.get('pipeline_version') == 2:
+        policy_txt = ' · v2'
     summary = (
         f"### Tahmin edilen kıyafet türü: **{result['garment_type_tr']}** (`{result['garment_type_code']}`)\n"
         f"- **Ham tür skoru:** `{result['garment_raw_score']:.3f}` *(kalibre edilmiş doğruluk yüzdesi değildir)*\n"
         f"- **Tahmin süresi:** `{result['elapsed_seconds']:.3f} sn` · **Cihaz:** `{result['device']}`\n"
         f"- **Modele verilen girdi:** {result['input_used']}\n"
-        f"- **Model:** `{info['method']}` · {epoch_txt} · sha256 `{info['checkpoint_sha256']}`"
+        f"- **Model:** `{info['method']}`{policy_txt} · {epoch_txt} · eşik `0.5` · sha256 `{info['checkpoint_sha256']}`"
     )
     if result.get('routing'):
         r = result['routing']
@@ -163,8 +168,14 @@ def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str
 def build_demo(manager: ModelManager, ui_preview: bool = False):
     import gradio as gr
 
+    has_full = bool(manager.full_run_dir)
     has_v2 = bool(manager.crop_run_dir and manager.source_run_dir)
-    mode_choices = [MODE_FULL, MODE_V2] if has_v2 else [MODE_FULL]
+    if has_v2 and has_full:
+        mode_choices, default_mode = [MODE_V2, MODE_FULL], MODE_V2
+    elif has_v2:
+        mode_choices, default_mode = [MODE_V2], MODE_V2
+    else:
+        mode_choices, default_mode = [MODE_FULL], MODE_FULL
 
     with gr.Blocks(title='CS423 — Kıyafet Özellik Tanıma Demosu') as demo:
         gr.Markdown(
@@ -187,7 +198,7 @@ def build_demo(manager: ModelManager, ui_preview: bool = False):
                 image_input = gr.Image(type='filepath', label='Kıyafet fotoğrafı yükle', height=320)
                 mode_select = gr.Radio(
                     choices=mode_choices,
-                    value=MODE_FULL,
+                    value=default_mode,
                     label='Çalışma modu',
                     interactive=len(mode_choices) > 1,
                 )
