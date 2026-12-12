@@ -46,7 +46,9 @@ def controls(options):
     names=('load_source','protocol','open_cache','train','require_completed')
     original={name:getattr(legacy,name) for name in names};state={}
     def source(args):
-        records,run,config=original['load_source'](args)
+        source_args=copy.copy(args);source_args.seed=options.source_seed
+        records,run,config=original['load_source'](source_args)
+        if config['seed']!=options.source_seed:raise ValueError('Source router seed does not match its configuration.')
         state['records']={r['photo_id']:r for members in records.values() for r in members}
         state['required']={r['photo_id'] for s in ('train','validation') for r in records[s]}
         return records,run,config
@@ -71,7 +73,8 @@ def controls(options):
         timings={};cropped=legacy.cropped_records(args,records,cache,['train','validation'],timings)
         cropped['test']=[]
         run=args.output/f'finetune_seed{args.seed}_{args.tag}';run.mkdir(parents=True,exist_ok=True)
-        config=dict(source_config,epochs=args.epochs,patience=args.patience,micro_batch=args.micro_batch,
+        config=dict(source_config,seed=args.seed,training_seed=args.seed,source_seed=options.source_seed,
+            epochs=args.epochs,patience=args.patience,micro_batch=args.micro_batch,
             head_lr=args.head_lr,encoder_lr=args.encoder_lr,weight_decay=args.weight_decay,
             dataset_sha256=legacy.dataset_signature(cropped),pipeline=cache['protocol'],method='finetune',
             training_v3_sha256=training_signature(),training_objective='effective-batch-masked-means-v1',
@@ -97,7 +100,12 @@ def main(argv=None):
     parser=argparse.ArgumentParser(add_help=False)
     parser.add_argument('--boxes-from',type=Path,required=True)
     parser.add_argument('--crop-policy',choices=['v2','upper_only','full_image'],default='v2')
+    parser.add_argument('--source-seed',type=int,default=423)
+    parser.add_argument('--training-seed',type=int)
     options,rest=parser.parse_known_args(sys.argv[1:] if argv is None else argv)
+    if options.training_seed is not None:
+        if any(v.split('=')[0]=='--seed' for v in rest):raise ValueError('Use either --seed or --training-seed, not both.')
+        rest+=['--seed',str(options.training_seed)]
     if not rest or rest[0] not in ('train','evaluate'):
         raise ValueError('V3 only trains/evaluates completed V2 inputs; preparation cannot regenerate boxes.')
     if not options.boxes_from.is_file():raise ValueError('Completed V2 boxes.json is required.')

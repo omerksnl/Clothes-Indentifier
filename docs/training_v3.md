@@ -55,3 +55,24 @@ categorical and is not affected by multilabel threshold calibration.
 Do not run the test set, change labels, call paid services, retrain GPT, or touch
 the parallel demo/error-analysis work. Frozen RNG isolation is checked here;
 new frozen HP runs are outside this crop/learning-rate experiment series.
+
+## B seed repetitions
+
+The router stays at `--source-seed 423`; use `--training-seed 466` or
+`--training-seed 2026` for the new attribute network. The legacy `--seed` flag
+remains an alias for the training seed; do not pass both training flags.
+`run.json` records `source_seed`, `training_seed` and `seed` (the latter equals
+`training_seed`). Model initialization, Python/NumPy/Torch RNG and epoch shuffle
+use this training seed. Loading the source configuration must not overwrite it.
+
+Use distinct tags and output directories, policy `v2`, encoder LR `3e-5`, head LR
+`1e-3`, decay `1e-4`, micro-batch 4, effective batch 32, BF16, 25 epochs and
+patience 5. Keep the d700aea20 data/split and the completed B run's exact frozen
+V2 parent boxes. No box preparation, A/C/D retraining, test evaluation or paid API
+requests belong to these repetitions. Thresholds remain 0.5.
+
+The seed fix changes the V3 wrapper signature. Existing completed runs stay
+immutable; do not rewrite their signatures, reuse their tags, or bypass cache
+checks. New outputs can derive identical crop entries from the verified V2 parent
+without running a detector. Baseline B artifacts and actual download access must
+be verified before claiming matched inputs or publishing a three-seed comparison.

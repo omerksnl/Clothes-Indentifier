@@ -51,7 +51,10 @@ class PolicyV3Tests(unittest.TestCase):
                 verified=False,team_reviewed=True,presentation='model',source='fixture')] for s in ('train','validation','test')}
             config={'packages':{},'seed':423}
             with ExitStack() as stack:
-                stack.enter_context(patch.object(old,'load_source',return_value=(records,source,config)))
+                def fixed_router(args):
+                    self.assertEqual(args.seed,423)
+                    return records,source,config
+                stack.enter_context(patch.object(old,'load_source',side_effect=fixed_router))
                 stack.enter_context(patch('src.training.pipeline.importlib.metadata.version',return_value='1.0'))
                 stack.enter_context(patch('torch.cuda.is_available',return_value=True))
                 training=stack.enter_context(patch('src.training.training_v3.train_neural'))
@@ -64,8 +67,12 @@ class PolicyV3Tests(unittest.TestCase):
                 before=parent.read_bytes()
                 args=['--root',str(root),'--source-output',str(source),'--output',str(output),
                     '--crop-cache',str(root/'crops'),'--tag','test','--boxes-from',str(parent),'--crop-policy','upper_only']
-                v3.main(['train']+args)
-                run=output/'finetune_seed423_test';saved=json.loads((run/'run.json').read_text())
+                v3.main(['train']+args+['--seed','466'])
+                run=output/'finetune_seed466_test';saved=json.loads((run/'run.json').read_text())
+                self.assertEqual(saved['seed'],466)
+                self.assertEqual(saved['training_seed'],466)
+                self.assertEqual(saved['source_seed'],423)
+                self.assertEqual(training.call_args.args[-1]['seed'],466)
                 self.assertEqual(saved['training_objective'],'effective-batch-masked-means-v1')
                 self.assertEqual(saved['training_v3_sha256'],v3.training_signature())
                 self.assertEqual(saved['pipeline']['v3_policy'],'upper_only')
@@ -73,4 +80,11 @@ class PolicyV3Tests(unittest.TestCase):
                 self.assertEqual(before,parent.read_bytes())
                 (run/'best.pt').write_bytes(b'weights');(run/'training_summary.json').write_text('{}')
                 saved['training_v3_sha256']='changed';old.atomic_json(run/'run.json',saved)
-                with self.assertRaisesRegex(ValueError,'implementation changed'):v3.main(['evaluate']+args)
+                with self.assertRaisesRegex(ValueError,'implementation changed'):v3.main(['evaluate']+args+['--seed','466'])
+                second=args.copy();second[second.index('--output')+1]=str(root/'v3_seed2026')
+                v3.main(['train']+second+['--training-seed','2026','--source-seed','423'])
+                saved_second=json.loads((root/'v3_seed2026/finetune_seed2026_test/run.json').read_text())
+                self.assertEqual((saved_second['seed'],saved_second['training_seed'],saved_second['source_seed']),(2026,2026,423))
+                self.assertEqual(saved_second['pipeline'],saved['pipeline'])
+                self.assertEqual(training.call_args.args[-1]['seed'],2026)
+                self.assertEqual(before,parent.read_bytes())
