@@ -61,15 +61,15 @@
     "data/etiketli/omer/labels.csv": "0521110f7d1ab6679eab2199fd7d5db30458aabf67a6c67d93157bc8b97bd58e",
     "data/etiketli/omer/selection.csv": "e3cb7830ee6727901db1fddb516b49252f2b64905bf1169eaed85e80c7f63ad5",
     "data/etiketli/omer/dataset_index.csv": "8e15cf1cb6814a1f20e2e2cf0fb2f44c6423c5c2b58f0355bbb0eb6d50c706e1",
-    "data/etiketli/omer/manifest.json": "4f0f6f3922fb4bd6a4f26048fe9a950aa56cc15b987ead6691ee90447effc450",
+    "data/etiketli/omer/manifest.json": "6bdc777bd9c0687481895f56a173b3ec70683dd13492aefe99148693eaf6bea1",
     "data/etiketli/bora/labels.csv": "2d2080cdf31141958c343e7884ed620bfcc602d9da4a59afdf417d67b360fbd5",
     "data/etiketli/bora/selection.csv": "e24dd46062425ef7627326632b2172179d9a0cd654b69c7432936073713f793c",
     "data/etiketli/bora/dataset_index.csv": "c56cfe192ceefd1b3e61199a5c72ed8a693f9a5a72ac57487141a5fd6c99d001",
-    "data/etiketli/bora/manifest.json": "4e77c334652af6afee3ad87a40ab2803b571b9b269d9f4c477632cdc1cc72d1a",
+    "data/etiketli/bora/manifest.json": "39c36491421c9d1e1b370154d8a03972f10b338cd85642bb1be4f8e6ddd32515",
     "data/etiketli/emir/labels.csv": "abcc4d3996da71ba488999fce4aafca9df80b62f661bdbfb0ae6d278d133a187",
     "data/etiketli/emir/selection.csv": "551a59c7bca8588db29a69c5b3b65b406c569792f4980bd6c929be296f689d78",
     "data/etiketli/emir/dataset_index.csv": "547b14817f2412dae1490fb0577e48e8d1f6675f165c05fedad9c2b0ccf888fb",
-    "data/etiketli/emir/manifest.json": "5c54599054a0c2fc5b2a8ff891935a2690d8a32407a9f40dd9e59bd1219182cc"
+    "data/etiketli/emir/manifest.json": "7a79861db55d7bf00acb02cf29a2074f123e137e995edf94bb718aad69a7202f"
   },
   "initial_delivery_source_commit": "f040556e",
   "current_round": "20261212",
@@ -112,5 +112,10 @@
         "All 8983 labeled photos have matching team AI cross-review fingerprints through Emir round20261209, reviewed by Omer on2026-12-10. No human verification claim."
       ]
     }
-  ]
+  ],
+  "operational_exports": {
+    "status": "local_archive",
+    "historical_commit": "31980f0a4b1df9b0a77f5a7caa6c15dd475902c1",
+    "note": "Completed Label Studio task/prediction exports are excluded from the public tree; labels and review evidence are unchanged."
+  }
 }

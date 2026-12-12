@@ -1,98 +1,31 @@
-# Annotation with Label Studio in Colab
+# Label Studio annotation
 
-The current visual annotation rules are in [the team labeling reference](etiketleme_rehberi.png).
+The [Colab notebook](../notebooks/Label_Studio_Colab.ipynb) hosts the original Zara pilot's shared Label Studio project. The current multi-retailer dataset uses reviewed CSV deliveries described in the [data guide](data_labeling.md) and [review procedure](annotation_review_prompt.md); do not apply the pilot merge command to those owner deliveries.
 
-The current labeling method, table relationships and presentation definitions are
-documented in [the data and labeling guide](data_labeling.md). Label Studio keeps
-its existing layout. Delivery CSVs remain recoverable source annotations; the
-scoped product/photo/attribute/region tables are generated under `data/combined/`.
+## Shared pilot workspace
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/omerksnl/Clothes-Indentifier/blob/main/notebooks/Label_Studio_Colab.ipynb).
+One host runs the notebook; annotators join the same URL. Separate Colab runtimes create separate databases. The notebook uses an isolated Python 3.12 / Label Studio 1.23.2 server and a private Drive workspace. For a private repository, enable the `GITHUB_TOKEN` Colab Secret; for the tunnel, use `NGROK_AUTHTOKEN`. Keep credentials out of notebook source and Git.
 
-The same browser workflow works on macOS and Windows; no local Label Studio installation or GPU is needed. The notebook clones the repository, installs Label Studio 1.23.2 in an isolated Python 3.12 server environment, mounts private Google Drive storage, creates the labeling project and imports only the shared project's tasks. Colab needs a free ngrok account/token to expose the labeling page; use a Colab Secret named `NGROK_AUTHTOKEN` or the hidden prompt. The ngrok token is passed through an in-memory `PyngrokConfig`, avoiding config-file rewrites on repeated runs. Label Studio gets a freshly generated random password on each server launch; no personal password is requested. Do not save tokens in notebook source.
+Each launch creates a temporary password for `shared@clothing.local`. Private Drive backups preserve the database, not the plaintext password. Rerunning the active server cell reuses the running instance. Automatic backups run every 60 seconds; run final export before disconnecting. A replacement host needs the same backup workspace to resume.
 
-### Private repository access
+## Labels and regions
 
-Opening a private notebook through Colab's GitHub integration does not authenticate `git clone` inside the runtime. The first cell reads a Colab Secret named `GITHUB_TOKEN` (enable notebook access), or asks for the token through a hidden prompt when GitHub requires authentication. The repository can remain private.
+Review source suggestions against the actual image. Draw rectangles, polygons, ellipses, or points for visible feature evidence. Geometry uses original-image percentages; rotated regions are rejected. Missing, hidden, inapplicable, and known-absent values stay distinct. Fit and material composition require no geometry.
 
-For the repository owner, prefer a fine-grained token limited to this repository with **Contents: Read-only**. Each collaborator must have repository access as well. GitHub has limitations for fine-grained tokens on repositories owned by another personal account; a collaborator whose repository is unavailable in the fine-grained selector may need their own classic token with the `repo` scope. See [GitHub's token documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens). Do not share an account password or paste a token into the chat or notebook source.
+For up to three representative colors, rank regions by garment coverage. A point samples one pixel; a larger region supplies its median RGB. Avoid skin/background/highlights. This is manual representative sampling, not automatic color-area measurement.
 
-Authentication is passed only through the clone subprocess environment; the remote URL stays free of credentials and no token is written to Git configuration. Clone errors are captured, redacted and explained. An existing non-Git folder is preserved rather than deleted. The first cell updates a clean existing checkout with an authenticated fast-forward pull. Local tracked edits stop the update rather than being overwritten. If a previously saved Colab copy has the old first cell, reopen the notebook from GitHub to load the update.
+Submit an explicit review status. Drafts and source predictions are not completed annotations. Unknown/missing regional evidence remains masked or needs review and does not silently replace a known source claim.
 
-## One shared project
+## Export and merge
 
-One person runs the notebook and keeps that Colab runtime active. Everyone joins the same Label Studio URL; separate Colab runtimes create separate databases and are not a shared project. The notebook imports all 266 pilot photos with no per-member partition. The owner can use Organization → Add Members to invite individual accounts to the same instance. Use the labeling queue rather than deliberately opening the same task in several browsers. One annotation is requested per task; conflicting review bundles are still rejected at merge time.
-
-The shared owner login is `shared@clothing.local`. Each server launch generates a 24-character random password and updates the existing account hash, including after backup restoration. The notebook shows the temporary password for sharing with the team. It is kept in kernel memory, not stored as plaintext in the Drive secrets file or handoff ZIP. The database backup contains only its normal password hash. Existing browser logins for that shared account may need to sign in again after rotation; invited users' own passwords are unchanged. Rerunning cell 3 while the same server remains open shows the same current password rather than restarting everyone's session. Backups go to `CS423_labeling/<BATCH>/shared` on the host's Drive. Other people do not need Drive access merely to label through the shared server. Keep the host runtime online while people work. A new host can resume only if they have a copy of the same private backup workspace; a fresh personal Drive does not automatically contain the shared project.
-
-The server environment is pinned to Python 3.12, independently of Colab's kernel. A free local port is selected for each launch. Startup uses an unbuffered log and periodic readiness messages. If startup stalls, the error includes redacted log output; on Linux it also captures a stack dump after 75 seconds. The timeout uses elapsed time, and local API calls bypass unrelated environment proxies.
-
-## Review a photo
-
-The interface displays the photo, original scraped values and editable normalized attributes. Source predictions prefill a new annotation; if opening a prediction itself, copy it to a new annotation before editing. The photo-level selections correct the labels. Source color names and material composition use editable JSON fields; their formats are shown in the notebook. Source snapshots and IDs cannot be changed through those controls.
-
-Draw rectangles, polygons, ellipses or points for neckline, collar, sleeves, pattern, decoration, hood, fabric appearance and trouser legs. Choose a feature before drawing. Multiple regions for one feature, such as two sleeves, produce multiple long-format rows. A region can override the photo-level feature value; otherwise it inherits it. Fit and material composition require no geometry. Missing, hidden, inapplicable and known-absent values remain distinct. A missing hood or collar should not be drawn.
-
-For colors, mark at most three regions named `color_1` to `color_3`, ordered by garment coverage. A point samples that pixel; a larger region produces its median RGB. This is a representative sampled color, not automatic color-area measurement. Avoid background, skin, highlights and shadows; rank colors manually. A polygon is preferable when a box includes substantial background. Geometry is saved as image percentages; rotated images/boxes/ellipses are rejected on export to avoid losing orientation. Use an unrotated shape or polygon instead.
-
-Choose a review status explicitly and save with Submit. `verified` records are exported with per-feature review flags: missing regional evidence and regions labeled `unknown` become `needs_review` for that feature, while the drawn coordinates and other verified features are preserved. Such uncertain features do not overwrite source claims. The handoff summary shows the review count and example photo/feature IDs. Contradictory regions for known-absent, hidden or inapplicable values still require correction. `needs_review` permits incomplete regions; `rejected` flags an unsuitable photo. Unknown labels can be reviewed but remain masked prediction targets. Drafts, cancelled annotations and source predictions are not completed work and are not exported as reviewed labels.
-
-## Save, resume and hand off
-
-A background worker snapshots the local SQLite database with SQLite's backup API and copies a ZIP to private Drive every 60 seconds. Manual backup and final export create another snapshot. Abrupt runtime loss can lose work since the last successful snapshot; always run the final export before disconnecting. Resume using the same Drive folder; the new server generates a new temporary password while preserving tasks and annotations. A damaged snapshot stops restoration rather than overwriting it. If the notebook reports a backup error, fix it or export before ending the runtime.
-
-The exported handoff ZIP contains exactly:
-
-| File | Contents |
-| --- | --- |
-| `labels.csv` | `photo_id,feature,label,coords,status`; reviewed targets and regions |
-| `scrape_corrections.csv` | `photo_id,column,old_value,new_value`; proposed source cell changes |
-| `manifest.json` | Workspace, reviewed photo IDs/statuses and baseline labels and optional per-feature review overrides for conflict detection |
-
-Upload the extracted files into `data/annotations/submissions/shared/<handoff>/`. The notebook does not modify canonical tables or automatically push to GitHub. Private Drive files (`runtime_secrets.json`, `server_state.zip`, `tasks.json`, raw exports and server logs) must stay out of Git. The delivery ZIP excludes them. Clear notebook outputs before saving it to GitHub.
-
-## Apply reviews
-
-From the repository root, run a dry run first:
+Export contains `labels.csv`, `scrape_corrections.csv`, and a conflict-detection `manifest.json`. Keep the database, task/prediction JSON, server logs, and runtime secrets private. Upload reviewed pilot deliveries under `data/annotations/submissions/shared/<handoff>/`.
 
 ```sh
 python -m src.annotation.merge data/annotations/submissions/shared/<handoff>
 ```
 
-Add `--apply` after reviewing the summary. Reviewed photo rows replace their previous rows in the label table, while other photos/retailers remain unchanged. Source corrections update matching `photo_id` cells in the existing brand CSV; they do not append duplicate source rows. Only `verified` source corrections are applied, and per-feature `needs_review` overrides hold back that feature even if the overall photo was submitted as verified. Visual `not_visible` and `not_applicable` values do not erase source claims. JSON whitespace alone is not a correction. The old/new cell comparison and baseline-label comparison prevent overwriting intervening edits; conflicting submissions stop the whole merge. Reapplying the same handoff is idempotent.
+Review the dry-run summary before adding `--apply`. Baseline-label/source-cell comparisons prevent overwriting intervening changes; conflicts stop the merge. Only verified source corrections apply. Backups are written to `.cache/annotation-backups/` before mutation. Merged pilot tables are generated under `data/combined/`.
 
-Before writing, originals are copied to `.cache/annotation-backups/`. Both files are validated before either changes; a write failure restores the originals. Review regenerated source seeds with care: manually reviewed labels and regions should remain protected from later scraping. Reports and collection-time audit snapshots describe the earlier unreviewed pilot and should not be mistaken for current annotation totals after a merge.
+## Historical pilot provenance
 
-## Güncel 600'lük ekip işleyişi
-
-Ömer → Bora → Emir devri, güncel klasörler ve modele verilecek talimat
-[ekip promptunda](annotation_review_prompt.md) açıklanır.
-Bu belgenin önceki bölümleri eski Zara Label Studio pilotu içindir.
-Eski Zara merge komutu Mango/LCW 600'lük seçimlerine uygulanmaz.
-Eski API otomasyonu kaldırıldı; geçmiş teslimler karşılaştırma için saklanır.
-
-## Verification and references
-
-Tests cover complete shared-project coverage, all geometry types, RGB sampling, required evidence, draft handling, source/label conflict detection, dry runs and idempotent updates. Label Studio's actual configuration parser and a local browser/server integration are checked separately. Google Drive authorization and the ngrok tunnel require the annotator's own Colab session; they cannot be exercised with this repository's test data alone.
-
-- [Label Studio start settings and ngrok setup](https://labelstud.io/guide/start.html)
-- [Prediction import and copying](https://labelstud.io/guide/predictions)
-- [Choices and regional controls](https://labelstud.io/tags/choices)
-- [Editable text controls](https://labelstud.io/tags/textarea.html)
-
-## Completed labeling run on 2026-11-26
-
-The 107 human-labeled products remain in
-`data/annotations/submissions/shared/team_20261105/labels.csv`.
-The other 159 products have 2,958 AI label rows in
-`data/annotations/submissions/openai/openai-labeling-v2/labels.csv`.
-The product sets have no overlap. AI labels are marked `needs_review`.
-An independent human-reviewed evaluation is needed to measure label accuracy.
-
-The first batch cost USD 0.24742275 and produced inconsistent coordinate units.
-A second batch used named, bounded percentage fields and cost USD 0.254916375.
-Total usage-based cost was USD 0.502339125, or USD 0.0031593656 per final product
-including the discarded first run. The report in
-`reports/openai_labeling_cost.json` records both batch IDs and token counts.
-One response combined a concrete decoration with unknown. The concrete label
-was retained and the uncertainty was preserved in the annotation note.
+The original pilot contains 107 human-labeled products and 159 non-overlapping AI-labeled products. AI deliveries remain in `data/annotations/submissions/openai/`; they are not independent human verification. The discarded and corrected API batches together cost USD 0.502339125; [usage records](../reports/openai_labeling_cost.json) retain batch IDs and token counts. Pilot counts do not describe the current 10,800-photo selection.

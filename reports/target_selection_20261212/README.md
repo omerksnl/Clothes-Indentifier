@@ -18,7 +18,7 @@ All six controls retained zero known discrete-field errors. Eight of the nine fa
 
 B checkpoint SHA-256: `a60fff414b0c00ecb5c9b060430df2caccc56a05b6194fe650891913db235fc0` (seed423, best epoch15). Source 8K router and model parameters are unchanged. Automatic baseline predictions and frozen inputs come from `../B_validation_demo_20261212/`. Assisted predictions, chosen boxes, before/after wrong-field lists, per-feature F1, RGB errors and times are stored alongside this report. All decisions use threshold0.5. CPU float32, four Torch threads, offline cached Grounding DINO. Median guided request time: 4.99s. One recorded request took 319.06s during a host/tool interruption; timings are retained, and this is not a controlled speed benchmark.
 
-Three additional hand-drawn diagnostic ROIs are recorded in `manual_predictions.json`, with their coordinates, model predictions and remaining errors. These are human-assisted examples, not additions to the automatic evaluation. Browser checks used the real B model: both manual and type-guided selection recovered the white shirt where the coarse router predicted trousers. Incomplete selection gives a clear error instead of reusing an old box. Screenshots: `manual_demo.jpg` and `type_guided_demo.jpg`.
+Three additional hand-drawn diagnostic ROIs are recorded in `manual_predictions.json`, with their coordinates, model predictions and remaining errors. These are human-assisted examples, not additions to the automatic evaluation. Browser checks used the real B model: both manual and type-guided selection recovered the white shirt where the coarse router predicted trousers. Incomplete selection gives a clear error instead of reusing an old box.
 
 ## Color reference review
 

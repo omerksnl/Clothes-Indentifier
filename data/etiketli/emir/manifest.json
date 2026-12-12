@@ -109,5 +109,14 @@
     "excluded": 2,
     "human_verified": false
   },
-  "ai_labels_20261212_sha256": "80c28b0f4c274fc4243329cd2230616ee5e081a5eb8a9bc7ebf30d1ad246c432"
+  "ai_labels_20261212_sha256": "80c28b0f4c274fc4243329cd2230616ee5e081a5eb8a9bc7ebf30d1ad246c432",
+  "operational_exports": {
+    "status": "local_archive",
+    "historical_commit": "31980f0a4b1df9b0a77f5a7caa6c15dd475902c1",
+    "files": [
+      "tasks.json",
+      "label_studio_predictions.json"
+    ],
+    "note": "Historical task_sha256 retained; reviewed CSVs remain the public delivery."
+  }
 }

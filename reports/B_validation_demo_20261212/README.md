@@ -7,10 +7,8 @@ The uploaded seed 423 B checkpoint is verified: SHA256 `a60fff414b0c00ecb5c9b060
 - [Interactive gallery](gallery.html):34 curated successful/error cases, type/attribute filters, full reference/prediction tables, color swatches, original photo, frozen crop and 384 pixel network input.
 - [All300 case rows](all_validation_cases.csv), [predictions](validation_predictions.json), [metrics](validation_metrics.json).
 - [Replay provenance](replay_verification.json), [original checkpoint validation metrics](checkpoint_validation_metrics.json).
-- [Real UI check](live_demo_check.json): actual B outputs, result clearing and gallery filter observations.
-- [Success screenshot](demo_real_B_success.jpg), [target-mismatch screenshot](demo_real_B_target_error.jpg), [filtered gallery screenshot](gallery_verified.jpg).
 
-The gallery works as a local HTML file with its adjacent `images/` folder. A local session also serves it at `http://127.0.0.1:7863/gallery.html`; the real demo is at `http://127.0.0.1:7862`. These loopback services are session-dependent, not public deployments. Download the directory or clone the repo to retain the gallery. GitHub's file viewer does not execute the HTML.
+The gallery works as a local HTML file with its adjacent `images/` folder. Download the directory or clone the repo to retain the gallery. GitHub's file viewer does not execute the HTML.
 
 ## What the visual checks show
 
@@ -28,7 +26,7 @@ The frozen V2 parent cache hash, source-router checkpoint hash and full input-ma
 
 The replay uses CPU float32 with 4 threads and the package versions recorded in `replay_verification.json`. This differs from B's training environment; equal aggregate F1 does not establish identical raw per-photo floating-point outputs to the original unavailable prediction file. The new prediction file is explicitly a local replay, not the original Colab export.
 
-The real UI checks load the matching8K router, Grounding DINO and B. Two observed CPU latencies were 13.743s and4.643s, including different cache/loading conditions. They are not a speed benchmark. The colleague's independent Colab T4 checks remain in [the existing live verification record](../../app/B_live_verification_20261212.md); this pass did not repeat training or overwrite that record.
+The real UI checks load the matching8K router, Grounding DINO and B. Two observed CPU latencies were 13.743s and4.643s, including different cache/loading conditions. They are not a speed benchmark. The demo also has a recorded Colab T4/CPU check; see [demo setup](../../app/README.md).
 
 ## Presentation examples
 

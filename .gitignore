@@ -163,3 +163,12 @@ coverage/
 !/data/annotations/README.md
 /data/etiketlenecek/*/*.zip
 /data/etiketli/*/*.zip
+
+# Private workflow archive and regenerable annotation exports
+/.local-archive/
+/data/etiketli/*/tasks.json
+/data/etiketli/*/label_studio_predictions.json
+/data/etiketli/*/direct_decisions.json
+/data/etiketli/*/model_predictions.json
+/data/etiketli/*/new600_decisions.json
+/data/etiketli/*/new600_predictions.json

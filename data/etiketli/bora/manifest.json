@@ -94,5 +94,14 @@
   },
   "ai_labels_20261208_sha256": "a45fdda84a87d63a6876cc8d0d9cbb574bef526fd9a8229e0ab305e88677676e",
   "ai_labels_20261209_sha256": "e046bb6a69d8ddce6e7ac3043c9fcb659e728b29bb2f53f1b7c299a52737c8c5",
-  "ai_labels_20261212_sha256": "efcf8d548894762450516d5782021dc9e5916e0b69eb23fecc722dfb5681a213"
+  "ai_labels_20261212_sha256": "efcf8d548894762450516d5782021dc9e5916e0b69eb23fecc722dfb5681a213",
+  "operational_exports": {
+    "status": "local_archive",
+    "historical_commit": "31980f0a4b1df9b0a77f5a7caa6c15dd475902c1",
+    "files": [
+      "tasks.json",
+      "label_studio_predictions.json"
+    ],
+    "note": "Historical task_sha256 retained; reviewed CSVs remain the public delivery."
+  }
 }

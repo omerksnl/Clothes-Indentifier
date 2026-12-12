@@ -1,78 +1,28 @@
-# V3 experiment plan
+# V3 crop and learning-rate experiments
 
-Implement with the writing-plans and test-driven-development workflows. Keep the
-legacy training, pipeline and resume modules unchanged: their source fingerprints
-protect existing checkpoints. Use the fixed d700aea20 data snapshot, original
-300/300 held-out IDs, seed 423 and RTX 4050/BF16/micro-batch 4 throughout.
+V3 uses data snapshot `d700aea20e5085509acdc27f5e06c7c0ae83a650`, the original 300/300 validation/test IDs, and seed 423. Historical training modules and checkpoint signatures remain unchanged. [Results](../reports/v3_20261212/results_and_analysis.md) and [three-seed analysis](../reports/v3_multiseed_20261212/multiseed_report.md) record actual runs and environments.
 
-## Design
+## Loss and inputs
 
-`training_v3.py` calculates masked loss denominators over each effective batch of
-32. Each micro-batch contributes a sum divided by those shared denominators.
-Weighted cross-entropy uses the full window's sum of target class weights;
-multilabel/applicability/color losses use their corresponding valid element counts.
-The objective coefficients and model architecture remain unchanged. Feature-cache
-construction preserves Python, NumPy and Torch RNG state before head initialization.
+`training_v3.py` normalizes masked losses across each effective batch of 32. Each micro-batch contributes its loss sum divided by shared window denominators: target class-weight sums for weighted cross-entropy and valid-element counts for multilabel, applicability, and color losses. Objective coefficients and architecture are unchanged. Feature-cache construction preserves Python, NumPy, and Torch RNG state before head initialization.
 
-`pipeline_v3.py` derives immutable caches from the completed v2 boxes, checking the
-parent protocol and digest. Policies are v2 crops, upper crops/lower full image, and
-full image. Upper/lower selection uses predicted family evidence, never reference
-labels. Each policy gets a separate output; runs and learning rates get separate
-tags. Training and policy source signatures are recorded explicitly.
+`pipeline_v3.py` derives immutable caches from completed V2 boxes, checking the parent protocol and digest. Upper/lower routing uses predicted family evidence, never reference labels. Cache policies, learning rates, and runs have separate outputs/tags and source signatures.
 
-## Experiments
-
-| Run | Policy | Encoder LR | Comparison |
+| Run | Input policy | Encoder LR | Comparison |
 |---|---|---:|---|
-| A | V2 crops | 1e-5 | New loss versus completed legacy v2 |
-| B | V2 crops | 3e-5 | LR only versus A |
-| C | Upper crops, lower full image | 3e-5 | Lower context only versus B |
+| A | V2 crops | 1e-5 | Effective-batch loss versus legacy V2 |
+| B | V2 crops | 3e-5 | Learning rate versus A |
+| C | Upper crops, lower full image | 3e-5 | Lower-garment context versus B |
 | D | Full image | 3e-5 | Localization policy versus B/C |
 
-All runs use ImageNet initialization, head LR 1e-3, weight decay 1e-4, up to 25
-epochs and patience 5. No old checkpoint is continued under the new objective.
-Existing boxes are reused; detector preparation is not repeated.
+All runs start from ImageNet, with head LR 1e-3, weight decay 1e-4, maximum 25 epochs, and patience 5. Existing boxes are reused. A ran on RTX 4050; the B/C/D report records Colab L4 runs. Their wall times are not a controlled hardware comparison.
 
-After selecting a run by validation F1, save multilabel sigmoid probabilities.
-Use five fixed garment-stratified validation folds for out-of-fold threshold
-evaluation; keep 0.5 for labels without adequate positive/negative calibration
-support. Report default and cross-fitted predictions together. This reused
-validation remains development evidence, not an independent test. Fabric is
-categorical and is not affected by multilabel threshold calibration.
+## Validation and thresholds
 
-## Checks and delivery
-
-- [ ] Reproduce loss/gradient differences; verify shared-window normalization for
-  full/partial batches and missing labels with a small CPU regression.
-- [ ] Check cache RNG isolation and immutable predicted-family policies.
-- [ ] Review cache/protocol/checkpoint safety and calibration fold separation.
-- [ ] Run A–D sequentially on the local GPU, preserving epoch checkpoints/logs.
-- [ ] Compare identical validation IDs/targets; save metrics, histories, timing,
-  per-feature changes and cross-fitted calibration results.
-- [ ] Push the results and response to the earlier analysis. Distinguish measured
-  effects from hypotheses; do not claim that a particular F1 gain is guaranteed.
-
-Do not run the test set, change labels, call paid services, retrain GPT, or touch
-the parallel demo/error-analysis work. Frozen RNG isolation is checked here;
-new frozen HP runs are outside this crop/learning-rate experiment series.
+Select by validation macro-F1 and retain sigmoid probabilities. Five fixed garment-stratified validation folds support out-of-fold threshold evaluation; labels without adequate positive/negative support retain 0.5. Report default and cross-fitted scores together. Categorical fabric prediction is unaffected by multilabel calibration. Reused validation is development evidence rather than an independent test. Published B cross-fitting did not improve total F1, so default thresholds remain 0.5.
 
 ## B seed repetitions
 
-The router stays at `--source-seed 423`; use `--training-seed 466` or
-`--training-seed 2026` for the new attribute network. The legacy `--seed` flag
-remains an alias for the training seed; do not pass both training flags.
-`run.json` records `source_seed`, `training_seed` and `seed` (the latter equals
-`training_seed`). Model initialization, Python/NumPy/Torch RNG and epoch shuffle
-use this training seed. Loading the source configuration must not overwrite it.
+Keep `--source-seed 423` for the source 8K router; set `--training-seed 466` or `2026` for a new attribute run. The legacy `--seed` is a training-seed alias; do not supply both flags. `run.json` records source/training seeds, with `seed` equal to the training seed. Model initialization, RNG, and epoch shuffle use the training seed.
 
-Use distinct tags and output directories, policy `v2`, encoder LR `3e-5`, head LR
-`1e-3`, decay `1e-4`, micro-batch 4, effective batch 32, BF16, 25 epochs and
-patience 5. Keep the d700aea20 data/split and the completed B run's exact frozen
-V2 parent boxes. No box preparation, A/C/D retraining, test evaluation or paid API
-requests belong to these repetitions. Thresholds remain 0.5.
-
-The seed fix changes the V3 wrapper signature. Existing completed runs stay
-immutable; do not rewrite their signatures, reuse their tags, or bypass cache
-checks. New outputs can derive identical crop entries from the verified V2 parent
-without running a detector. Baseline B artifacts and actual download access must
-be verified before claiming matched inputs or publishing a three-seed comparison.
+Repetitions use the same data/split, frozen B/V2 boxes, policy `v2`, encoder LR 3e-5, head LR 1e-3, decay 1e-4, micro-batch 4, effective batch 32, BF16, maximum 25 epochs, patience 5, and thresholds 0.5. Use a separate output/tag for each seed and retain its real environment. Completed runs remain immutable; do not rewrite source signatures or use their weights to initialize a new repetition. No detector preparation, test evaluation, or API request is part of these comparisons.

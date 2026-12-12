@@ -1,112 +1,42 @@
-# Final B handoff
+# Final B training
 
-## Scope and implementation
+[Training_Colab_Final_B.ipynb](../notebooks/Training_Colab_Final_B.ipynb) trains B from ImageNet using **10,169 reviewed training photos**, with the original **300 validation and 300 test references**. Data snapshot: `85317e74487cf5c55961223a07f2b39b1c80110d`. The [completed-run report](../reports/final_B_20261212/README.md) records validation macro-F1 0.686400538 and the actual training environment.
 
-Use `notebooks/Training_Colab_Final_B.ipynb` after Bora completes the data handoff.
-The notebook reads his actual CSV/pin from
-`reports/final_training_prep_20261212/` (commit1458fd124), currently10,174 training
-IDs at data commit882622df6a3606b59ff4d503c80cccdc8f1d1605.
-The final wrapper reuses the V3 objective and automatic V2 router without editing
-the historical training modules. No local training, detector inference or paid API
-belongs to this preparation task.
+## Inputs
 
-- [x] Add strict manifest/source/cache checks and incremental crop preparation.
-- [x] Add isolated final B training, validation and downloadable demo artifacts.
-- [x] Write the Colab cells and document the data contract.
-- [x] Check Python/notebook structure only; do not launch local ML workloads.
+- Pinned training CSV and manifest pin from `reports/final_training_prep_20261212/`.
+- Source 8K seed-423 router directory containing `run.json`, `best.pt`, and `photo_ids.json`.
+- Completed automatic V2/B `boxes.json` and original seed-423 B `input_manifest.json`.
+- A persistent Drive output directory distinct from historical runs.
 
-Preparation validation was limited to AST parsing of the new module and all8
-notebook code cells. No ML imports/inference, GPU jobs, training or runtime tests
-were executed locally. Runtime validation belongs to Emir's Colab execution after
-Bora's reviewed manifest arrives; successful end-to-end training is not yet claimed.
+`build-manifest` checks the LF-canonical CSV hash, current review evidence, duplicate IDs/hashes, and cross-split groups. Records retain `photo_id`, repository-relative `image_path`, original-image hash, targets, review provenance, group, source, presentation, labeler, and stratum. Review evidence is [recorded separately](../data/inceleme/ai_cross_review_20261212/README.md); labels are AI-reviewed, not human-verified.
 
-## Bora's data contract
+Held-out IDs, order, images, and encoded targets come from snapshot `d700aea20e5085509acdc27f5e06c7c0ae83a650`, not corrected current labels. Their combined signature is `6a140e2f4fbcb98718d437b96082e6867c7868976fcced89da617da034080ec6`. Grouping includes known product/gallery/perceptual relatives; arbitrary group strings alone do not prove visual independence.
 
-No manual JSON conversion is needed for the delivered CSV: `build-manifest`
-loads its pinned labels, checks its LF-canonical CSV digest, computes groups,
-and combines training records with the source run's original held-out order and
-the archived d700aea20 annotation targets. Source run `photo_ids.json` is also
-required. The resulting Drive JSON has this schema:
+## Execution
 
-Generated `final_manifest.json` uses repository-relative image paths:
+Run cells in order: setup → preflight → crop preparation → train → validation → export.
 
-```json
-{
-  "schema_version": 1,
-  "dataset_commit": "FULL_40_CHARACTER_DATA_COMMIT",
-  "review_complete": true,
-  "grouping_complete": true,
-  "records": {"train": [], "validation": [], "test": []}
-}
-```
+| Setting | Value |
+|---|---|
+| Training/source seed | 423 / 423 |
+| Encoder / head LR | 3e-5 / 1e-3 |
+| Weight decay | 1e-4 |
+| Effective / micro-batch | 32 / 4 |
+| Maximum epochs / patience | 25 / 5 |
+| Thresholds | 0.5 |
+| GPU / precision | L4 or A100: BF16; T4: FP16 |
 
-Each record uses the existing grouped `experiment_data.load_records` representation:
-`photo_id`, `image_path`, original-image `sha256`, `targets`, `verified`,
-`team_reviewed`, `group`, `source`, `presentation`, `labeler`, `stratum`
-(retain other metadata). Obtain the groups with `group_records` before export.
-Do not fabricate a review flag. Train contains only accepted, reviewed images.
-Validation and test retain the original 300/300 records, order, images and encoded
-targets from snapshot `d700aea20e5085509acdc27f5e06c7c0ae83a650`.
-Do not generate their targets from corrected current labels. Their combined
-signature must equal the frozen box protocol's `heldout_sha256`.
-The fixed signature is
-`6a140e2f4fbcb98718d437b96082e6867c7868976fcced89da617da034080ec6`.
-Grouping must cover product/gallery/perceptual relatives before export; the wrapper
-also rejects repeated IDs/hashes and cross-split groups. It cannot establish visual
-independence from an arbitrary group string alone.
+Keep Colab's Torch/CUDA stack and record actual package/hardware versions; Pillow 12.0.0 matches the earlier crop environment. The automatic router uses predicted probabilities rather than reference types or manual boxes.
 
-The manifest is intentionally a gate: pending review does not become approved
-because a notebook exists. A schema/duplicate audit does not establish annotation
-cross-review. If accepted training IDs have no matching current review evidence,
-the notebook stops before detector/training work; Bora must finish and pin that
-evidence rather than setting a notebook bypass flag.
+Matching existing boxes are copied into a new cache. Only missing train/validation boxes are detected; test images are not prepared or scored. Held-out targets and crop pixels must match saved proofs; reused training crop pixels also match, while reviewed training labels may differ.
 
-The missing-review gate from the initial handoff is now resolved: all1,799
-new accepted photos were visually reviewed; 5 invalid/ambiguous targets
-were excluded and valid records have matching review fingerprints. See
-`data/inceleme/ai_cross_review_20261212/`. Use the updated data pin and the
-fresh reviewed output directory in the latest notebook. Old locks remain preserved.
+For interruptions, reuse the same output/tag and execution lock. Completed runs are reused. Changed data, settings, or source signatures require a new output/tag; do not rename a checkpoint or bypass mismatch checks. A genuinely new run starts from ImageNet, not previous B weights.
 
-## Emir's inputs and execution
+## Outputs and interpretation
 
-Use an L4 if available; A100 and T4 are supported. Micro-batch defaults to4,
-effective batch32, epochs25, patience5, encoder LR3e-5, head LR1e-3, decay1e-4.
-L4/A100 use BF16; T4 uses the existing automatic FP16 fallback. Record the actual
-environment instead of replacing Colab's CUDA Torch stack to imitate an old run.
-The previous three-seed environment is recorded in
-`reports/v3_multiseed_20261212/multiseed_report.md`.
+Validation produces per-feature metrics/confusions, source/presentation/type breakdowns, predictions, and error examples. Compare old B only on identical validation IDs and references. More data and label corrections changed together, so this is not a data-volume-only ablation.
 
-Supply the source 8K seed423 router directory (`run.json`, `best.pt`, `photo_ids.json`),
-completed automatic V2/B-v2 `boxes.json`, original seed423 B `input_manifest.json`,
-and a new final output directory.
-The notebook checks source and manifest/cache hashes before preparing images.
-Only absent train/validation entries are detected; existing matching boxes are
-copied to a new cache and never regenerated. Test images are not cropped or scored.
-Validation RGB pixels and targets must match the old input proofs before detector
-work. Reused training crop pixels must also match before training; corrected
-training labels may differ. Pillow12.0.0 is retained from the three-seed environment.
-Automatic routing uses predicted probabilities, not reference garment types or
-manual demo boxes.
+Export weights/config, history, summary, input proofs, validation files, and box protocol. Keep `last.pt` in Drive for resume; commit small reports, not large checkpoints/caches/ZIPs. Separate weight distribution requires an accessible download link, not only a private MyDrive path. In the demo, load B into the crop-model slot and retain the matching source router.
 
-Run setup → preflight → crop preparation → train → validation → export.
-Keep the output and TAG for interrupted-run continuation; a completed run is
-reused. A new dataset/settings/code signature requires a new output/TAG. Do not
-rename old checkpoints or bypass a mismatch. The trainer reports resumed epoch
-and GPU/precision. It initializes from ImageNet only for a genuinely new run.
-
-Validation saves per-feature scores/confusion matrices, source/presentation/type
-breakdowns, predictions and a visual error gallery. It uses thresholds0.5.
-Optional old-B comparison requires exactly the same validation IDs and references.
-It compares a larger-data model to the older B; it does not isolate data quantity
-from changes in corrected training labels.
-
-The ZIP contains the final B weights/config, learning history, summary, input
-manifest, validation files and box protocol. Checkpoints stay on Drive, outside
-Git. Keep `last.pt` on Drive for resume. Share an actual download URL with Ömer;
-the existing seed423 handoff report currently lists only a MyDrive path, with its
-public/shared link still pending. Nobody should claim that link is already shared.
-
-Only after the final model/settings are fixed should the independent final test
-be scheduled separately. This notebook has no test or API action. Ömer then loads
-the new `best.pt` + `run.json` into the demo crop-model slot, retains the same
-source router, and tries photos before report/slides are finalized.
+This notebook has no test or paid API action. Final independent test evaluation follows model selection.
