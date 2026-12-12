@@ -1,0 +1,61 @@
+{
+  "data_commit": "882622df6a3606b59ff4d503c80cccdc8f1d1605",
+  "total_selected": 10800,
+  "total_excluded": 26,
+  "total_labeled": 10774,
+  "heldout_validation": 300,
+  "heldout_test": 300,
+  "heldout_overlap_photo_ids": 0,
+  "heldout_overlap_product_ids": 0,
+  "heldout_overlap_near_dups": 0,
+  "final_valid_training": 10174,
+  "prior_training": 8375,
+  "new_1800_training": 1799,
+  "new_1800_excluded": 1,
+  "training_manifest_sha256": "72aaa48de3457f10d1854d94d04a8c24df38ee2e699e79a073b7d670e2b56193",
+  "data_manifest_hash_mismatches": [],
+  "distributions": {
+    "train_garment_type": {
+      "sweatpants": 1032,
+      "sweater": 1713,
+      "tshirt": 1871,
+      "shirt": 1889,
+      "sweatshirt": 1761,
+      "trousers": 1896,
+      "unknown": 12
+    },
+    "train_source": {
+      "defacto": 942,
+      "koton": 1253,
+      "lcw": 6060,
+      "loft": 478,
+      "mango": 1441
+    },
+    "train_presentation": {
+      "model": 7785,
+      "flat_lay": 1183,
+      "product_only": 1200,
+      "unknown": 5,
+      "hanger": 1
+    },
+    "new_1800_garment_type": {
+      "sweater": 336,
+      "shirt": 303,
+      "sweatshirt": 323,
+      "sweatpants": 236,
+      "tshirt": 303,
+      "trousers": 298
+    },
+    "new_1800_source": {
+      "defacto": 466,
+      "koton": 689,
+      "lcw": 406,
+      "loft": 160,
+      "mango": 78
+    },
+    "new_1800_presentation": {
+      "model": 1672,
+      "product_only": 127
+    }
+  }
+}
