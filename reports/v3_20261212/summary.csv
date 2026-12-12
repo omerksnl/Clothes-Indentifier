@@ -1,0 +1,7 @@
+method,policy,encoder_lr,gpu,precision,epochs_completed,best_epoch,train_seconds,photos,macro_f1,garment_accuracy,all_known_discrete_exact,color_mae_rgb,color_presence_micro_f1,review_status
+full_image_8k,full_image,1e-05,RTX 4050 Laptop,bfloat16,,,,300,0.6451012493917817,0.78,0.25333333333333335,33.61535730281106,0.785234899328859,team_ai_reviewed
+legacy_v2,v2,1e-05,RTX 4050 Laptop,bfloat16,,,,300,0.6611229248000124,0.7933333333333333,0.30666666666666664,33.00239584719496,0.8022222222222222,team_ai_reviewed
+v3_A_crop_lr1e5,v2,1e-05,NVIDIA GEFORCE RTX 4050 LAPTOP GPU,bfloat16,20,15,4340.9,300,0.6694176405448399,0.8,0.34,33.37511111566235,0.8,team_ai_reviewed
+v3_B_crop_lr3e5_colab,v2,3e-05,NVIDIA L4,bfloat16,20,15,2607.9,300,0.681852209526513,0.7933333333333333,0.3333333333333333,33.2153,0.7888,team_ai_reviewed
+v3_C_upper_only_lr3e5_colab,upper_only,3e-05,NVIDIA L4,bfloat16,24,19,3070.2,300,0.6796710356622656,0.7966666666666666,0.32,33.6025,0.7939,team_ai_reviewed
+v3_D_full_image_lr3e5_colab,full_image,3e-05,NVIDIA L4,bfloat16,11,6,1283.3,300,0.6683429323774276,0.7666666666666667,0.25333333333333335,33.7230,0.7899,team_ai_reviewed

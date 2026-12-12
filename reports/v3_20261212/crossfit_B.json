@@ -1,0 +1,25 @@
+{
+  "run": "v3_B_crop_lr3e5_colab",
+  "seed": 423,
+  "n_splits": 5,
+  "min_support": 10,
+  "prob_05_mismatches": 0,
+  "default_macro_f1": 0.681852209526513,
+  "crossfit_macro_f1": 0.6816222848127408,
+  "delta_macro_f1": -0.0002299247137722,
+  "default_all_known_discrete_exact": 0.3333333333333333,
+  "crossfit_all_known_discrete_exact": 0.3333333333333333,
+  "deployment_thresholds": {
+    "decoration": [0.5, 0.5, 0.5, 0.6, 0.5, 0.7],
+    "waist_closure": [0.5, 0.8, 0.4, 0.5]
+  },
+  "multilabel_default": {
+    "decoration": {"macro_f1": 0.4235847063793832, "micro_f1": 0.896774193548387},
+    "waist_closure": {"macro_f1": 0.8496026390763233, "micro_f1": 0.8627450980392157}
+  },
+  "multilabel_crossfit": {
+    "decoration": {"macro_f1": 0.41604663729320807, "micro_f1": 0.8975609756097561},
+    "waist_closure": {"macro_f1": 0.8543816115972312, "micro_f1": 0.868421052631579}
+  },
+  "limitation": "Thresholds are cross-fitted on 5 garment-stratified folds, but the same 300-photo validation set was used for checkpoint and experiment selection. This is development evidence, not an independent test. fabric_appearance is categorical and unaffected."
+}
