@@ -4,14 +4,21 @@ from __future__ import annotations
 import argparse
 import html
 import os
+from pathlib import Path
 from typing import Any
 
 from PIL import Image, ImageDraw
 
 from app.inference import ModelManager, load_rgb_image
+from app.targeting import add_corner, manual_box
+from src.annotation.schema import VALUES_TR
+from src.training.experiment_data import CATEGORIES
 
 MODE_FULL = 'Tam görüntü (8K model)'
 MODE_V2 = 'Kırpma Pipeline (V2 yönlendirme)'
+TARGET_AUTO = 'Otomatik'
+TARGET_KIND = 'Türü ben seçeceğim'
+TARGET_BOX = 'Kutuyu ben seçeceğim'
 
 EMPTY_COLORS_HTML = (
     '<div style="border:1px solid var(--border-color-primary,#ddd);border-radius:8px;padding:12px;">'
@@ -124,7 +131,8 @@ def _sample_preview_result(image_path: str | None) -> tuple[str, Any, Any, list[
 
 
 def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str,
-                  progress=None, ui_preview: bool = False):
+                  progress=None, ui_preview: bool = False, target_mode=TARGET_AUTO,
+                  target_kind=None, points=None):
     if ui_preview:
         return _sample_preview_result(image_path)
     if not image_path:
@@ -133,7 +141,16 @@ def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str
         progress(0.2, desc='Görsel hazırlanıyor ve model çalıştırılıyor...')
     mode = 'pipeline_v2' if mode_label == MODE_V2 else 'full'
     try:
-        result = manager.predict(image_path, mode=mode)
+        options = {}
+        if mode == 'pipeline_v2':
+            if target_mode == TARGET_KIND:
+                if not target_kind:
+                    raise ValueError('Lütfen kıyafet türünü seçin.')
+                options['target_kind'] = target_kind
+            elif target_mode == TARGET_BOX:
+                manual_box(points, load_rgb_image(image_path).size)
+                options['target_box'] = points
+        result = manager.predict(image_path, mode=mode, **options)
     except Exception as exc:
         return '', None, None, [], EMPTY_COLORS_HTML, render_error_html(str(exc))
     if progress is not None:
@@ -155,10 +172,13 @@ def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str
     )
     if result.get('routing'):
         r = result['routing']
-        summary += (
-            f"\n- **Kırpma yönlendirmesi:** `{r['status']}` — {r['reason_tr']} "
-            f"*(kaba tür: {r['coarse_garment_type']}; mavi: ham kutu, kırmızı: %15 paylı kutu)*"
-        )
+        summary += f"\n- **Kırpma yönlendirmesi:** `{r['status']}` — {r['reason_tr']}"
+        if r.get('target_origin') == 'user_box':
+            summary += '\n- **Hedef:** Elle seçilen kırmızı kutu (ek pay yok).'
+        else:
+            summary += f"\n- **Kaba tür:** {r['coarse_garment_type']} · Mavi: ham kutu, kırmızı: %15 paylı kutu."
+        if r.get('target_origin', 'automatic') != 'automatic':
+            summary += '\n- **Kullanıcı destekli sonuç:** Seçilen hedef son tür tahminini zorlamaz.'
 
     rows = format_attribute_rows(result['attributes'])
     colors_html = render_colors_html(result['colors'])
@@ -202,11 +222,21 @@ def build_demo(manager: ModelManager, ui_preview: bool = False, examples: list[s
                     label='Çalışma modu',
                     interactive=len(mode_choices) > 1,
                 )
+                corners = gr.State([])
+                target_select = gr.Radio([TARGET_AUTO, TARGET_KIND, TARGET_BOX], value=TARGET_AUTO,
+                                         label='Fotoğrafta hangi kıyafet?', visible=has_v2)
+                kind_select = gr.Dropdown(
+                    choices=[(VALUES_TR.get(k, k), k) for k in CATEGORIES['garment_type']],
+                    label='Hedef kıyafet türü', visible=has_v2, interactive=False)
+                selection_note = gr.Markdown('Elle seçim için “Kutuyu ben seçeceğim” modunu seçin.', visible=has_v2)
+                selection_preview = gr.Image(label='İki karşı köşeyi seçin', height=320,
+                                             interactive=False, visible=has_v2)
                 analyze_btn = gr.Button('Analiz et', variant='primary')
                 error_box = gr.HTML('')
                 if examples:
-                    gr.Examples(examples=[[path] for path in examples], inputs=image_input,
-                                label='Örnek fotoğraflar', examples_per_page=6)
+                    example_select = gr.Dropdown(choices=[(Path(path).stem, path) for path in examples],
+                                                 label='Örnek fotoğraf seç', value=None)
+                    example_select.change(fn=lambda path: path, inputs=example_select, outputs=image_input)
 
             with gr.Column(scale=7, min_width=240):
                 summary_md = gr.Markdown('')
@@ -226,13 +256,49 @@ def build_demo(manager: ModelManager, ui_preview: bool = False, examples: list[s
 
         outputs = [summary_md, overlay_img, model_input_img, attr_table, colors_out, error_box]
 
-        image_input.change(fn=clear_outputs, inputs=[], outputs=outputs)
-        mode_select.change(fn=clear_outputs, inputs=[], outputs=outputs)
+        def reset_selection(path, selection, mode):
+            manual = mode == MODE_V2 and selection == TARGET_BOX
+            note = ('Kıyafetin tamamını kapsayacak iki karşı köşeye tıklayın.' if manual
+                    else 'Elle seçim için “Kutuyu ben seçeceğim” modunu seçin.')
+            return ([], gr.update(value=path), gr.update(value=note),
+                    gr.update(interactive=mode == MODE_V2 and selection == TARGET_KIND), *clear_outputs())
 
-        def _run(path, mode_label, progress=gr.Progress()):
-            return analyze_photo(manager, path, mode_label, progress=progress, ui_preview=ui_preview)
+        reset_outputs = [corners, selection_preview, selection_note, kind_select, *outputs]
+        for control in (image_input, mode_select, target_select):
+            control.change(fn=reset_selection, inputs=[image_input, target_select, mode_select],
+                           outputs=reset_outputs)
+        kind_select.change(fn=clear_outputs, inputs=[], outputs=outputs)
 
-        analyze_btn.click(fn=_run, inputs=[image_input, mode_select], outputs=outputs)
+        def select_corner(path, points, target, mode, evt):
+            if not path:
+                return [], None, 'Önce fotoğraf yükleyin.', *clear_outputs()
+            if target != TARGET_BOX or mode != MODE_V2:
+                return [], path, 'Önce “Kutuyu ben seçeceğim” modunu seçin.', *clear_outputs()
+            points = add_corner(points, evt.index)
+            image = load_rgb_image(path)
+            draw = ImageDraw.Draw(image)
+            if len(points) == 2:
+                try:
+                    box = manual_box(points, image.size)
+                    draw.rectangle(box, outline='red', width=3)
+                    note = 'Kutu hazır. Analiz et’e basın. Yeniden seçmek için tekrar tıklayın.'
+                except ValueError as exc:
+                    points, note = [], str(exc)
+            else:
+                x, y = points[0]
+                draw.ellipse((x-5, y-5, x+5, y+5), fill='red')
+                note = 'Şimdi karşı köşeye tıklayın.'
+            return points, image, note, *clear_outputs()
+
+        select_corner.__annotations__['evt'] = gr.SelectData
+        selection_preview.select(fn=select_corner, inputs=[image_input, corners, target_select, mode_select],
+                                 outputs=[corners, selection_preview, selection_note, *outputs])
+
+        def _run(path, mode_label, target, kind, points, progress=gr.Progress()):
+            return analyze_photo(manager, path, mode_label, progress=progress, ui_preview=ui_preview,
+                                 target_mode=target, target_kind=kind, points=points)
+
+        analyze_btn.click(fn=_run, inputs=[image_input, mode_select, target_select, kind_select, corners], outputs=outputs)
 
     return demo
 

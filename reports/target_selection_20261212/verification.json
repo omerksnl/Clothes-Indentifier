@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "checkpoint_sha256": "a60fff414b0c00ecb5c9b060430df2caccc56a05b6194fe650891913db235fc0",
+  "device": "cpu",
+  "ui_preview": false,
+  "manual_selection": {
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "prediction": "shirt",
+    "raw_score": 1.0,
+    "elapsed_seconds": 0.144,
+    "two_clicks": true,
+    "extra_padding": false
+  },
+  "type_guidance": {
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "requested": "shirt",
+    "coarse_prediction": "trousers",
+    "final_prediction": "shirt",
+    "raw_score": 0.999,
+    "elapsed_seconds": 9.606
+  },
+  "new_photo_resets_manual_box": true,
+  "incomplete_selection_error": "Kıyafetin iki karşı köşesine tıklayın.",
+  "type_does_not_override_attribute_prediction": true,
+  "focused_tests_passed": 11,
+  "paid_api_calls": 0,
+  "training": false,
+  "test_split_evaluated": false,
+  "unchanged_label_files_sha256": {
+    ".cache/local_pipeline_v2/data_snapshot/data/etiketli/labels.csv": "c1bcc99d121cc3af55c5376c314462df1037d4ef9a4ddeea057e3cac37eed948",
+    "data/etiketli/labels.csv": "a2719ac8b4c6b70dd924e45abec28bceed73804c17f94c434ab81e228ab8180a"
+  }
+}

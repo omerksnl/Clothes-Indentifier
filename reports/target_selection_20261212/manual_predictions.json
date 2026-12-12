@@ -1,0 +1,331 @@
+[
+  {
+    "photo_id": "mango_37051437_489ee82c66",
+    "box_source": "Human visual diagnostic ROI; not detector output or benchmark.",
+    "points_percent": [
+      [
+        28,
+        15
+      ],
+      [
+        68,
+        48
+      ]
+    ],
+    "points_pixels": [
+      [
+        102,
+        77
+      ],
+      [
+        249,
+        246
+      ]
+    ],
+    "routing": {
+      "status": "cropped",
+      "reason": "user_box",
+      "reason_tr": "Kullan\u0131c\u0131n\u0131n se\u00e7ti\u011fi kutu, ek pay olmadan kullan\u0131ld\u0131",
+      "box": [
+        102,
+        77,
+        249,
+        246
+      ],
+      "raw_box": null,
+      "coarse_garment_type": null,
+      "target_origin": "user_box",
+      "requested_kind": null,
+      "evaluation_protocol": "user_assisted"
+    },
+    "prediction": {
+      "categorical": {
+        "garment_type": 0,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 1,
+        "pattern": 5,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.6425827145576477,
+          0.5930939316749573,
+          0.5658993721008301
+        ],
+        [
+          0.5544447898864746,
+          0.5657141804695129,
+          0.625567615032196
+        ],
+        [
+          0.151956707239151,
+          0.10706305503845215,
+          0.13417986035346985
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "wrong_features": [],
+    "rgb_mae": 7.278734882672628,
+    "elapsed_seconds": 0.214
+  },
+  {
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "box_source": "Human visual diagnostic ROI; not detector output or benchmark.",
+    "points_percent": [
+      [
+        32,
+        20
+      ],
+      [
+        65,
+        53
+      ]
+    ],
+    "points_pixels": [
+      [
+        123,
+        102
+      ],
+      [
+        250,
+        271
+      ]
+    ],
+    "routing": {
+      "status": "cropped",
+      "reason": "user_box",
+      "reason_tr": "Kullan\u0131c\u0131n\u0131n se\u00e7ti\u011fi kutu, ek pay olmadan kullan\u0131ld\u0131",
+      "box": [
+        123,
+        102,
+        250,
+        271
+      ],
+      "raw_box": null,
+      "coarse_garment_type": null,
+      "target_origin": "user_box",
+      "requested_kind": null,
+      "evaluation_protocol": "user_assisted"
+    },
+    "prediction": {
+      "categorical": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.9889088273048401,
+          0.9773923754692078,
+          0.9787331223487854
+        ],
+        [
+          0.9313468933105469,
+          0.9366880059242249,
+          0.9372191429138184
+        ],
+        [
+          0.9890753030776978,
+          0.9879469275474548,
+          0.9954110980033875
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "wrong_features": [],
+    "rgb_mae": 8.609953502813969,
+    "elapsed_seconds": 0.728
+  },
+  {
+    "photo_id": "lcw_w6o770z8_3a82c1cb95",
+    "box_source": "Human visual diagnostic ROI; not detector output or benchmark.",
+    "points_percent": [
+      [
+        0,
+        0
+      ],
+      [
+        100,
+        67
+      ]
+    ],
+    "points_pixels": [
+      [
+        0,
+        0
+      ],
+      [
+        384,
+        343
+      ]
+    ],
+    "routing": {
+      "status": "cropped",
+      "reason": "user_box",
+      "reason_tr": "Kullan\u0131c\u0131n\u0131n se\u00e7ti\u011fi kutu, ek pay olmadan kullan\u0131ld\u0131",
+      "box": [
+        0,
+        0,
+        384,
+        343
+      ],
+      "raw_box": null,
+      "coarse_garment_type": null,
+      "target_origin": "user_box",
+      "requested_kind": null,
+      "evaluation_protocol": "user_assisted"
+    },
+    "prediction": {
+      "categorical": {
+        "garment_type": 4,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 2,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.8556540608406067,
+          0.8638781309127808,
+          0.853223443031311
+        ],
+        [
+          0.40524277091026306,
+          0.3910713493824005,
+          0.3612629771232605
+        ],
+        [
+          0.6398454308509827,
+          0.3693053126335144,
+          0.11044672131538391
+        ]
+      ],
+      "present": [
+        1,
+        1,
+        0
+      ]
+    },
+    "wrong_features": [
+      "decoration"
+    ],
+    "rgb_mae": 26.35089562336604,
+    "elapsed_seconds": 0.634
+  }
+]

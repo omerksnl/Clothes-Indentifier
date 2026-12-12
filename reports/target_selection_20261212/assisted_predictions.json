@@ -1,0 +1,1526 @@
+[
+  {
+    "photo_id": "mango_37051437_489ee82c66",
+    "group": "target_failures",
+    "reference_kind": "tshirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 0,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 1,
+        "pattern": 5,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.642397403717041,
+          0.6097989678382874,
+          0.5896767377853394
+        ],
+        [
+          0.459730863571167,
+          0.49736925959587097,
+          0.5562791228294373
+        ],
+        [
+          0.13301171362400055,
+          0.11038500815629959,
+          0.1377994269132614
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        103,
+        73,
+        262,
+        246
+      ],
+      "raw_box": [
+        121.29193115234375,
+        93.47360229492188,
+        243.078857421875,
+        225.30963134765625
+      ],
+      "coarse_garment_type": "Pantolon",
+      "target_origin": "user_kind",
+      "requested_kind": "tshirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 8.076,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "pattern",
+      "fabric_appearance",
+      "leg_shape",
+      "trouser_length",
+      "pleats",
+      "waist_closure"
+    ],
+    "after_wrong": [],
+    "before_rgb_mae": 36.583457609017685,
+    "after_rgb_mae": 14.005133147041004
+  },
+  {
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "group": "target_failures",
+    "reference_kind": "shirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.9911822080612183,
+          0.97967529296875,
+          0.9765368700027466
+        ],
+        [
+          0.8807067275047302,
+          0.8873924016952515,
+          0.8700491786003113
+        ],
+        [
+          0.981349766254425,
+          0.9747328162193298,
+          0.9847719073295593
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        123,
+        87,
+        263,
+        272
+      ],
+      "raw_box": [
+        139.2401123046875,
+        108.50227355957031,
+        246.60897827148438,
+        250.1371307373047
+      ],
+      "coarse_garment_type": "Pantolon",
+      "target_origin": "user_kind",
+      "requested_kind": "shirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.197,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "fabric_appearance",
+      "leg_shape",
+      "trouser_length",
+      "pleats",
+      "waist_closure"
+    ],
+    "after_wrong": [],
+    "before_rgb_mae": 163.0815989971161,
+    "after_rgb_mae": 9.183920303980504
+  },
+  {
+    "photo_id": "lcw_w6o770z8_3a82c1cb95",
+    "group": "target_failures",
+    "reference_kind": "sweater",
+    "prediction": {
+      "categorical": {
+        "garment_type": 4,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 2,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.6088268160820007,
+          0.6471678018569946,
+          0.6413800120353699
+        ],
+        [
+          0.4319710433483124,
+          0.34638237953186035,
+          0.3188055157661438
+        ],
+        [
+          0.6802095770835876,
+          0.4145883321762085,
+          0.11414776742458344
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "no_verified_target",
+      "reason_tr": "Do\u011frulanm\u0131\u015f hedef kutu bulunamad\u0131 (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "Pantolon",
+      "target_origin": "user_kind",
+      "requested_kind": "sweater",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.198,
+    "before_wrong": [
+      "garment_type",
+      "pattern",
+      "fabric_appearance",
+      "pleats",
+      "waist_closure"
+    ],
+    "after_wrong": [
+      "decoration"
+    ],
+    "before_rgb_mae": 158.28652693827948,
+    "after_rgb_mae": 31.056489785512284
+  },
+  {
+    "photo_id": "lcw_w6ea97z8_54b396e176",
+    "group": "target_failures",
+    "reference_kind": "sweatpants",
+    "prediction": {
+      "categorical": {
+        "garment_type": 3,
+        "neckline_shape": 5,
+        "collar_shape": 3,
+        "sleeve_length": 4,
+        "pattern": 5,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 5,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.6938974857330322,
+          0.6881346702575684,
+          0.6739898920059204
+        ],
+        [
+          0.5138909220695496,
+          0.49933379888534546,
+          0.4680880606174469
+        ],
+        [
+          0.6393153071403503,
+          0.6315391063690186,
+          0.6024293303489685
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        127,
+        198,
+        263,
+        498
+      ],
+      "raw_box": [
+        143.44384765625,
+        232.89999389648438,
+        247.018310546875,
+        463.1017761230469
+      ],
+      "coarse_garment_type": "Sweatshirt",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatpants",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.177,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "pattern",
+      "hood",
+      "leg_shape",
+      "trouser_length",
+      "decoration"
+    ],
+    "after_wrong": [
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "trouser_length"
+    ],
+    "before_rgb_mae": 144.60624760140973,
+    "after_rgb_mae": 5.57145925362904
+  },
+  {
+    "photo_id": "mango_37061356_401bc8808e",
+    "group": "target_failures",
+    "reference_kind": "shirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.2003415822982788,
+          0.22750842571258545,
+          0.22533860802650452
+        ],
+        [
+          0.13524237275123596,
+          0.1915980726480484,
+          0.19541899859905243
+        ],
+        [
+          0.17440441250801086,
+          0.19254039227962494,
+          0.19509819149971008
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "no_verified_target",
+      "reason_tr": "Do\u011frulanm\u0131\u015f hedef kutu bulunamad\u0131 (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "Pantolon",
+      "target_origin": "user_kind",
+      "requested_kind": "shirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.269,
+    "before_wrong": [
+      "neckline_shape"
+    ],
+    "after_wrong": [
+      "neckline_shape"
+    ],
+    "before_rgb_mae": 176.72093449532989,
+    "after_rgb_mae": 170.47896763682368
+  },
+  {
+    "photo_id": "lcw_w6y366z8_17e08a008a",
+    "group": "target_failures",
+    "reference_kind": "sweatshirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 5,
+        "neckline_shape": 1,
+        "collar_shape": 3,
+        "sleeve_length": 4,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 8,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.9050745964050293,
+          0.8566895127296448,
+          0.8793902397155762
+        ],
+        [
+          0.8865046501159668,
+          0.9166783690452576,
+          0.9386084079742432
+        ],
+        [
+          0.6620990037918091,
+          0.575205385684967,
+          0.7226728200912476
+        ]
+      ],
+      "present": [
+        1,
+        1,
+        1
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        74,
+        44,
+        302,
+        261
+      ],
+      "raw_box": [
+        100.99241638183594,
+        69.57353973388672,
+        274.95294189453125,
+        235.78024291992188
+      ],
+      "coarse_garment_type": "E\u015fofman alt\u0131",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatshirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.449,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "pattern",
+      "leg_shape",
+      "trouser_length",
+      "pleats",
+      "decoration",
+      "waist_closure"
+    ],
+    "after_wrong": [
+      "neckline_shape",
+      "collar_shape"
+    ],
+    "before_rgb_mae": 112.06423698117335,
+    "after_rgb_mae": 70.44374249378839
+  },
+  {
+    "photo_id": "lcw_w6y754z8_3d6000a077",
+    "group": "target_failures",
+    "reference_kind": "sweatshirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 5,
+        "neckline_shape": 1,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.781295657157898,
+          0.6313053369522095,
+          0.5831598043441772
+        ],
+        [
+          0.9668428301811218,
+          0.9639623761177063,
+          0.9336429238319397
+        ],
+        [
+          0.8532333374023438,
+          0.807956337928772,
+          0.7471928596496582
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        34,
+        47,
+        353,
+        360
+      ],
+      "raw_box": [
+        70.9559326171875,
+        83.2472152709961,
+        315.5107727050781,
+        323.13360595703125
+      ],
+      "coarse_garment_type": "E\u015fofman alt\u0131",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatshirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.307,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "leg_shape",
+      "trouser_length",
+      "pleats",
+      "decoration",
+      "waist_closure"
+    ],
+    "after_wrong": [
+      "neckline_shape",
+      "collar_shape",
+      "decoration"
+    ],
+    "before_rgb_mae": 20.14087496201197,
+    "after_rgb_mae": 36.585878262917205
+  },
+  {
+    "photo_id": "lcw_w6jp71z8_077a72a87c",
+    "group": "target_failures",
+    "reference_kind": "sweatpants",
+    "prediction": {
+      "categorical": {
+        "garment_type": 3,
+        "neckline_shape": 1,
+        "collar_shape": 2,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 0,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 1,
+        "pleats": 1,
+        "decoration": 1,
+        "waist_closure": 1
+      },
+      "rgb": [
+        [
+          0.2724062204360962,
+          0.2633229196071625,
+          0.2778142988681793
+        ],
+        [
+          0.6963256597518921,
+          0.7349135279655457,
+          0.6725144386291504
+        ],
+        [
+          0.056191518902778625,
+          0.07638164609670639,
+          0.05243026465177536
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        124,
+        204,
+        268,
+        498
+      ],
+      "raw_box": [
+        141.32395935058594,
+        238.05410766601562,
+        250.96815490722656,
+        463.5307922363281
+      ],
+      "coarse_garment_type": "Sweatshirt",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatpants",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 319.062,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "pattern",
+      "leg_shape",
+      "trouser_length",
+      "pleats",
+      "waist_closure"
+    ],
+    "after_wrong": [
+      "pattern",
+      "leg_shape"
+    ],
+    "before_rgb_mae": 188.806461426119,
+    "after_rgb_mae": 134.51547435919443
+  },
+  {
+    "photo_id": "lcw_w6js76z8_04a0bc9f6b",
+    "group": "target_failures",
+    "reference_kind": "sweatpants",
+    "prediction": {
+      "categorical": {
+        "garment_type": 3,
+        "neckline_shape": 1,
+        "collar_shape": 3,
+        "sleeve_length": 4,
+        "pattern": 5,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 0,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 1,
+        "pleats": 1,
+        "decoration": 1,
+        "waist_closure": 1
+      },
+      "rgb": [
+        [
+          0.5514700412750244,
+          0.48695090413093567,
+          0.5458682775497437
+        ],
+        [
+          0.6858748197555542,
+          0.7129873037338257,
+          0.701759934425354
+        ],
+        [
+          0.17789509892463684,
+          0.22431987524032593,
+          0.19256451725959778
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        100,
+        181,
+        259,
+        512
+      ],
+      "raw_box": [
+        119.12560272216797,
+        220.37890625,
+        240.2882080078125,
+        480.04931640625
+      ],
+      "coarse_garment_type": "Sweatshirt",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatpants",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 8.753,
+    "before_wrong": [
+      "garment_type",
+      "neckline_shape",
+      "collar_shape",
+      "sleeve_length",
+      "pattern",
+      "leg_shape",
+      "trouser_length"
+    ],
+    "after_wrong": [
+      "leg_shape"
+    ],
+    "before_rgb_mae": 178.90360242625076,
+    "after_rgb_mae": 77.66874938209851
+  },
+  {
+    "photo_id": "lcw_s6cd54z8_0aa1109ae7",
+    "group": "correct_controls",
+    "reference_kind": "tshirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 0,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 1,
+        "pattern": 0,
+        "hood": 1,
+        "fabric_appearance": 8,
+        "leg_shape": 1,
+        "trouser_length": 1,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.589028000831604,
+          0.24719466269016266,
+          0.2992452383041382
+        ],
+        [
+          0.7097820043563843,
+          0.3719019293785095,
+          0.43216606974601746
+        ],
+        [
+          0.8086944818496704,
+          0.4177773892879486,
+          0.452744722366333
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        0,
+        10,
+        384,
+        403
+      ],
+      "raw_box": [
+        38.84850311279297,
+        55.45173645019531,
+        338.163330078125,
+        356.863525390625
+      ],
+      "coarse_garment_type": "Ti\u015f\u00f6rt",
+      "target_origin": "user_kind",
+      "requested_kind": "tshirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 7.752,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 43.71335751314958,
+    "after_rgb_mae": 43.71334484716257
+  },
+  {
+    "photo_id": "lcw_s6b878z8_0e853b3b41",
+    "group": "correct_controls",
+    "reference_kind": "shirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 8,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.8856453895568848,
+          0.877978503704071,
+          0.882811963558197
+        ],
+        [
+          0.899928629398346,
+          0.9421553015708923,
+          0.9491831064224243
+        ],
+        [
+          0.8962515592575073,
+          0.7161288857460022,
+          0.6980430483818054
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "box_covers_full_image",
+      "reason_tr": "Se\u00e7ilen kutu g\u00f6r\u00fcnt\u00fcn\u00fcn neredeyse tamam\u0131n\u0131 kapl\u0131yor (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "G\u00f6mlek",
+      "target_origin": "user_kind",
+      "requested_kind": "shirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.393,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 8.230025301376983,
+    "after_rgb_mae": 8.230022768179582
+  },
+  {
+    "photo_id": "lcw_s61886z8_2a6e9fa30f",
+    "group": "correct_controls",
+    "reference_kind": "trousers",
+    "prediction": {
+      "categorical": {
+        "garment_type": 2,
+        "neckline_shape": 6,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 0,
+        "hood": 1,
+        "fabric_appearance": 8,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 0,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 1,
+        "decoration": 1,
+        "waist_closure": 1
+      },
+      "rgb": [
+        [
+          0.9479299783706665,
+          0.9350305795669556,
+          0.9176589846611023
+        ],
+        [
+          0.9612328410148621,
+          0.9581444263458252,
+          0.9482606053352356
+        ],
+        [
+          0.9526283740997314,
+          0.9034102559089661,
+          0.8692327737808228
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "cropped",
+      "reason": "separate_query_and_crop_agreement",
+      "reason_tr": "Ayr\u0131 t\u00fcr sorgusu ve k\u0131rp\u0131m do\u011frulamas\u0131 e\u015fle\u015fti",
+      "box": [
+        1,
+        171,
+        384,
+        512
+      ],
+      "raw_box": [
+        46.52800369262695,
+        216.20945739746094,
+        343.88031005859375,
+        511.93206787109375
+      ],
+      "coarse_garment_type": "Pantolon",
+      "target_origin": "user_kind",
+      "requested_kind": "trousers",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.992,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 31.386004587014522,
+    "after_rgb_mae": 31.38599445422491
+  },
+  {
+    "photo_id": "lcw_s79546z8_06a8b1804d",
+    "group": "correct_controls",
+    "reference_kind": "sweatpants",
+    "prediction": {
+      "categorical": {
+        "garment_type": 3,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 1,
+        "fabric_appearance": 8,
+        "leg_shape": 2,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 0,
+        "pattern": 1,
+        "hood": 0,
+        "fabric_appearance": 1,
+        "leg_shape": 1,
+        "trouser_length": 1,
+        "pleats": 1,
+        "decoration": 1,
+        "waist_closure": 1
+      },
+      "rgb": [
+        [
+          0.03325491398572922,
+          0.030116857960820198,
+          0.03919419273734093
+        ],
+        [
+          0.12602920830249786,
+          0.10351014882326126,
+          0.11313977092504501
+        ],
+        [
+          0.11235605180263519,
+          0.07687599211931229,
+          0.03682582080364227
+        ]
+      ],
+      "present": [
+        1,
+        1,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "box_covers_full_image",
+      "reason_tr": "Se\u00e7ilen kutu g\u00f6r\u00fcnt\u00fcn\u00fcn neredeyse tamam\u0131n\u0131 kapl\u0131yor (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "E\u015fofman alt\u0131",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatpants",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 5.071,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 5.948560301835339,
+    "after_rgb_mae": 5.948559668535987
+  },
+  {
+    "photo_id": "lcw_w5ks71z8_14e4f3c569",
+    "group": "correct_controls",
+    "reference_kind": "sweater",
+    "prediction": {
+      "categorical": {
+        "garment_type": 4,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 1,
+        "fabric_appearance": 2,
+        "leg_shape": 1,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "waist_closure": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.9619925618171692,
+          0.9079328775405884,
+          0.8946275115013123
+        ],
+        [
+          0.7811916470527649,
+          0.7498064637184143,
+          0.6415303349494934
+        ],
+        [
+          0.8356938362121582,
+          0.8685784339904785,
+          0.850693941116333
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "box_covers_full_image",
+      "reason_tr": "Se\u00e7ilen kutu g\u00f6r\u00fcnt\u00fcn\u00fcn neredeyse tamam\u0131n\u0131 kapl\u0131yor (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "Kazak",
+      "target_origin": "user_kind",
+      "requested_kind": "sweater",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 4.996,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 68.32032402356465,
+    "after_rgb_mae": 68.32033415635426
+  },
+  {
+    "photo_id": "lcw_s7e288z8_29200bc29a",
+    "group": "correct_controls",
+    "reference_kind": "sweatshirt",
+    "prediction": {
+      "categorical": {
+        "garment_type": 5,
+        "neckline_shape": 0,
+        "collar_shape": 0,
+        "sleeve_length": 4,
+        "pattern": 0,
+        "hood": 0,
+        "fabric_appearance": 8,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 1
+      },
+      "multilabel": {
+        "decoration": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "waist_closure": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "applicability": {
+        "garment_type": 1,
+        "neckline_shape": 1,
+        "collar_shape": 1,
+        "sleeve_length": 1,
+        "pattern": 1,
+        "hood": 1,
+        "fabric_appearance": 1,
+        "leg_shape": 0,
+        "trouser_length": 0,
+        "pleats": 0,
+        "decoration": 1,
+        "waist_closure": 0
+      },
+      "rgb": [
+        [
+          0.27544549107551575,
+          0.27596497535705566,
+          0.28721800446510315
+        ],
+        [
+          0.1913330852985382,
+          0.21180360019207,
+          0.21601441502571106
+        ],
+        [
+          0.3402251899242401,
+          0.021463945508003235,
+          0.041455868631601334
+        ]
+      ],
+      "present": [
+        1,
+        0,
+        0
+      ]
+    },
+    "routing": {
+      "status": "fallback",
+      "reason": "box_covers_full_image",
+      "reason_tr": "Se\u00e7ilen kutu g\u00f6r\u00fcnt\u00fcn\u00fcn neredeyse tamam\u0131n\u0131 kapl\u0131yor (tam g\u00f6r\u00fcnt\u00fc kullan\u0131ld\u0131)",
+      "box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "raw_box": null,
+      "coarse_garment_type": "Sweatshirt",
+      "target_origin": "user_kind",
+      "requested_kind": "sweatshirt",
+      "evaluation_protocol": "user_assisted"
+    },
+    "elapsed_seconds": 5.011,
+    "before_wrong": [],
+    "after_wrong": [],
+    "before_rgb_mae": 38.61674322684606,
+    "after_rgb_mae": 38.616753359635666
+  }
+]

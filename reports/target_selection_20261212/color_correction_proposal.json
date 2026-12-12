@@ -1,0 +1,26 @@
+{
+  "photo_id": "lcw_w6ec77z8_2c6c77dd0a",
+  "feature": "color",
+  "priority": 1,
+  "old_point_percent": [
+    52,
+    55
+  ],
+  "old_rgb": [
+    220,
+    189,
+    171
+  ],
+  "proposed_point_percent": [
+    29,
+    36
+  ],
+  "proposed_rgb": [
+    38,
+    28,
+    36
+  ],
+  "reason": "Stored point is on bare forearm. Proposed point is on unobstructed burgundy upper sleeve/chest fabric.",
+  "status": "proposal_only_not_applied",
+  "benchmark_labels_changed": false
+}

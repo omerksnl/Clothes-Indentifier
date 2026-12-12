@@ -16,12 +16,14 @@ from src.training import pipeline as legacy_pipeline
 from src.training import pipeline_v2
 from src.training.experiment_data import CATEGORIES, FEATURES, MULTILABEL
 from src.training.experiment_models import AttributeModel, IMAGE_SIZE, decode
+from app.targeting import manual_box
 
 MAX_IMAGE_PIXELS = 40_000_000
 MAX_FILE_BYTES = 25 * 1024 * 1024
 ALLOWED_EXTENSIONS = {'.jpg', '.jpeg', '.png', '.webp', '.bmp'}
 
 FALLBACK_REASONS_TR = {
+    'user_box': 'Kullanıcının seçtiği kutu, ek pay olmadan kullanıldı',
     'low_type_confidence': 'Tür tahmini güveni düşük (tam görüntü kullanıldı)',
     'uncertain_upper_lower': 'Üst/alt kıyafet ayrımı belirsiz (tam görüntü kullanıldı)',
     'no_verified_target': 'Doğrulanmış hedef kutu bulunamadı (tam görüntü kullanıldı)',
@@ -379,10 +381,27 @@ class PipelineV2Predictor:
             c['crop_probabilities'] = crop_pred['garment_probabilities']
         return pipeline_v2.select_box(candidates, probabilities, image.size, self.padding, self.margin)
 
-    def predict_pil(self, image: Image.Image) -> dict[str, Any]:
+    def predict_pil(self, image: Image.Image, target_kind: str | None = None,
+                    target_box: list | None = None) -> dict[str, Any]:
         started = time.perf_counter()
-        coarse = self.router.predict_pil(image)
-        entry = self._route(image, coarse['garment_probabilities'])
+        if target_kind is not None and target_kind not in pipeline_v2.FAMILIES:
+            raise ValueError('Geçersiz kıyafet türü.')
+        if target_box is not None and target_kind is not None:
+            raise ValueError('Tür veya kutu seçin; ikisini aynı anda göndermeyin.')
+        coarse_type = None
+        origin = 'automatic'
+        if target_box is not None:
+            box = manual_box(target_box, image.size)
+            entry = dict(status='cropped', reason='user_box', box=box, raw_box=None)
+            origin = 'user_box'
+        else:
+            coarse = self.router.predict_pil(image)
+            coarse_type = coarse['garment_type_tr']
+            probabilities = coarse['garment_probabilities']
+            if target_kind is not None:
+                probabilities = {kind: float(kind == target_kind) for kind in pipeline_v2.FAMILIES}
+                origin = 'user_kind'
+            entry = self._route(image, probabilities)
         overlay = image.copy()
         draw = ImageDraw.Draw(overlay)
         if entry.get('raw_box'):
@@ -390,7 +409,7 @@ class PipelineV2Predictor:
         if entry['status'] == 'cropped':
             draw.rectangle(entry['box'], outline='red', width=3)
             model_input = image.crop(entry['box'])
-            input_desc = 'Kırpılmış görüntü (v2 kutu)'
+            input_desc = 'Kırpılmış görüntü (elle seçilen kutu)' if origin == 'user_box' else 'Kırpılmış görüntü (v2 kutu)'
         else:
             model_input = image
             reason_tr = FALLBACK_REASONS_TR.get(entry['reason'], entry['reason'])
@@ -409,7 +428,10 @@ class PipelineV2Predictor:
                 'reason_tr': FALLBACK_REASONS_TR.get(entry['reason'], entry['reason']),
                 'box': entry['box'],
                 'raw_box': entry.get('raw_box'),
-                'coarse_garment_type': coarse['garment_type_tr'],
+                'coarse_garment_type': coarse_type,
+                'target_origin': origin,
+                'requested_kind': target_kind,
+                'evaluation_protocol': 'image_only' if origin == 'automatic' else 'user_assisted',
             },
         })
         return result
@@ -460,10 +482,13 @@ class ModelManager:
         self._v2_cache = (sig, predictor)
         return predictor
 
-    def predict(self, image_or_path: str | Path | Image.Image, mode: str = 'full') -> dict[str, Any]:
+    def predict(self, image_or_path: str | Path | Image.Image, mode: str = 'full',
+                target_kind: str | None = None, target_box: list | None = None) -> dict[str, Any]:
         image = load_rgb_image(image_or_path)
         if mode == 'pipeline_v2':
-            return self.get_v2_predictor().predict_pil(image)
+            return self.get_v2_predictor().predict_pil(image, target_kind=target_kind, target_box=target_box)
+        if target_kind is not None or target_box is not None:
+            raise ValueError('Hedef seçimi için kırpma modunu kullanın.')
         return self.get_full_predictor().predict_pil(image)
 
     def status_summary(self) -> str:

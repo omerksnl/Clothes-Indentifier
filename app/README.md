@@ -48,6 +48,18 @@ eklenebilir. Bir örneği seçip **Analiz et** düğmesine basın; sonuç gerçe
 
 - **GPU ve CPU davranışı:** Hem tam görüntü modu hem Kırpma Pipeline (V2 yönlendirme + Grounding DINO + B modeli) GPU (`cuda`) ve CPU (`cpu`) üzerinde çalışır; `DEVICE=auto` GPU varsa CUDA seçer. CPU'da tam görüntü çıkarımı hızlıdır, ancak Grounding DINO dedektör sorguları nedeniyle kırpma modu GPU'ya kıyasla belirgin biçimde yavaş çalışır.
 
+### Hedef kıyafet seçimi
+
+Demo üç seçenek sunar: otomatik yönlendirme, hedef kıyafet türü ve elle kutu seçimi.
+Tür seçimi dedektör sorgusunu yönlendirir; B modelinin son tür tahminini zorlamaz.
+Elle seçimde önizlemede kıyafetin iki karşı köşesine tıklayın, sonra **Analiz et** düğmesine basın.
+Üçüncü tıklama yeni kutu başlatır; fotoğraf veya seçim modu değişince kutu sıfırlanır.
+Elle kutuya ek pay uygulanmaz. Tür araması doğrulanmış kutu bulamazsa tam görüntüye döner;
+bu durumda elle kutu seçebilirsiniz.
+
+Kullanıcı destekli sonuçlar otomatik doğrulama skorundan ayrıdır.
+[15 örneklik karşılaştırma ve renk noktası incelemesi](../reports/target_selection_20261212/README.md).
+
 ## 4. Gereken Checkpoint ve Metadata Yerleşimi
 
 Model ağırlıkları Git deposuna eklenmez. Her model klasöründe en az şu iki dosya bulunmalıdır:

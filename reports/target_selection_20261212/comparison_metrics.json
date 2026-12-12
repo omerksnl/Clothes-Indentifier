@@ -1,0 +1,3141 @@
+{
+  "protocol": "Oracle garment-type diagnostic; not image-only benchmark. Cohort selected from known failures and correct controls.",
+  "checkpoint_sha256": "a60fff414b0c00ecb5c9b060430df2caccc56a05b6194fe650891913db235fc0",
+  "cases": 15,
+  "before": {
+    "garment_type": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [],
+      "accuracy": 0.4666666666666667,
+      "macro_f1_supported": 0.5142857142857142,
+      "macro_f1_all": 0.5142857142857142,
+      "per_class": {
+        "tshirt": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "shirt": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "trousers": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1-score": 0.3333333333333333,
+          "support": 1.0
+        },
+        "sweatpants": {
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1-score": 0.3333333333333333,
+          "support": 4.0
+        },
+        "sweater": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "sweatshirt": {
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.2857142857142857,
+          "support": 3.0
+        },
+        "accuracy": 0.4666666666666667,
+        "macro avg": {
+          "precision": 0.6583333333333333,
+          "recall": 0.5416666666666666,
+          "f1-score": 0.5142857142857142,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.6633333333333333,
+          "recall": 0.4666666666666667,
+          "f1-score": 0.5060317460317459,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "tshirt",
+        "shirt",
+        "trousers",
+        "sweatpants",
+        "sweater",
+        "sweatshirt"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "neckline_shape": {
+      "count": 9,
+      "coverage": 0.6,
+      "unsupported_classes": [
+        "scoop_u",
+        "square",
+        "boat"
+      ],
+      "accuracy": 0.4444444444444444,
+      "macro_f1_supported": 0.3125,
+      "macro_f1_all": 0.17857142857142858,
+      "per_class": {
+        "round_crew": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1-score": 0.75,
+          "support": 5.0
+        },
+        "v": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 2.0
+        },
+        "scoop_u": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "square": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "boat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "high_neck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "micro avg": {
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
+          "support": 9.0
+        },
+        "macro avg": {
+          "precision": 0.21428571428571427,
+          "recall": 0.15714285714285717,
+          "f1-score": 0.17857142857142858,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5277777777777778,
+          "support": 9.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "round_crew",
+        "v",
+        "scoop_u",
+        "square",
+        "boat",
+        "high_neck",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "collar_shape": {
+      "count": 9,
+      "coverage": 0.6,
+      "unsupported_classes": [
+        "polo_collar",
+        "turtleneck",
+        "mock_neck",
+        "shawl_collar",
+        "other",
+        "button_down"
+      ],
+      "accuracy": 0.5555555555555556,
+      "macro_f1_supported": 0.5166666666666667,
+      "macro_f1_all": 0.17222222222222222,
+      "per_class": {
+        "collarless": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1-score": 0.75,
+          "support": 5.0
+        },
+        "shirt_collar": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "polo_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "stand_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "turtleneck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "mock_neck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "shawl_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "button_down": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.7142857142857143,
+          "support": 9.0
+        },
+        "macro avg": {
+          "precision": 0.2222222222222222,
+          "recall": 0.14074074074074072,
+          "f1-score": 0.17222222222222222,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.8888888888888888,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.6833333333333333,
+          "support": 9.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "collarless",
+        "shirt_collar",
+        "polo_collar",
+        "stand_collar",
+        "turtleneck",
+        "mock_neck",
+        "shawl_collar",
+        "other",
+        "button_down"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "sleeve_length": {
+      "count": 5,
+      "coverage": 0.3333333333333333,
+      "unsupported_classes": [
+        "sleeveless",
+        "elbow",
+        "three_quarter"
+      ],
+      "accuracy": 0.2,
+      "macro_f1_supported": 0.3333333333333333,
+      "macro_f1_all": 0.13333333333333333,
+      "per_class": {
+        "sleeveless": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "short": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "elbow": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "three_quarter": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "long": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1-score": 0.3333333333333333,
+          "support": 5.0
+        },
+        "macro avg": {
+          "precision": 0.2,
+          "recall": 0.1,
+          "f1-score": 0.13333333333333333,
+          "support": 5.0
+        },
+        "weighted avg": {
+          "precision": 0.4,
+          "recall": 0.2,
+          "f1-score": 0.26666666666666666,
+          "support": 5.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "sleeveless",
+        "short",
+        "elbow",
+        "three_quarter",
+        "long"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "pattern": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [
+        "polka_dot",
+        "patterned_other"
+      ],
+      "accuracy": 0.6,
+      "macro_f1_supported": 0.3484848484848485,
+      "macro_f1_all": 0.23232323232323235,
+      "per_class": {
+        "solid": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 8.0
+        },
+        "striped": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "checked": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "polka_dot": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "patterned_other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "heathered": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "accuracy": 0.6,
+        "macro avg": {
+          "precision": 0.2619047619047619,
+          "recall": 0.25,
+          "f1-score": 0.23232323232323235,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.4380952380952381,
+          "recall": 0.6,
+          "f1-score": 0.4767676767676768,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "solid",
+        "striped",
+        "checked",
+        "polka_dot",
+        "patterned_other",
+        "heathered"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "hood": {
+      "count": 0,
+      "coverage": 0.0,
+      "unsupported_classes": [
+        "present",
+        "absent"
+      ]
+    },
+    "fabric_appearance": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [
+        "denim",
+        "fleece_fuzzy",
+        "corduroy",
+        "velvet_like",
+        "leather_like",
+        "shiny_satin_like",
+        "terry",
+        "other"
+      ],
+      "accuracy": 0.8,
+      "macro_f1_supported": 0.6266666666666666,
+      "macro_f1_all": 0.1709090909090909,
+      "per_class": {
+        "denim": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "knitted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "ribbed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "fleece_fuzzy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "corduroy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "velvet_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "leather_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "shiny_satin_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "smooth": {
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.88,
+          "support": 12.0
+        },
+        "terry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.8,
+        "macro avg": {
+          "precision": 0.16783216783216784,
+          "recall": 0.17424242424242423,
+          "f1-score": 0.1709090909090909,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.7435897435897435,
+          "recall": 0.8,
+          "f1-score": 0.7706666666666667,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "denim",
+        "knitted",
+        "ribbed",
+        "fleece_fuzzy",
+        "corduroy",
+        "velvet_like",
+        "leather_like",
+        "shiny_satin_like",
+        "smooth",
+        "terry",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "leg_shape": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "straight",
+        "tapered",
+        "flared",
+        "barrel",
+        "other"
+      ],
+      "accuracy": 0.0,
+      "macro_f1_supported": 0.0,
+      "macro_f1_all": 0.0,
+      "per_class": {
+        "straight": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "tapered": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "wide": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "flared": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "barrel": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "cuffed": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "straight",
+        "tapered",
+        "wide",
+        "flared",
+        "barrel",
+        "cuffed",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "trouser_length": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "cropped"
+      ],
+      "accuracy": 0.0,
+      "macro_f1_supported": 0.0,
+      "macro_f1_all": 0.0,
+      "per_class": {
+        "full_length": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "cropped": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "full_length",
+        "cropped"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "pleats": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "present"
+      ],
+      "accuracy": 0.6666666666666666,
+      "macro_f1_supported": 0.8,
+      "macro_f1_all": 0.4,
+      "per_class": {
+        "present": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "absent": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8000000000000002,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "present",
+        "absent"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    "decoration": {
+      "count": 15,
+      "coverage": 1.0,
+      "micro_f1": 0.8,
+      "macro_f1_supported": 0.5155555555555555,
+      "per_class": {
+        "text": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "floral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "geometric": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "graphic_other": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "logo": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "none": {
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.88,
+          "support": 12.0
+        },
+        "micro avg": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1-score": 0.8,
+          "support": 15.0
+        },
+        "macro avg": {
+          "precision": 0.3076923076923077,
+          "recall": 0.23611111111111108,
+          "f1-score": 0.2577777777777778,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.8102564102564103,
+          "recall": 0.8,
+          "f1-score": 0.792888888888889,
+          "support": 15.0
+        },
+        "samples avg": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1-score": 0.8,
+          "support": 15.0
+        }
+      }
+    },
+    "waist_closure": {
+      "count": 3,
+      "coverage": 0.2,
+      "micro_f1": 0.8,
+      "macro_f1_supported": 0.8333333333333333,
+      "per_class": {
+        "button_zip": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "drawstring": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "pull_on": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.375,
+          "f1-score": 0.41666666666666663,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.7777777777777777,
+          "support": 3.0
+        },
+        "samples avg": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        }
+      }
+    },
+    "applicability": {
+      "garment_type": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "neckline_shape": {
+        "count": 14,
+        "accuracy": 0.5,
+        "not_applicable_count": 5
+      },
+      "collar_shape": {
+        "count": 14,
+        "accuracy": 0.5,
+        "not_applicable_count": 5
+      },
+      "sleeve_length": {
+        "count": 10,
+        "accuracy": 0.3,
+        "not_applicable_count": 5
+      },
+      "pattern": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "hood": {
+        "count": 5,
+        "accuracy": 0.8,
+        "not_applicable_count": 5
+      },
+      "fabric_appearance": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "leg_shape": {
+        "count": 13,
+        "accuracy": 0.46153846153846156,
+        "not_applicable_count": 10
+      },
+      "trouser_length": {
+        "count": 13,
+        "accuracy": 0.46153846153846156,
+        "not_applicable_count": 10
+      },
+      "pleats": {
+        "count": 13,
+        "accuracy": 0.5384615384615384,
+        "not_applicable_count": 10
+      },
+      "decoration": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "waist_closure": {
+        "count": 13,
+        "accuracy": 0.5384615384615384,
+        "not_applicable_count": 10
+      }
+    },
+    "color": {
+      "count": 15,
+      "rgb_samples": 19,
+      "mae_rgb_0_255": 81.70671322337236,
+      "presence_micro_f1": 0.8571428571428571
+    },
+    "all_known_discrete_exact": 0.4,
+    "selection_macro_f1": 0.44453623536956866,
+    "photos": 15,
+    "evaluation_status": "team_ai_reviewed",
+    "breakdown": {
+      "source=lcw": {
+        "photos": 13,
+        "selection_macro_f1": 0.48923487169101204,
+        "all_known_discrete_exact": 0.46153846153846156
+      },
+      "source=mango": {
+        "photos": 2,
+        "selection_macro_f1": 0.3333333333333333,
+        "all_known_discrete_exact": 0.0
+      },
+      "presentation=model": {
+        "photos": 15,
+        "selection_macro_f1": 0.44453623536956866,
+        "all_known_discrete_exact": 0.4
+      }
+    }
+  },
+  "after": {
+    "garment_type": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [],
+      "accuracy": 1.0,
+      "macro_f1_supported": 1.0,
+      "macro_f1_all": 1.0,
+      "per_class": {
+        "tshirt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "shirt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "trousers": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "sweatpants": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "sweater": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "sweatshirt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "tshirt",
+        "shirt",
+        "trousers",
+        "sweatpants",
+        "sweater",
+        "sweatshirt"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "neckline_shape": {
+      "count": 9,
+      "coverage": 0.6,
+      "unsupported_classes": [
+        "scoop_u",
+        "square",
+        "boat"
+      ],
+      "accuracy": 0.6666666666666666,
+      "macro_f1_supported": 0.36507936507936506,
+      "macro_f1_all": 0.20861678004535147,
+      "per_class": {
+        "round_crew": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 5.0
+        },
+        "v": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1-score": 0.5714285714285714,
+          "support": 2.0
+        },
+        "scoop_u": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "square": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "boat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "high_neck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "accuracy": 0.6666666666666666,
+        "macro avg": {
+          "precision": 0.19999999999999998,
+          "recall": 0.2571428571428572,
+          "f1-score": 0.20861678004535147,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.6444444444444444,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6208112874779541,
+          "support": 9.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "round_crew",
+        "v",
+        "scoop_u",
+        "square",
+        "boat",
+        "high_neck",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "collar_shape": {
+      "count": 9,
+      "coverage": 0.6,
+      "unsupported_classes": [
+        "polo_collar",
+        "turtleneck",
+        "mock_neck",
+        "shawl_collar",
+        "other",
+        "button_down"
+      ],
+      "accuracy": 0.7777777777777778,
+      "macro_f1_supported": 0.6,
+      "macro_f1_all": 0.2,
+      "per_class": {
+        "collarless": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1-score": 0.8,
+          "support": 5.0
+        },
+        "shirt_collar": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "polo_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "stand_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "turtleneck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "mock_neck": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "shawl_collar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "button_down": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.7777777777777778,
+        "macro avg": {
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1-score": 0.2,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.7777777777777778,
+          "support": 9.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "collarless",
+        "shirt_collar",
+        "polo_collar",
+        "stand_collar",
+        "turtleneck",
+        "mock_neck",
+        "shawl_collar",
+        "other",
+        "button_down"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "sleeve_length": {
+      "count": 5,
+      "coverage": 0.3333333333333333,
+      "unsupported_classes": [
+        "sleeveless",
+        "elbow",
+        "three_quarter"
+      ],
+      "accuracy": 1.0,
+      "macro_f1_supported": 1.0,
+      "macro_f1_all": 0.4,
+      "per_class": {
+        "sleeveless": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "short": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "elbow": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "three_quarter": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "long": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1-score": 0.4,
+          "support": 5.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "sleeveless",
+        "short",
+        "elbow",
+        "three_quarter",
+        "long"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "pattern": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [
+        "polka_dot",
+        "patterned_other"
+      ],
+      "accuracy": 0.9333333333333333,
+      "macro_f1_supported": 0.9495798319327732,
+      "macro_f1_all": 0.6330532212885155,
+      "per_class": {
+        "solid": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "striped": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "checked": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "polka_dot": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "patterned_other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "heathered": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.6481481481481481,
+          "recall": 0.625,
+          "f1-score": 0.6330532212885155,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.9407407407407408,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9305322128851541,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "solid",
+        "striped",
+        "checked",
+        "polka_dot",
+        "patterned_other",
+        "heathered"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "hood": {
+      "count": 0,
+      "coverage": 0.0,
+      "unsupported_classes": [
+        "present",
+        "absent"
+      ]
+    },
+    "fabric_appearance": {
+      "count": 15,
+      "coverage": 1.0,
+      "unsupported_classes": [
+        "denim",
+        "fleece_fuzzy",
+        "corduroy",
+        "velvet_like",
+        "leather_like",
+        "shiny_satin_like",
+        "terry",
+        "other"
+      ],
+      "accuracy": 1.0,
+      "macro_f1_supported": 1.0,
+      "macro_f1_all": 0.2727272727272727,
+      "per_class": {
+        "denim": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "knitted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "ribbed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "fleece_fuzzy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "corduroy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "velvet_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "leather_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "shiny_satin_like": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "smooth": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "terry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.2727272727272727,
+          "recall": 0.2727272727272727,
+          "f1-score": 0.2727272727272727,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "denim",
+        "knitted",
+        "ribbed",
+        "fleece_fuzzy",
+        "corduroy",
+        "velvet_like",
+        "leather_like",
+        "shiny_satin_like",
+        "smooth",
+        "terry",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "leg_shape": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "straight",
+        "tapered",
+        "flared",
+        "barrel",
+        "other"
+      ],
+      "accuracy": 0.3333333333333333,
+      "macro_f1_supported": 0.3333333333333333,
+      "macro_f1_all": 0.09523809523809523,
+      "per_class": {
+        "straight": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "tapered": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "wide": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1.0
+        },
+        "flared": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "barrel": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "cuffed": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.3333333333333333,
+        "macro avg": {
+          "precision": 0.14285714285714285,
+          "recall": 0.07142857142857142,
+          "f1-score": 0.09523809523809523,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4444444444444444,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "straight",
+        "tapered",
+        "wide",
+        "flared",
+        "barrel",
+        "cuffed",
+        "other"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "trouser_length": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "cropped"
+      ],
+      "accuracy": 0.6666666666666666,
+      "macro_f1_supported": 0.8,
+      "macro_f1_all": 0.4,
+      "per_class": {
+        "full_length": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "cropped": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8000000000000002,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "full_length",
+        "cropped"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "pleats": {
+      "count": 3,
+      "coverage": 0.2,
+      "unsupported_classes": [
+        "present"
+      ],
+      "accuracy": 1.0,
+      "macro_f1_supported": 1.0,
+      "macro_f1_all": 0.5,
+      "per_class": {
+        "present": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "absent": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        }
+      },
+      "confusion_labels": [
+        "abstain_or_not_applicable",
+        "present",
+        "absent"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "decoration": {
+      "count": 15,
+      "coverage": 1.0,
+      "micro_f1": 0.8666666666666667,
+      "macro_f1_supported": 0.861111111111111,
+      "per_class": {
+        "text": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "floral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "geometric": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "graphic_other": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "logo": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "none": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9166666666666666,
+          "support": 12.0
+        },
+        "micro avg": {
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8666666666666667,
+          "support": 15.0
+        },
+        "macro avg": {
+          "precision": 0.4861111111111111,
+          "recall": 0.40277777777777773,
+          "f1-score": 0.4305555555555555,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8888888888888888,
+          "support": 15.0
+        },
+        "samples avg": {
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8666666666666667,
+          "support": 15.0
+        }
+      }
+    },
+    "waist_closure": {
+      "count": 3,
+      "coverage": 0.2,
+      "micro_f1": 1.0,
+      "macro_f1_supported": 1.0,
+      "per_class": {
+        "button_zip": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1.0
+        },
+        "drawstring": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "pull_on": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "samples avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        }
+      }
+    },
+    "applicability": {
+      "garment_type": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "neckline_shape": {
+        "count": 14,
+        "accuracy": 0.9285714285714286,
+        "not_applicable_count": 5
+      },
+      "collar_shape": {
+        "count": 14,
+        "accuracy": 0.9285714285714286,
+        "not_applicable_count": 5
+      },
+      "sleeve_length": {
+        "count": 10,
+        "accuracy": 0.9,
+        "not_applicable_count": 5
+      },
+      "pattern": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "hood": {
+        "count": 5,
+        "accuracy": 1.0,
+        "not_applicable_count": 5
+      },
+      "fabric_appearance": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "leg_shape": {
+        "count": 13,
+        "accuracy": 1.0,
+        "not_applicable_count": 10
+      },
+      "trouser_length": {
+        "count": 13,
+        "accuracy": 0.9230769230769231,
+        "not_applicable_count": 10
+      },
+      "pleats": {
+        "count": 13,
+        "accuracy": 1.0,
+        "not_applicable_count": 10
+      },
+      "decoration": {
+        "count": 15,
+        "accuracy": 1.0,
+        "not_applicable_count": 0
+      },
+      "waist_closure": {
+        "count": 13,
+        "accuracy": 1.0,
+        "not_applicable_count": 10
+      }
+    },
+    "color": {
+      "count": 15,
+      "rgb_samples": 19,
+      "mae_rgb_0_255": 46.052084239526536,
+      "presence_micro_f1": 0.8648648648648649
+    },
+    "all_known_discrete_exact": 0.5333333333333333,
+    "selection_macro_f1": 0.789900404606287,
+    "photos": 15,
+    "evaluation_status": "team_ai_reviewed",
+    "breakdown": {
+      "source=lcw": {
+        "photos": 13,
+        "selection_macro_f1": 0.8014991181657849,
+        "all_known_discrete_exact": 0.5384615384615384
+      },
+      "source=mango": {
+        "photos": 2,
+        "selection_macro_f1": 0.9,
+        "all_known_discrete_exact": 0.5
+      },
+      "presentation=model": {
+        "photos": 15,
+        "selection_macro_f1": 0.789900404606287,
+        "all_known_discrete_exact": 0.5333333333333333
+      }
+    }
+  },
+  "training": false,
+  "test": false,
+  "paid_api_calls": 0
+}

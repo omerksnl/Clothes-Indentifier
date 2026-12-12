@@ -1,0 +1,65 @@
+{
+  "selection": "Nine previously visually identified wrong-target examples plus the first lexicographic all-discrete-correct control per type; fixed before assisted outcomes.",
+  "cases": [
+    {
+      "photo_id": "mango_37051437_489ee82c66",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6o770z8_3a82c1cb95",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6ea97z8_54b396e176",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "mango_37061356_401bc8808e",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6y366z8_17e08a008a",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6y754z8_3d6000a077",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6jp71z8_077a72a87c",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_w6js76z8_04a0bc9f6b",
+      "group": "target_failures"
+    },
+    {
+      "photo_id": "lcw_s6cd54z8_0aa1109ae7",
+      "group": "correct_controls"
+    },
+    {
+      "photo_id": "lcw_s6b878z8_0e853b3b41",
+      "group": "correct_controls"
+    },
+    {
+      "photo_id": "lcw_s61886z8_2a6e9fa30f",
+      "group": "correct_controls"
+    },
+    {
+      "photo_id": "lcw_s79546z8_06a8b1804d",
+      "group": "correct_controls"
+    },
+    {
+      "photo_id": "lcw_w5ks71z8_14e4f3c569",
+      "group": "correct_controls"
+    },
+    {
+      "photo_id": "lcw_s7e288z8_29200bc29a",
+      "group": "correct_controls"
+    }
+  ]
+}
