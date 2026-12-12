@@ -1,0 +1,17 @@
+{
+  "new_reviewed": 1799,
+  "prior_rechecked": 37,
+  "valid_matching_review_fingerprints": 10769,
+  "corrected_features_or_coordinates": 450,
+  "new_exclusions": 5,
+  "old_unaffected_rows_preserved": true,
+  "old_review_hashes_preserved_except_actually_rechecked37": true,
+  "previous37_hashes_archived": true,
+  "heldout_600_rows_unchanged": true,
+  "source_images_and_selections_unchanged": true,
+  "initial_AI_deliveries_preserved": true,
+  "personal_views_and_LS_roundtrip_checked": true,
+  "training_runs": 0,
+  "paid_api_calls": 0,
+  "human_verified": false
+}

@@ -4,10 +4,10 @@
   "products": 3600,
   "photos": 3600,
   "selected_products": 3600,
-  "labeled_photos": 3596,
-  "excluded_photos": 4,
+  "labeled_photos": 3593,
+  "excluded_photos": 7,
   "pending_photos": 0,
-  "status": "new_round_pending_independent_review",
+  "status": "round20261212_ai_cross_reviewed",
   "class_counts": {
     "tshirt": 667,
     "shirt": 667,
@@ -24,24 +24,24 @@
     "tshirt": 661,
     "shirt": 666,
     "trousers": 667,
-    "sweatpants": 378,
+    "sweatpants": 377,
     "sweater": 600,
-    "sweatshirt": 624
+    "sweatshirt": 621,
+    "unknown": 1
   },
   "models": [
     "gemini-4-neon-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "ced6088d2d2f1760da6c6fe21931f4cf00022022cff188a595fc7873919ea7af",
-  "task_sha256": "d6b6b4789b05700f18b031c3f90aa2d185c5a51709e02f12d11aea263d9072c6",
+  "current_labels_sha256": "abcc4d3996da71ba488999fce4aafca9df80b62f661bdbfb0ae6d278d133a187",
+  "task_sha256": "e79603e842278142cb588a0eec009b81160726000df47a5f3fc7c9489903082a",
   "new_rows_start": 3000,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/emir/selection.csv",
   "notes": [
-    "Existing 3000 selections and previous labels/review evidence preserved.",
-    "Round20261212 new600 directly visually annotated by Codex AI; independent peer review pending.",
-    "Rows3000:3600 identify this round; source quotas do not constrain visual labels."
+    "Round20261212 full visual AI cross-review completed in fresh contexts; no human verification.",
+    "Initial AI deliveries and earlier review evidence preserved. See data/inceleme/ai_cross_review_20261212."
   ],
   "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d",
   "current_round": "20261212",

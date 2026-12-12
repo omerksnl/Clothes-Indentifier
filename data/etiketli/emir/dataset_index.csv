@@ -3040,7 +3040,7 @@ mango_17067815_3131d52e80,mango_17067815,mango,trousers,needs_review,,emir
 defacto_g6302ax_b22a7bd3d0,defacto_g6302ax,defacto,sweater,needs_review,,emir
 loft_lf2033273_bafa1fcae7,loft_lf2033273,loft,sweatshirt,needs_review,,emir
 koton_7wal90051ht_7c7efac123,koton_7wal90051ht,koton,sweater,needs_review,,emir
-loft_lf2030895_1bdd079831,loft_lf2030895,loft,sweatshirt,needs_review,,emir
+loft_lf2030895_1bdd079831,loft_lf2030895,loft,sweatshirt,excluded,Enlarged target is lightweight shell track jacket with elastic cuffs and hem; outside six garment classes.,emir
 koton_4sak60473pw_c518d8eb88,koton_4sak60473pw,koton,shirt,needs_review,,emir
 koton_7wak30094ek_d2f1fb8f5a,koton_7wak30094ek,koton,sweatpants,needs_review,,emir
 lcw_w6kd38z8_5ce7dffcd7,lcw_w6kd38z8,lcw,trousers,needs_review,,emir
@@ -3130,7 +3130,7 @@ lcw_s6n338z8_99e7b817ea,lcw_s6n338z8,lcw,tshirt,needs_review,,emir
 lcw_w6y058z8_43b2750dd0,lcw_w6y058z8,lcw,trousers,needs_review,,emir
 defacto_e4556ax_dc27a12107,defacto_e4556ax,defacto,shirt,needs_review,,emir
 lcw_s6co71z8_42a8d74b52,lcw_s6co71z8,lcw,tshirt,needs_review,,emir
-defacto_h5040ax_412af8ef43,defacto_h5040ax,defacto,sweatshirt,needs_review,,emir
+defacto_h5040ax_412af8ef43,defacto_h5040ax,defacto,sweatshirt,excluded,Enlarged image shows outer zip jacket with snap stand collar and jacket pockets; intended dark target outside six classes.,emir
 defacto_g8031ax_8195d43d95,defacto_g8031ax,defacto,tshirt,needs_review,,emir
 defacto_h7938ax_aadf8cb9a1,defacto_h7938ax,defacto,shirt,needs_review,,emir
 koton_7wam40090nk_423d2aae32,koton_7wam40090nk,koton,sweatpants,needs_review,,emir
@@ -3380,7 +3380,7 @@ mango_37005888_12f26f0bb6,mango_37005888,mango,trousers,needs_review,,emir
 defacto_j1147ax_492cb9f75a,defacto_j1147ax,defacto,sweatshirt,needs_review,,emir
 koton_4sam60012hk_eac049e9b8,koton_4sam60012hk,koton,shirt,needs_review,,emir
 defacto_h4819ax_133fb756a9,defacto_h4819ax,defacto,tshirt,needs_review,,emir
-koton_5wal10345ik_394e6394bc,koton_5wal10345ik,koton,sweatshirt,needs_review,,emir
+koton_5wal10345ik_394e6394bc,koton_5wal10345ik,koton,sweatshirt,excluded,multiple_garments_no_unique_target: two sweatshirts of different colors form a two-piece set; no single garment instance is selected. Do not silently treat the foreground colorway as the reference target.,emir
 lcw_w62612z8_9d776571d0,lcw_w62612z8,lcw,shirt,needs_review,,emir
 koton_6sal90009it_d8b5101b5d,koton_6sal90009it,koton,sweater,needs_review,,emir
 mango_37024112_1573503515,mango_37024112,mango,trousers,needs_review,,emir

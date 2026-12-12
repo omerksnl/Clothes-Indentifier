@@ -1,3 +1,5 @@
+> Follow-up: visual AI cross-review is complete; see [current review](../../data/inceleme/ai_cross_review_20261212/README.md). The first-pass record below is historical.
+
 # Completed visual annotation — round 20261212
 
 All 1,800 selected photos have a recorded outcome: 1799 visually AI-annotated,

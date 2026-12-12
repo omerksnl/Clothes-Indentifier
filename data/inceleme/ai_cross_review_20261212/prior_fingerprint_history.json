@@ -1,0 +1,187 @@
+{
+  "defacto_e9363ax_7b68fe9b70": {
+    "previous": "840edbb98fe84ceef33269d1194d688d070a97a74d0b1cd061bd9e47c2ce7038",
+    "current": "42facadc62849760f97b6fd5168158c20d9670bcb95bcc865fa3768e6ffb8800",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "koton_6wam70071ht_e9690015ba": {
+    "previous": "98999138b38176c176763e2d968bfb56a413cd2deea4e29592a2054e17024416",
+    "current": "98aae0ede6d42c0639b380a02daf36c79bab5e2418ca49c477dc9f108e5d06df",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "koton_7sak90047ht_e771c9c875": {
+    "previous": "39ce7961d3cfef06b352e93fcc40d1df51da14e4a5c62510b64cf09fae377ab7",
+    "current": "b3746ca9a2f16209d81b800e7efc3a2849c0db015b4ac4d653f496ee1b1a8981",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "koton_7wal10445ik_9c3b64be2a": {
+    "previous": "3ce3a3de3657cbb8a5da2ea9577402e7a2624dddd06eaeefb9acf760bb911f33",
+    "current": "f7b79ad3184752bb28d2ad85f824c8258160a37cf74f3805045065423e264f56",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "koton_7wam70009mk_712399cade": {
+    "previous": "7dcb960d49ead27295b5d81ebc3da3ae6d394ed63f9921ab10aa69b1597c6463",
+    "current": "22b493d0d603cfa473f77b4a907fa93be414dfcaf425a88726e462b0cf8df3c3",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_s6b329z8_3c830cd41e": {
+    "previous": "0b6efcce8e792fc9bc96f26db265e649c4d3276acc40117407351269c64de412",
+    "current": "be6d75862016938fe7b9fc1a0e8dddb71207f06525d6238c1e961dbe6a9ea110",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_s6u917z8_3079e5ba35": {
+    "previous": "44882f0e949bf6cf0832c5cebd17da566dd1dfb560bcdf2a216d8b5cfea37bf1",
+    "current": "58453f66f08fc46e796a1c72e4a8ddea86dc38bd0a0eff1e7cdaf82d7b803360",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_s6v239z8_10199dfbe0": {
+    "previous": "eb7c9fc89435427b09a40376c6edf89a9947c5ae4904340e84dc0b4bee685684",
+    "current": "44f1ef36960879a7399079b7e777a9a772bf1b867474951a6ad90e595adbf775",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w4la66z8_5cc0944180": {
+    "previous": "59de9ef31d02f3e91f4929c2a2f6b0a86aea770cbe5e06a6005a14ff7aa1f417",
+    "current": "fdd3ad0150d54ab68b30f18aa955a654a77e3a4448141461952042c3b9444f02",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w52461z8_290c50fdff": {
+    "previous": "bf3658152afa824065df5d1f17abd4355f8181e4314f9c119501369cd4698397",
+    "current": "1bf5e03ffa53f467e52a261b77d5678a15420f2f70f95ff0ada621e3e12d12c5",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w5ls31z8_0c647b7638": {
+    "previous": "f1a999ba7ad9ee6bd1d8be4891839bbd8a8786011d5baed2db066ea15db0db39",
+    "current": "0ac3fe73c02350a411a36a1cfd7bb4f0a96a070cd9aa8a398357d5f06ecc8823",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w5m955z8_4b22e2a686": {
+    "previous": "f3241e8b6f512503f0e3d4093cf488455e66e309991a373544f8192b0c567730",
+    "current": "cd05dbc1204669610ecf36972fc4534bf5f0f95a415ba04d224555bea79f10cb",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w5ol59z8_88a911253c": {
+    "previous": "423aecf8164b15b5390e6139aee71091d4b82d2f58b34948c1562a673e111c0d",
+    "current": "09694dc30f24670e228e32954ac9d496269e103ec814abf09a099efd5363fcba",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6bo20z8_1c8d88c199": {
+    "previous": "4e5e3f5e99b5ee60f96ef4835fa4e649122cc331e7d31fce45b916dd0d2ced8f",
+    "current": "6d903d969511c45710fcd86121c8f694d52c09155a7bce86f4927e1f9d99986a",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6cm32z8_6b42886845": {
+    "previous": "adaf7e1c7126f397196404ed1910b2c895fed1e0c22a0da8baaa26b467e2a342",
+    "current": "d6ca554fcf95716f96a4f6dafa3c33945d0d8aab1bf0e1ec6c9390c73e8c6bac",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6eb67z8_12d8f43705": {
+    "previous": "088411346029640a7aa2c9725153a6f4b79fc1f20117a0e934c51dab04340404",
+    "current": "9ec933f8f79cb6db2e917afb3b6148413d4c606be339722d581e2195da8243fe",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6ed66z8_2c21819e45": {
+    "previous": "08a94114fc95dec5eeeb25fa5a2df5f3eb70738ff1ec274b1b35849d3d5a04a7",
+    "current": "956623560b7b19c876aaae4fdf122fce8d034f6b9d6132820d983485db2c6494",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6ed70z8_1b763e4e22": {
+    "previous": "8e5a4b41128f28bcface48fd1d40003432d08207a36b16ab3bc97b5958b1a5e5",
+    "current": "9f6f542a8fe88de12cd086faa3262556dba2eb86b77f51b17cf1429b3e2c8372",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6ev62z8_01fe3fa4a4": {
+    "previous": "6643dfecf380be2d9e05559150b1dcc1a68fff235a64a82591036e54d9c91b0e",
+    "current": "2a66b9c02522be76754987e811c6ceb1a535969abc465a8b6b344e55d4a745c0",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6fb57z8_316f202fe6": {
+    "previous": "1a2f2c7562e417becefd63c6d95cc19cd9e21f3c923bd786cd9e22c9197ff079",
+    "current": "abc7cc389d4ae6a0bf99a6ee88332060e6d66d02d0ffa26e6f42ce2f89a39524",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6fd65z8_315b696fbb": {
+    "previous": "b100fa0cb5bf8d3029bf4956560ce217089d72d842f5538cdb145b5cfd01d3ac",
+    "current": "72687e3a899a8eee3e8763981d2239e1c07a231273ca4f72dd601d7375a533c3",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6gi74z8_31bcc84bef": {
+    "previous": "97d86055bc7df1c2fef15e345ecce62f6a8636dbfb61515132fdaa7c3183b600",
+    "current": "698eff5f3333ddc56e52873a610b6fcd20b86b8db7495fd2d0e77732ddc03c5f",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6hj97z8_19858a4d98": {
+    "previous": "3de6478e866a592cb5ac333f3bb12d81f7e8da90a4d90b2b58f7d8e31b1718f5",
+    "current": "8f55c76265aa6870e4f3f5e61df4c4d796e6437a0e2846850a8fa9a5bd8c03c7",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6i289z8_72daa58d35": {
+    "previous": "509f94456ff651015d44d35c12d648c8c7d044385cb3698b7ca471968024e737",
+    "current": "bdfcfc47aa835a9e2bf852b1d47aa83da61ae07fd038867f312abf6055d59e3d",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6il77z8_4d65150a37": {
+    "previous": "207c019d2655cf14d9b9554a2928bb4a7a7a9e891b953569d21c6265dfe247dd",
+    "current": "73ae379aef00611d9ebf93a482f2c1080df72cd947e932a82b60d88fd1765834",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6jt00z8_1885f97538": {
+    "previous": "01a17a05d91ac1d78685d2366283193166a4243159656266d9a944470156cc96",
+    "current": "92afd5b00851070ba3713786bd41f6d284c04fe7a5072e9cb81cc56b949f748b",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6kc17z8_0423527052": {
+    "previous": "055d8180aae359f7f0ae5b9ce4b37e611869fe4f9116de4bce907bedfe88a0f7",
+    "current": "1797b4b3908cc0238eed5380806afbe2a06567f295de81df0a7474495c4917ec",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6kn24z8_0e89de03f0": {
+    "previous": "708d9142dede0103b00b6d776a3a521ab9e7b4bc37ffbcad6da09dc99e5ad4c1",
+    "current": "844fd3ec494ade0e185947cc4e4391381c0330e0759140b5ac870cea834aa491",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6lk87z8_2a12598052": {
+    "previous": "950719abf4083b851c847314d1f464031796506dd361bb02e02ea6bf77c8b907",
+    "current": "086459be697a4dcd2dc6f3f543450c58df8106b34f2e7817b3d3c954ebf7a7f2",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6n720z8_3e30a164bf": {
+    "previous": "3413a08bc99641b924153669d79969bc2f4daafcb4e251fd8cab9d9e225c535b",
+    "current": "9603f64c7500b77c0f26c904b77c9b22cffd41e03091cc6d154b9cb7c4fb75e7",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6n721z8_758f313303": {
+    "previous": "55528ba9780a123b1481d727920ebbc2c1a4ea01d0d26f9e122b5d728a7e57b0",
+    "current": "a4b0c07bff3a49dd485dcb8080158ee318af018dc613ead3501a82b0a681d73a",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6s737z8_2f7593b1e4": {
+    "previous": "a78da5cb96a8e750256780a7d6ee0586f761897730ec8b24f468635b614cfeaf",
+    "current": "2cf95d911f7e2fab07eab5618e7314ccba899933d1b39857aa1e579eb9b380fd",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6t364z8_3e943df911": {
+    "previous": "e6650e39dd4a619d49fbde2661b1f3405ec879b69e4e5b08289b669eb68dea33",
+    "current": "6e4d5793a3b446a49a909015a72a90e13c60984c1f83a15149a3b9d77d3dbdaf",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6u605z8_2c99b1925a": {
+    "previous": "6ff1aed1d9eb15bc7293615f0a2b93ecf33ef6f9370e5d7f75554d26674ea2a9",
+    "current": "8322385a7b40cfe49576dc931e78bc58a4de98f804537bba35f4611ae6e62ba0",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6y118z8_7e093a9256": {
+    "previous": "b968440289a2e9ad332daafa4e6b08729a485dcb449d44da696b4f9ceee594e7",
+    "current": "f90865140671bebb685fa01da99c39a55827d94afc676b04584b3743ef370f7b",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6y412z8_0054945eed": {
+    "previous": "bdfa50521f9248b3c75bcf48999aebb0082293a3bb2d1b84eccf613be1225b7f",
+    "current": "b3b24326cc124f4ba3a23eef062d002184bfc395ea3615fb7b1ab7ff21f084b9",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  },
+  "lcw_w6y579z8_277576f9a6": {
+    "previous": "b31a803a539e364217b81e39de5125705335f4a7901e323b0c662e9435d30bbc",
+    "current": "e84bf1d893ca3ab834051bf6b95a64cf06e608d56aff38b4b4e0ac95b104b401",
+    "reason": "Current labels visually re-reviewed after detecting stale prior evidence."
+  }
+}

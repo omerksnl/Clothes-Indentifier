@@ -3132,7 +3132,7 @@ koton_5wak90514ht_b05cba881f,koton_5wak90514ht,koton,sweater,needs_review,,omer
 mango_47072540_5b5e8600e9,mango_47072540,mango,trousers,needs_review,,omer
 koton_4sam60286hw_c5531eeaf3,koton_4sam60286hw,koton,shirt,needs_review,,omer
 koton_7wak91022ht_966678bd3f,koton_7wak91022ht,koton,sweater,needs_review,,omer
-koton_7wak60007ek_e4497056c0,koton_7wak60007ek,koton,tshirt,needs_review,,omer
+koton_7wak60007ek_e4497056c0,koton_7wak60007ek,koton,tshirt,excluded,Clearly a fitted one-piece velvet mini dress extending over hips with skirt hem; outside six garment classes.,omer
 lcw_s7tp90z8_9c1277319a,lcw_s7tp90z8,lcw,shirt,needs_review,,omer
 defacto_i2476ax_a43a0f5d6a,defacto_i2476ax,defacto,sweatshirt,needs_review,,omer
 mango_47091456_1182093398,mango_47091456,mango,trousers,needs_review,,omer
@@ -3354,7 +3354,7 @@ lcw_s6kt43z8_c185faafc8,lcw_s6kt43z8,lcw,tshirt,needs_review,,omer
 lcw_w5dk24z8_4910f27a3e,lcw_w5dk24z8,lcw,shirt,needs_review,,omer
 defacto_h9441ax_b80a5cabf1,defacto_h9441ax,defacto,sweatshirt,needs_review,,omer
 mango_27039078_c823e0d045,mango_27039078,mango,trousers,needs_review,,omer
-koton_5wal40051ik_91c86645b5,koton_5wal40051ik,koton,sweatpants,needs_review,,omer
+koton_5wal40051ik_91c86645b5,koton_5wal40051ik,koton,sweatpants,excluded,multiple_garments_no_unique_target: two separate joggers in different colors shown together without one selected target; single-instance color and garment labels are ambiguous.,omer
 koton_3sak10081nk_e159fe0eb5,koton_3sak10081nk,koton,sweatshirt,needs_review,,omer
 loft_lf2040658_c653c2090f,loft_lf2040658,loft,tshirt,needs_review,,omer
 defacto_i5300ax_d7ee6b071a,defacto_i5300ax,defacto,shirt,needs_review,,omer

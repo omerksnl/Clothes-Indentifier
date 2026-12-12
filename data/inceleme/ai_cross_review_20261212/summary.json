@@ -1,0 +1,15 @@
+{
+  "reviewed": 1799,
+  "additional_prior_reviewed": 37,
+  "reviewer": "codex-ai-cross-review-20261212",
+  "changes": 450,
+  "changed_photos": 430,
+  "new_excluded": 5,
+  "prior_excluded": 0,
+  "labeled": 10769,
+  "excluded": 31,
+  "old_review_evidence_preserved": true,
+  "heldout_labels_unchanged": true,
+  "training_runs": 0,
+  "paid_api_calls": 0
+}

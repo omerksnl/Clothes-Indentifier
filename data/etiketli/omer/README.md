@@ -1,13 +1,5 @@
-# omer — güncel kişisel görünüm
+# omer — current view
 
-3600 seçim: 3591 etiketli, 9 dışlanmış; etiketleme bekleyen yok.
-Güncel ortak kaynak ../ kökündeki CSV'lerdir. Bu klasör onlarla eşitlenmiştir.
-
-20261212 turu selection.csv içinde 3000:3600 aralığıdır. İlk AI teslimi
-ai_labels_20261212.csv dosyasında korunur; tur özeti round_20261212_summary.json.
-Yeni 600'ün görsel AI ilk geçişi tamamlandı; bağımsız çapraz inceleme bekliyor.
-İnsan doğrulaması iddia edilmez. Önceki AI teslimlerini ve geçerli inceleme
-kanıtlarını koruyun; hepsini yeniden inceleme bekliyor olarak işaretlemeyin.
-
-Kapsam ve dışlama nedenleri ../../../reports/data_expansion_20261212/ altındadır.
-Seçilmiş tek fotoğraf etiketlenir; alternatif galeriler ayrı örnek sayılmaz.
+Round20261212 visual AI cross-review completed; no human verification.
+Initial ai_labels_20261212.csv is preserved. Current CSVs and Label Studio views
+match the shared root. Details: ../../../data/inceleme/ai_cross_review_20261212/.

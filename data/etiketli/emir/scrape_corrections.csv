@@ -12044,13 +12044,6 @@ koton_7wal90051ht_7c7efac123,scraped_pattern,unknown,solid,emir
 koton_7wal90051ht_7c7efac123,scraped_decoration,unknown,"[""none""]",emir
 koton_7wal90051ht_7c7efac123,scraped_hood,unknown,absent,emir
 koton_7wal90051ht_7c7efac123,scraped_fabric,unknown,ribbed,emir
-loft_lf2030895_1bdd079831,scraped_neckline,unknown,other,emir
-loft_lf2030895_1bdd079831,scraped_collar,unknown,stand_collar,emir
-loft_lf2030895_1bdd079831,scraped_sleeve,unknown,long,emir
-loft_lf2030895_1bdd079831,scraped_pattern,unknown,solid,emir
-loft_lf2030895_1bdd079831,scraped_decoration,unknown,"[""logo""]",emir
-loft_lf2030895_1bdd079831,scraped_hood,unknown,absent,emir
-loft_lf2030895_1bdd079831,scraped_fabric,unknown,smooth,emir
 koton_4sak60473pw_c518d8eb88,scraped_neckline,unknown,other,emir
 koton_4sak60473pw_c518d8eb88,scraped_collar,unknown,shirt_collar,emir
 koton_4sak60473pw_c518d8eb88,scraped_pattern,unknown,striped,emir
@@ -12208,7 +12201,6 @@ defacto_h1836ax_4cce5b4d34,scraped_decoration,unknown,"[""none""]",emir
 defacto_h1836ax_4cce5b4d34,scraped_hood,unknown,absent,emir
 defacto_h1836ax_4cce5b4d34,scraped_fabric,unknown,knitted,emir
 lcw_s6kv85z8_fd42a5fe56,scraped_neckline,unknown,other,emir
-lcw_s6kv85z8_fd42a5fe56,scraped_collar,unknown,button_down,emir
 lcw_s6kv85z8_fd42a5fe56,scraped_decoration,unknown,"[""none""]",emir
 lcw_s6kv85z8_fd42a5fe56,scraped_hood,unknown,absent,emir
 lcw_s6kv85z8_fd42a5fe56,scraped_fabric,unknown,smooth,emir
@@ -12281,7 +12273,6 @@ koton_6wam40028nk_55f9c4d9be,scraped_fabric,unknown,smooth,emir
 koton_6wam40028nk_55f9c4d9be,scraped_leg_shape,unknown,cuffed,emir
 koton_4sak10326ek_a24f0c5eec,scraped_neckline,unknown,other,emir
 koton_4sak10326ek_a24f0c5eec,scraped_collar,unknown,collarless,emir
-koton_4sak10326ek_a24f0c5eec,scraped_sleeve,sleeveless,short,emir
 koton_4sak10326ek_a24f0c5eec,scraped_pattern,unknown,solid,emir
 koton_4sak10326ek_a24f0c5eec,scraped_decoration,unknown,"[""none""]",emir
 koton_4sak10326ek_a24f0c5eec,scraped_fabric,unknown,smooth,emir
@@ -12411,7 +12402,6 @@ defacto_h1171ax_c0167a93a0,scraped_decoration,unknown,"[""none""]",emir
 defacto_h1171ax_c0167a93a0,scraped_hood,unknown,absent,emir
 defacto_h1171ax_c0167a93a0,scraped_fabric,unknown,smooth,emir
 koton_6wak90322ht_8fe89fa8d9,scraped_collar,unknown,mock_neck,emir
-koton_6wak90322ht_8fe89fa8d9,scraped_sleeve,short,elbow,emir
 koton_6wak90322ht_8fe89fa8d9,scraped_pattern,unknown,solid,emir
 koton_6wak90322ht_8fe89fa8d9,scraped_decoration,unknown,"[""none""]",emir
 koton_6wak90322ht_8fe89fa8d9,scraped_hood,unknown,absent,emir
@@ -12519,13 +12509,6 @@ lcw_s6co71z8_42a8d74b52,scraped_collar,unknown,collarless,emir
 lcw_s6co71z8_42a8d74b52,scraped_pattern,unknown,solid,emir
 lcw_s6co71z8_42a8d74b52,scraped_decoration,unknown,"[""text"",""graphic_other""]",emir
 lcw_s6co71z8_42a8d74b52,scraped_hood,unknown,absent,emir
-defacto_h5040ax_412af8ef43,scraped_neckline,unknown,other,emir
-defacto_h5040ax_412af8ef43,scraped_collar,unknown,shirt_collar,emir
-defacto_h5040ax_412af8ef43,scraped_sleeve,unknown,long,emir
-defacto_h5040ax_412af8ef43,scraped_pattern,unknown,solid,emir
-defacto_h5040ax_412af8ef43,scraped_decoration,unknown,"[""none""]",emir
-defacto_h5040ax_412af8ef43,scraped_hood,unknown,absent,emir
-defacto_h5040ax_412af8ef43,scraped_fabric,unknown,smooth,emir
 defacto_g8031ax_8195d43d95,scraped_neckline,boat,round_crew,emir
 defacto_g8031ax_8195d43d95,scraped_collar,unknown,collarless,emir
 defacto_g8031ax_8195d43d95,scraped_sleeve,unknown,long,emir
@@ -12611,7 +12594,6 @@ koton_5wam40067mk_d493baa167,scraped_leg_shape,unknown,straight,emir
 loft_lf2035621_3eb9804b81,scraped_collar,unknown,collarless,emir
 loft_lf2035621_3eb9804b81,scraped_sleeve,unknown,short,emir
 loft_lf2035621_3eb9804b81,scraped_pattern,unknown,solid,emir
-loft_lf2035621_3eb9804b81,scraped_decoration,unknown,"[""text"",""geometric""]",emir
 loft_lf2035621_3eb9804b81,scraped_hood,unknown,absent,emir
 loft_lf2035621_3eb9804b81,scraped_fabric,unknown,smooth,emir
 koton_4sam60194hw_4fec31b1a2,scraped_neckline,unknown,other,emir
@@ -12813,8 +12795,6 @@ defacto_i3435ax_d5d769aff5,scraped_pattern,unknown,heathered,emir
 defacto_i3435ax_d5d769aff5,scraped_decoration,unknown,"[""none""]",emir
 defacto_i3435ax_d5d769aff5,scraped_hood,unknown,absent,emir
 defacto_i3435ax_d5d769aff5,scraped_fabric,unknown,knitted,emir
-defacto_e5906ax_c5e8a02f36,scraped_neckline,unknown,high_neck,emir
-defacto_e5906ax_c5e8a02f36,scraped_collar,unknown,mock_neck,emir
 defacto_e5906ax_c5e8a02f36,scraped_sleeve,unknown,short,emir
 defacto_e5906ax_c5e8a02f36,scraped_pattern,unknown,solid,emir
 defacto_e5906ax_c5e8a02f36,scraped_decoration,unknown,"[""none""]",emir
@@ -13181,7 +13161,6 @@ defacto_f9284ax_43cb5177ce,scraped_collar,unknown,shirt_collar,emir
 defacto_f9284ax_43cb5177ce,scraped_pattern,unknown,solid,emir
 defacto_f9284ax_43cb5177ce,scraped_decoration,unknown,"[""none""]",emir
 defacto_f9284ax_43cb5177ce,scraped_hood,unknown,absent,emir
-defacto_f9284ax_43cb5177ce,scraped_fabric,unknown,knitted,emir
 koton_5wak90554ht_adefe348d8,scraped_neckline,unknown,high_neck,emir
 koton_5wak90554ht_adefe348d8,scraped_collar,unknown,turtleneck,emir
 koton_5wak90554ht_adefe348d8,scraped_pattern,unknown,heathered,emir
@@ -13237,7 +13216,6 @@ lcw_w6s078z8_f5126143a2,scraped_hood,unknown,absent,emir
 lcw_w6s078z8_f5126143a2,scraped_fabric,unknown,smooth,emir
 koton_7wak30136ek_a9d05aa3b9,scraped_neckline,high_neck,round_crew,emir
 koton_7wak30136ek_a9d05aa3b9,scraped_collar,unknown,collarless,emir
-koton_7wak30136ek_a9d05aa3b9,scraped_sleeve,long,three_quarter,emir
 koton_7wak30136ek_a9d05aa3b9,scraped_pattern,unknown,solid,emir
 koton_7wak30136ek_a9d05aa3b9,scraped_decoration,unknown,"[""none""]",emir
 koton_7wak30136ek_a9d05aa3b9,scraped_hood,unknown,absent,emir
@@ -13285,7 +13263,6 @@ koton_7wal40017ik_b3dde69ac1,scraped_leg_shape,unknown,cuffed,emir
 defacto_h9080ax_55c3c248d9,scraped_neckline,unknown,other,emir
 defacto_h9080ax_55c3c248d9,scraped_collar,unknown,shirt_collar,emir
 defacto_h9080ax_55c3c248d9,scraped_pattern,unknown,patterned_other,emir
-defacto_h9080ax_55c3c248d9,scraped_decoration,unknown,"[""floral""]",emir
 defacto_h9080ax_55c3c248d9,scraped_hood,unknown,absent,emir
 defacto_h9080ax_55c3c248d9,scraped_fabric,unknown,smooth,emir
 koton_4wak10287nk_b2a94418aa,scraped_neckline,unknown,scoop_u,emir
@@ -13641,7 +13618,6 @@ koton_7wal10483ik_ce0ac876dc,scraped_fabric,unknown,smooth,emir
 loft_lf2040465_9bcc8fc81c,scraped_collar,unknown,collarless,emir
 loft_lf2040465_9bcc8fc81c,scraped_sleeve,unknown,short,emir
 loft_lf2040465_9bcc8fc81c,scraped_pattern,unknown,solid,emir
-loft_lf2040465_9bcc8fc81c,scraped_decoration,unknown,"[""text"",""graphic_other""]",emir
 loft_lf2040465_9bcc8fc81c,scraped_hood,unknown,absent,emir
 loft_lf2040465_9bcc8fc81c,scraped_fabric,unknown,smooth,emir
 defacto_h0467ax_af3739e1be,scraped_neckline,unknown,other,emir
@@ -13714,7 +13690,6 @@ lcw_w5o108z8_da97bcb8f5,scraped_fabric,denim,smooth,emir
 loft_lf2042218_164777be8c,scraped_collar,unknown,collarless,emir
 loft_lf2042218_164777be8c,scraped_sleeve,unknown,short,emir
 loft_lf2042218_164777be8c,scraped_pattern,unknown,heathered,emir
-loft_lf2042218_164777be8c,scraped_decoration,unknown,"[""text""]",emir
 loft_lf2042218_164777be8c,scraped_hood,unknown,absent,emir
 loft_lf2042218_164777be8c,scraped_fabric,unknown,smooth,emir
 loft_lf2041023_24d4365f11,scraped_neckline,unknown,other,emir
@@ -13878,12 +13853,6 @@ defacto_h4819ax_133fb756a9,scraped_pattern,unknown,solid,emir
 defacto_h4819ax_133fb756a9,scraped_decoration,unknown,"[""text""]",emir
 defacto_h4819ax_133fb756a9,scraped_hood,unknown,absent,emir
 defacto_h4819ax_133fb756a9,scraped_fabric,unknown,smooth,emir
-koton_5wal10345ik_394e6394bc,scraped_collar,unknown,collarless,emir
-koton_5wal10345ik_394e6394bc,scraped_sleeve,unknown,long,emir
-koton_5wal10345ik_394e6394bc,scraped_pattern,unknown,solid,emir
-koton_5wal10345ik_394e6394bc,scraped_decoration,unknown,"[""none""]",emir
-koton_5wal10345ik_394e6394bc,scraped_hood,unknown,absent,emir
-koton_5wal10345ik_394e6394bc,scraped_fabric,unknown,smooth,emir
 lcw_w62612z8_9d776571d0,scraped_neckline,unknown,other,emir
 lcw_w62612z8_9d776571d0,scraped_collar,unknown,shirt_collar,emir
 lcw_w62612z8_9d776571d0,scraped_pattern,unknown,solid,emir
@@ -13936,7 +13905,6 @@ koton_7wal10063ik_3212ba4c21,scraped_hood,unknown,absent,emir
 koton_7wal10063ik_3212ba4c21,scraped_fabric,unknown,smooth,emir
 defacto_f3416ax_d0c883e10f,scraped_neckline,unknown,other,emir
 defacto_f3416ax_d0c883e10f,scraped_collar,unknown,shirt_collar,emir
-defacto_f3416ax_d0c883e10f,scraped_sleeve,short,elbow,emir
 defacto_f3416ax_d0c883e10f,scraped_pattern,unknown,solid,emir
 defacto_f3416ax_d0c883e10f,scraped_decoration,unknown,"[""none""]",emir
 defacto_f3416ax_d0c883e10f,scraped_hood,unknown,absent,emir
@@ -14371,7 +14339,6 @@ defacto_i0850ax_6439cefc4d,scraped_hood,unknown,absent,emir
 defacto_i0850ax_6439cefc4d,scraped_fabric,unknown,smooth,emir
 koton_5wak90295ht_4a73849e21,scraped_neckline,unknown,high_neck,emir
 koton_5wak90295ht_4a73849e21,scraped_collar,unknown,mock_neck,emir
-koton_5wak90295ht_4a73849e21,scraped_pattern,unknown,solid,emir
 koton_5wak90295ht_4a73849e21,scraped_decoration,unknown,"[""none""]",emir
 koton_5wak90295ht_4a73849e21,scraped_hood,unknown,absent,emir
 koton_5wak90295ht_4a73849e21,scraped_fabric,unknown,knitted,emir
@@ -14642,7 +14609,6 @@ defacto_h2390ax_2e2dbbc6da,scraped_fabric,unknown,knitted,emir
 defacto_g7685ax_04ece3868b,scraped_neckline,unknown,boat,emir
 defacto_g7685ax_04ece3868b,scraped_collar,unknown,collarless,emir
 defacto_g7685ax_04ece3868b,scraped_sleeve,unknown,long,emir
-defacto_g7685ax_04ece3868b,scraped_pattern,unknown,checked,emir
 defacto_g7685ax_04ece3868b,scraped_decoration,unknown,"[""none""]",emir
 defacto_g7685ax_04ece3868b,scraped_hood,unknown,absent,emir
 defacto_g7685ax_04ece3868b,scraped_fabric,unknown,knitted,emir
@@ -14911,7 +14877,6 @@ koton_6wak30016ek_d74c9bd9e9,scraped_leg_shape,unknown,wide,emir
 koton_4wal40005ik_7b6b604ac1,scraped_pattern,unknown,solid,emir
 koton_4wal40005ik_7b6b604ac1,scraped_decoration,unknown,"[""none""]",emir
 koton_4wal40005ik_7b6b604ac1,scraped_fabric,unknown,smooth,emir
-koton_4wal40005ik_7b6b604ac1,scraped_leg_shape,unknown,tapered,emir
 lcw_s5ol01z8_f6f48e203a,scraped_pattern,unknown,solid,emir
 lcw_s5ol01z8_f6f48e203a,scraped_decoration,unknown,"[""none""]",emir
 lcw_s5ol01z8_f6f48e203a,scraped_fabric,unknown,smooth,emir

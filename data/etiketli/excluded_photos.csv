@@ -25,3 +25,8 @@ lcw_w6jo62z8_4b63ac1af4,lcw_w6jo62z8,lcw,sweater,excluded,fabric_macro_only_no_g
 lcw_w6hr43z8_03d1d8c3b3,lcw_w6hr43z8,lcw,sweatshirt,excluded,fabric_macro_only_no_garment_shape (sadece gri fermuar/kumaş makrosu),bora
 mango_47071470_6ab2afca1a,mango_47071470,mango,trousers,excluded,target_garment_not_visible (hedef pantolon kadrajın en altında neredeyse görünmüyor; odak siyah ceket),bora
 mango_47061549_5470e2afea,mango_47061549,mango,trousers,excluded,"Selected target is shorts, outside six garment classes.",bora
+koton_5wal40051ik_91c86645b5,koton_5wal40051ik,koton,sweatpants,excluded,multiple_garments_no_unique_target: two separate joggers in different colors shown together without one selected target; single-instance color and garment labels are ambiguous.,omer
+koton_7wak60007ek_e4497056c0,koton_7wak60007ek,koton,tshirt,excluded,Clearly a fitted one-piece velvet mini dress extending over hips with skirt hem; outside six garment classes.,omer
+defacto_h5040ax_412af8ef43,defacto_h5040ax,defacto,sweatshirt,excluded,Enlarged image shows outer zip jacket with snap stand collar and jacket pockets; intended dark target outside six classes.,emir
+koton_5wal10345ik_394e6394bc,koton_5wal10345ik,koton,sweatshirt,excluded,multiple_garments_no_unique_target: two sweatshirts of different colors form a two-piece set; no single garment instance is selected. Do not silently treat the foreground colorway as the reference target.,emir
+loft_lf2030895_1bdd079831,loft_lf2030895,loft,sweatshirt,excluded,Enlarged target is lightweight shell track jacket with elastic cuffs and hem; outside six garment classes.,emir

@@ -1,30 +1,14 @@
-# Ortak etiketleme verileri
+# Annotation data
 
-20261212 turu tamamlandı: yeni 1.800 fotoğrafın tamamı görsel AI ilk geçişinden geçti.
-Geçerli fotoğraflar etiketlendi; kapsam dışı/geçersiz olanlar gerekçeli dışlandı.
+Round20261212 visual AI cross-review is complete. Current root: `etiketli/`.
 
-| Kişi | Seçilmiş | Etiketli | Dışlanmış | Etiketleme bekleyen |
-| --- | ---: | ---: | ---: | ---: |
-| Ömer | 3.600 | 3.591 | 9 | 0 |
-| Bora | 3.600 | 3.587 | 13 | 0 |
-| Emir | 3.600 | 3.596 | 4 | 0 |
-| Toplam | 10.800 | 10.774 | 26 | 0 |
+| Owner | Selected | Labeled | Excluded |
+|---|---:|---:|---:|
+| omer | 3600 | 3589 | 11 |
+| bora | 3600 | 3587 | 13 |
+| emir | 3600 | 3593 | 7 |
 
-Bu sayılar insan doğrulaması veya yeni turun bağımsız çapraz incelemesinin tamamlandığı anlamına gelmez.
-**Yeni 20261212 turunun bağımsız incelemesi bekliyor.** Önceki fotoğrafların mevcut AI inceleme kanıtları korunmuştur.
-
-Ortak kök `etiketli/` güncel kaynaktır. Kişisel `omer/`, `bora/`, `emir/` görünümleri
-3.600 seçim içerir. Yeni turun kapsamı kişisel `selection.csv` içinde **3000:3600**
-aralığıdır. İlk AI teslimi kişisel `ai_labels_20261212.csv` dosyasında korunur.
-Etiketleme tamamlandığı ve tablolar doğrulandığı için eski bekleyen paketler kaldırıldı;
-kaynak paketlerinin hazırlık commit’i `451b373fd` üzerinden geçmişe erişilebilir.
-
-Kaynak sınıfı ve nadir özellik ipuçları görsel etiket sayılmadı. Tür dağılımı etiketlere
-zorla uygulanmadı. Seçilmiş fotoğraflar değiştirilmeden işlendi; alternatif galeriler
-ayrı etiketli örnek sayılmaz. RGB renkleri hedef kıyafetten işaretlenen noktalardan
-örneklendi. Belirsiz/görünmeyen ayrımı ve kaynak düzeltmeleri kayıtlarda bulunur.
-
-Kapsam ve sonuçlar `../reports/data_expansion_20261212/` altındadır.
-Rehber `../docs/data_labeling.md` ve `../docs/etiketleme_rehberi.png`.
-Yeni turda ücretli API, eğitim veya GPU çıkarımı yapılmadı. Dondurulmuş eğitim
-snapshotları, validation/test ayrımları ve checkpointler değiştirilmedi.
+Total: 10,769 labeled; 31 excluded.
+Initial AI deliveries remain `ai_labels_20261212.csv`; row3000:3600 identifies
+the new round in each selection. No human verification is claimed.
+[Coverage and corrections](inceleme/ai_cross_review_20261212/README.md).

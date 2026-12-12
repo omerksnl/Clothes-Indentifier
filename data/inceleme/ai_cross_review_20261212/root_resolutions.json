@@ -1,0 +1,22 @@
+[
+  {
+    "photo_id": "koton_5wal10859ik_b99f259650",
+    "outcome": "keep",
+    "reason": "Plush front-opening sweatshirt: source explicitly identifies the pictured snap-front plush sweatshirt. A front closure alone does not invalidate a sweatshirt; retain rather than exclude on jacket-like styling."
+  },
+  {
+    "photo_id": "koton_6wak40071nk_329fad3c8c",
+    "outcome": "keep",
+    "reason": "Source explicitly identifies pocketed jogger sweatpants and the photo is consistent with slim athletic bottoms. Tight fit/yoga pose alone cannot establish an out-of-scope leggings product; retain sweatpants."
+  },
+  {
+    "photo_id": "koton_7wal90204it_98c3f299ad",
+    "outcome": "keep",
+    "reason": "Source explicitly identifies the long geometric knitted sweater; visible target is consistent with long knitwear worn dress-like. Hem length alone is insufficient to exclude a sweater."
+  },
+  {
+    "photo_id": "koton_5wal10345ik_394e6394bc",
+    "outcome": "exclude",
+    "reason": "multiple_garments_no_unique_target: two sweatshirts of different colors form a two-piece set; no single garment instance is selected. Do not silently treat the foreground colorway as the reference target."
+  }
+]

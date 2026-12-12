@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 10,800 selections: 10,774 labeled, 26 excluded, no pending annotation. The 1,800-photo round 20261212 has completed visual AI first-pass annotation; independent peer review is pending. The raw pool remains 17,000 products.
+**Status:** 10,800 selections: 10,769 labeled, 31 excluded. Round20261212 visual AI cross-review complete; no human-verification claim. Raw pool:17,000 products.
 
 ## What we are building
 
@@ -58,7 +58,7 @@ corrections. First-delivery AI snapshots remain unchanged. The old Zara training
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-Round 20261212 added 600 per person, now integrated into the shared and personal views. Rows `3000:3600` identify each new batch. Visual AI annotation is complete; independent peer review is pending. Initial deliveries are preserved as `ai_labels_20261212.csv`. See `data/README.md` and `reports/data_expansion_20261212/`.
+Round 20261212 added 600 per person, now integrated into the shared and personal views. Rows `3000:3600` identify each new batch. Visual AI annotation and second-pass review are complete; no human verification is claimed. Initial deliveries are preserved as `ai_labels_20261212.csv`. See `data/README.md` and `reports/data_expansion_20261212/`.
 Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 

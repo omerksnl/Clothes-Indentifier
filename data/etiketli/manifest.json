@@ -2,41 +2,41 @@
   "schema_version": 1,
   "source_commit": "f040556e",
   "selected_products": 10800,
-  "labeled_photos": 10774,
-  "excluded_photos": 26,
-  "label_rows": 188238,
-  "status": "round20261212_annotated_independent_peer_review_pending",
+  "labeled_photos": 10769,
+  "excluded_photos": 31,
+  "label_rows": 188076,
+  "status": "round20261212_ai_cross_reviewed",
   "deliveries": {
     "omer": {
       "selected": 3600,
-      "labeled": 3591,
-      "excluded": 9,
+      "labeled": 3589,
+      "excluded": 11,
       "pending": 0,
-      "label_rows": 62064,
-      "new_round_peer_review": "pending"
+      "label_rows": 62013,
+      "new_round_peer_review": "completed_ai_second_pass"
     },
     "bora": {
       "selected": 3600,
       "labeled": 3587,
       "excluded": 13,
       "pending": 0,
-      "label_rows": 62551,
-      "new_round_peer_review": "pending"
+      "label_rows": 62544,
+      "new_round_peer_review": "completed_ai_second_pass"
     },
     "emir": {
       "selected": 3600,
-      "labeled": 3596,
-      "excluded": 4,
+      "labeled": 3593,
+      "excluded": 7,
       "pending": 0,
-      "label_rows": 63623,
-      "new_round_peer_review": "pending"
+      "label_rows": 63519,
+      "new_round_peer_review": "completed_ai_second_pass"
     }
   },
-  "labels_sha256": "a2719ac8b4c6b70dd924e45abec28bceed73804c17f94c434ab81e228ab8180a",
+  "labels_sha256": "891a7db4d8190f05f8b7fe296f992fd7b4d2904189ebd2a7d247998ed375705d",
   "notes": [
-    "All10800 selections accounted for; new1800 visual AI first-pass labels/exclusions integrated.",
-    "Existing per-photo team AI cross-review evidence is preserved unchanged. New round has no independent review approval.",
-    "No human verification, training, paid API calls or frozen evaluation-split changes in this round."
+    "All1799 initially accepted round20261212 photos visually cross-reviewed in fresh AI contexts.",
+    "Clear errors corrected and invalid/ambiguous targets excluded; old per-photo review fingerprints preserved.",
+    "No human verification; no training, GPU inference or paid API."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
   "pending_photos": 0,
@@ -58,18 +58,18 @@
     "data/etiketli/emir/manifest.json": "d5c798adc6c3bc342c6f987584d727b73b5ae4c32bcd790bf78b54a67c99619d"
   },
   "input_sha256": {
-    "data/etiketli/omer/labels.csv": "97df8639165a02a12ea4365cd2a272af6cf1ab3b4ddf58a5d0e1361da25ea40d",
+    "data/etiketli/omer/labels.csv": "0521110f7d1ab6679eab2199fd7d5db30458aabf67a6c67d93157bc8b97bd58e",
     "data/etiketli/omer/selection.csv": "e3cb7830ee6727901db1fddb516b49252f2b64905bf1169eaed85e80c7f63ad5",
-    "data/etiketli/omer/dataset_index.csv": "efcb856259e95668fef63abb63bd92d4c0b3459e0d61c75247af7d82887d1c2a",
-    "data/etiketli/omer/manifest.json": "7f9900747292225611f996147a49257a2dde06f5819c85a04ddc0599feda862d",
-    "data/etiketli/bora/labels.csv": "f4a62f64da5fb73bc6514f0cfadc7b4787893afdb6426c9baa6a04b19db789fc",
+    "data/etiketli/omer/dataset_index.csv": "8e15cf1cb6814a1f20e2e2cf0fb2f44c6423c5c2b58f0355bbb0eb6d50c706e1",
+    "data/etiketli/omer/manifest.json": "4f0f6f3922fb4bd6a4f26048fe9a950aa56cc15b987ead6691ee90447effc450",
+    "data/etiketli/bora/labels.csv": "2d2080cdf31141958c343e7884ed620bfcc602d9da4a59afdf417d67b360fbd5",
     "data/etiketli/bora/selection.csv": "e24dd46062425ef7627326632b2172179d9a0cd654b69c7432936073713f793c",
     "data/etiketli/bora/dataset_index.csv": "c56cfe192ceefd1b3e61199a5c72ed8a693f9a5a72ac57487141a5fd6c99d001",
-    "data/etiketli/bora/manifest.json": "3ccc304ec037459c24f9b92c85b7aeb439a9340ec6ee692b58ee906618b6145b",
-    "data/etiketli/emir/labels.csv": "ced6088d2d2f1760da6c6fe21931f4cf00022022cff188a595fc7873919ea7af",
+    "data/etiketli/bora/manifest.json": "4e77c334652af6afee3ad87a40ab2803b571b9b269d9f4c477632cdc1cc72d1a",
+    "data/etiketli/emir/labels.csv": "abcc4d3996da71ba488999fce4aafca9df80b62f661bdbfb0ae6d278d133a187",
     "data/etiketli/emir/selection.csv": "551a59c7bca8588db29a69c5b3b65b406c569792f4980bd6c929be296f689d78",
-    "data/etiketli/emir/dataset_index.csv": "f08e4d09a84480e8528ab7e7e43c5f4ccd739f81659a12fe3162ebb6561cb113",
-    "data/etiketli/emir/manifest.json": "b4bd45bc62ef9145bda634ff57896345365a7e5db4f89e7188d777035c33bc03"
+    "data/etiketli/emir/dataset_index.csv": "547b14817f2412dae1490fb0577e48e8d1f6675f165c05fedad9c2b0ccf888fb",
+    "data/etiketli/emir/manifest.json": "5c54599054a0c2fc5b2a8ff891935a2690d8a32407a9f40dd9e59bd1219182cc"
   },
   "initial_delivery_source_commit": "f040556e",
   "current_round": "20261212",

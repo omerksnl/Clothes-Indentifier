@@ -61,12 +61,11 @@ cross-review. If accepted training IDs have no matching current review evidence,
 the notebook stops before detector/training work; Bora must finish and pin that
 evidence rather than setting a notebook bypass flag.
 
-At this handoff, none of the1,799 `new_1800` training IDs has a stored per-photo
-review fingerprint in `review_status.json`; the existing8,975 fingerprints were
-preserved. Bora's latest report documents schema/duplicate checks, not new
-annotation cross-review evidence. This is a data readiness blocker, not a reason
-to mark those records reviewed in the training code. The updated review evidence
-and data pin must be delivered before training starts.
+The missing-review gate from the initial handoff is now resolved: all1,799
+new accepted photos were visually reviewed; 5 invalid/ambiguous targets
+were excluded and valid records have matching review fingerprints. See
+`data/inceleme/ai_cross_review_20261212/`. Use the updated data pin and the
+fresh reviewed output directory in the latest notebook. Old locks remain preserved.
 
 ## Emir's inputs and execution
 

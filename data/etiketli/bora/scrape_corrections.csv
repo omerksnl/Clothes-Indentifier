@@ -11705,7 +11705,6 @@ defacto_h2432ax_b07e57ddf1,scraped_fabric,unknown,smooth,bora
 loft_lf2037231_75b79fe822,scraped_neckline,unknown,other,bora
 loft_lf2037231_75b79fe822,scraped_collar,unknown,polo_collar,bora
 loft_lf2037231_75b79fe822,scraped_sleeve,unknown,long,bora
-loft_lf2037231_75b79fe822,scraped_pattern,unknown,solid,bora
 loft_lf2037231_75b79fe822,scraped_decoration,unknown,"[""none""]",bora
 loft_lf2037231_75b79fe822,scraped_hood,unknown,absent,bora
 loft_lf2037231_75b79fe822,scraped_fabric,unknown,smooth,bora
@@ -11981,7 +11980,6 @@ lcw_s6qh93z8_652261f224,scraped_leg_shape,straight,tapered,bora
 defacto_h7807ax_56aabf559d,scraped_pattern,unknown,solid,bora
 defacto_h7807ax_56aabf559d,scraped_decoration,unknown,"[""none""]",bora
 defacto_h7807ax_56aabf559d,scraped_fabric,unknown,smooth,bora
-defacto_h7807ax_56aabf559d,scraped_leg_shape,unknown,wide,bora
 koton_7wal10485ik_5fafd3c86a,scraped_neckline,boat,round_crew,bora
 koton_7wal10485ik_5fafd3c86a,scraped_collar,unknown,collarless,bora
 koton_7wal10485ik_5fafd3c86a,scraped_pattern,unknown,patterned_other,bora
@@ -12091,7 +12089,6 @@ koton_5sak50453ek_983fb726e0,scraped_fabric,unknown,smooth,bora
 defacto_j2653ax_093320645a,scraped_pattern,unknown,solid,bora
 defacto_j2653ax_093320645a,scraped_decoration,unknown,"[""none""]",bora
 defacto_j2653ax_093320645a,scraped_fabric,unknown,smooth,bora
-defacto_j2653ax_093320645a,scraped_leg_shape,unknown,cuffed,bora
 defacto_j1756ax_5a1553bd49,scraped_neckline,unknown,round_crew,bora
 defacto_j1756ax_5a1553bd49,scraped_collar,unknown,collarless,bora
 defacto_j1756ax_5a1553bd49,scraped_sleeve,unknown,long,bora
@@ -12261,7 +12258,6 @@ koton_6wal90029ht_829e87460e,scraped_collar,unknown,collarless,bora
 koton_6wal90029ht_829e87460e,scraped_pattern,unknown,solid,bora
 koton_6wal90029ht_829e87460e,scraped_decoration,unknown,"[""none""]",bora
 koton_6wal90029ht_829e87460e,scraped_hood,unknown,absent,bora
-koton_6wal90029ht_829e87460e,scraped_fabric,unknown,knitted,bora
 defacto_i3704ax_c97651e634,scraped_collar,unknown,collarless,bora
 defacto_i3704ax_c97651e634,scraped_sleeve,unknown,short,bora
 defacto_i3704ax_c97651e634,scraped_pattern,unknown,solid,bora
@@ -12444,9 +12440,6 @@ lcw_w6hq10z8_431e4710d2,scraped_pattern,unknown,solid,bora
 lcw_w6hq10z8_431e4710d2,scraped_decoration,unknown,"[""none""]",bora
 lcw_w6hq10z8_431e4710d2,scraped_fabric,denim,smooth,bora
 lcw_w6hq10z8_431e4710d2,scraped_leg_shape,flared,wide,bora
-koton_4spm60001hw_e7eb5a736d,scraped_neckline,unknown,other,bora
-koton_4spm60001hw_e7eb5a736d,scraped_collar,unknown,shirt_collar,bora
-koton_4spm60001hw_e7eb5a736d,scraped_sleeve,short,elbow,bora
 koton_4spm60001hw_e7eb5a736d,scraped_pattern,unknown,solid,bora
 koton_4spm60001hw_e7eb5a736d,scraped_decoration,unknown,"[""none""]",bora
 koton_4spm60001hw_e7eb5a736d,scraped_hood,unknown,absent,bora
@@ -12640,7 +12633,6 @@ defacto_i9649ax_db6c9dd0c1,scraped_hood,unknown,absent,bora
 defacto_i9649ax_db6c9dd0c1,scraped_fabric,unknown,smooth,bora
 lcw_s6q425z8_750642cd70,scraped_neckline,unknown,other,bora
 lcw_s6q425z8_750642cd70,scraped_collar,unknown,shirt_collar,bora
-lcw_s6q425z8_750642cd70,scraped_decoration,unknown,"[""text""]",bora
 lcw_s6q425z8_750642cd70,scraped_hood,unknown,absent,bora
 lcw_s6q425z8_750642cd70,scraped_fabric,unknown,smooth,bora
 loft_lf2043689_1aad3e6d82,scraped_collar,unknown,collarless,bora
@@ -13266,7 +13258,6 @@ defacto_h1394ax_c716d40bd2,scraped_fabric,unknown,smooth,bora
 koton_5sal10439ik_65981cf925,scraped_neckline,unknown,other,bora
 koton_5sal10439ik_65981cf925,scraped_collar,unknown,polo_collar,bora
 koton_5sal10439ik_65981cf925,scraped_sleeve,unknown,long,bora
-koton_5sal10439ik_65981cf925,scraped_pattern,unknown,patterned_other,bora
 koton_5sal10439ik_65981cf925,scraped_decoration,unknown,"[""logo""]",bora
 koton_5sal10439ik_65981cf925,scraped_hood,unknown,absent,bora
 koton_5sal10439ik_65981cf925,scraped_fabric,unknown,smooth,bora
@@ -14649,7 +14640,6 @@ lcw_w6dv79z8_64415a47de,scraped_fabric,unknown,smooth,bora
 koton_5wal40008ik_1af1a0c793,scraped_pattern,unknown,solid,bora
 koton_5wal40008ik_1af1a0c793,scraped_decoration,unknown,"[""none""]",bora
 koton_5wal40008ik_1af1a0c793,scraped_fabric,unknown,smooth,bora
-koton_5wal40008ik_1af1a0c793,scraped_leg_shape,unknown,cuffed,bora
 koton_4wak40088nk_7678646f3e,scraped_pattern,unknown,solid,bora
 koton_4wak40088nk_7678646f3e,scraped_decoration,unknown,"[""none""]",bora
 koton_4wak40088nk_7678646f3e,scraped_fabric,unknown,smooth,bora

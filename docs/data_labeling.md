@@ -4,15 +4,16 @@ Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
 Güncel ortak çalışma `data/etiketli/` kökündedir: 10.800 seçim,
-10774 etiketli fotoğraf ve 26 dışlama. Kişi başına 3.600 seçim vardır.
+10769 etiketli fotoğraf ve 31 dışlama. Kişi başına 3.600 seçim vardır.
 20261212 turunun 600'er yeni görevi kişisel `selection.csv` içinde **3000:3600**
 aralığına ve ortak verilere işlenmiştir. Kaynak tür kotası görsel etiketlere zorlanmaz.
 
 `labels.csv`, `source,product_id,labeler,annotator,model,reviewer` kökenini korur.
 Bu turun ilk AI teslimi kişisel `ai_labels_20261212.csv` dosyasıdır. Önceki etiketler
-ve fotoğraf bazlı AI çapraz inceleme kanıtları korunur. **Yeni turun bağımsız incelemesi
-bekliyor**; görsel ilk geçişin bitmesi inceleme onayı değildir. İnsan doğrulaması
-iddia edilmez. Tamamlanan bekleyen paketler kaldırılmıştır; yeni kapsamı kişisel
+ve fotoğraf bazlı AI çapraz inceleme kanıtları korunur. **Yeni turun görsel AI çapraz incelemesi tamamlandı**; yeni renk noktaları ayrıca
+görsel olarak kontrol edildi. Bu, yeni bağlamda ikinci AI geçişidir; insan doğrulaması
+veya farklı model ailesi incelemesi iddia edilmez. Kapsam ve düzeltmeler
+`data/inceleme/ai_cross_review_20261212/` içindedir. Tamamlanan bekleyen paketler kaldırılmıştır; yeni kapsamı kişisel
 CSV'lerden ve `reports/data_expansion_20261212/annotation_coverage.csv` dosyasından alın.
 
 ## Tabloların görevleri
