@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "new_products": 1800,
+  "new_photos": 1800,
+  "tasks_per_owner": {
+    "omer": 600,
+    "bora": 600,
+    "emir": 600
+  },
+  "status": "pending_visual_annotation",
+  "original_shared_files_unchanged": true,
+  "product_and_gallery_hash_overlap": 0,
+  "selected_image_family_or_close_perceptual_overlap": 0,
+  "task_schema_and_selected_images_checked": true,
+  "notebook_python_syntax_checked": true,
+  "after_visual_primary_changes": true,
+  "paid_api_calls": 0,
+  "new_downloads": 0,
+  "training_runs": 0
+}

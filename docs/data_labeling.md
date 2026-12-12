@@ -3,16 +3,18 @@
 Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
-Güncel ortak çalışma `data/etiketli/` kökündedir: 9.000 farklı ürün,
-7.789 etiketli fotoğraf, 11 dışlama ve 1.200 bekleyen etiketleme. Kişi başına 3.000 seçim var.
-20261209 turunda herkese 6 tür × 100 yeni ürün ayrıldı; her türde 50 kadın / 50 erkek.
-Kişisel seçimde **2400:3000** aralığı bu turdur; etiketlenmeyene sahte satır eklenmez.
-`labels.csv` ilk beş sütuna ek `source,product_id,labeler,annotator,model,reviewer` kökenini korur.
-Ortak kök günceldir; kişisel CSV/Label Studio görünümü düzeltme sonrası eşitlenir.
-Geçmiş ilk AI teslimleri korunur; bu turun ilk çıktısı `ai_labels_20261209.csv` adını taşır.
-Önceki 7.192 geçerli ekip AI incelemesi korunur; Emir'in 20261208 turu ve geri
-alınan tek fotoğraf incelendi. Ömer'in yeni597 AI etiketi Bora'nın incelemesini bekler.
-Yeni1.200 kaynak görevi etiketli/incelenmiş sayılmaz. Etiketli olmak insan onayı değildir.
+Güncel ortak çalışma `data/etiketli/` kökündedir: 9.000 seçim,
+8.975 etiketli fotoğraf ve 25 dışlama. Kişi başına 3.000 mevcut seçim vardır.
+20261212 turunun yeni 600'er görevi `data/etiketlenecek/KISI/` altında ayrıdır;
+eski kişisel seçim CSV'lerinde yeni bir aralık olarak henüz bulunmaz. Bu turda
+tür başına 100 şartı yoktur. Kapsamı yeni klasörün `selection.csv` dosyasından alın.
+
+`labels.csv`, köken için `source,product_id,labeler,annotator,model,reviewer`
+alanlarını korur. Ortak kök günceldir; yeni etiketleme teslimi doğrulanıp eklendiğinde
+kişisel görünüm de eşitlenir. İlk AI çıktısı `ai_labels_20261212.csv` olarak ayrı
+saklanır. Önceki etiketler ve fotoğraf bazlı AI çapraz inceleme kanıtları korunur;
+hepsini yeniden inceleme bekliyor olarak işaretlemeyin. Yeni kaynak görevleri henüz
+etiketli/incelenmiş sayılmaz. Etiketli olmak insan doğrulaması değildir.
 
 ## Tabloların görevleri
 

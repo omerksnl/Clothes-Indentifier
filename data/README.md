@@ -1,45 +1,49 @@
 # Ortak etiketleme verileri
 
-| Kişi | Seçilmiş | Etiketli | Dışlanmış | Yeni etiketlenecek |
+## Güncel durum — 12 Aralık 2026
+
+| Kişi | Mevcut seçilmiş | Etiketli | Dışlanmış | Yeni bekleyen |
 | --- | ---: | ---: | ---: | ---: |
-| Ömer | 3.000 | 2.991 | 9 | 0 |
-| Bora | 3.000 | 2.996 | 4 | 0 |
-| Emir | 3.000 | 2.996 | 4 | 0 |
-| Toplam | 9.000 | 8.983 | 17 | 0 |
+| Ömer | 3.000 | 2.991 | 9 | 600 |
+| Bora | 3.000 | 2.988 | 12 | 600 |
+| Emir | 3.000 | 2.996 | 4 | 600 |
+| Toplam | 9.000 | 8.975 | 25 | 1.800 |
 
-20261209 turu: herkese **6 tür × 100 yeni ürün**. Her türde **50 kadın / 50 erkek**;
-kişi başına yeni 300 kadın / 300 erkek. Türler: tshirt, shirt, trousers,
-sweatpants, sweater, sweatshirt. Bunlar kaynak seçim sınıflarıdır; görsel etiketler
-kotayı korumak için değiştirilmez.
+Yeni turla birlikte 10.800 farklı ürün ayrılmıştır; etiketli fotoğraf sayısı henüz
+8.975'tir. Önceki 9.000 seçim `etiketli/` kökünde, yeni görevler
+`etiketlenecek/omer/`, `bora/`, `emir/` altında ayrı tutulur. Kişi başına mevcut
+3.000 ve yeni 600 görev vardır. Yeni görevler eski kişisel CSV'lere henüz eklenmedi;
+`3000:3600` aralığı varmış gibi okumayın. Klasör içindeki `selection.csv` yeni turun
+600 kimliğini belirler. Eski etiketleri ve AI inceleme kanıtını koruyun.
 
-| Kaynak | Ömer | Bora | Emir |
-| --- | ---: | ---: | ---: |
-| Koton | 168 | 192 | 211 |
-| DeFacto | 165 | 153 | 158 |
-| Loft | 120 | 108 | 91 |
-| LC Waikiki | 122 | 122 | 115 |
-| Mango | 25 | 25 | 25 |
+## 20261212 hedefli tur
 
-Kişisel yeni aralık **2400:3000** (Python dilimi). Önceki 2.400 seçim/görev korunur.
-Ömer’in 600’ü işlendi: 597 etiketli, 3 dışlanmış; Bora’nın incelemesini bekler.
-Yeni bekleyen paketler `etiketlenecek/bora/` ve `emir/` altında 600’er görevdir.
-Kişisel `etiketli/KISI/` görünümleri toplam 3.000'er seçim/görev içerir.
-Her görev tek seçilmiş fotoğrafa aittir; galeri alternatifleri korunur ve ayrı
-veri diye sayılmaz. Yeni ürünler/fotoğraflar önceki turlar ve kişilerle çakışmaz;
-seçimde önceki seçilmiş ürünlerin alternatif galeri hash'leri de engellenir.
+Seçim, mevcut eğitim kimliklerine ait etiketlerdeki az temsil edilen tür ve
+özelliklere göre yapılır. Doğrulama/test etiketleri veya hata sonuçları seçimde
+kullanılmaz. Tür başına 100 ve 50/50 cinsiyet kotası bu tur için geçerli değildir;
+kesin dağılımlar kişisel `manifest.json` dosyalarındadır.
 
-Ortak kök `etiketli/` güncel kaynaktır. Önceki tur incelemesinin düzeltmeleri ve Ömer’in 597 yeni etiketi
-çalışma CSV’lerine işlendi; kalan 1.200 kaynak görevi etiketli sayılmadı. Kaynak önerileri
-`retailer-seed-unreviewed` işaretlidir. Bu turun ilk AI çıktısı
-`ai_labels_20261209.csv` olarak ayrı kaydedilir; geçmiş teslimler değiştirilmez.
+Kaynak ürün adı ve `scraped_*` alanları yalnız seçim ipucudur. Görevlerdeki
+`retailer-seed-unreviewed` tahminler görsel etiket değildir. Yeni 1.800 fotoğrafın
+hiçbiri etiketlenmiş veya incelenmiş sayılmaz. İlk AI çıktısını
+`ai_labels_20261212.csv` olarak ayrı saklayın; kaynak tahminleriyle ortak etiketli
+CSV'leri değiştirmeyin. Çapraz inceleme sırası Ömer → Bora → Emir → Ömer'dir.
+Etiketli olmak insan doğrulaması anlamına gelmez.
 
-`review_status.json` içindeki 7.192 geçerli ekip AI incelemesi korunur: Emir'in
-20261208 turu ve geri alınan tek Ömer fotoğrafı da incelendi. Yeni 597 Ömer etiketi
-bu onaya dahil değildir. İnsan doğrulaması iddia edilmez.
-Raporlar: `inceleme/omer/ozet_tur20261208.md` ve `ozet_etiketleme_20261209.md`.
+Her görev tek yeni ürünün tek seçilmiş fotoğrafıdır. Alternatif galeri görselleri
+korunur, ayrıca etiketli örnek diye sayılmaz. Mankenli/flat lay ayrımını galeri
+sırasından veya dosya adından çıkarmayın. Seçilmiş fotoğraftaki hedef kıyafeti
+etiketleyin; renkleri arka plandan almayın. Türü veya diğer etiketleri kotaya
+uymak için değiştirmeyin. Belirsiz özellikleri tahmin etmek yerine rehberdeki
+belirsizlik değerlerini kullanın.
 
-Ham havuz `raw/` altında 17.000 üründür. Yeni seçime üç yeni mağaza da dahildir.
-Mankenli/flat lay alternatifleri varsa galeriden kontrol edilir; sunum dosya
-adından veya galeri sırasından etiketlenmez. Rehber: `docs/data_labeling.md` ve
-`docs/etiketleme_rehberi.png`. ZIP gerekirse `package-existing` ile yerelde üretilir;
-ZIP dosyaları Git'e eklenmez. Bu tahsiste API, eğitim veya yeni scraping yapılmadı.
+Kontroller mevcut ürün ailelerini, ayrılmış ürünlerin tüm galeri SHA256'larını
+ve seçilmiş fotoğraflar arasında pHash + yakın RGB piksel benzerliğini kapsar.
+Bu kontroller her benzer ürünü bulma veya tüm fotoğrafların kusursuzluğunu garanti
+etmez. Ayrıntılar ve eğitim kapsam sayımları:
+`../reports/data_expansion_20261212/`.
+
+Ham havuz 17.000 üründür; bu tur mevcut havuzdan ayrılır. Yeni indirme, eğitim
+veya ücretli API çağrısı yapılmaz. Rehber `../docs/data_labeling.md` ve
+`../docs/etiketleme_rehberi.png`. ZIP gerekirse mevcut `package-existing` komutuyla
+yerelde üretilir; ZIP dosyaları Git'e eklenmez.

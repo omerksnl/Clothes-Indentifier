@@ -1,0 +1,39 @@
+{
+  "batch_id": "emir_20261212",
+  "owner": "emir",
+  "round": "20261212",
+  "products": 600,
+  "photos": 600,
+  "status": "pending",
+  "labeled_photos": 0,
+  "cumulative_reserved": 3600,
+  "class_counts": {
+    "sweater": 111,
+    "trousers": 100,
+    "tshirt": 101,
+    "sweatshirt": 108,
+    "shirt": 101,
+    "sweatpants": 79
+  },
+  "gender_counts": {
+    "women": 404,
+    "men": 196
+  },
+  "source_counts": {
+    "koton": 236,
+    "lcw": 129,
+    "defacto": 156,
+    "loft": 54,
+    "mango": 25
+  },
+  "task_sha256": "e9941a9b585a4da535db58735887a1b06533dae1abaf75d1b1b54f70828f5eef",
+  "selection_sha256": "8c70c6b57c4be4ae7b8015fb4c5240739404a507d6565cce4f91fdc0ca1192e9",
+  "notes": [
+    "Standalone pending batch; current 9000-task annotations and frozen training splits unchanged.",
+    "Source hints and retailer predictions are not visual labels. No new photo is reviewed yet.",
+    "One selected photo per new product; gallery alternatives are not additional labeled examples.",
+    "Presentation remains unknown unless visually verified. Never infer flat lay from gallery order.",
+    "A 30-product visual preparation sample across five sources promoted eight clearer product-only views overall. No full visual review or presentation balance claim."
+  ],
+  "hash_newlines": "UTF-8 bytes with LF line endings"
+}

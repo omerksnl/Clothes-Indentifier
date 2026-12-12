@@ -1,0 +1,216 @@
+{
+  "round": "20261212",
+  "seed": 20261212,
+  "existing_selected": 9000,
+  "existing_labeled": 8975,
+  "split_sha256": "e93a8f2bd77a09bb0b2799da147be8ceb8ab1a7fa861be837b67b631f2211669",
+  "training_split_ids": 8383,
+  "training_ids_with_current_labels": 8375,
+  "unused_eligible": 7666,
+  "available_by_type": {
+    "sweater": 1140,
+    "shirt": 585,
+    "tshirt": 3247,
+    "sweatshirt": 1093,
+    "trousers": 1365,
+    "sweatpants": 236
+  },
+  "selected": 1800,
+  "source_type_quotas": {
+    "sweatpants": 235,
+    "sweater": 334,
+    "sweatshirt": 324,
+    "tshirt": 305,
+    "shirt": 302,
+    "trousers": 300
+  },
+  "duplicate_products_rejected": 1,
+  "duplicate_gallery_or_family_candidates_removed": 44,
+  "pending_labeled": 0,
+  "leakage_control": "Existing product families, every reserved gallery SHA256, and selected-image pHash plus close RGB-pixel agreement.",
+  "coverage_scope": "Current labels restricted to the existing training IDs; no validation/test labels or errors used.",
+  "selection_scope": "Source type and rare attribute hints; no new visual annotation or presentation claim.",
+  "original_file_sha256": {
+    "data\\etiketli\\review_status.json": "abb228aa0ba966abaaca8bd7c0942bde8d932d26400b0c1cfa5bdc1268208445",
+    "data\\etiketli\\dataset_index.csv": "1bcb82e3607d7ee48f90f63f7a7c775bfa0e639e780d0efbc3e22d090d244a33",
+    "data\\etiketli\\selection.csv": "91dc31ac6a1a734219f091a14e36720ad109737418e3cbdc15a860c08f8cc736",
+    "data\\etiketli\\manifest.json": "6b63bdd9afd663155cb44ee3d1bde539365d9b0e1fb04211143587a0ba95d749",
+    "data\\etiketli\\labels.csv": "cfaba41b473e94d3db9fef8efa13f2a4347925bb06419dce886fac9eb45be705"
+  },
+  "omer": {
+    "batch_id": "omer_20261212",
+    "owner": "omer",
+    "round": "20261212",
+    "products": 600,
+    "photos": 600,
+    "status": "pending",
+    "labeled_photos": 0,
+    "cumulative_reserved": 3600,
+    "class_counts": {
+      "sweater": 111,
+      "tshirt": 102,
+      "sweatshirt": 108,
+      "shirt": 101,
+      "trousers": 100,
+      "sweatpants": 78
+    },
+    "gender_counts": {
+      "women": 368,
+      "men": 232
+    },
+    "source_counts": {
+      "koton": 221,
+      "defacto": 159,
+      "lcw": 141,
+      "loft": 47,
+      "mango": 32
+    },
+    "task_sha256": "18efa33576a190c9d19a750cf6633ee18b913c9c9e4aa28c707ed1c7afeb921d",
+    "selection_sha256": "a986076a67a97e8256266611d0cc34ddd17f045874d7de7aa9f2a95d6db28c49",
+    "notes": [
+      "Standalone pending batch; current 9000-task annotations and frozen training splits unchanged.",
+      "Source hints and retailer predictions are not visual labels. No new photo is reviewed yet.",
+      "One selected photo per new product; gallery alternatives are not additional labeled examples.",
+      "Presentation remains unknown unless visually verified. Never infer flat lay from gallery order.",
+      "A 30-product visual preparation sample across five sources promoted eight clearer product-only views overall. No full visual review or presentation balance claim."
+    ],
+    "hash_newlines": "UTF-8 bytes with LF line endings"
+  },
+  "bora": {
+    "batch_id": "bora_20261212",
+    "owner": "bora",
+    "round": "20261212",
+    "products": 600,
+    "photos": 600,
+    "status": "pending",
+    "labeled_photos": 0,
+    "cumulative_reserved": 3600,
+    "class_counts": {
+      "shirt": 100,
+      "tshirt": 102,
+      "trousers": 100,
+      "sweater": 112,
+      "sweatshirt": 108,
+      "sweatpants": 78
+    },
+    "gender_counts": {
+      "women": 385,
+      "men": 215
+    },
+    "source_counts": {
+      "koton": 232,
+      "lcw": 136,
+      "defacto": 151,
+      "mango": 22,
+      "loft": 59
+    },
+    "task_sha256": "97305956c88fda731534a73afdda480e062e2a9c4e12a186d0d37e47f1b5fd85",
+    "selection_sha256": "6970f57ee1886c4adb660b73fa9599516f6e1f40418dbd11f9640bcf14e6c6bf",
+    "notes": [
+      "Standalone pending batch; current 9000-task annotations and frozen training splits unchanged.",
+      "Source hints and retailer predictions are not visual labels. No new photo is reviewed yet.",
+      "One selected photo per new product; gallery alternatives are not additional labeled examples.",
+      "Presentation remains unknown unless visually verified. Never infer flat lay from gallery order.",
+      "A 30-product visual preparation sample across five sources promoted eight clearer product-only views overall. No full visual review or presentation balance claim."
+    ],
+    "hash_newlines": "UTF-8 bytes with LF line endings"
+  },
+  "emir": {
+    "batch_id": "emir_20261212",
+    "owner": "emir",
+    "round": "20261212",
+    "products": 600,
+    "photos": 600,
+    "status": "pending",
+    "labeled_photos": 0,
+    "cumulative_reserved": 3600,
+    "class_counts": {
+      "sweater": 111,
+      "trousers": 100,
+      "tshirt": 101,
+      "sweatshirt": 108,
+      "shirt": 101,
+      "sweatpants": 79
+    },
+    "gender_counts": {
+      "women": 404,
+      "men": 196
+    },
+    "source_counts": {
+      "koton": 236,
+      "lcw": 129,
+      "defacto": 156,
+      "loft": 54,
+      "mango": 25
+    },
+    "task_sha256": "e9941a9b585a4da535db58735887a1b06533dae1abaf75d1b1b54f70828f5eef",
+    "selection_sha256": "8c70c6b57c4be4ae7b8015fb4c5240739404a507d6565cce4f91fdc0ca1192e9",
+    "notes": [
+      "Standalone pending batch; current 9000-task annotations and frozen training splits unchanged.",
+      "Source hints and retailer predictions are not visual labels. No new photo is reviewed yet.",
+      "One selected photo per new product; gallery alternatives are not additional labeled examples.",
+      "Presentation remains unknown unless visually verified. Never infer flat lay from gallery order.",
+      "A 30-product visual preparation sample across five sources promoted eight clearer product-only views overall. No full visual review or presentation balance claim."
+    ],
+    "hash_newlines": "UTF-8 bytes with LF line endings"
+  },
+  "selected_source_hints": {
+    "collar_shape:shawl_collar": 8,
+    "fabric_appearance:fleece_fuzzy": 33,
+    "garment_type:sweater": 334,
+    "pattern:checked": 35,
+    "garment_type:shirt": 302,
+    "neckline_shape:scoop_u": 25,
+    "pattern:polka_dot": 18,
+    "sleeve_length:long": 328,
+    "collar_shape:turtleneck": 120,
+    "sleeve_length:sleeveless": 56,
+    "fabric_appearance:velvet_like": 18,
+    "garment_type:tshirt": 305,
+    "fabric_appearance:terry": 1,
+    "neckline_shape:round_crew": 271,
+    "sleeve_length:short": 246,
+    "fabric_appearance:leather_like": 6,
+    "garment_type:trousers": 300,
+    "leg_shape:straight": 64,
+    "decoration:floral": 62,
+    "garment_type:sweatshirt": 324,
+    "leg_shape:wide": 74,
+    "neckline_shape:square": 3,
+    "decoration:geometric": 4,
+    "leg_shape:barrel": 42,
+    "pleats:present": 79,
+    "neckline_shape:boat": 86,
+    "sleeve_length:elbow": 4,
+    "garment_type:sweatpants": 235,
+    "fabric_appearance:smooth": 100,
+    "sleeve_length:three_quarter": 8,
+    "fabric_appearance:denim": 155,
+    "neckline_shape:high_neck": 19,
+    "neckline_shape:v": 5,
+    "collar_shape:button_down": 2,
+    "leg_shape:flared": 82,
+    "pattern:striped": 49,
+    "hood:present": 83,
+    "pattern:patterned_other": 1,
+    "collar_shape:polo_collar": 18,
+    "fabric_appearance:ribbed": 4,
+    "trouser_length:cropped": 2,
+    "neckline_shape:other": 1,
+    "leg_shape:tapered": 9,
+    "leg_shape:cuffed": 4,
+    "collar_shape:stand_collar": 1
+  },
+  "selected_by_source": {
+    "koton": 689,
+    "lcw": 406,
+    "defacto": 466,
+    "loft": 160,
+    "mango": 79
+  },
+  "visual_preparation_sample": {
+    "products": 30,
+    "clearer_primary_views": 8,
+    "full_visual_review": false
+  }
+}

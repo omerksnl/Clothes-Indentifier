@@ -1,0 +1,39 @@
+{
+  "batch_id": "bora_20261212",
+  "owner": "bora",
+  "round": "20261212",
+  "products": 600,
+  "photos": 600,
+  "status": "pending",
+  "labeled_photos": 0,
+  "cumulative_reserved": 3600,
+  "class_counts": {
+    "shirt": 100,
+    "tshirt": 102,
+    "trousers": 100,
+    "sweater": 112,
+    "sweatshirt": 108,
+    "sweatpants": 78
+  },
+  "gender_counts": {
+    "women": 385,
+    "men": 215
+  },
+  "source_counts": {
+    "koton": 232,
+    "lcw": 136,
+    "defacto": 151,
+    "mango": 22,
+    "loft": 59
+  },
+  "task_sha256": "97305956c88fda731534a73afdda480e062e2a9c4e12a186d0d37e47f1b5fd85",
+  "selection_sha256": "6970f57ee1886c4adb660b73fa9599516f6e1f40418dbd11f9640bcf14e6c6bf",
+  "notes": [
+    "Standalone pending batch; current 9000-task annotations and frozen training splits unchanged.",
+    "Source hints and retailer predictions are not visual labels. No new photo is reviewed yet.",
+    "One selected photo per new product; gallery alternatives are not additional labeled examples.",
+    "Presentation remains unknown unless visually verified. Never infer flat lay from gallery order.",
+    "A 30-product visual preparation sample across five sources promoted eight clearer product-only views overall. No full visual review or presentation balance claim."
+  ],
+  "hash_newlines": "UTF-8 bytes with LF line endings"
+}
