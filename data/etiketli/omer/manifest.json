@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
   "owner": "omer",
-  "products": 3000,
-  "photos": 3000,
-  "selected_products": 3000,
-  "labeled_photos": 2991,
+  "products": 3600,
+  "photos": 3600,
+  "selected_products": 3600,
+  "labeled_photos": 3591,
   "excluded_photos": 9,
   "pending_photos": 0,
-  "status": "needs_review",
+  "status": "new_round_pending_independent_review",
   "class_counts": {
-    "tshirt": 566,
-    "shirt": 566,
-    "trousers": 566,
-    "sweatpants": 300,
-    "sweater": 487,
-    "sweatshirt": 515
+    "tshirt": 668,
+    "shirt": 667,
+    "trousers": 666,
+    "sweatpants": 378,
+    "sweater": 598,
+    "sweatshirt": 623
   },
   "gender_counts": {
-    "women": 1500,
-    "men": 1500
+    "women": 1868,
+    "men": 1732
   },
   "labeled_class_counts": {
-    "tshirt": 550,
-    "shirt": 557,
-    "sweater": 502,
+    "tshirt": 652,
+    "shirt": 658,
+    "sweater": 613,
     "unknown": 8,
-    "trousers": 567,
-    "sweatpants": 297,
-    "sweatshirt": 510
+    "trousers": 667,
+    "sweatpants": 375,
+    "sweatshirt": 618
   },
   "models": [
     "codex-direct-visual",
@@ -36,17 +36,17 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
-  "current_labels_sha256": "32d456980755b252402401fc18817ca37bac1098d6ed3ac66b5e31090d926184",
-  "task_sha256": "52b68817c6a3b7e5a270adac751b50d504e71792050ac7b470a58ee445092831",
-  "new_rows_start": 2400,
+  "current_labels_sha256": "97df8639165a02a12ea4365cd2a272af6cf1ab3b4ddf58a5d0e1361da25ea40d",
+  "task_sha256": "fc7ba720d82a1cf70165e9d29ee4f671d9d7648c03aaca5901fea579f1b9b82e",
+  "new_rows_start": 3000,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
-    "Shared root is authoritative; cumulative3000 selections.",
-    "Round20261209 first pass:597 labeled,3 excluded,0pending labeling; all600 await Bora cross-review including exclusion decisions.",
-    "Prior reviews preserved. Regions not exhaustively localized; missing regions remain queued."
+    "Existing 3000 selections and previous labels/review evidence preserved.",
+    "Round20261212 new600 directly visually annotated by Codex AI; independent peer review pending.",
+    "Rows3000:3600 identify this round; source quotas do not constrain visual labels."
   ],
-  "current_round": "20261209",
+  "current_round": "20261212",
   "round_history": [
     {
       "current_round": "20261207",
@@ -70,6 +70,16 @@
         "Source contexts and immutable ai_labels_20261208.csv snapshot are preserved. No boxes or polygons were drawn; missing regions remain queued.",
         "Round 20261208 Omer 599 peer-reviewed by Bora (bora_ai_review_tur20261208); unexcluded item awaits second peer review."
       ]
+    },
+    {
+      "current_round": "20261209",
+      "new_rows_start": 2400,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; cumulative3000 selections.",
+        "Round20261209 first pass:597 labeled,3 excluded,0pending labeling; all600 await Bora cross-review including exclusion decisions.",
+        "Prior reviews preserved. Regions not exhaustively localized; missing regions remain queued."
+      ]
     }
   ],
   "current_round_class_counts": {
@@ -86,5 +96,6 @@
     "reviewer": "omer_ai_review_reinstated_20261209",
     "human_verified": false
   },
-  "ai_labels_20261209_sha256": "64b560a3cfb3fffe44b78cbe3927ee23e845079f21431a667fb9c1b4888011c2"
+  "ai_labels_20261209_sha256": "64b560a3cfb3fffe44b78cbe3927ee23e845079f21431a667fb9c1b4888011c2",
+  "ai_labels_20261212_sha256": "fb688903ed43691666e81ffc3c27b000cf023ce5b128297a3b6b850b28bbfd39"
 }

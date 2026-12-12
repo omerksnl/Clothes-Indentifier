@@ -1,5 +1,5 @@
-photo_id,product_id,source,selection_type,status,reason
-lcw_w6dd46z8_60ad32b6b7,lcw_w6dd46z8,lcw,tshirt,excluded,multiple folded garments with no unique target
-lcw_w6di72z8_1c65bf2677,lcw_w6di72z8,lcw,sweatpants,excluded,multiple folded garments with no unique target
-koton_4sak60471pw_dd39b2bf94,koton_4sak60471pw,koton,shirt,excluded,garment_held_not_worn
-koton_7wal90208it_5446e356c3,koton_7wal90208it,koton,sweater,excluded,pet_clothing
+photo_id,product_id,source,selection_type,status,reason,labeler
+lcw_w6dd46z8_60ad32b6b7,lcw_w6dd46z8,lcw,tshirt,excluded,multiple folded garments with no unique target,emir
+lcw_w6di72z8_1c65bf2677,lcw_w6di72z8,lcw,sweatpants,excluded,multiple folded garments with no unique target,emir
+koton_4sak60471pw_dd39b2bf94,koton_4sak60471pw,koton,shirt,excluded,garment_held_not_worn,emir
+koton_7wal90208it_5446e356c3,koton_7wal90208it,koton,sweater,excluded,pet_clothing,emir

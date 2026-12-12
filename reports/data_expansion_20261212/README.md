@@ -1,4 +1,23 @@
-# Targeted annotation round — 12 December 2026
+# Completed visual annotation — round 20261212
+
+All 1,800 selected photos have a recorded outcome: 1799 visually AI-annotated,
+1 excluded with reasons, zero pending annotation. The shared total is now
+10,800 selections: 10774 labeled and 26 excluded.
+Independent peer review of this new round is pending; no human verification is claimed. All three owner packages were processed by Codex AI workers in this task; owner names identify assignment, not human annotation. The 150 recorded contact sheets are listed in [visual_inspection_evidence.json](visual_inspection_evidence.json).
+
+See [annotation_summary.json](annotation_summary.json), [annotation_coverage.csv](annotation_coverage.csv),
+and [annotation_verification.json](annotation_verification.json). Existing shared rows,
+historical initial deliveries and old per-photo review evidence were preserved.
+The selected photos stayed unchanged. First AI delivery CSVs are under each
+`data/etiketli/OWNER/ai_labels_20261212.csv`; the new selection slice is `3000:3600`.
+Completed pending packages were removed after integration checks. Their original
+source snapshots remain available in Git commit `451b373fd`.
+
+## Historical preparation record
+
+The remaining text describes the state before annotation; its pending counts are historical.
+
+## Targeted selection — 12 December 2026
 
 Prepared 1,800 previously unused products from the existing 17,000-product raw pool, with 600 standalone pending tasks for each teammate. No new scraping, training, GPU inference, or paid API requests were needed.
 
@@ -50,9 +69,9 @@ No new selection overlaps an existing product, reserved gallery SHA256, or anoth
 
 ## Handoff
 
-- [Ömer](../../data/etiketlenecek/omer/): 600 new tasks.
-- [Bora](../../data/etiketlenecek/bora/): 600 new tasks.
-- [Emir](../../data/etiketlenecek/emir/): 600 new tasks.
+- [Ömer](../../data/etiketli/omer/): 600 new tasks.
+- [Bora](../../data/etiketli/bora/): 600 new tasks.
+- [Emir](../../data/etiketli/emir/): 600 new tasks.
 
 Use each pending folder’s `selection.csv` to identify scope. The new IDs have not been appended to the shared labeled tables or personal views. Do not assume a new `3000:3600` range exists there. Preserve previous annotations, initial AI deliveries, and valid AI cross-review fingerprints.
 

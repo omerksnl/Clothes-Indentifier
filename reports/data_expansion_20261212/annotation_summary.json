@@ -1,0 +1,53 @@
+{
+  "round": "20261212",
+  "selected": 1800,
+  "owners": {
+    "omer": {
+      "round": "20261212",
+      "selected": 600,
+      "labeled": 600,
+      "excluded": 0,
+      "pending_labeling": 0,
+      "label_rows": 10350,
+      "model": "codex-direct-visual",
+      "annotator": "ai",
+      "peer_review": "pending_independent_review",
+      "paid_api_calls": 0,
+      "training_runs": 0
+    },
+    "bora": {
+      "round": "20261212",
+      "selected": 600,
+      "labeled": 599,
+      "excluded": 1,
+      "pending_labeling": 0,
+      "label_rows": 10319,
+      "model": "codex-direct-visual",
+      "annotator": "ai",
+      "peer_review": "pending_independent_review",
+      "paid_api_calls": 0,
+      "training_runs": 0
+    },
+    "emir": {
+      "round": "20261212",
+      "selected": 600,
+      "labeled": 600,
+      "excluded": 0,
+      "pending_labeling": 0,
+      "label_rows": 10410,
+      "model": "codex-direct-visual",
+      "annotator": "ai",
+      "peer_review": "pending_independent_review",
+      "paid_api_calls": 0,
+      "training_runs": 0
+    }
+  },
+  "labeled": 1799,
+  "excluded": 1,
+  "total_labeled": 10774,
+  "total_excluded": 26,
+  "pending_labeling": 0,
+  "independent_peer_review": "pending",
+  "paid_api_calls": 0,
+  "training_runs": 0
+}

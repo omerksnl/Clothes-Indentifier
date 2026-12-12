@@ -1,8 +1,13 @@
-# Ömer — güncel durum
+# omer — güncel kişisel görünüm
 
-3.000 seçim:2.991 etiketli,9 dışlanmış,0 etiketleme bekleyen.
-20261209 yeni600:597 AI etiket,3 dışlama; Bora'nın incelemesi bekleniyor.
-Yeni aralık2400:3000. İlk çıktı `ai_labels_20261209.csv` değişmez snapshot olarak korunur.
-Emir'in önceki600'ü ve geri alınan tekfotoğraf incelendi; eski onaylar korunur.
-Çizilmeyen/belirsiz bölgeler review_queue.csv içinde; insan doğrulaması iddia edilmez.
-Ortak kök güncel kaynaktır; raporlar data/inceleme/omer/ altında.
+3600 seçim: 3591 etiketli, 9 dışlanmış; etiketleme bekleyen yok.
+Güncel ortak kaynak ../ kökündeki CSV'lerdir. Bu klasör onlarla eşitlenmiştir.
+
+20261212 turu selection.csv içinde 3000:3600 aralığıdır. İlk AI teslimi
+ai_labels_20261212.csv dosyasında korunur; tur özeti round_20261212_summary.json.
+Yeni 600'ün görsel AI ilk geçişi tamamlandı; bağımsız çapraz inceleme bekliyor.
+İnsan doğrulaması iddia edilmez. Önceki AI teslimlerini ve geçerli inceleme
+kanıtlarını koruyun; hepsini yeniden inceleme bekliyor olarak işaretlemeyin.
+
+Kapsam ve dışlama nedenleri ../../../reports/data_expansion_20261212/ altındadır.
+Seçilmiş tek fotoğraf etiketlenir; alternatif galeriler ayrı örnek sayılmaz.

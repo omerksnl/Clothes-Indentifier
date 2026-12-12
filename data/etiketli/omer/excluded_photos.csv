@@ -1,10 +1,10 @@
-photo_id,product_id,source,selection_type,status,reason
-lcw_w6fk59z8_073b68360b,lcw_w6fk59z8,lcw,sweatpants,excluded,multiple_folded_garments_no_unique_target
-lcw_w6bi89z8_008eb8c593,lcw_w6bi89z8,lcw,sweatshirt,excluded,folded_stack_target_unconfirmed
-lcw_w6cg34z8_09d49129cf,lcw_w6cg34z8,lcw,sweatpants,excluded,multiple_garments_no_unique_target
-lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,tshirt,excluded,Multiple garments; no unique target.
-lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,sweater,excluded,No unique target garment in multi-garment stack.
-lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,sweatshirt,excluded,Multiple folded garments; target cannot be distinguished.
-koton_7wal10491ik_b58ce895c7,koton_7wal10491ik,koton,sweatshirt,excluded,All three gallery views show a dog sweatshirt. The zip shape and high curved underbody opening are for a pet garment outside the human-apparel categories.
-koton_4wak10001ek_0be5680184,koton_4wak10001ek,koton,sweatshirt,excluded,The gallery identifies a bright blue mock-neck sweatshirt. The selected outdoor image covers its body with a coat and exposes too little of the target for annotation.
-loft_lf2044117_ae95a4960d,loft_lf2044117,loft,sweater,excluded,"The only available gallery frame is a full-frame textile macro. It shows no identifiable garment outline, neckline, or sleeve."
+photo_id,product_id,source,selection_type,status,reason,labeler
+lcw_w6fk59z8_073b68360b,lcw_w6fk59z8,lcw,sweatpants,excluded,multiple_folded_garments_no_unique_target,omer
+lcw_w6bi89z8_008eb8c593,lcw_w6bi89z8,lcw,sweatshirt,excluded,folded_stack_target_unconfirmed,omer
+lcw_w6cg34z8_09d49129cf,lcw_w6cg34z8,lcw,sweatpants,excluded,multiple_garments_no_unique_target,omer
+lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,tshirt,excluded,Multiple garments; no unique target.,omer
+lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,sweater,excluded,No unique target garment in multi-garment stack.,omer
+lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,sweatshirt,excluded,Multiple folded garments; target cannot be distinguished.,omer
+koton_7wal10491ik_b58ce895c7,koton_7wal10491ik,koton,sweatshirt,excluded,All three gallery views show a dog sweatshirt. The zip shape and high curved underbody opening are for a pet garment outside the human-apparel categories.,omer
+koton_4wak10001ek_0be5680184,koton_4wak10001ek,koton,sweatshirt,excluded,The gallery identifies a bright blue mock-neck sweatshirt. The selected outdoor image covers its body with a coat and exposes too little of the target for annotation.,omer
+loft_lf2044117_ae95a4960d,loft_lf2044117,loft,sweater,excluded,"The only available gallery frame is a full-frame textile macro. It shows no identifiable garment outline, neckline, or sleeve.",omer

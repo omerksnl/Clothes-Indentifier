@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
   "owner": "bora",
-  "products": 3000,
-  "photos": 3000,
-  "selected_products": 3000,
-  "labeled_photos": 2988,
-  "excluded_photos": 12,
+  "products": 3600,
+  "photos": 3600,
+  "selected_products": 3600,
+  "labeled_photos": 3587,
+  "excluded_photos": 13,
   "pending_photos": 0,
-  "status": "etiketli",
+  "status": "new_round_pending_independent_review",
   "class_counts": {
-    "tshirt": 566,
-    "shirt": 566,
-    "trousers": 566,
-    "sweatpants": 300,
-    "sweater": 487,
-    "sweatshirt": 515
+    "tshirt": 668,
+    "shirt": 666,
+    "trousers": 666,
+    "sweatpants": 378,
+    "sweater": 599,
+    "sweatshirt": 623
   },
   "gender_counts": {
-    "women": 1500,
-    "men": 1500
+    "women": 1885,
+    "men": 1715
   },
   "labeled_class_counts": {
-    "tshirt": 558,
-    "shirt": 564,
-    "trousers": 566,
-    "sweatpants": 300,
-    "sweater": 493,
-    "sweatshirt": 514,
+    "tshirt": 658,
+    "shirt": 665,
+    "trousers": 662,
+    "sweatpants": 379,
+    "sweater": 600,
+    "sweatshirt": 619,
     "unknown": 4
   },
   "models": [
@@ -36,19 +36,18 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "4b670f6abe81299339c00f7d18b4c84679137d3e3a45adcc4b644712d28f61ea",
-  "current_labels_sha256": "d27c2ec56c9ca9125bfe97d32cd94aa2b62e0e3ec88ba55b7de06a15a8d300a0",
-  "task_sha256": "0933f5cbf0cdc34da334d80faa4d08d5e79b0d9b7f111f0b401a5046dd3956b9",
-  "new_rows_start": 2400,
+  "current_labels_sha256": "f4a62f64da5fb73bc6514f0cfadc7b4787893afdb6426c9baa6a04b19db789fc",
+  "task_sha256": "cfce8b6d5d549b742e4c403f2aed9dbb78c5fe29007b98cd8349480464d09b9b",
+  "new_rows_start": 3000,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/bora/selection.csv",
   "notes": [
-    "Shared root is authoritative; cumulative 3000 selections.",
-    "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
-    "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
-    "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
+    "Existing 3000 selections and previous labels/review evidence preserved.",
+    "Round20261212 new600 directly visually annotated by Codex AI; independent peer review pending.",
+    "Rows3000:3600 identify this round; source quotas do not constrain visual labels."
   ],
   "new600_ai_labels_sha256": "01bb4c0f4b65c4171219ec0e2906b24e12116abcbf9b4e2d365e426ab530f693",
-  "current_round": "20261209",
+  "current_round": "20261212",
   "ai_labels_20261207_sha256": "8aec944fb0f135603aed46737d3fdca9c82495515fc325ff387c42a052c1c238",
   "round_history": [
     {
@@ -73,6 +72,17 @@
         "Source contexts and the immutable ai_labels_20261208.csv first-pass snapshot are preserved. No boxes or polygons were drawn; missing regions remain queued.",
         "Round 20261208 Bora visual first pass completed; awaits Emir peer review."
       ]
+    },
+    {
+      "current_round": "20261209",
+      "new_rows_start": 2400,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; cumulative 3000 selections.",
+        "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
+        "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
+        "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
+      ]
     }
   ],
   "current_round_class_counts": {
@@ -84,5 +94,6 @@
     "sweatshirt": 100
   },
   "ai_labels_20261208_sha256": "a45fdda84a87d63a6876cc8d0d9cbb574bef526fd9a8229e0ab305e88677676e",
-  "ai_labels_20261209_sha256": "e046bb6a69d8ddce6e7ac3043c9fcb659e728b29bb2f53f1b7c299a52737c8c5"
+  "ai_labels_20261209_sha256": "e046bb6a69d8ddce6e7ac3043c9fcb659e728b29bb2f53f1b7c299a52737c8c5",
+  "ai_labels_20261212_sha256": "efcf8d548894762450516d5782021dc9e5916e0b69eb23fecc722dfb5681a213"
 }

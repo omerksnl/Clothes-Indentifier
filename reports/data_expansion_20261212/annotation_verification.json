@@ -1,0 +1,13 @@
+{
+  "new_accounted": 1800,
+  "total_selected": 10800,
+  "labeled": 10774,
+  "excluded": 26,
+  "original_shared_rows_unchanged": true,
+  "old_initial_deliveries_unchanged": true,
+  "review_evidence_bytes_unchanged": true,
+  "personal_csv_views_consistent": true,
+  "existing_task_records_preserved": true,
+  "geometry_vocabulary_and_color_samples_checked": true,
+  "new_independent_review": "pending"
+}

@@ -1,51 +1,50 @@
 {
   "schema_version": 2,
   "owner": "emir",
-  "products": 3000,
-  "photos": 3000,
-  "selected_products": 3000,
-  "labeled_photos": 2996,
+  "products": 3600,
+  "photos": 3600,
+  "selected_products": 3600,
+  "labeled_photos": 3596,
   "excluded_photos": 4,
   "pending_photos": 0,
-  "status": "etiketli",
+  "status": "new_round_pending_independent_review",
   "class_counts": {
-    "tshirt": 566,
-    "shirt": 566,
-    "trousers": 567,
-    "sweatpants": 300,
-    "sweater": 486,
-    "sweatshirt": 515
+    "tshirt": 667,
+    "shirt": 667,
+    "trousers": 667,
+    "sweatpants": 379,
+    "sweater": 597,
+    "sweatshirt": 623
   },
   "gender_counts": {
-    "women": 1508,
-    "men": 1492
+    "women": 1912,
+    "men": 1688
   },
   "labeled_class_counts": {
-    "tshirt": 561,
-    "shirt": 565,
-    "trousers": 567,
-    "sweatpants": 299,
-    "sweater": 488,
-    "sweatshirt": 516
+    "tshirt": 661,
+    "shirt": 666,
+    "trousers": 667,
+    "sweatpants": 378,
+    "sweater": 600,
+    "sweatshirt": 624
   },
   "models": [
     "gemini-4-neon-direct-visual"
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "34f34aa07013a184d0048000e2322816e06d741aca90ea107e8efd5d83d5bd63",
-  "current_labels_sha256": "cdb782a9cbd4604dc7c4ea1ce55f2dc04f17e705b131c43ef2fa18b699ceef67",
-  "task_sha256": "f9248e5d7dc3093b7a8f502d6fad59bc26257a70e9305caf23b0819376b03347",
-  "new_rows_start": 2400,
+  "current_labels_sha256": "ced6088d2d2f1760da6c6fe21931f4cf00022022cff188a595fc7873919ea7af",
+  "task_sha256": "d6b6b4789b05700f18b031c3f90aa2d185c5a51709e02f12d11aea263d9072c6",
+  "new_rows_start": 3000,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/emir/selection.csv",
   "notes": [
-    "Shared root is authoritative; cumulative 3000 selections.",
-    "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
-    "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
-    "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
+    "Existing 3000 selections and previous labels/review evidence preserved.",
+    "Round20261212 new600 directly visually annotated by Codex AI; independent peer review pending.",
+    "Rows3000:3600 identify this round; source quotas do not constrain visual labels."
   ],
   "new600_ai_labels_sha256": "3775e9788d01c7bb09677b74c753b1f0455abfdf72bfe9fcfdee613205c42e7d",
-  "current_round": "20261209",
+  "current_round": "20261212",
   "ai_labels_20261207_sha256": "2e203f0fe08dea4edecff35782c844ab68641f68d41c6ec00ca927e5a0a4fe0b",
   "review_20261208": {
     "reviewer": "omer_codex_ai_review_20261208",
@@ -75,6 +74,17 @@
         "Current source quotas follow remaining inventory; no new sweatpants. New600 are300women/300men.",
         "Retailer predictions are unreviewed seeds, not visual annotations."
       ]
+    },
+    {
+      "current_round": "20261209",
+      "new_rows_start": 2400,
+      "new_rows_count": 600,
+      "notes": [
+        "Shared root is authoritative; cumulative 3000 selections.",
+        "Previous 2400 selections, labels and review evidence are preserved. Rows2400:3000 are round20261209 and pending.",
+        "New600: six source types x100; each type has50women/50men. Gallery alternatives retained.",
+        "Retailer seeds are not visual annotations; existing outstanding reviews are not marked complete."
+      ]
     }
   ],
   "current_round_class_counts": {
@@ -98,5 +108,6 @@
     "photos": 598,
     "excluded": 2,
     "human_verified": false
-  }
+  },
+  "ai_labels_20261212_sha256": "80c28b0f4c274fc4243329cd2230616ee5e081a5eb8a9bc7ebf30d1ad246c432"
 }

@@ -5,7 +5,7 @@ A computer vision course project for recognizing clothing types and visual attri
 **Course:** CS423 Computer Vision, Fall 2026<br>
 **Track:** A — Application<br>
 **Repository:** https://github.com/omerksnl/Clothes-Indentifier<br>
-**Status:** 9,000 existing selections: 8,975 labeled and 25 excluded. A separate targeted round reserves 1,800 additional products (600 per teammate), pending annotation. Total reserved: 10,800; the raw pool remains 17,000 products.
+**Status:** 10,800 selections: 10,774 labeled, 26 excluded, no pending annotation. The 1,800-photo round 20261212 has completed visual AI first-pass annotation; independent peer review is pending. The raw pool remains 17,000 products.
 
 ## What we are building
 
@@ -49,16 +49,16 @@ See [the data specification](docs/data_spec.md) and [the workbook](docs/dataset_
 
 The shared working set lives directly in `data/etiketli/`: `labels.csv`, `selection.csv`,
 `dataset_index.csv`, `excluded_photos.csv`, `review_queue.csv`, `scrape_corrections.csv`
-and `manifest.json`. It contains 9,000 selected products and preserves the initial
+and `manifest.json`. It contains 10,800 selected products and preserves the initial
 labeler, AI model and explicitly recorded reviewers. Edit this shared set.
 
-The `omer/`, `bora/` and `emir/` subfolders hold the existing 3,000-product cumulative views.
+The `omer/`, `bora/` and `emir/` subfolders hold 3,600-product cumulative views.
 The shared root is authoritative; synchronize the relevant personal view after
 corrections. First-delivery AI snapshots remain unchanged. The old Zara training tables remain separate.
 
 See [the team correction prompt](docs/annotation_review_prompt.md),
 [the final review](data/inceleme/omer/ozet.md) and [data layout](data/README.md).
-Round 20261212 reserves a separate targeted 600 per person under `data/etiketlenecek/`. Training-only coverage guides selection; equal type quotas do not apply. These tasks are not yet appended to the existing views or counted as labeled. See `data/README.md` and `reports/data_expansion_20261212/`.
+Round 20261212 added 600 per person, now integrated into the shared and personal views. Rows `3000:3600` identify each new batch. Visual AI annotation is complete; independent peer review is pending. Initial deliveries are preserved as `ai_labels_20261212.csv`. See `data/README.md` and `reports/data_expansion_20261212/`.
 Future selections exclude the whole shared selection.
 Reviewing an existing set does not increase its product count.
 

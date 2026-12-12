@@ -3,18 +3,17 @@
 Güncel görsel referans: [Etiketleme rehberi](etiketleme_rehberi.png).
 Son kurallar bu PNG üzerinden uygulanır; draw.io kaynakları yalnızca yerelde tutulur.
 
-Güncel ortak çalışma `data/etiketli/` kökündedir: 9.000 seçim,
-8.975 etiketli fotoğraf ve 25 dışlama. Kişi başına 3.000 mevcut seçim vardır.
-20261212 turunun yeni 600'er görevi `data/etiketlenecek/KISI/` altında ayrıdır;
-eski kişisel seçim CSV'lerinde yeni bir aralık olarak henüz bulunmaz. Bu turda
-tür başına 100 şartı yoktur. Kapsamı yeni klasörün `selection.csv` dosyasından alın.
+Güncel ortak çalışma `data/etiketli/` kökündedir: 10.800 seçim,
+10774 etiketli fotoğraf ve 26 dışlama. Kişi başına 3.600 seçim vardır.
+20261212 turunun 600'er yeni görevi kişisel `selection.csv` içinde **3000:3600**
+aralığına ve ortak verilere işlenmiştir. Kaynak tür kotası görsel etiketlere zorlanmaz.
 
-`labels.csv`, köken için `source,product_id,labeler,annotator,model,reviewer`
-alanlarını korur. Ortak kök günceldir; yeni etiketleme teslimi doğrulanıp eklendiğinde
-kişisel görünüm de eşitlenir. İlk AI çıktısı `ai_labels_20261212.csv` olarak ayrı
-saklanır. Önceki etiketler ve fotoğraf bazlı AI çapraz inceleme kanıtları korunur;
-hepsini yeniden inceleme bekliyor olarak işaretlemeyin. Yeni kaynak görevleri henüz
-etiketli/incelenmiş sayılmaz. Etiketli olmak insan doğrulaması değildir.
+`labels.csv`, `source,product_id,labeler,annotator,model,reviewer` kökenini korur.
+Bu turun ilk AI teslimi kişisel `ai_labels_20261212.csv` dosyasıdır. Önceki etiketler
+ve fotoğraf bazlı AI çapraz inceleme kanıtları korunur. **Yeni turun bağımsız incelemesi
+bekliyor**; görsel ilk geçişin bitmesi inceleme onayı değildir. İnsan doğrulaması
+iddia edilmez. Tamamlanan bekleyen paketler kaldırılmıştır; yeni kapsamı kişisel
+CSV'lerden ve `reports/data_expansion_20261212/annotation_coverage.csv` dosyasından alın.
 
 ## Tabloların görevleri
 
