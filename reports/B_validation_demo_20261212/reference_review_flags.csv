@@ -1,0 +1,2 @@
+photo_id,feature,priority,stored_rgb,point_percent,issue,scope,evidence
+lcw_w6ec77z8_2c6c77dd0a,color,1,"[220,189,171]","[52,55]","reference point on exposed forearm, not burgundy sweatshirt","same in frozen and current labels; flagged for later review, no edits",reference_point_issue.jpg

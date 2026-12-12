@@ -165,7 +165,7 @@ def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str
     return summary, result['overlay_image'], result['input_image'], rows, colors_html, ''
 
 
-def build_demo(manager: ModelManager, ui_preview: bool = False):
+def build_demo(manager: ModelManager, ui_preview: bool = False, examples: list[str] | None = None):
     import gradio as gr
 
     has_full = bool(manager.full_run_dir)
@@ -204,6 +204,9 @@ def build_demo(manager: ModelManager, ui_preview: bool = False):
                 )
                 analyze_btn = gr.Button('Analiz et', variant='primary')
                 error_box = gr.HTML('')
+                if examples:
+                    gr.Examples(examples=[[path] for path in examples], inputs=image_input,
+                                label='Örnek fotoğraflar', examples_per_page=6)
 
             with gr.Column(scale=7, min_width=240):
                 summary_md = gr.Markdown('')
@@ -246,6 +249,7 @@ def parse_args(argv=None):
                         choices=['auto', 'cpu', 'cuda'])
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--port', type=int, default=7860)
+    parser.add_argument('--examples', nargs='*', default=[], help='İsteğe bağlı yerel örnek fotoğraflar')
     parser.add_argument('--ui-preview', action='store_true',
                         help='Yalnız yerel arayüz önizlemesi için örnek çıktı modu (gerçek model tahmini değildir)')
     return parser.parse_args(argv)
@@ -259,7 +263,7 @@ def main(argv=None):
         source_run_dir=args.source_model_dir,
         device=args.device,
     )
-    demo = build_demo(manager, ui_preview=args.ui_preview)
+    demo = build_demo(manager, ui_preview=args.ui_preview, examples=args.examples)
     demo.launch(server_name=args.host, server_port=args.port, share=False, css=APP_CSS)
 
 

@@ -1,0 +1,41 @@
+{
+  "checkpoint_sha256": "a60fff414b0c00ecb5c9b060430df2caccc56a05b6194fe650891913db235fc0",
+  "best_epoch": 15,
+  "device": "cpu",
+  "ui_preview": false,
+  "input_change_clears_previous_results": true,
+  "ready_examples": true,
+  "cases": [
+    {
+      "photo_id": "mango_87099217_6d80a9285d",
+      "reference_type": "tshirt",
+      "predicted_type": "tshirt",
+      "raw_type_score": 0.999,
+      "elapsed_seconds": 13.743,
+      "routing": "cropped",
+      "screenshot": "demo_real_B_success.jpg"
+    },
+    {
+      "photo_id": "mango_37051437_489ee82c66",
+      "reference_type": "tshirt",
+      "predicted_type": "trousers",
+      "raw_type_score": 0.941,
+      "elapsed_seconds": 4.643,
+      "routing": "cropped",
+      "note": "The image contains both garments; the reference product is the upper garment, while the image-only router selects trousers.",
+      "screenshot": "demo_real_B_target_error.jpg"
+    }
+  ],
+  "gallery": {
+    "cards": 34,
+    "type_filter": "trousers",
+    "feature_filter": "leg_shape",
+    "filtered_cards": 4,
+    "reference_prediction_table_verified": true,
+    "screenshot": "gallery_verified.jpg"
+  },
+  "limitation": "Two local live examples are a functional check, not a representative accuracy or latency benchmark. Live detection is recomputed; the300-photo replay uses frozen boxes.",
+  "training": false,
+  "test_evaluated": false,
+  "paid_api_calls": 0
+}

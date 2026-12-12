@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": "a60fff414b0c00ecb5c9b060430df2caccc56a05b6194fe650891913db235fc0",
+  "best_epoch": 15,
+  "input_manifest_sha256": "df584ed3de747ab2f1cdc9fe090da8899ae6e735f68d02152b7d50e68c6004a9",
+  "parent_boxes_sha256": "e423c64e2cf0566618d4688bb575791c4ef54ee51fd80cce094ea14c8146921a",
+  "validation_photos": 300,
+  "reference_and_crop_pixels_match": true,
+  "threshold": 0.5,
+  "device": "cpu",
+  "precision": "float32",
+  "torch": "2.15.0+cpu",
+  "elapsed_seconds": 58.20344730000943,
+  "original_checkpoint_f1": 0.681852209526513,
+  "replay_f1": 0.681852209526513,
+  "f1_difference": 0.0,
+  "test_evaluated": false,
+  "training_run": false,
+  "paid_api_calls": 0,
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "Pillow": "12.3.0",
+    "transformers": "4.57.3",
+    "gradio": "6.17.3"
+  },
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]"
+}

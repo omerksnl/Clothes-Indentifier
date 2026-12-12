@@ -40,6 +40,12 @@ python -m app.demo --model-dir /yol/experiments_8k_v1/finetune_trainall_seed423_
 
 Ortam değişkenleriyle de çalıştırılabilir (`CLOTHES_MODEL_DIR`, `CLOTHES_PIPELINE_V2_DIR`, `CLOTHES_SOURCE_MODEL_DIR`, `CLOTHES_DEVICE=auto|cpu|cuda`). Uygulama varsayılan olarak yalnız yerelde `http://127.0.0.1:7860` adresinde açılır (`share=False`).
 
+Hazır gerçek fotoğraf düğmeleri için komuta `--examples foto1.jpg foto2.jpg`
+eklenebilir. Bir örneği seçip **Analiz et** düğmesine basın; sonuç gerçek modelden
+üretilir. Yeni fotoğraf seçildiğinde önceki sonuçlar temizlenir. Gerçek B çıktıları,
+300 fotoğraflık doğrulama tekrarı ve hata galerisi:
+[B validation/demo incelemesi](../reports/B_validation_demo_20261212/README.md).
+
 - **GPU ve CPU davranışı:** Hem tam görüntü modu hem Kırpma Pipeline (V2 yönlendirme + Grounding DINO + B modeli) GPU (`cuda`) ve CPU (`cpu`) üzerinde çalışır; `DEVICE=auto` GPU varsa CUDA seçer. CPU'da tam görüntü çıkarımı hızlıdır, ancak Grounding DINO dedektör sorguları nedeniyle kırpma modu GPU'ya kıyasla belirgin biçimde yavaş çalışır.
 
 ## 4. Gereken Checkpoint ve Metadata Yerleşimi

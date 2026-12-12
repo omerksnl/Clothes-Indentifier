@@ -1,0 +1,366 @@
+[
+  {
+    "photo_id": "mango_87099217_6d80a9285d",
+    "kind": "tshirt",
+    "wrong_features": [],
+    "rgb_mae": 3.312220002214114,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w4j402z8_5f4f53604c",
+    "kind": "tshirt",
+    "wrong_features": [],
+    "rgb_mae": 4.868402846157551,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w5kt89z8_143331a93a",
+    "kind": "shirt",
+    "wrong_features": [],
+    "rgb_mae": 3.7251230080922526,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_77022538_a67a7233b4",
+    "kind": "shirt",
+    "wrong_features": [],
+    "rgb_mae": 6.833522796630857,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_27035932_24b0d4acd6",
+    "kind": "trousers",
+    "wrong_features": [],
+    "rgb_mae": 4.998806536197674,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6hv18z8_0e8021fdaa",
+    "kind": "trousers",
+    "wrong_features": [],
+    "rgb_mae": 5.197981556256612,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s79546z8_06a8b1804d",
+    "kind": "sweatpants",
+    "wrong_features": [],
+    "rgb_mae": 5.948560301835339,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_w6c773z8_1e227ed44a",
+    "kind": "sweatpants",
+    "wrong_features": [],
+    "rgb_mae": 6.47692016760508,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w7i734z8_38cf2a135a",
+    "kind": "sweater",
+    "wrong_features": [],
+    "rgb_mae": 1.5090361461043356,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_37072899_0475657fea",
+    "kind": "sweater",
+    "wrong_features": [],
+    "rgb_mae": 5.182905524969102,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w65315z8_83f791824d",
+    "kind": "sweatshirt",
+    "wrong_features": [],
+    "rgb_mae": 2.975339591503145,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w5nb85z8_374d40af39",
+    "kind": "sweatshirt",
+    "wrong_features": [],
+    "rgb_mae": 3.594878422717253,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_37051437_489ee82c66",
+    "kind": "tshirt",
+    "wrong_features": [
+      "collar_shape",
+      "fabric_appearance",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 36.583457609017685,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w5ga79z8_3bc66fbea3",
+    "kind": "shirt",
+    "wrong_features": [
+      "collar_shape",
+      "fabric_appearance",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 163.0815989971161,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w5do35z8_2fdf7481c4",
+    "kind": "trousers",
+    "wrong_features": [
+      "collar_shape",
+      "fabric_appearance",
+      "garment_type",
+      "neckline_shape",
+      "pleats",
+      "sleeve_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 20.618485291798905,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_w6o770z8_3a82c1cb95",
+    "kind": "sweater",
+    "wrong_features": [
+      "fabric_appearance",
+      "garment_type",
+      "pattern",
+      "pleats",
+      "waist_closure"
+    ],
+    "rgb_mae": 158.28652693827948,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6y366z8_17e08a008a",
+    "kind": "sweatshirt",
+    "wrong_features": [
+      "collar_shape",
+      "decoration",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 112.06423698117335,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_37081454_17c5a06cd7",
+    "kind": "trousers",
+    "wrong_features": [
+      "collar_shape",
+      "decoration",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 34.26152344544729,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_w6ea97z8_54b396e176",
+    "kind": "sweatpants",
+    "wrong_features": [
+      "collar_shape",
+      "decoration",
+      "garment_type",
+      "hood",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "sleeve_length",
+      "trouser_length"
+    ],
+    "rgb_mae": 144.60624760140973,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6y754z8_3d6000a077",
+    "kind": "sweatshirt",
+    "wrong_features": [
+      "collar_shape",
+      "decoration",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 20.14087496201197,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s5ki05z8_3c405f5296",
+    "kind": "trousers",
+    "wrong_features": [
+      "fabric_appearance"
+    ],
+    "rgb_mae": 15.397202034791304,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s6ke55z8_04f971e451",
+    "kind": "tshirt",
+    "wrong_features": [
+      "fabric_appearance"
+    ],
+    "rgb_mae": 5.660598531365394,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_w5ly79z8_387a9a7acd",
+    "kind": "sweater",
+    "wrong_features": [
+      "fabric_appearance"
+    ],
+    "rgb_mae": 11.154957469345794,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_s6e257z8_0a9cdd6611",
+    "kind": "trousers",
+    "wrong_features": [
+      "leg_shape"
+    ],
+    "rgb_mae": 4.012421451508999,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s6rk55z8_0e384a7554",
+    "kind": "trousers",
+    "wrong_features": [
+      "leg_shape"
+    ],
+    "rgb_mae": 17.75158895055453,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s7av90z8_3415344111",
+    "kind": "sweatpants",
+    "wrong_features": [
+      "leg_shape"
+    ],
+    "rgb_mae": 7.839201013247172,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_s6ej48z8_3f71148cad",
+    "kind": "tshirt",
+    "wrong_features": [
+      "pattern"
+    ],
+    "rgb_mae": 69.17044752836227,
+    "crop_status": "fallback"
+  },
+  {
+    "photo_id": "lcw_s6lm96z8_19fbfdad34",
+    "kind": "trousers",
+    "wrong_features": [
+      "pattern"
+    ],
+    "rgb_mae": 8.985496540864307,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w50168z8_1fdfb18095",
+    "kind": "sweatshirt",
+    "wrong_features": [
+      "pattern"
+    ],
+    "rgb_mae": 38.136097798744835,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6jp71z8_077a72a87c",
+    "kind": "sweatpants",
+    "wrong_features": [
+      "collar_shape",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 188.806461426119,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6js76z8_04a0bc9f6b",
+    "kind": "sweatpants",
+    "wrong_features": [
+      "collar_shape",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pattern",
+      "sleeve_length",
+      "trouser_length"
+    ],
+    "rgb_mae": 178.90360242625076,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "lcw_w6ec77z8_2c6c77dd0a",
+    "kind": "sweatshirt",
+    "wrong_features": [
+      "neckline_shape"
+    ],
+    "rgb_mae": 177.10537058611712,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_37061356_401bc8808e",
+    "kind": "shirt",
+    "wrong_features": [
+      "neckline_shape"
+    ],
+    "rgb_mae": 176.72093449532989,
+    "crop_status": "cropped"
+  },
+  {
+    "photo_id": "mango_37025979_3b7bdf9d90",
+    "kind": "trousers",
+    "wrong_features": [
+      "collar_shape",
+      "garment_type",
+      "leg_shape",
+      "neckline_shape",
+      "pleats",
+      "sleeve_length",
+      "trouser_length",
+      "waist_closure"
+    ],
+    "rgb_mae": 68.82827236751714,
+    "crop_status": "fallback"
+  }
+]
