@@ -1,27 +1,32 @@
-photo_id,product_id,source,labeler,round,reason
-lcw_w6fk59z8_073b68360b,lcw_w6fk59z8,lcw,omer,prior_9000,multiple_folded_garments_no_unique_target
-lcw_w6bi89z8_008eb8c593,lcw_w6bi89z8,lcw,omer,prior_9000,folded_stack_target_unconfirmed
-lcw_w6cg34z8_09d49129cf,lcw_w6cg34z8,lcw,omer,prior_9000,multiple_garments_no_unique_target
-lcw_w6dd46z8_60ad32b6b7,lcw_w6dd46z8,lcw,emir,prior_9000,multiple folded garments with no unique target
-lcw_w6di72z8_1c65bf2677,lcw_w6di72z8,lcw,emir,prior_9000,multiple folded garments with no unique target
-lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,omer,prior_9000,Multiple garments; no unique target.
-lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,omer,prior_9000,No unique target garment in multi-garment stack.
-lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,omer,prior_9000,Multiple folded garments; target cannot be distinguished.
-koton_7wal10491ik_b58ce895c7,koton_7wal10491ik,koton,omer,prior_9000,All three gallery views show a dog sweatshirt. The zip shape and high curved underbody opening are for a pet garment outside the human-apparel categories.
-koton_4wak10001ek_0be5680184,koton_4wak10001ek,koton,omer,prior_9000,The gallery identifies a bright blue mock-neck sweatshirt. The selected outdoor image covers its body with a coat and exposes too little of the target for annotation.
-loft_lf2044117_ae95a4960d,loft_lf2044117,loft,omer,prior_9000,"The only available gallery frame is a full-frame textile macro. It shows no identifiable garment outline, neckline, or sleeve."
-koton_5sam10363hk_2fa9825b20,koton_5sam10363hk,koton,bora,prior_9000,multiple_garments_no_unique_target
-koton_5wak90360ht_aef23612a6,koton_5wak90360ht,koton,bora,prior_9000,Ski campaign photo with two models in ski jackets; target sweater is not visible and no color points exist.
-koton_7wal90210it_e220373f21,koton_7wal90210it,koton,bora,prior_9000,Pet garment (dog wearing a brown floral knit dog sweater).
-mango_37081466_1058135e28,mango_37081466,mango,bora,prior_9000,Unusable for trousers: close-up of upper body/black top with only the white waistband barely visible at the bottom edge
-koton_4sak60471pw_dd39b2bf94,koton_4sak60471pw,koton,emir,prior_9000,garment_held_not_worn
-koton_7wal90208it_5446e356c3,koton_7wal90208it,koton,emir,prior_9000,pet_clothing
-lcw_w6he39z8_133258b0a0,lcw_w6he39z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece siyah kumaş üzeri yazı makrosu)
-lcw_w6hj83z8_59f5d580bd,lcw_w6hj83z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece bordo ajurlu örgü kumaş makrosu)
-lcw_w6jg58z8_6fe8ded3e5,lcw_w6jg58z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece krem fitilli kumaş makrosu)
-lcw_w6lg87z8_22d4774c7b,lcw_w6lg87z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece bordo arma/kumaş makrosu)
-lcw_w6hb08z8_6f7badd38a,lcw_w6hb08z8,lcw,bora,prior_9000,detail_macro_only_no_garment_shape (sadece katlanmış siyah manşet detayı)
-lcw_w6jo62z8_4b63ac1af4,lcw_w6jo62z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece siyah triko örgü kumaş makrosu)
-lcw_w6hr43z8_03d1d8c3b3,lcw_w6hr43z8,lcw,bora,prior_9000,fabric_macro_only_no_garment_shape (sadece gri fermuar/kumaş makrosu)
-mango_47071470_6ab2afca1a,mango_47071470,mango,bora,prior_9000,target_garment_not_visible (hedef pantolon kadrajın en altında neredeyse görünmüyor; odak siyah ceket)
-mango_47061549_5470e2afea,mango_47061549,mango,bora,new_1800,"Selected target is shorts, outside six garment classes."
+photo_id,product_id,source,selection_type,status,reason,labeler
+lcw_w6fk59z8_073b68360b,lcw_w6fk59z8,lcw,sweatpants,excluded,multiple_folded_garments_no_unique_target,omer
+lcw_w6bi89z8_008eb8c593,lcw_w6bi89z8,lcw,sweatshirt,excluded,folded_stack_target_unconfirmed,omer
+lcw_w6cg34z8_09d49129cf,lcw_w6cg34z8,lcw,sweatpants,excluded,multiple_garments_no_unique_target,omer
+lcw_w6dd46z8_60ad32b6b7,lcw_w6dd46z8,lcw,tshirt,excluded,multiple folded garments with no unique target,emir
+lcw_w6di72z8_1c65bf2677,lcw_w6di72z8,lcw,sweatpants,excluded,multiple folded garments with no unique target,emir
+lcw_w62275z8_2e017ef717,lcw_w62275z8,lcw,tshirt,excluded,Multiple garments; no unique target.,omer
+lcw_w6i245z8_1586cb47c3,lcw_w6i245z8,lcw,sweater,excluded,No unique target garment in multi-garment stack.,omer
+lcw_w6di02z8_5414037d6d,lcw_w6di02z8,lcw,sweatshirt,excluded,Multiple folded garments; target cannot be distinguished.,omer
+koton_7wal10491ik_b58ce895c7,koton_7wal10491ik,koton,sweatshirt,excluded,All three gallery views show a dog sweatshirt. The zip shape and high curved underbody opening are for a pet garment outside the human-apparel categories.,omer
+koton_4wak10001ek_0be5680184,koton_4wak10001ek,koton,sweatshirt,excluded,The gallery identifies a bright blue mock-neck sweatshirt. The selected outdoor image covers its body with a coat and exposes too little of the target for annotation.,omer
+loft_lf2044117_ae95a4960d,loft_lf2044117,loft,sweater,excluded,"The only available gallery frame is a full-frame textile macro. It shows no identifiable garment outline, neckline, or sleeve.",omer
+koton_5sam10363hk_2fa9825b20,koton_5sam10363hk,koton,tshirt,excluded,multiple_garments_no_unique_target,bora
+koton_5wak90360ht_aef23612a6,koton_5wak90360ht,koton,sweater,excluded,Ski campaign photo with two models in ski jackets; target sweater is not visible and no color points exist.,bora
+koton_7wal90210it_e220373f21,koton_7wal90210it,koton,sweater,excluded,Pet garment (dog wearing a brown floral knit dog sweater).,bora
+mango_37081466_1058135e28,mango_37081466,mango,trousers,excluded,Unusable for trousers: close-up of upper body/black top with only the white waistband barely visible at the bottom edge,bora
+koton_4sak60471pw_dd39b2bf94,koton_4sak60471pw,koton,shirt,excluded,garment_held_not_worn,emir
+koton_7wal90208it_5446e356c3,koton_7wal90208it,koton,sweater,excluded,pet_clothing,emir
+lcw_w6he39z8_133258b0a0,lcw_w6he39z8,lcw,tshirt,excluded,fabric_macro_only_no_garment_shape (sadece siyah kumaş üzeri yazı makrosu),bora
+lcw_w6hj83z8_59f5d580bd,lcw_w6hj83z8,lcw,sweater,excluded,fabric_macro_only_no_garment_shape (sadece bordo ajurlu örgü kumaş makrosu),bora
+lcw_w6jg58z8_6fe8ded3e5,lcw_w6jg58z8,lcw,sweater,excluded,fabric_macro_only_no_garment_shape (sadece krem fitilli kumaş makrosu),bora
+lcw_w6lg87z8_22d4774c7b,lcw_w6lg87z8,lcw,sweater,excluded,fabric_macro_only_no_garment_shape (sadece bordo arma/kumaş makrosu),bora
+lcw_w6hb08z8_6f7badd38a,lcw_w6hb08z8,lcw,sweatshirt,excluded,detail_macro_only_no_garment_shape (sadece katlanmış siyah manşet detayı),bora
+lcw_w6jo62z8_4b63ac1af4,lcw_w6jo62z8,lcw,sweater,excluded,fabric_macro_only_no_garment_shape (sadece siyah triko örgü kumaş makrosu),bora
+lcw_w6hr43z8_03d1d8c3b3,lcw_w6hr43z8,lcw,sweatshirt,excluded,fabric_macro_only_no_garment_shape (sadece gri fermuar/kumaş makrosu),bora
+mango_47071470_6ab2afca1a,mango_47071470,mango,trousers,excluded,target_garment_not_visible (hedef pantolon kadrajın en altında neredeyse görünmüyor; odak siyah ceket),bora
+mango_47061549_5470e2afea,mango_47061549,mango,trousers,excluded,"Selected target is shorts, outside six garment classes.",bora
+koton_5wal40051ik_91c86645b5,koton_5wal40051ik,koton,sweatpants,excluded,multiple_garments_no_unique_target: two separate joggers in different colors shown together without one selected target; single-instance color and garment labels are ambiguous.,omer
+koton_7wak60007ek_e4497056c0,koton_7wak60007ek,koton,tshirt,excluded,Clearly a fitted one-piece velvet mini dress extending over hips with skirt hem; outside six garment classes.,omer
+defacto_h5040ax_412af8ef43,defacto_h5040ax,defacto,sweatshirt,excluded,Enlarged image shows outer zip jacket with snap stand collar and jacket pockets; intended dark target outside six classes.,emir
+koton_5wal10345ik_394e6394bc,koton_5wal10345ik,koton,sweatshirt,excluded,multiple_garments_no_unique_target: two sweatshirts of different colors form a two-piece set; no single garment instance is selected. Do not silently treat the foreground colorway as the reference target.,emir
+loft_lf2030895_1bdd079831,loft_lf2030895,loft,sweatshirt,excluded,Enlarged target is lightweight shell track jacket with elastic cuffs and hem; outside six garment classes.,emir

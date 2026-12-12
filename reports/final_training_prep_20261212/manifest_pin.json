@@ -1,61 +1,66 @@
 {
-  "data_commit": "882622df6a3606b59ff4d503c80cccdc8f1d1605",
+  "data_commit": "85317e74487cf5c55961223a07f2b39b1c80110d",
   "total_selected": 10800,
-  "total_excluded": 26,
-  "total_labeled": 10774,
+  "total_excluded": 31,
+  "total_labeled": 10769,
   "heldout_validation": 300,
   "heldout_test": 300,
   "heldout_overlap_photo_ids": 0,
   "heldout_overlap_product_ids": 0,
   "heldout_overlap_near_dups": 0,
-  "final_valid_training": 10174,
+  "final_valid_training": 10169,
   "prior_training": 8375,
-  "new_1800_training": 1799,
-  "new_1800_excluded": 1,
-  "training_manifest_sha256": "72aaa48de3457f10d1854d94d04a8c24df38ee2e699e79a073b7d670e2b56193",
+  "new_1800_training": 1794,
+  "new_1800_excluded": 6,
+  "training_manifest_sha256": "a876e752a2b4ca47d6ca3d23d92f6a92ee927e60c3205492b0bc571400e0672e",
   "data_manifest_hash_mismatches": [],
   "distributions": {
     "train_garment_type": {
-      "sweatpants": 1032,
+      "sweatpants": 1026,
       "sweater": 1713,
-      "tshirt": 1871,
+      "tshirt": 1870,
       "shirt": 1889,
-      "sweatshirt": 1761,
-      "trousers": 1896,
-      "unknown": 12
+      "sweatshirt": 1758,
+      "trousers": 1900,
+      "unknown": 13
     },
     "train_source": {
-      "defacto": 942,
-      "koton": 1253,
+      "defacto": 941,
+      "koton": 1250,
       "lcw": 6060,
-      "loft": 478,
+      "loft": 477,
       "mango": 1441
     },
     "train_presentation": {
-      "model": 7785,
-      "flat_lay": 1183,
-      "product_only": 1200,
+      "model": 7782,
+      "flat_lay": 1182,
+      "product_only": 1199,
       "unknown": 5,
       "hanger": 1
     },
     "new_1800_garment_type": {
       "sweater": 336,
       "shirt": 303,
-      "sweatshirt": 323,
-      "sweatpants": 236,
-      "tshirt": 303,
-      "trousers": 298
+      "sweatshirt": 320,
+      "sweatpants": 230,
+      "tshirt": 302,
+      "trousers": 302,
+      "unknown": 1
     },
     "new_1800_source": {
-      "defacto": 466,
-      "koton": 689,
+      "defacto": 465,
+      "koton": 686,
       "lcw": 406,
-      "loft": 160,
+      "loft": 159,
       "mango": 78
     },
     "new_1800_presentation": {
-      "model": 1672,
-      "product_only": 127
+      "model": 1669,
+      "product_only": 125
     }
-  }
+  },
+  "cross_review_complete": true,
+  "review_evidence": "data/inceleme/ai_cross_review_20261212/coverage.jsonl",
+  "review_status_sha256": "2b6418e479489a8b2606e46be1c97338872aa65627d5fed27a8542c9ef1f0760",
+  "human_verified": false
 }

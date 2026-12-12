@@ -436,7 +436,6 @@ defacto_h4903ax_01816fa2b9,defacto_h4903ax,defacto,tshirt,model,prior_9000
 defacto_h4906ax_7de7e0c1d5,defacto_h4906ax,defacto,tshirt,model,prior_9000
 defacto_h4909ax_6af2057f9d,defacto_h4909ax,defacto,shirt,model,prior_9000
 defacto_h5038ax_b903fde830,defacto_h5038ax,defacto,sweatshirt,product_only,new_1800
-defacto_h5040ax_412af8ef43,defacto_h5040ax,defacto,sweatshirt,model,new_1800
 defacto_h5041ax_cc6c0f571b,defacto_h5041ax,defacto,sweatshirt,model,prior_9000
 defacto_h5042ax_26c0a95378,defacto_h5042ax,defacto,sweatshirt,model,prior_9000
 defacto_h5115ax_314f7ff2b5,defacto_h5115ax,defacto,shirt,model,prior_9000
@@ -1248,7 +1247,7 @@ koton_5sak30004ek_dac6fa9cb1,koton_5sak30004ek,koton,sweatpants,model,prior_9000
 koton_5sak30016ek_469f931bb7,koton_5sak30016ek,koton,sweatpants,flat_lay,prior_9000
 koton_5sak30046ek_dac0fe1e20,koton_5sak30046ek,koton,sweatpants,model,prior_9000
 koton_5sak30049ek_c44aebc725,koton_5sak30049ek,koton,sweatpants,model,prior_9000
-koton_5sak30050ek_893a817c1b,koton_5sak30050ek,koton,sweatpants,model,new_1800
+koton_5sak30050ek_893a817c1b,koton_5sak30050ek,koton,trousers,model,new_1800
 koton_5sak30066ek_02b8410260,koton_5sak30066ek,koton,sweatpants,model,prior_9000
 koton_5sak40003ek_ac215bd052,koton_5sak40003ek,koton,sweatpants,model,new_1800
 koton_5sak40063nk_f956a78462,koton_5sak40063nk,koton,sweatpants,model,prior_9000
@@ -1312,7 +1311,7 @@ koton_5wak30026ek_b2d97f7a16,koton_5wak30026ek,koton,sweatpants,model,new_1800
 koton_5wak30088ek_06cdd3fa69,koton_5wak30088ek,koton,sweatpants,model,new_1800
 koton_5wak30102ek_79e001a31a,koton_5wak30102ek,koton,sweatpants,model,new_1800
 koton_5wak40011nk_4ab15c7997,koton_5wak40011nk,koton,sweatpants,model,new_1800
-koton_5wak40013ek_ca4249289a,koton_5wak40013ek,koton,sweatpants,model,new_1800
+koton_5wak40013ek_ca4249289a,koton_5wak40013ek,koton,trousers,model,new_1800
 koton_5wak40015ek_6d7a53dcd9,koton_5wak40015ek,koton,sweatpants,model,new_1800
 koton_5wak40023ek_566329812a,koton_5wak40023ek,koton,sweatpants,model,new_1800
 koton_5wak40024nw_ac4f33b395,koton_5wak40024nw,koton,sweatpants,model,new_1800
@@ -1328,7 +1327,7 @@ koton_5wak40066ek_88b710a8d8,koton_5wak40066ek,koton,sweatpants,model,new_1800
 koton_5wak40075nk_a6450a7d20,koton_5wak40075nk,koton,sweatpants,model,new_1800
 koton_5wak40084ew_7bf2a8af2d,koton_5wak40084ew,koton,sweatpants,model,new_1800
 koton_5wak40123nk_d581e823e7,koton_5wak40123nk,koton,sweatpants,model,new_1800
-koton_5wak40144ek_9c0ad029d1,koton_5wak40144ek,koton,sweatpants,model,new_1800
+koton_5wak40144ek_9c0ad029d1,koton_5wak40144ek,koton,unknown,model,new_1800
 koton_5wak40168pw_a0cb5f565b,koton_5wak40168pw,koton,sweatpants,model,new_1800
 koton_5wak40274nk_be9f07f928,koton_5wak40274nk,koton,sweatpants,model,new_1800
 koton_5wak50001ek_c78038ee97,koton_5wak50001ek,koton,tshirt,model,new_1800
@@ -1380,7 +1379,6 @@ koton_5wal10173ik_db4a2ffb3f,koton_5wal10173ik,koton,sweatshirt,model,prior_9000
 koton_5wal10214ik_f189fc2742,koton_5wal10214ik,koton,sweatshirt,model,new_1800
 koton_5wal10225ik_4388fad8ba,koton_5wal10225ik,koton,tshirt,model,new_1800
 koton_5wal10251ik_559e6c4f6b,koton_5wal10251ik,koton,tshirt,model,new_1800
-koton_5wal10345ik_394e6394bc,koton_5wal10345ik,koton,sweatshirt,product_only,new_1800
 koton_5wal10373ik_1ca5126abb,koton_5wal10373ik,koton,tshirt,model,prior_9000
 koton_5wal10436ik_9278d75ff9,koton_5wal10436ik,koton,sweatshirt,model,new_1800
 koton_5wal10444ik_696b0988e7,koton_5wal10444ik,koton,sweatshirt,model,new_1800
@@ -1395,12 +1393,11 @@ koton_5wal40006ik_8cd7637959,koton_5wal40006ik,koton,sweatpants,model,new_1800
 koton_5wal40007ik_fd5eb9b311,koton_5wal40007ik,koton,sweatpants,model,new_1800
 koton_5wal40008ik_1af1a0c793,koton_5wal40008ik,koton,sweatpants,model,new_1800
 koton_5wal40028ik_06763112eb,koton_5wal40028ik,koton,sweatpants,model,prior_9000
-koton_5wal40051ik_91c86645b5,koton_5wal40051ik,koton,sweatpants,product_only,new_1800
 koton_5wal40064iw_cc7136a1ad,koton_5wal40064iw,koton,sweatpants,model,new_1800
 koton_5wal40066ik_c18ab0d36a,koton_5wal40066ik,koton,sweatpants,model,new_1800
 koton_5wal40069ik_a1153df79a,koton_5wal40069ik,koton,sweatpants,model,new_1800
 koton_5wal40073ik_36baf8ceb1,koton_5wal40073ik,koton,sweatpants,model,prior_9000
-koton_5wal40084ik_e0a945b34f,koton_5wal40084ik,koton,sweatpants,model,new_1800
+koton_5wal40084ik_e0a945b34f,koton_5wal40084ik,koton,trousers,model,new_1800
 koton_5wal40098ik_5d908b9bbc,koton_5wal40098ik,koton,sweatpants,model,new_1800
 koton_5wal90015ht_b658330e0a,koton_5wal90015ht,koton,sweater,model,new_1800
 koton_5wal90081it_455743d352,koton_5wal90081it,koton,sweater,model,new_1800
@@ -1473,7 +1470,7 @@ koton_5wam70235mk_69b164dd1c,koton_5wam70235mk,koton,sweatshirt,model,prior_9000
 koton_5wam70245mk_afed107f37,koton_5wam70245mk,koton,sweatshirt,model,prior_9000
 koton_5wam70255mk_e2e24b7f06,koton_5wam70255mk,koton,sweatshirt,model,new_1800
 koton_6sak10014pk_a9908d8f75,koton_6sak10014pk,koton,sweatshirt,model,prior_9000
-koton_6sak30006ek_86e86c18ad,koton_6sak30006ek,koton,sweatpants,model,new_1800
+koton_6sak30006ek_86e86c18ad,koton_6sak30006ek,koton,trousers,model,new_1800
 koton_6sak30019ek_cb833b14f8,koton_6sak30019ek,koton,tshirt,model,new_1800
 koton_6sak30049ek_ada46f140e,koton_6sak30049ek,koton,sweatpants,model,new_1800
 koton_6sak30083ek_9f74eaaa77,koton_6sak30083ek,koton,sweatpants,model,new_1800
@@ -1744,7 +1741,7 @@ koton_7sak40130nk_bee84c168b,koton_7sak40130nk,koton,sweatpants,product_only,new
 koton_7sak40131nk_4cccce9cfc,koton_7sak40131nk,koton,sweatpants,flat_lay,prior_9000
 koton_7sak40132nk_b58fafc775,koton_7sak40132nk,koton,sweatpants,product_only,new_1800
 koton_7sak50097ek_58df7ba62b,koton_7sak50097ek,koton,tshirt,flat_lay,prior_9000
-koton_7sak90047ht_e771c9c875,koton_7sak90047ht,koton,sweater,flat_lay,prior_9000
+koton_7sak90047ht_e771c9c875,koton_7sak90047ht,koton,sweater,product_only,prior_9000
 koton_7sal10110ik_0ab6a9d697,koton_7sal10110ik,koton,tshirt,flat_lay,prior_9000
 koton_7sal10249ik_8e315646e8,koton_7sal10249ik,koton,sweatshirt,product_only,new_1800
 koton_7sal10253ik_95c69ba885,koton_7sal10253ik,koton,sweatshirt,product_only,new_1800
@@ -1873,7 +1870,6 @@ koton_7wak50358ek_0884fa739a,koton_7wak50358ek,koton,tshirt,model,new_1800
 koton_7wak50390ek_411f0f0740,koton_7wak50390ek,koton,tshirt,model,prior_9000
 koton_7wak50448ek_8c7d11f7f7,koton_7wak50448ek,koton,tshirt,model,prior_9000
 koton_7wak50458ek_f5a26c21e3,koton_7wak50458ek,koton,tshirt,flat_lay,prior_9000
-koton_7wak60007ek_e4497056c0,koton_7wak60007ek,koton,tshirt,model,new_1800
 koton_7wak80139ek_c106cd27c0,koton_7wak80139ek,koton,sweatshirt,product_only,new_1800
 koton_7wak90005ht_972d7c2c65,koton_7wak90005ht,koton,sweater,model,new_1800
 koton_7wak90007et_443fcce12b,koton_7wak90007et,koton,sweater,model,new_1800
@@ -8276,7 +8272,6 @@ loft_lf2030761_3faaf10bde,loft_lf2030761,loft,tshirt,model,new_1800
 loft_lf2030834_25891fd8bf,loft_lf2030834,loft,sweatshirt,model,prior_9000
 loft_lf2030835_e14d16b99b,loft_lf2030835,loft,sweatshirt,model,new_1800
 loft_lf2030844_abfab3e7aa,loft_lf2030844,loft,sweatshirt,model,new_1800
-loft_lf2030895_1bdd079831,loft_lf2030895,loft,sweatshirt,model,new_1800
 loft_lf2030976_b6aaa97694,loft_lf2030976,loft,sweatshirt,model,new_1800
 loft_lf2030979_221eb2abbf,loft_lf2030979,loft,sweatshirt,model,new_1800
 loft_lf2031082_1af4a43acc,loft_lf2031082,loft,sweater,model,prior_9000
