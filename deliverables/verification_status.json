@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-12",
+  "summary_commit": "a7b86b514",
+  "A_local_saved_artifacts": "verified",
+  "A_validation_ids": 300,
+  "A_reference_hash": "630aa4cbb4439049e398c0c73e5f1b788265989098bbfbf1239175175778590c",
+  "A_input_manifest_hash": "df584ed3de747ab2f1cdc9fe090da8899ae6e735f68d02152b7d50e68c6004a9",
+  "A_frozen_parent_cache_hash": "e423c64e2cf0566618d4688bb575791c4ef54ee51fd80cce094ea14c8146921a",
+  "A_source_checkpoint_hash": "f33b6791d303baa1283670fa2d7273c4cc8d57bd7e24b9742c0b05d998fd412d",
+  "BCD_status": "peer-reported; raw run configs, predictions, reference/pixel manifests and checkpoints unavailable to this audit",
+  "arithmetic": "summary counts and crossfit arithmetic consistent",
+  "crossfit_fold_audit": "pending raw probabilities and fold records",
+  "connected_drive_search": "No V3_BCD folder or named summary/threshold artifacts found on 12 December 2026",
+  "repeated_seeds": "only 423 available; 466/2026 pending; mean/SD not computed",
+  "demo": "implementation committed; current crop loader accepts protocol 2 only; real B/V3 integration pending"
+}

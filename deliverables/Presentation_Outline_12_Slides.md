@@ -94,42 +94,43 @@ Target time: 80 seconds
 Target time: 60 seconds
 
 - Source type model → Grounding DINO box → new ResNet-50 attribute model.
-- V2 adds separate queries, group/crop checks, and wider padding; uncertain cases keep the full image.
-- Validation F1: full image 0.6451, v1 0.6617, v2 0.6611.
+- V2 adds separate queries and crop checks; uncertain cases keep the full image.
+- V3 A corrects effective-batch loss: validation F1 0.6611 → 0.6694.
 
-**Speaker cue:** Use one correct crop and one failure. Say that higher type accuracy did not produce better aggregate F1. The verifier is not independent ground truth.
+**Speaker cue:** Explain why V2 crop tightening alone did not improve F1, then introduce the loss correction. The verifier is not independent ground truth. A is locally checked; B/C/D in the next slide are peer-reported and still need raw-artifact verification.
 **Suggested visual:** Pipeline diagram, two real image/crop examples, and three validation scores.
 **Evidence:** Local v2 report and validation CSVs.
 
-## Slide 10. Hyperparameters and remaining error analysis
+## Slide 10. V3: learning rate, context and thresholds
 Target time: 70 seconds
 
-- Encoder LR 1e-5 → 3e-5: validation F1 0.6440 → 0.6769, one seed.
-- Frozen-head LR/decay comparisons need controlled initialization because cache state changes RNG use.
-- Next experiment should address the dominant observed validation error, not a random model upgrade.
+- Validation F1: A 0.6694; B 0.6819; C 0.6797; D 0.6683. B is the current candidate.
+- B/C/D share the reported L4 setup; A used RTX 4050. One seed, raw audit pending.
+- Cross-fitted thresholds: B 0.681852 → 0.681622; keep default 0.5 thresholds.
 
-**Speaker cue:** This slide directly answers the instructor’s hyperparameter request. Update with the analysis teammate’s verified findings; do not invent their conclusions.
-**Suggested visual:** One small LR result table; add an evidence-based error example when available.
-**Evidence:** docs/training.md; docs/training_issues.md; forthcoming error-analysis report.
+**Speaker cue:** A/B changes LR but also GPU, so do not call it a fully controlled LR effect. The historical same-setup full-image encoder-LR study was 0.644045 → 0.676854. C/D are input-policy controls at 3e-5. Extra seeds and raw B/C/D records remain pending; no significance claim.
+**Suggested visual:** A/B/C/D table with GPU labels and a small default-vs-crossfit comparison.
+**Evidence:** reports/v3_20261211/; reports/v3_20261212/; docs/training.md.
 
 ## Slide 11. Demo and limitations
 Target time: 45 seconds
 
-- Planned demo: upload an image and show real attributes, colors, timing, and the actual crop.
+- Gradio implementation and Colab launcher are committed; real B-model integration is pending.
 - Current limits: AI-reviewed labels, one seed, rare classes, and target ambiguity.
-- Do not claim working integration before the real-checkpoint demo has been checked.
+- B/C/D raw-artifact checks and seeds 466/2026 are not yet complete.
 
-**Speaker cue:** Insert a screenshot or a short live demonstration only after integration. If it is not ready, present the current status honestly.
+**Speaker cue:** The current adapter checks crop protocol version 2; V3 uses version 3. Emir must add and verify B support without changing the run metadata to bypass checks. Show a real B screenshot only after that test; keep the technical guard detail in notes.
 **Suggested visual:** Reserved space for the final real-model demo screenshot; no fabricated outputs.
 **Evidence:** Demo teammate’s verified delivery; report sections 7–8.
 
 ## Slide 12. Contributions and takeaways
 Target time: 35 seconds
 
-- Ömer: training/repository integration and local v2 run; all three contributed annotation and cross-review.
-- Confirm which of Bora and Emir completed error analysis and demo integration before presenting.
-- Main lesson: fine-tuning helps, while stricter cropping alone does not improve every attribute.
+- Ömer: training workflow, V3 loss/RNG corrections, local A, and report integration.
+- Bora: initial error analysis, gallery tool, Gradio implementation and Colab launcher.
+- Emir: reported B/C/D Colab runs and threshold analysis; B-demo integration is pending.
+- Takeaway: B is the current candidate; repeated-seed and raw-artifact verification are still required.
 
-**Speaker cue:** Name each person’s completed work explicitly. End with one conclusion and invite questions; keep backup detail outside the 12-slide draft.
+**Speaker cue:** Base completed contributions on recorded commits. Bora’s new extra-seed assignment and Emir’s new B-demo assignment are not completed work. Acknowledge AI assistance and end with the current result plus its evidence limits.
 **Suggested visual:** Three concise contribution rows and a one-sentence conclusion.
 **Evidence:** Recorded commits, review files, and final task deliveries.
