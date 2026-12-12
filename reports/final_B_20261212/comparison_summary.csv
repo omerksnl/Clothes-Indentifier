@@ -1,0 +1,3 @@
+model,training_photos,training_seed,source_seed,gpu,precision,epochs_completed,best_epoch,train_seconds,photos,macro_f1,garment_accuracy,all_known_discrete_exact,color_mae_rgb,color_presence_micro_f1
+previous_B_seed423,8383,423,423,NVIDIA L4,bfloat16,20,15,2607.9,300,0.681852209526513,0.7933333333333333,0.3333333333333333,33.215341033522215,0.7887640449438202
+final_B_reviewed_v1,10169,423,423,NVIDIA L4,bfloat16,13,8,2140.1,300,0.6864005380926276,0.78,0.34,32.766853230296384,0.8
