@@ -40,7 +40,7 @@ python -m app.demo --model-dir /yol/experiments_8k_v1/finetune_trainall_seed423_
 
 Ortam değişkenleriyle de çalıştırılabilir (`CLOTHES_MODEL_DIR`, `CLOTHES_PIPELINE_V2_DIR`, `CLOTHES_SOURCE_MODEL_DIR`, `CLOTHES_DEVICE=auto|cpu|cuda`). Uygulama varsayılan olarak yalnız yerelde `http://127.0.0.1:7860` adresinde açılır (`share=False`).
 
-Hazır gerçek fotoğraf düğmeleri için komuta `--examples foto1.jpg foto2.jpg`
+Hazır gerçek fotoğraflar için komuta `--examples foto1.jpg foto2.jpg`
 eklenebilir. Bir örneği seçip **Analiz et** düğmesine basın; sonuç gerçek modelden
 üretilir. Yeni fotoğraf seçildiğinde önceki sonuçlar temizlenir. Gerçek B çıktıları,
 300 fotoğraflık doğrulama tekrarı ve hata galerisi:
@@ -50,15 +50,22 @@ eklenebilir. Bir örneği seçip **Analiz et** düğmesine basın; sonuç gerçe
 
 ### Hedef kıyafet seçimi
 
-Demo üç seçenek sunar: otomatik yönlendirme, hedef kıyafet türü ve elle kutu seçimi.
+**Hedefi değiştir** bölümünde otomatik yönlendirme, tür seçimi ve elle kutu seçimi bulunur.
 Tür seçimi dedektör sorgusunu yönlendirir; B modelinin son tür tahminini zorlamaz.
-Elle seçimde önizlemede kıyafetin iki karşı köşesine tıklayın, sonra **Analiz et** düğmesine basın.
+**Elle seç** modunda yüklenen fotoğrafta kıyafetin iki karşı köşesine tıklayın, sonra **Analiz et** düğmesine basın.
+Seçilen alan sonuç tarafında görünür; ikinci bir yükleme/önizleme alanı yoktur.
 Üçüncü tıklama yeni kutu başlatır; fotoğraf veya seçim modu değişince kutu sıfırlanır.
 Elle kutuya ek pay uygulanmaz. Tür araması doğrulanmış kutu bulamazsa tam görüntüye döner;
 bu durumda elle kutu seçebilirsiniz.
 
 Kullanıcı destekli sonuçlar otomatik doğrulama skorundan ayrıdır.
 [15 örneklik karşılaştırma ve renk noktası incelemesi](../reports/target_selection_20261212/README.md).
+
+Ana görünümde fotoğraf, analiz ve ilgili özellikler gösterilir. Model bilgileri **Teknik ayrıntılar**,
+seçilen kutu **Kırpma ayrıntıları** altında bulunur. Renklerin RGB değerleri renk örneklerinin araç ipucundadır.
+Sadeleştirme, [NN/g'nin aşamalı gösterim ilkesi](https://www.nngroup.com/articles/progressive-disclosure/)
+ve [Cloudinary'nin yükleme/analiz akışı](https://cloudinary.com/documentation/analyze_assets) temel alınarak yapıldı.
+Bu arayüz turunda kullanıcının isteğiyle test veya tarayıcı kontrolü yapılmadı.
 
 ## 4. Gereken Checkpoint ve Metadata Yerleşimi
 

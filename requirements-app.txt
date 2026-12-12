@@ -1,4 +1,4 @@
 -r requirements-training.txt
-gradio>=5,<7
+gradio>=6,<7
 # Kırpma Pipeline v2 etkinleştirilecekse ayrıca kurun:
 # pip install -r requirements-pipeline.txt
