@@ -87,5 +87,14 @@ Her gözlem şu üç gruptan biriyle işaretlenip analiz arkadaşına kullanıla
   - Ön işleme `experiment_models.full_image` + `ImageDataset.__getitem__` ile piksel/tensör bazında bire bir eşleşiyor.
   - `finetune` ve `frozen` checkpoint yükleme, CPU çıkarımı (ve varsa CUDA), ikinci istekte model önbellekleme (yeniden yüklememe), dosya/yol değişiminde eski modeli düşürme, eksik/uyumsuz checkpoint (eski pilot `efficientnetv2s_pilot_v1` dahil) ve bozuk dosya reddi test edildi.
   - Yeni fotoğraf yüklendiğinde önceki sonuçların temizlendiği ve Türkçe çıktı alanlarının kapsam dışı alan (`fit`, lif yüzdesi, `presentation`) üretmediği doğrulandı.
-- **Bekleyen (henüz tamamlanmayan):**
-  - Kazanan V3 B ağırlıkları (`Clothes_Identifier_V3_BCD/finetune_seed423_v3_B_crop_lr3e5_colab/{run.json, best.pt}`) ve sabit kaynak 8K yönlendirici (`experiments_8k_v1/finetune_trainall_seed423_8k_reviewed_v1/{run.json, best.pt}`) bu yerel makinede bulunmadığından **gerçek B ağırlığıyla uçtan uca tahmin ve gerçek ekran görüntüsü kontrolü** henüz yapılamamıştır. Bu iki klasör yerelde veya Colab Drive'da erişilebilir olduğunda yukarıdaki tek komutla veya `notebooks/Demo_Colab.ipynb` ile doğrudan çalıştırılabilir.
+- **Gerçek V3 B + 8K yönlendirici canlı doğrulaması (2026-12-12, Colab NVIDIA T4 & CPU):**
+  - Kazanan V3 B (`finetune_seed423_v3_B_crop_lr3e5_colab`, `epoch=15`, `checkpoint_sha256=a60fff414b0c`, `pipeline_version=3`, `v3_policy=v2`, eşik `0.5`) ve sabit kaynak 8K yönlendirici (`finetune_trainall_seed423_8k_reviewed_v1`) birlikte uçtan uca doğrulandı (`tests/test_app_inference.py`: **7/7 geçti**).
+  - **Tek ürün (`mango_87018653_8cec7e5b2a`):** `Tişört` (`1.000`, `cropped`, `4.77 sn` ilk yükleme dahil).
+  - **Kişi üzerinde ardışık iki fotoğraf (`mango_37094111_4d94cfca77` → `mango_37061360_06e58ff35d`):** `Gömlek` (`1.000`, `0.22 sn`) ve `Pantolon` (`0.998`, `0.23 sn`); önbellekteki modeller yeniden yüklenmeden çalıştı.
+  - **Kısmen örtülü hedef (`lcw_w6fd60z8_1c0549743b`):** `Tişört` (`0.996`, `cropped`, `0.22 sn`).
+  - **Bozuk dosya:** Temiz Türkçe hata mesajı döndü, uygulama çökmedi.
+  - **CPU yolu (`device=cpu`, `mode=pipeline_v2`):** Sorunsuz çalıştı (`Tişört`, `21.32 sn`; Grounding DINO nedeniyle GPU’dan belirgin biçimde yavaş).
+  - Görsel kayıt: `app/screenshots/v3_B_live_checks_20261212.jpg` ve `app/B_live_verification_20261212.md`.
+- **Açık eksikler:**
+  - Büyük checkpoint dosyaları (`best.pt`) Git deposuna eklenmez; Google Drive (`/MyDrive/Clothes_Identifier_V3_BCD/` ve `V3_A_handoff.zip`) üzerinden temin edilmelidir.
+  - Yerel macOS (Apple Silicon) ortamında CUDA olmadığından `pipeline_v2` modu CPU üzerinde çalışır (~21 sn/fotoğraf); hızlı etkileşimli demo için CUDA GPU (veya `notebooks/Demo_Colab.ipynb`) önerilir.
