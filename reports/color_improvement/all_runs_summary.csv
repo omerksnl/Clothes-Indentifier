@@ -1,0 +1,7 @@
+tag,rgb_mae,delta_mae,presence_f1,macro_f1,non_color_diffs,best_epoch,total_seconds
+final_B_baseline,32.7622,0.0,0.8,0.686874,0,8,2140.1
+ctrl_linear_orig,30.7405,-2.0217,0.7914,0.686874,4,3,1255.3
+ctrl_linear_label18,30.6566,-2.1056,0.7943,0.686874,4,12,2520.3
+ctrl_linear_label18_crop257_v2,30.5938,-2.1684,0.7978,0.686401,0,2,618.5
+arch_spatial_rgb_label18,20.1044,-12.6577,0.7918,0.686401,0,7,1119.4
+arch_spatial_rgb_label18_crop257,21.5827,-11.1794,0.7991,0.686401,0,6,1038.0

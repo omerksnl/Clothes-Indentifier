@@ -1,0 +1,20 @@
+{
+  "tag": "arch_spatial_rgb_label18",
+  "color_arch": "spatial_rgb_attention",
+  "loss_mode": "l1",
+  "label_revision": "color_18",
+  "crop_revision": "none",
+  "epochs_completed": 12,
+  "best_val_rgb_mae": 20.104401215452345,
+  "total_seconds": 1119.3733594209998,
+  "peak_vram_gib": 0.37631797790527344,
+  "hardware": {
+    "device": "cuda",
+    "gpu": "NVIDIA L4",
+    "memory_gib": 22.0343017578125,
+    "micro_batch": 8,
+    "precision": "bfloat16"
+  },
+  "effective_batch": 32,
+  "micro_batch": 8
+}

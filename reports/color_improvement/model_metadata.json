@@ -1,0 +1,7 @@
+{
+  "encoder": "frozen_final_B_resnet50",
+  "non_color_heads": "frozen_final_B_exact",
+  "color_arch": "spatial_rgb_attention",
+  "trainable_parameters": 1612426,
+  "total_parameters": 25306917
+}

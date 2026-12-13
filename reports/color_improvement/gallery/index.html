@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><title>Color Improvement Visual Gallery</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1280px;margin:24px auto;padding:0 16px}img{max-width:100%;border:1px solid #ccc;margin-bottom:24px}</style>
+</head>
+<body>
+<h1>Final B Renk İyileştirme Görsel Galerisi</h1>
+<p><strong>Model:</strong> <code>arch_spatial_rgb_label18</code> (Dondurulmuş Final B ResNet50 + dondurulmuş 13 renk dışı başlık + <code>SpatialRGBColorBranch</code> + L1 loss, 18 renk etiketi düzeltmesi). Validation RGB MAE: <strong>32.77 &rarr; 20.10 (-12.66)</strong>; tüm renk dışı tahminlerde <strong>0 fark</strong> (Macro-F1 = 0.686401).</p>
+<h2>1. En Büyük İyileşmeler (Top 12 — Final B vs Yeni Model)</h2>
+<img src="improved_top12.jpg" alt="Top 12 improvements">
+<h2>2. Kalan En Büyük Hatalar (Top 12 — Yeni Model)</h2>
+<img src="remaining_failures_top12.jpg" alt="Top 12 remaining failures">
+<h2>3. Başlangıç Hata Analizi (Final B En Kötü 24 Validation Örneği)</h2>
+<img src="baseline_error_01_12.jpg" alt="Baseline errors 1-12">
+<img src="baseline_error_13_24.jpg" alt="Baseline errors 13-24">
+</body></html>

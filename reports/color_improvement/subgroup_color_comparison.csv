@@ -1,0 +1,15 @@
+group_type,group,photos,slots,baseline_rgb_mae,new_rgb_mae,delta_rgb_mae,improved_photos,worsened_photos
+overall,all,300,525,32.7669,20.1044,-12.6625,232,55
+garment_type,shirt,50,98,40.6341,31.6088,-9.0253,32,14
+garment_type,sweater,50,93,35.2519,21.0756,-14.1763,39,8
+garment_type,sweatpants,50,83,24.1996,18.187,-6.0127,34,12
+garment_type,sweatshirt,50,83,37.7195,22.5772,-15.1422,43,5
+garment_type,trousers,50,78,26.9532,11.7385,-15.2147,42,8
+garment_type,tshirt,50,90,30.0044,13.3121,-16.6923,42,8
+presentation,flat_lay,46,108,24.7506,6.5857,-18.1649,44,0
+presentation,model,199,350,36.2521,25.0532,-11.1988,144,47
+presentation,product_only,55,67,27.4822,16.0436,-11.4386,44,8
+color_group,multi_color,173,398,33.7376,20.2931,-13.4445,140,28
+color_group,single_color,127,127,29.7248,19.5131,-10.2117,92,27
+source,lcw,215,378,31.7914,18.9833,-12.808,169,38
+source,mango,85,147,35.2753,22.9871,-12.2881,63,17
