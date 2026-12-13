@@ -1,0 +1,24 @@
+{
+  "train": {
+    "count": 10169,
+    "native_long_side_ge_576": 0,
+    "native_long_side_ge_576_pct": 0.0,
+    "native_short_side_ge_576": 0,
+    "native_short_side_ge_576_pct": 0.0,
+    "median_long_side": 404,
+    "mean_long_side": 392.5,
+    "median_short_side": 301,
+    "mean_short_side": 284.3
+  },
+  "validation": {
+    "count": 300,
+    "native_long_side_ge_576": 0,
+    "native_long_side_ge_576_pct": 0.0,
+    "native_short_side_ge_576": 0,
+    "native_short_side_ge_576_pct": 0.0,
+    "median_long_side": 427.0,
+    "mean_long_side": 410.1,
+    "median_short_side": 318.0,
+    "mean_short_side": 294.6
+  }
+}
