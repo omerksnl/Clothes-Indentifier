@@ -314,7 +314,7 @@ def cmd_train(args):
             windows += 1
 
         preds = predict_records(model, val_recs, device, batch_size=max(4, micro * 2), threshold=0.5)
-        val_m = score(val_recs, preds)
+        val_m = score(val_recs, [preds[r['photo_id']] for r in val_recs])
         val_f1 = float(val_m['selection_macro_f1'])
         ep_sec = time.perf_counter() - ep_t0
         avg_loss = running_loss / max(1, windows)
@@ -375,7 +375,7 @@ def cmd_validate(args):
     model = models.AttributeModel(encoder=True, pretrained=False).to(device)
     model.load_state_dict(ckpt['model'])
     preds = predict_records(model, val_recs, device, batch_size=8, threshold=0.5)
-    val_m = score(val_recs, preds)
+    val_m = score(val_recs, [preds[r['photo_id']] for r in val_recs])
     write_json(output / 'validation_metrics.json', val_m)
     write_json(output / 'validation_predictions.json', preds)
 
