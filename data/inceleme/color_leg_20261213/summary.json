@@ -1,0 +1,27 @@
+{
+  "training_photos_numeric_checked": 10169,
+  "leg_photos_contact_screened": 2927,
+  "color_outside_or_invalid_contact_screened": 258,
+  "warm_color_contact_screened": 1608,
+  "near_white_contact_screened": 444,
+  "visual_screen_union": 4663,
+  "corrected_photos": 59,
+  "color_corrected_photos": 18,
+  "leg_corrected_photos": 41,
+  "changed_rows": 64,
+  "leg_new_labels": {
+    "cuffed": 35,
+    "not_visible": 5,
+    "unknown": 1
+  },
+  "crop_geometry_candidates": 257,
+  "heldout_unchanged": true,
+  "images_unchanged": true,
+  "baseline_crops_unchanged": true,
+  "human_verified": false,
+  "crop_cases_visually_reviewed": 258,
+  "crop_training_full_image_repairs": 257,
+  "crop_annotation_only_resolution": 1,
+  "unresolved_crop_candidates": 0,
+  "unresolved_initial_color_leg_candidates": 0
+}

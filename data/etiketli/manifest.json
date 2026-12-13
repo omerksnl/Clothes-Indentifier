@@ -4,7 +4,7 @@
   "selected_products": 10800,
   "labeled_photos": 10769,
   "excluded_photos": 31,
-  "label_rows": 188076,
+  "label_rows": 188070,
   "status": "round20261212_ai_cross_reviewed",
   "deliveries": {
     "omer": {
@@ -32,11 +32,12 @@
       "new_round_peer_review": "completed_ai_second_pass"
     }
   },
-  "labels_sha256": "891a7db4d8190f05f8b7fe296f992fd7b4d2904189ebd2a7d247998ed375705d",
+  "labels_sha256": "944e6c5b5ef294c805f21a9d3c87d91694aa8e71c2539298d1334c5c57d6286a",
   "notes": [
     "All1799 initially accepted round20261212 photos visually cross-reviewed in fresh AI contexts.",
     "Clear errors corrected and invalid/ambiguous targets excluded; old per-photo review fingerprints preserved.",
-    "No human verification; no training, GPU inference or paid API."
+    "No human verification; no training, GPU inference or paid API.",
+    "Training-only color/leg corrections: data/inceleme/color_leg_20261213; fixed validation/test unchanged."
   ],
   "text_hash_normalization": "UTF-8 text with LF newlines",
   "pending_photos": 0,

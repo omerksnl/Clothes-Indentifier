@@ -5316,7 +5316,7 @@ lcw_w6gm11z8_27aad7d7c2,decoration,"[""none""]",null,needs_review,lcw,lcw_w6gm11
 lcw_w6gm11z8_27aad7d7c2,hood,not_applicable,null,needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6gm11z8_27aad7d7c2,fit,regular,null,needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6gm11z8_27aad7d7c2,fabric_appearance,smooth,"{""type"":""rectangle"",""bbox"":[54.0,36.0,16.0,22.0]}",needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
-lcw_w6gm11z8_27aad7d7c2,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[28.0,58.0,42.0,28.0]}",needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
+lcw_w6gm11z8_27aad7d7c2,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[28.0,58.0,42.0,28.0]}",needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,codex-color-leg-review-20261213
 lcw_w6gm11z8_27aad7d7c2,image_view,front,null,needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6gm11z8_27aad7d7c2,presentation,model,null,needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6gm11z8_27aad7d7c2,trouser_length,full_length,null,needs_review,lcw,lcw_w6gm11z8,emir,ai,gemini-4-neon-direct-visual,
@@ -16333,7 +16333,7 @@ lcw_w6kb41z8_627a96d118,decoration,"[""none""]",null,needs_review,lcw,lcw_w6kb41
 lcw_w6kb41z8_627a96d118,hood,not_applicable,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6kb41z8_627a96d118,fit,loose,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6kb41z8_627a96d118,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
-lcw_w6kb41z8_627a96d118,leg_shape,wide,"{""type"":""rectangle"",""bbox"":[8.0,17.0,84.0,82.0]}",needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
+lcw_w6kb41z8_627a96d118,leg_shape,not_visible,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,codex-color-leg-review-20261213
 lcw_w6kb41z8_627a96d118,image_view,front,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6kb41z8_627a96d118,presentation,model,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6kb41z8_627a96d118,trouser_length,not_visible,null,needs_review,lcw,lcw_w6kb41z8,emir,ai,gemini-4-neon-direct-visual,
@@ -18256,7 +18256,7 @@ lcw_w6ka59z8_3a3a28662e,decoration,"[""none""]",null,needs_review,lcw,lcw_w6ka59
 lcw_w6ka59z8_3a3a28662e,hood,not_applicable,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6ka59z8_3a3a28662e,fit,regular,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6ka59z8_3a3a28662e,fabric_appearance,smooth,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
-lcw_w6ka59z8_3a3a28662e,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[28.0,14.0,44.0,74.0]}",needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
+lcw_w6ka59z8_3a3a28662e,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[28.0,14.0,44.0,74.0]}",needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,codex-color-leg-review-20261213
 lcw_w6ka59z8_3a3a28662e,image_view,front,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6ka59z8_3a3a28662e,presentation,model,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
 lcw_w6ka59z8_3a3a28662e,trouser_length,full_length,null,needs_review,lcw,lcw_w6ka59z8,emir,ai,gemini-4-neon-direct-visual,
@@ -18754,8 +18754,7 @@ mango_37044086_71c15f2a3f,trouser_length,not_applicable,null,needs_review,mango,
 mango_37044086_71c15f2a3f,pleats,not_applicable,null,needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,
 mango_37044086_71c15f2a3f,waist_closure,not_applicable,null,needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,
 mango_37044086_71c15f2a3f,material_composition,"[{""fiber"": ""cotton"", ""percent"": 82}, {""fiber"": ""polyamide"", ""percent"": 18}]",null,needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,
-mango_37044086_71c15f2a3f,color,"{""priority"":1,""rgb"":[230,189,167]}","{""type"":""point"",""point"":[48.0,28.0]}",needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,
-mango_37044086_71c15f2a3f,color,"{""priority"":2,""rgb"":[40,40,42]}","{""type"":""point"",""point"":[52.0,32.0]}",needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,
+mango_37044086_71c15f2a3f,color,"{""priority"":1,""rgb"":[40,40,42]}","{""type"":""point"",""point"":[52.0,32.0]}",needs_review,mango,mango_37044086,emir,ai,gemini-4-neon-direct-visual,codex-color-leg-review-20261213
 mango_87060452_1b1cd62edb,garment_type,sweater,null,needs_review,mango,mango_87060452,emir,ai,gemini-4-neon-direct-visual,
 mango_87060452_1b1cd62edb,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[38.0,13.0,24.0,9.0]}",needs_review,mango,mango_87060452,emir,ai,gemini-4-neon-direct-visual,
 mango_87060452_1b1cd62edb,collar_shape,collarless,null,needs_review,mango,mango_87060452,emir,ai,gemini-4-neon-direct-visual,
@@ -53776,7 +53775,7 @@ koton_6wam70152mk_460e2486a2,pleats,not_applicable,null,needs_review,koton,koton
 koton_6wam70152mk_460e2486a2,waist_closure,not_applicable,null,needs_review,koton,koton_6wam70152mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_6wam70152mk_460e2486a2,material_composition,unknown,null,needs_review,koton,koton_6wam70152mk,emir,ai,codex-direct-visual,
 koton_6wam70152mk_460e2486a2,color,"{""priority"":1,""rgb"":[79,66,31]}","{""type"":""point"",""point"":[52,53]}",needs_review,koton,koton_6wam70152mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
-koton_6wam70152mk_460e2486a2,color,"{""priority"":2,""rgb"":[210,187,155]}","{""type"":""point"",""point"":[24,58]}",needs_review,koton,koton_6wam70152mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
+koton_6wam70152mk_460e2486a2,color,"{""priority"":2,""rgb"":[214,199,178]}","{""type"":""point"",""point"":[18,70]}",needs_review,koton,koton_6wam70152mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212;codex-color-leg-review-20261213
 lcw_s6oc38z8_522f205301,garment_type,tshirt,null,needs_review,lcw,lcw_s6oc38z8,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 lcw_s6oc38z8_522f205301,neckline_shape,round_crew,"{""type"":""rectangle"",""bbox"":[34.0,23.0,26.0,7.0]}",needs_review,lcw,lcw_s6oc38z8,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 lcw_s6oc38z8_522f205301,collar_shape,collarless,null,needs_review,lcw,lcw_s6oc38z8,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
@@ -55501,8 +55500,8 @@ koton_7wam40090nk_423d2aae32,decoration,"[""none""]",null,needs_review,koton,kot
 koton_7wam40090nk_423d2aae32,hood,not_applicable,null,needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_7wam40090nk_423d2aae32,fit,unknown,null,needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,
 koton_7wam40090nk_423d2aae32,fabric_appearance,smooth,"{""type"":""rectangle"",""bbox"":[41.0,46.0,21.0,8.0]}",needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
-koton_7wam40090nk_423d2aae32,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[9.0,58.0,27.0,23.0]}",needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
-koton_7wam40090nk_423d2aae32,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[64.0,50.0,9.0,18.0]}",needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
+koton_7wam40090nk_423d2aae32,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[9.0,58.0,27.0,23.0]}",needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212;codex-color-leg-review-20261213
+koton_7wam40090nk_423d2aae32,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[64.0,50.0,9.0,18.0]}",needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212;codex-color-leg-review-20261213
 koton_7wam40090nk_423d2aae32,image_view,side,null,needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_7wam40090nk_423d2aae32,presentation,model,null,needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_7wam40090nk_423d2aae32,trouser_length,full_length,null,needs_review,koton,koton_7wam40090nk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
@@ -56156,7 +56155,7 @@ koton_5wam40047mk_5aaa096bbc,decoration,"[""none""]",null,needs_review,koton,kot
 koton_5wam40047mk_5aaa096bbc,hood,not_applicable,null,needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_5wam40047mk_5aaa096bbc,fit,unknown,null,needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,
 koton_5wam40047mk_5aaa096bbc,fabric_appearance,smooth,"{""type"":""rectangle"",""bbox"":[42.0,51.0,15.0,19.0]}",needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
-koton_5wam40047mk_5aaa096bbc,leg_shape,tapered,"{""type"":""rectangle"",""bbox"":[42.0,73.0,19.0,18.0]}",needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
+koton_5wam40047mk_5aaa096bbc,leg_shape,cuffed,"{""type"":""rectangle"",""bbox"":[42.0,73.0,19.0,18.0]}",needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212;codex-color-leg-review-20261213
 koton_5wam40047mk_5aaa096bbc,image_view,front,null,needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_5wam40047mk_5aaa096bbc,presentation,model,null,needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_5wam40047mk_5aaa096bbc,trouser_length,full_length,null,needs_review,koton,koton_5wam40047mk,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
@@ -59665,7 +59664,6 @@ koton_4sak60193ew_35f387c1c5,pleats,not_applicable,null,needs_review,koton,koton
 koton_4sak60193ew_35f387c1c5,waist_closure,not_applicable,null,needs_review,koton,koton_4sak60193ew,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_4sak60193ew_35f387c1c5,material_composition,unknown,null,needs_review,koton,koton_4sak60193ew,emir,ai,codex-direct-visual,
 koton_4sak60193ew_35f387c1c5,color,"{""priority"":1,""rgb"":[212,196,181]}","{""type"":""point"",""point"":[65,37]}",needs_review,koton,koton_4sak60193ew,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
-koton_4sak60193ew_35f387c1c5,color,"{""priority"":2,""rgb"":[113,74,45]}","{""type"":""point"",""point"":[70,77]}",needs_review,koton,koton_4sak60193ew,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_6wak90020ht_a6f93b6512,garment_type,sweater,null,needs_review,koton,koton_6wak90020ht,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_6wak90020ht_a6f93b6512,neckline_shape,boat,"{""type"":""rectangle"",""bbox"":[27.0,35.0,55.0,13.0]}",needs_review,koton,koton_6wak90020ht,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212
 koton_6wak90020ht_a6f93b6512,collar_shape,collarless,null,needs_review,koton,koton_6wak90020ht,emir,ai,codex-direct-visual,codex-ai-cross-review-20261212

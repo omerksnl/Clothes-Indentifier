@@ -1,0 +1,18 @@
+{
+  "heldout_photos_unchanged": 600,
+  "unmodified_photo_rows_identical": 10710,
+  "review_fingerprints_matching": 10769,
+  "owner_views_match": true,
+  "changed_rgb_points_exact": true,
+  "contiguous_color_priorities": true,
+  "other_features_unchanged": true,
+  "feature_specific_exports_checked": true,
+  "training_crop_repairs_verified": 257,
+  "original_crop_candidates_closed": 257,
+  "additional_masked_color_crop_closed": 1,
+  "all_current_known_color_points_inside_reviewed_inputs": true,
+  "validation_crop_proofs_unchanged": true,
+  "unmodified_training_crop_proofs_unchanged": true,
+  "paid_api_calls": 0,
+  "gpu_training": false
+}

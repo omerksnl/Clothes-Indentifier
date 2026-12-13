@@ -1,0 +1,6439 @@
+{
+  "schema_version": 1,
+  "name": "color_leg_crop_review_20261213",
+  "baseline_manifest_sha256": "b632f62abec0ac4cee8ad4e9b135e6b69dfadba1475c6423a5999fbcaa825bbd",
+  "baseline_input_manifest_sha256": "d49bf9cb7c12f800f2803b96176a634613581462e88c346461311bc64b2d28a9",
+  "heldout_records_sha256": "a44f7dfd5eca8c99f44f1aeff082860eac167a07c626b0b74e7397fcfb6e02b5",
+  "train_photo_ids_sha256": "992bc1914a859cdc4cae195902e3cc808ea11d98b560a78288f6890ca53bb68f",
+  "policy": "training_only_visually_confirmed_full_image_fallback",
+  "inference_policy_changed": false,
+  "reviewer": "codex-crop-followup-20261213",
+  "human_verified": false,
+  "overrides": [
+    {
+      "photo_id": "defacto_h1833ax_6e9229e252",
+      "image_path": "data/raw/images/defacto/defacto_h1833ax_6e9229e252.jpg",
+      "source_sha256": "b93ab056b4e47ac14ec6bbac22829debcead9d8e2a95c44ed3fcd0cd49188a6e",
+      "old_box": [
+        116,
+        221,
+        236,
+        488
+      ],
+      "new_box": [
+        0,
+        0,
+        344,
+        512
+      ],
+      "new_size": [
+        344,
+        512
+      ],
+      "new_rgb_sha256": "c75a907570185822531e56b86a643abf27a4e4f33f01bdd350cc50167777ec84",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "defacto_i4052ax_f9774bb234",
+      "image_path": "data/raw/images/defacto/defacto_i4052ax_f9774bb234.jpg",
+      "source_sha256": "54aeb815f42e46febe2984f06afc05bbff3d830caf29832a47992430dd14b4c5",
+      "old_box": [
+        85,
+        76,
+        245,
+        250
+      ],
+      "new_box": [
+        0,
+        0,
+        341,
+        512
+      ],
+      "new_size": [
+        341,
+        512
+      ],
+      "new_rgb_sha256": "4fe2e4ffae4f2348c439f86358568e817b1d670d5c1eeba53a7cabb0dab47a51",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "defacto_w0343az_0ebc686bac",
+      "image_path": "data/raw/images/defacto/defacto_w0343az_0ebc686bac.jpg",
+      "source_sha256": "aed56f18202bef0a49c8576701a707fc7a869668154b051028b8bce7ab464967",
+      "old_box": [
+        47,
+        299,
+        323,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        341,
+        512
+      ],
+      "new_size": [
+        341,
+        512
+      ],
+      "new_rgb_sha256": "d7671536f8c4d016b06ab58236dabf770c256278889f6e9139420d2bef2d2e58",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_3wam70128ht_e370e44cbe",
+      "image_path": "data/raw/images/koton/koton_3wam70128ht_e370e44cbe.jpg",
+      "source_sha256": "8d8dc680e17db22b6c39dc07eefbd15aa86fd2a7be391fb4b8ab5b472b7d0a87",
+      "old_box": [
+        134,
+        148,
+        251,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "a77953aa9dcaad2b65d881b4b50575713ed88ebff55b59200bd3afab22884b42",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sak60473pw_c518d8eb88",
+      "image_path": "data/raw/images/koton/koton_4sak60473pw_c518d8eb88.jpg",
+      "source_sha256": "5c7b8172aad4a072c9934cf8c01ce2a448fa848daf2af5c4cdb1ed4ae98143a3",
+      "old_box": [
+        114,
+        165,
+        291,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "b6335ff569c2617b0c10e5e3e5987cf058439e675d2f3d0e046287db51744fa9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sal10827ik_e509771b6c",
+      "image_path": "data/raw/images/koton/koton_4sal10827ik_e509771b6c.jpg",
+      "source_sha256": "12ae6bec020d096af272d024d4fae64508eae76ad9b80fe14c4ab30a6d00426f",
+      "old_box": [
+        141,
+        157,
+        261,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "8a92d93b10fe767e1aa811435b620fad5f9c5314cd85632f4288c659bffe224f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sal60033iw_f48d1b5dfb",
+      "image_path": "data/raw/images/koton/koton_4sal60033iw_f48d1b5dfb.jpg",
+      "source_sha256": "8f21794a298ab9e99ca5175b4c1c5cfffe5cf09ca0761f262b6cdd53cc8d6114",
+      "old_box": [
+        133,
+        154,
+        265,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "be0841c2c912443a17b380bbcd0a13239a99176409597d5fee7fc32a07740dfd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sal60243iw_9c3d9f1ad3",
+      "image_path": "data/raw/images/koton/koton_4sal60243iw_9c3d9f1ad3.jpg",
+      "source_sha256": "5bd6056499c5480a79e85253f40727e50d5b6cdd8bdfab42f0a9d171879f9994",
+      "old_box": [
+        120,
+        150,
+        236,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "a854d21194cbac59fb6449c735ed749f608f2c6f668cfafb49a1845bf696823a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sam60005hw_6effdeb64b",
+      "image_path": "data/raw/images/koton/koton_4sam60005hw_6effdeb64b.jpg",
+      "source_sha256": "13fd347ef82a07a8a6abc34ae4598a9e12ec60c40a9b97f61a767cdb50f1c846",
+      "old_box": [
+        121,
+        189,
+        230,
+        445
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "26b7bfb4a1cb2ac9daebe22050243151dca1ff5725b465cd228db13dd560d3fd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sam60054hw_6682ff8312",
+      "image_path": "data/raw/images/koton/koton_4sam60054hw_6682ff8312.jpg",
+      "source_sha256": "dbdefa46cc27cc3b046924954c7e76f1db58d82669705f9d141faf28f6f284b0",
+      "old_box": [
+        81,
+        203,
+        276,
+        453
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "f47577b026f157b34a447783724309c9dc7eb072ef70ffdb8ddf3daba693d5eb",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4sam60171hw_882bd41a4c",
+      "image_path": "data/raw/images/koton/koton_4sam60171hw_882bd41a4c.jpg",
+      "source_sha256": "b81b8481382a0b39c39836ebd7a2b0e72802ce4337513fff0b2dacc525286af4",
+      "old_box": [
+        145,
+        201,
+        296,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "a1ba7b19e8a256e0d7157a295a36cd0195c7a786582b3902be02a146f5423d47",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_4wak60042pw_971366f16c",
+      "image_path": "data/raw/images/koton/koton_4wak60042pw_971366f16c.jpg",
+      "source_sha256": "d56f5c9f2797d117393793493ff81dd77c03372c2f2f0289f8fa59ec4d8e8794",
+      "old_box": [
+        113,
+        137,
+        236,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        354,
+        464
+      ],
+      "new_size": [
+        354,
+        464
+      ],
+      "new_rgb_sha256": "c7b4d5053570a6c933ef099cd5157cd4e0bc7e6090c1abb8a4ebd69de3760a9f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_5wak50342ek_e42a2ca3cf",
+      "image_path": "data/raw/images/koton/koton_5wak50342ek_e42a2ca3cf.jpg",
+      "source_sha256": "1dd6f71b682545cf4a6dc451b786f1de4696ef371af79a1e972117654e09f4a0",
+      "old_box": [
+        115,
+        140,
+        249,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "00bc67e506753fd49a05704fd0bc1e0a5ebc96c81c17ddbc7909c9879a5c7fc5",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_5wak90690ht_ae93ae35ad",
+      "image_path": "data/raw/images/koton/koton_5wak90690ht_ae93ae35ad.jpg",
+      "source_sha256": "5c2515dabeb9a0fdae9ef52217c02bb012ff8917888c9aff36530957df79643a",
+      "old_box": [
+        113,
+        147,
+        244,
+        273
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "f649eef1181b36ffcb7b92dd46cb4dcc05c0c229cb8092a01e7c4c48bbbff1a4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "koton_5wam10192hk_9a8ce0329e",
+      "image_path": "data/raw/images/koton/koton_5wam10192hk_9a8ce0329e.jpg",
+      "source_sha256": "223b659d618d5dd526d01c733eaddc8267ecc1f3837ea0949634d70cfc425be7",
+      "old_box": [
+        107,
+        192,
+        226,
+        457
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "bc46559577bc4b51c93f6dda55474af92bc6f456919c72be0dce97c67b06571f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_5wam40028mk_9247c9e2f7",
+      "image_path": "data/raw/images/koton/koton_5wam40028mk_9247c9e2f7.jpg",
+      "source_sha256": "cb99ffed96dd9491c53c885b502d73d6dc13bcfc8fcad91bbdf39435b6ef5740",
+      "old_box": [
+        100,
+        61,
+        267,
+        246
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "aab8b803e29b56e0d9eb4f04736dea9b199c6b100257d1c2bf36b0230a1a0ca6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_5wam40050nw_0834341da7",
+      "image_path": "data/raw/images/koton/koton_5wam40050nw_0834341da7.jpg",
+      "source_sha256": "4a83c18c1550b956829f31d6f63a94be940cbaa470ab12b281f60fcf5c1f3a68",
+      "old_box": [
+        105,
+        50,
+        248,
+        254
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "5784ea58298f49d03138652241a31a8d829847139bbbe5f168dda5915b0c2953",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sak90151ht_9e7cc262cf",
+      "image_path": "data/raw/images/koton/koton_6sak90151ht_9e7cc262cf.jpg",
+      "source_sha256": "fe40553eac688e2c4d7d8d0312c9ed8b05477ed6df2abf3f2ad2380fe70eaf21",
+      "old_box": [
+        106,
+        157,
+        248,
+        455
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "498d2725670287fc3db445481b9d45db7a66ffb250640d5dba886a2f40cd6a30",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sal10197ik_5c98ab1749",
+      "image_path": "data/raw/images/koton/koton_6sal10197ik_5c98ab1749.jpg",
+      "source_sha256": "7448ee4aaeb16eda2285ef44db5c0ccc77f03668a3f64df802119c1bf22d9374",
+      "old_box": [
+        115,
+        164,
+        246,
+        453
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "3f4a382d8e107617cae35fd71f5cf8cf9a34ae16cef40c1a941dc9c1d24358d2",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sal10292ik_83758fb563",
+      "image_path": "data/raw/images/koton/koton_6sal10292ik_83758fb563.jpg",
+      "source_sha256": "027d5ed2f663b32ae5d1eb44c4ed262f5dde6a5ea7798ac289f9d888669d7cf5",
+      "old_box": [
+        101,
+        157,
+        250,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "e034e2941e089f7ca8fc9185648de7272676b84db4b2641da57ce7d35c472ff4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sal10451ik_da70337f62",
+      "image_path": "data/raw/images/koton/koton_6sal10451ik_da70337f62.jpg",
+      "source_sha256": "a72b6d0ccdd9348517d9aaf34fdcae723fcd5a85bf3251536d20b68c2b473d10",
+      "old_box": [
+        98,
+        170,
+        225,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "993b76306e6147753c7d7da8051690c2a2584331465c28d407604a76f2753ae0",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sal10543ik_0b0f19fe9b",
+      "image_path": "data/raw/images/koton/koton_6sal10543ik_0b0f19fe9b.jpg",
+      "source_sha256": "e4facc0e57b3bdeba53ab523f68ff62df4d5f1f9f1e42ecd5babcd168ee2724d",
+      "old_box": [
+        92,
+        149,
+        256,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "3627a8408739561be3fbe0c23c322b918527dbf2c88a56ee71744c54a5852fd3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sal90009it_d8b5101b5d",
+      "image_path": "data/raw/images/koton/koton_6sal90009it_d8b5101b5d.jpg",
+      "source_sha256": "842c5c93abeaf805b9d309445faeebb145b45d799c65aeecbc381a2bdc0e537f",
+      "old_box": [
+        96,
+        140,
+        258,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "31a3418b8933ab03d43a938b2e534c5059d63940c145f5b9762ea741affd3ded",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6sam10529mk_08d60a67a1",
+      "image_path": "data/raw/images/koton/koton_6sam10529mk_08d60a67a1.jpg",
+      "source_sha256": "cbc64b202845f8605324a08a61659824ebd45746b8a3f9427eebba90720b9a1e",
+      "old_box": [
+        104,
+        185,
+        230,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "25cf7d1ef56f142097f974dfef806a7554b001563deed51dc25a214911d210a9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak10050nk_ea0e54b8c3",
+      "image_path": "data/raw/images/koton/koton_6wak10050nk_ea0e54b8c3.jpg",
+      "source_sha256": "376dbfdcc3d005409c10a6bd40409fa480a22363d340041cb8098ea8a7ea8f97",
+      "old_box": [
+        107,
+        149,
+        278,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "3884d9c8b48828ff1a741f8a0fc5c579336f87f4bd5032316fcce62488d6b8a1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak10073ek_0daa7354dc",
+      "image_path": "data/raw/images/koton/koton_6wak10073ek_0daa7354dc.jpg",
+      "source_sha256": "17c2f9cdf07e144375d60584fff46ca9dbe68c53baa97f35e06ac69d3e00dfa7",
+      "old_box": [
+        108,
+        152,
+        245,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "2cc83b977baf0b9a765a12e0beb16d52f7233e0d7c18b386ec957eb2647849fd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak10294nk_9f4494b4f6",
+      "image_path": "data/raw/images/koton/koton_6wak10294nk_9f4494b4f6.jpg",
+      "source_sha256": "c51fe9b11746e0352f153c395b932e96e7b481371cf73db7f1daf8aa0c08d1d0",
+      "old_box": [
+        90,
+        146,
+        249,
+        444
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "ddfa619ff39900727790832a1032994354401cae0314361ad7f85673f9721137",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak30025ek_a91563ea13",
+      "image_path": "data/raw/images/koton/koton_6wak30025ek_a91563ea13.jpg",
+      "source_sha256": "fe1c45cb483cf49e6ad373e1a17882a0e1181370f99b9adc5c8b13d168a7076a",
+      "old_box": [
+        72,
+        62,
+        263,
+        283
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "b7faa9fd5ff712cb23577065b30df15a1f3c2f3e3c42e529c616a2c87859e867",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak30146ek_dd8c086fd4",
+      "image_path": "data/raw/images/koton/koton_6wak30146ek_dd8c086fd4.jpg",
+      "source_sha256": "eb85477279c2888540c405226416947ca45ab0a0ed8c00520afd7abae4385717",
+      "old_box": [
+        106,
+        174,
+        239,
+        463
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "9ab30d1a52fa527c093599c46b0688d0440f2b858e14adeb98aa7a052b84079f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wak40011ek_6726020648",
+      "image_path": "data/raw/images/koton/koton_6wak40011ek_6726020648.jpg",
+      "source_sha256": "91e3d82b3eb2d32c6152993330807ccb9d2a4b33b10b5b0dcb677b0f31f79a10",
+      "old_box": [
+        96,
+        57,
+        257,
+        255
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "06b7fd109f575830b8f41477768995b0999e9967b6fc34a92ed92605f7c87e50",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wam70021ht_1abf31196d",
+      "image_path": "data/raw/images/koton/koton_6wam70021ht_1abf31196d.jpg",
+      "source_sha256": "eecf0f0d835fb69c0e4d90c384665d53270c9b92857d14a899253f00b96a7655",
+      "old_box": [
+        126,
+        193,
+        246,
+        458
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "074062da2427523e95d4383c871b7e4906ecf038eb27f64a038e1b768fa5046a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wam70266mk_c8d5535227",
+      "image_path": "data/raw/images/koton/koton_6wam70266mk_c8d5535227.jpg",
+      "source_sha256": "d2369ce6fd3decd8b1d0521f8de44e9651b7c24dcbf539e2d48077e5f431b128",
+      "old_box": [
+        125,
+        191,
+        226,
+        435
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "e38923cefab613c616c011e5076cd646d154ff460b5461723d2c2b121ca53a4c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_6wam70306mk_c03881bfb3",
+      "image_path": "data/raw/images/koton/koton_6wam70306mk_c03881bfb3.jpg",
+      "source_sha256": "f14355a3f90b02513e1d208debf72ab579b246679bcb79850c4cf750a6d4390e",
+      "old_box": [
+        117,
+        202,
+        241,
+        440
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "dbcd29aae370bd80a1da3bb9bb233d2979e3afcecbdbf1491d187b4bb7e0f033",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak10214nk_366dec3516",
+      "image_path": "data/raw/images/koton/koton_7wak10214nk_366dec3516.jpg",
+      "source_sha256": "7cb9f3a960d519e9bb60bc47f00425db7f12bc4f6a65af3852d4d6559620f121",
+      "old_box": [
+        70,
+        204,
+        309,
+        453
+      ],
+      "new_box": [
+        0,
+        0,
+        309,
+        464
+      ],
+      "new_size": [
+        309,
+        464
+      ],
+      "new_rgb_sha256": "4b40c4d9739b1227110093543ed22874d70fba67ded6cfa37dca24d8e82e8f15",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak10215nk_bdd8758cf8",
+      "image_path": "data/raw/images/koton/koton_7wak10215nk_bdd8758cf8.jpg",
+      "source_sha256": "eeb5d09bab851fa2a57fb7efab7c2d4e94d7bebc6c6a811ef0a8737fd1524095",
+      "old_box": [
+        114,
+        160,
+        258,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "98cd780883384fbf078782afbc7a43329231b4647cf87b35ec4c4e5e4ea2b58a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak10318ek_004b140023",
+      "image_path": "data/raw/images/koton/koton_7wak10318ek_004b140023.jpg",
+      "source_sha256": "1f4bceba2943ddd3887201e7a69270a6c8aaaf5072a2b38bb45c04f3d1584734",
+      "old_box": [
+        74,
+        158,
+        241,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "3ceed6c44cb2cb9f527a756655e14c84093ba3139e033f9cd97e46f7a7e2b4b2",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak30004ek_9177268fa7",
+      "image_path": "data/raw/images/koton/koton_7wak30004ek_9177268fa7.jpg",
+      "source_sha256": "2bef285f398984d3f7c0da4ad8a791ed7663dbb66135e2fa65e698ec1da96012",
+      "old_box": [
+        106,
+        163,
+        242,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "8db6b362db1454cae36ef2a726b8f323fbb5a9bd9b65c893bb0b2372e3bfc75d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak40328nk_662c5ad3fd",
+      "image_path": "data/raw/images/koton/koton_7wak40328nk_662c5ad3fd.jpg",
+      "source_sha256": "e48a1da8626e1792c5ce8bfe9cafaa672dae4ea9dd7cd8d4b73062be1d61c307",
+      "old_box": [
+        109,
+        52,
+        246,
+        271
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "5149f7655fa5434de1914a4ae024611d3bb58b1421c9bc1135f0bf18cf62dacf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak50156ek_8a02750085",
+      "image_path": "data/raw/images/koton/koton_7wak50156ek_8a02750085.jpg",
+      "source_sha256": "6128dfa79221c70243c33254e245f02488738f3b58bf40f7bf38190a92503cb8",
+      "old_box": [
+        96,
+        163,
+        269,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "1db854141a09a3bf63cb1a4cfdf14d633b147e59f4ad4f7e3967b75ffd3e555c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wak90028ht_c11febf730",
+      "image_path": "data/raw/images/koton/koton_7wak90028ht_c11febf730.jpg",
+      "source_sha256": "360c8ee1b9ba9fb06273303c29df25ab43913ee113988d88d4af760a005a4cde",
+      "old_box": [
+        108,
+        154,
+        273,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "645ec633f1b640252a91de33d2ec3d50ed5e317274b6d1228c3014c0a88b1f9d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal10084ik_c5cafcd77f",
+      "image_path": "data/raw/images/koton/koton_7wal10084ik_c5cafcd77f.jpg",
+      "source_sha256": "889914525681330219de6a1c78a2200c49a18f80f685e020283d9bc1fb6dbf09",
+      "old_box": [
+        94,
+        154,
+        284,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "85929a54ff04f560f96b565c3e7636b724fca1f2b1b2837db163a3b6ce36b926",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal10094ik_83629eda99",
+      "image_path": "data/raw/images/koton/koton_7wal10094ik_83629eda99.jpg",
+      "source_sha256": "ff2ae4e7e2a7b27cc1d3f0cc58f68621a68272c1e4b6f529dc2b202035b33b97",
+      "old_box": [
+        97,
+        158,
+        242,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "cc7a478675bc5bd4ebfb0a9b102c7de0809914eca84aacff1a9b813ea1407dc0",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal10123ik_f96b584287",
+      "image_path": "data/raw/images/koton/koton_7wal10123ik_f96b584287.jpg",
+      "source_sha256": "bd0df358f4df643856cb56e47a083f526f5902c2a26837e7bc519b488f0a0b49",
+      "old_box": [
+        113,
+        158,
+        246,
+        464
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "2e671f17f616a778b59413994bf04b3175c48f71d3ef5fdca8e8b392a3fc45b2",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal10483ik_ce0ac876dc",
+      "image_path": "data/raw/images/koton/koton_7wal10483ik_ce0ac876dc.jpg",
+      "source_sha256": "356f73750a89f9296d29a86d35905d915746b4800900356e423d46d048bd9c48",
+      "old_box": [
+        108,
+        153,
+        258,
+        450
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "8b76e2c224795fe4599c4a32f110eb449ccaabb80ae082de38d4aec012ca09f8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal10631ik_17ce961614",
+      "image_path": "data/raw/images/koton/koton_7wal10631ik_17ce961614.jpg",
+      "source_sha256": "f8fb5848a91c95dbaeb40bff27eea4e9ee4933ecf9923380e7f948b2f4cb9a56",
+      "old_box": [
+        97,
+        155,
+        257,
+        445
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "1c5c7aa1b9ccc3188772b8c9b5f6d1e3682d666ba6d456f990ba0c8e6a81e32c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wal40019ik_a8b41f6621",
+      "image_path": "data/raw/images/koton/koton_7wal40019ik_a8b41f6621.jpg",
+      "source_sha256": "faf31abeb09da89fd924ca30c11c72bff0ca5fb11bad6d9f21ca4f9e483d68ef",
+      "old_box": [
+        77,
+        63,
+        289,
+        272
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "03eb46eb50b237832bde4ad9928a060a4c143a7fb834f57b9eb2db298c956b13",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wam40058nk_c528c7aaf8",
+      "image_path": "data/raw/images/koton/koton_7wam40058nk_c528c7aaf8.jpg",
+      "source_sha256": "e87e8aca46b37b775dd04e1e49ef838de15ccbd13585734a01261b4778d84861",
+      "old_box": [
+        86,
+        46,
+        268,
+        268
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "92bd852b0f5202b1e4968848d4bd35c93260a0d5a89dc9902bed4a0afd87b1e4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "koton_7wam40065nk_c0619af19b",
+      "image_path": "data/raw/images/koton/koton_7wam40065nk_c0619af19b.jpg",
+      "source_sha256": "224f9075662b84d73cae9fd77652605831cdf18b2df9be0da4037cb250bedc11",
+      "old_box": [
+        90,
+        55,
+        266,
+        253
+      ],
+      "new_box": [
+        0,
+        0,
+        353,
+        464
+      ],
+      "new_size": [
+        353,
+        464
+      ],
+      "new_rgb_sha256": "27b39d3665398a8e0698c5f7be005bd5f1704c59d9623e445d4c6dac6ea0af58",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s5lu85z8_0645e9ef0d",
+      "image_path": "data/raw/images/lcw/lcw_s5lu85z8_0645e9ef0d.jpg",
+      "source_sha256": "d2d81729d070863340c9fa6688e77faac7173bf8cda3c79ab00f7b84296df461",
+      "old_box": [
+        119,
+        214,
+        274,
+        491
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "429d23a4b2239253c6672a217312b8f3e491148a18fd702c1bdaaa36436fbdc7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s5nd33z8_1de5fd4b1a",
+      "image_path": "data/raw/images/lcw/lcw_s5nd33z8_1de5fd4b1a.jpg",
+      "source_sha256": "eca429c782b40908c2d0fe068d8d0ba5f086a1b651a82937912cef0ca46b1e56",
+      "old_box": [
+        0,
+        239,
+        384,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "28c81c15ae27eac7c8296d48d821744030f44ca8ea8ba074d2fa60fb1bfed1b1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s5ol01z8_f6f48e203a",
+      "image_path": "data/raw/images/lcw/lcw_s5ol01z8_f6f48e203a.jpg",
+      "source_sha256": "268abe630cef9962dcb476dfb906e8bb50c2debeba8bc9e58bb4c40372212c24",
+      "old_box": [
+        89,
+        71,
+        304,
+        320
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6d89eca0e0ac744fe13abece1c4a730ea365f85e63d80920da827cadcb6188e9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s61579z8_9167ab5bc4",
+      "image_path": "data/raw/images/lcw/lcw_s61579z8_9167ab5bc4.jpg",
+      "source_sha256": "419a5df5b9de0ea0b97c01e61020c8c243cf7f941b6ccbe98e88c73563909d8f",
+      "old_box": [
+        88,
+        67,
+        277,
+        303
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e59dc2dde3302a31ad82a1ed43ab8f892cc41b8de61c385f913cb16f460b633f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s63525z8_f2d0600e2c",
+      "image_path": "data/raw/images/lcw/lcw_s63525z8_f2d0600e2c.jpg",
+      "source_sha256": "fc93fd138447497b8c28366d6617eb1a1bda74393c6258c74d36ba05b79c21e6",
+      "old_box": [
+        114,
+        83,
+        286,
+        309
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1e3ee31f629f242c04fd0a21a91c94301d90320be55552cc7768dbd2db9b6e3f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s67040z8_17331aea38",
+      "image_path": "data/raw/images/lcw/lcw_s67040z8_17331aea38.jpg",
+      "source_sha256": "df3b5f8c2c6bd1bef6f68983d0c3bf4d72c419d8532c4eb9c3d14394623be491",
+      "old_box": [
+        127,
+        192,
+        250,
+        498
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "34ffcbe55f38b273862d3c9409de023f98390ad78a2e5d87388abc14b4758f87",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s68443z8_cb4b05d3bc",
+      "image_path": "data/raw/images/lcw/lcw_s68443z8_cb4b05d3bc.jpg",
+      "source_sha256": "ed953f8e05cea87b7b4186eb195bc34a5c85d9af3482aa75c99dc57ca3e200ea",
+      "old_box": [
+        89,
+        72,
+        298,
+        313
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b7b6c506d97ab1bb4673a289d3277f1ff3484a8a656ce5502c6cb45bba62b320",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s68536z8_23b331095f",
+      "image_path": "data/raw/images/lcw/lcw_s68536z8_23b331095f.jpg",
+      "source_sha256": "6b41f3c42d376eb2d7c2672b0715e4e1a89c33cb7b58d75473ce866c59f61d02",
+      "old_box": [
+        119,
+        71,
+        295,
+        301
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "820d3265c1e36af999ac0040208c949defe915d2dbc1d8beb0a64dc98111e960",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6dq38z8_3a289d12dd",
+      "image_path": "data/raw/images/lcw/lcw_s6dq38z8_3a289d12dd.jpg",
+      "source_sha256": "1256d5d09d867a126bc885d43d98594b004412472315db978d6849c568e999d1",
+      "old_box": [
+        105,
+        76,
+        278,
+        301
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "cefcb92feb476afcd405457cf51711385584da3dc5f147ce4db54fc59978c9f6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6dq49z8_3513825eda",
+      "image_path": "data/raw/images/lcw/lcw_s6dq49z8_3513825eda.jpg",
+      "source_sha256": "83c1e2cac3681384f7ed2eea1a24b83307d118e3b40d6e8293aa3b40722de1a2",
+      "old_box": [
+        105,
+        74,
+        246,
+        298
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1b857a44ace97acdc246843b62e5658125de9f7b92b9dd52deab1bf6912bce00",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6dq61z8_6b229747de",
+      "image_path": "data/raw/images/lcw/lcw_s6dq61z8_6b229747de.jpg",
+      "source_sha256": "033b9bf4e5af6fdb553b42504cbe4a4e37660cb30f48bd5a595b33224d9208d6",
+      "old_box": [
+        98,
+        68,
+        294,
+        320
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7886aa5c4a0d2968fa4079bc80b97d6092c67a7ea486f8d6c446c7781275c73e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6f114z8_572f60c1e4",
+      "image_path": "data/raw/images/lcw/lcw_s6f114z8_572f60c1e4.jpg",
+      "source_sha256": "e5722bd83f694bbe42f14a103b738216facf8b97164c60179197f2513e3cdfd3",
+      "old_box": [
+        137,
+        237,
+        254,
+        503
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "21d22acac7364f19e092ffa80a2d2c72635e83c3bce61ebb0ab62cec4516fbc3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6f499z8_9ae97e38f8",
+      "image_path": "data/raw/images/lcw/lcw_s6f499z8_9ae97e38f8.jpg",
+      "source_sha256": "a832ebdc3f5a2ec4cc8197b939e1c9b357d27fa7aad2365a1b33e9576fafa6be",
+      "old_box": [
+        94,
+        82,
+        282,
+        320
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "9eb96ff1090f6d354dee6b3ffe8aa0535912e915c7102334f659d0dc237634ec",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6f840z8_604f3b14ed",
+      "image_path": "data/raw/images/lcw/lcw_s6f840z8_604f3b14ed.jpg",
+      "source_sha256": "d7f5a2a51280c9a2d531feb8f634d27b5d48e49af19e6012cb9c6d0c2e4df88a",
+      "old_box": [
+        108,
+        84,
+        285,
+        287
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4b9afe70d45d3865bbdf4ac8cba8ac46805f53798e27b26c1f61cbb4fd416625",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6fu22z8_4a45998175",
+      "image_path": "data/raw/images/lcw/lcw_s6fu22z8_4a45998175.jpg",
+      "source_sha256": "cd3d6524ba173c26a74cb54d2dd0d071dff12917bcab89f685e7c31cd70f852c",
+      "old_box": [
+        108,
+        81,
+        277,
+        300
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1d02df7395232d1ad053cd37d1b36d1cf5f67c4ba98d2e10f00569eadcef18f6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6h820z8_e69f7a6e37",
+      "image_path": "data/raw/images/lcw/lcw_s6h820z8_e69f7a6e37.jpg",
+      "source_sha256": "6c10d8e15c50814d3c0dc182d4c5cfffe5cc225f4ad8e8be87c426fc1613eb8a",
+      "old_box": [
+        83,
+        80,
+        283,
+        304
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f8bc8997ed77dccbf60ac4ca475f236742dc23c62d19b74a955f0d9cb832adc0",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6i184z8_5646fc6f9c",
+      "image_path": "data/raw/images/lcw/lcw_s6i184z8_5646fc6f9c.jpg",
+      "source_sha256": "80be5f48c73fc6f42e23d788d383359689a5073dafc023bfef4d7851cd13a16d",
+      "old_box": [
+        103,
+        226,
+        247,
+        509
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "41d140a7b628828f26338486f74ed71976f1df1df1623062cc52d46d8d7e726a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6lf65z8_2b99671a64",
+      "image_path": "data/raw/images/lcw/lcw_s6lf65z8_2b99671a64.jpg",
+      "source_sha256": "cd53edfdb756fadd7f268f8e1e4928a3a9ffb8fedf17444346348df898475280",
+      "old_box": [
+        96,
+        83,
+        285,
+        302
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6b82b4e4a168f234bdd3eab51e73c2ec361e58238c404c4b0b07ba4a8632d30c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6lk88z8_23875de3b9",
+      "image_path": "data/raw/images/lcw/lcw_s6lk88z8_23875de3b9.jpg",
+      "source_sha256": "39b57ca32706f15a1868d0a8f32f6eba8087562e8f8a8b304a33e19bc96c222b",
+      "old_box": [
+        61,
+        41,
+        349,
+        466
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e2b1c200a70ed4c19870e309796c672c19a0be67e882d0c5b6eee93791254951",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_s6lp58z8_7dabf100ea",
+      "image_path": "data/raw/images/lcw/lcw_s6lp58z8_7dabf100ea.jpg",
+      "source_sha256": "619cf4cb200342693ccca34d924c1eec39767ab2929e29e19b8e09d6dec7c602",
+      "old_box": [
+        138,
+        80,
+        238,
+        299
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "82e120ef5a35cf7c20dd92cc4288c8925aa6941119c6a932aeee58b5fcf087b1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6mr62z8_3d4e8292a2",
+      "image_path": "data/raw/images/lcw/lcw_s6mr62z8_3d4e8292a2.jpg",
+      "source_sha256": "5dd13ea3ad6682d6718e3171e684abe9a944f1e1125f070f16f74b4272c9f79e",
+      "old_box": [
+        103,
+        88,
+        261,
+        293
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a8e59bc620cfebee2b05f1a2acce1d7bdef3469ed28adaa17bf1d7c3ef627628",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6o721z8_e16e140ecd",
+      "image_path": "data/raw/images/lcw/lcw_s6o721z8_e16e140ecd.jpg",
+      "source_sha256": "c6c6299633df283e4f32dc946a9009f52f00e9fb2c2b36ecb6b9d2fd7667f8a6",
+      "old_box": [
+        111,
+        80,
+        278,
+        290
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b9667af38915276554f4337c79362156494438e444c07ef5517e018e7276be76",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6p649z8_2120f4b69b",
+      "image_path": "data/raw/images/lcw/lcw_s6p649z8_2120f4b69b.jpg",
+      "source_sha256": "68dceaeb7c617a536ef8dfb46b7df0864398754a1408b0c0da39c10d5f5718e9",
+      "old_box": [
+        99,
+        89,
+        284,
+        283
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "517d9f46348bae3e5cc4df94ded327bbc68f449cb3d929b1f811aec89faa691a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s6s051z8_2fb0e79b50",
+      "image_path": "data/raw/images/lcw/lcw_s6s051z8_2fb0e79b50.jpg",
+      "source_sha256": "fc1221296bdc4a6997a29f032d2d548b99a65c109026e4484636803d19db6b9d",
+      "old_box": [
+        131,
+        46,
+        255,
+        275
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7fb525b6a0aabd7fc7c6436047feacba459854c7c97f20ac09a22e864f5eea45",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7ch63z8_410653b06c",
+      "image_path": "data/raw/images/lcw/lcw_s7ch63z8_410653b06c.jpg",
+      "source_sha256": "7d0d6dda7b197c9865bed3994d60e7bd8dcd61969000d73e0248b69ee83de92b",
+      "old_box": [
+        90,
+        47,
+        279,
+        299
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "96eb99c8b2f90951e1550fb1d027e0c18fabff40351c32c4410314895b674a8e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7g701z8_18351ec31f",
+      "image_path": "data/raw/images/lcw/lcw_s7g701z8_18351ec31f.jpg",
+      "source_sha256": "541064df3bf6ee63d38c9338dc46c53d265ce16eb6d8ffe73bcd33fbf0174d47",
+      "old_box": [
+        99,
+        49,
+        296,
+        272
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "51bb050a055b60755204072e387a8505c69658eaba4546ca9c08d2d65ade4875",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7h829z8_27eaf93214",
+      "image_path": "data/raw/images/lcw/lcw_s7h829z8_27eaf93214.jpg",
+      "source_sha256": "f30fff9f9b19fe276dd4907364ee45abce919f0484917cb5e86bb543c8379061",
+      "old_box": [
+        106,
+        57,
+        277,
+        264
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1a9a1b8076fa91980b7fca300316f8d009d0b0bccdaca165f80d1aa414e7bba1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7it35z8_10113e9ad6",
+      "image_path": "data/raw/images/lcw/lcw_s7it35z8_10113e9ad6.jpg",
+      "source_sha256": "864850069ef97fc1355ea09d2f60fa873ba87438c5b1a9f4a33d355e7229031d",
+      "old_box": [
+        99,
+        54,
+        294,
+        292
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "2d84edb6547f2433e2a59cef908b0c7c6aafbed6bcdc7a562a78b8d2128530d2",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7qk75z8_081bdbffc7",
+      "image_path": "data/raw/images/lcw/lcw_s7qk75z8_081bdbffc7.jpg",
+      "source_sha256": "4684dabdfd40d102d96a5dfdf3e7d1fd600aa1485ce61ff8717fd8ef4afc04fe",
+      "old_box": [
+        119,
+        218,
+        280,
+        500
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "aee6a902492d3ec153b052f17637839f2717fee948e7736ad5061e7367f6adec",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7s840z8_15a4c960ae",
+      "image_path": "data/raw/images/lcw/lcw_s7s840z8_15a4c960ae.jpg",
+      "source_sha256": "e4760b9b4615ea810ab66e84ca9e6547d68a4e10155e6327fc52050187d457dc",
+      "old_box": [
+        119,
+        168,
+        275,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "c4891d9fe2963e0309ca93dfc6fe812d88f2b611540856755deab9b6cc39eff5",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7sn42z8_d3c606c274",
+      "image_path": "data/raw/images/lcw/lcw_s7sn42z8_d3c606c274.jpg",
+      "source_sha256": "2bdcb0120ace22928c82bac278b28fac1a930af81731b0fa5d83e78e23853196",
+      "old_box": [
+        98,
+        56,
+        293,
+        281
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4d14e496596d93450fde1861f8c7111ae0f53543c1017f799d4f9b4ae54433f7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7sn44z8_6575afd399",
+      "image_path": "data/raw/images/lcw/lcw_s7sn44z8_6575afd399.jpg",
+      "source_sha256": "37ed8922ead73c92019575bc3fbe7a143593cf48142ca415557b895cc86e887f",
+      "old_box": [
+        101,
+        47,
+        295,
+        295
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "36da6093eccd453e1733b7d89ec8509089e17d779baa0c9645ade176e222664a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_s7ty45z8_149d130ff1",
+      "image_path": "data/raw/images/lcw/lcw_s7ty45z8_149d130ff1.jpg",
+      "source_sha256": "a575002a2dce84663323486fa71405e6545ec7f5ac84a2e3b3529da023579b17",
+      "old_box": [
+        131,
+        203,
+        262,
+        505
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "c819c9513d441fc4d366a5c210848072217c90d000d85c9b709a92bd47f948c6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w42313z8_0c53cb7833",
+      "image_path": "data/raw/images/lcw/lcw_w42313z8_0c53cb7833.jpg",
+      "source_sha256": "fa2db8987c859a282d8819857894be241626f98e6f6ecb6c191823ed15f3d473",
+      "old_box": [
+        132,
+        216,
+        258,
+        484
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ee8b40a94232168833b540411b9fe715d16249a005ff1f9d2f3f09c871846a2f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w4al01z8_3f500da681",
+      "image_path": "data/raw/images/lcw/lcw_w4al01z8_3f500da681.jpg",
+      "source_sha256": "6afdcaa7ffef32f94216b9462257b9bf4f55de3a05335d821e58f3e41978cef4",
+      "old_box": [
+        97,
+        74,
+        258,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "bffd62eb44ef6700e60c17cf62a2f850e00124722adc9b2644d5107b2b45d343",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w4hy54z8_03dee437d1",
+      "image_path": "data/raw/images/lcw/lcw_w4hy54z8_03dee437d1.jpg",
+      "source_sha256": "721e1ca21e73abb267661ee4067f181a3c5443eb8330141e8a3118bf269c38fa",
+      "old_box": [
+        141,
+        247,
+        259,
+        471
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ec20b54dbb399187a8b5b0af5cd6b3c545009013bbb4bdedd7bd44b9ab5b127d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w4la38z8_362fe5f9d6",
+      "image_path": "data/raw/images/lcw/lcw_w4la38z8_362fe5f9d6.jpg",
+      "source_sha256": "991f5c682cb094d908e1fe2b2287fe35c1736663ce39cdcf22df38b2eb505e4b",
+      "old_box": [
+        129,
+        192,
+        262,
+        500
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b5e910db71ce3bca8c087f88ffd10fe14f3a1b89e713e6e99bec7a1f7d27e221",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w50170z8_1bb044f6c3",
+      "image_path": "data/raw/images/lcw/lcw_w50170z8_1bb044f6c3.jpg",
+      "source_sha256": "ef1e3b4af303bbbed6efa72bc03eab09c282cb4f59cf4389d5c98165c187d5dc",
+      "old_box": [
+        135,
+        207,
+        256,
+        511
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "975ead66f02e02f7d499db651524ed9fa3e570b3efad8c4626b3421617c95f47",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w51180z8_47718d7dcd",
+      "image_path": "data/raw/images/lcw/lcw_w51180z8_47718d7dcd.jpg",
+      "source_sha256": "b4cd623c96bf811ac3d5f26d24602cbfeedcabe8b3ca770ff57895269a9ecab2",
+      "old_box": [
+        102,
+        76,
+        269,
+        313
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4aaf379010259fd53eee3e3b6d02755ef177d4f1c30304f0dbad6dd80dbfb948",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w51184z8_bddb48fe5b",
+      "image_path": "data/raw/images/lcw/lcw_w51184z8_bddb48fe5b.jpg",
+      "source_sha256": "c7fc3b10c107b2f8dd9c715237c41d8a715136f48c257aa647eadc23f193de04",
+      "old_box": [
+        103,
+        71,
+        291,
+        308
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "749b6666ca2ee618b03e949e8537844ae23f619a1a3cb574c8716838be46780d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w51510z8_639ee9f922",
+      "image_path": "data/raw/images/lcw/lcw_w51510z8_639ee9f922.jpg",
+      "source_sha256": "123afa627938a855d9e19802f51b84c5427e48dc0164b4db34a853c363f88c2e",
+      "old_box": [
+        106,
+        74,
+        288,
+        299
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b54941a49f743e61abed7507102df4242b27d03da83e6fb66eec88617eeb0db6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w51787z8_1bced6d7a6",
+      "image_path": "data/raw/images/lcw/lcw_w51787z8_1bced6d7a6.jpg",
+      "source_sha256": "86aa5aa11948c0d0c55197cdfaacb61dd90d26d8148e27fedfb62b96fe6d5780",
+      "old_box": [
+        101,
+        77,
+        289,
+        323
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "cc2e3e28cc9bea27f49455f9c565648f7d13418bbf999191de96d1dd00419bdc",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w57963z8_1104e53649",
+      "image_path": "data/raw/images/lcw/lcw_w57963z8_1104e53649.jpg",
+      "source_sha256": "c062b604eecc398a45d5e9c89663ca114a855a077dd011ad38545373e7cb0813",
+      "old_box": [
+        102,
+        82,
+        277,
+        265
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4e7637f0c8862bf793f667909039fe63e21c930da73d6dc55b852327f863da44",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5bb33z8_7560a9a046",
+      "image_path": "data/raw/images/lcw/lcw_w5bb33z8_7560a9a046.jpg",
+      "source_sha256": "33340e12d2228eb3438b40f49b942e6d803641985be9fdce88202853b8f97b6c",
+      "old_box": [
+        113,
+        73,
+        283,
+        321
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1f4a277f0b6fa72c48ad795b2feb145c4cc88ace0c4ac157414000d70e07fe09",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5bj38z8_7faa60fabe",
+      "image_path": "data/raw/images/lcw/lcw_w5bj38z8_7faa60fabe.jpg",
+      "source_sha256": "cfd9d8783a2a09491b3918807e11c474098ebf2ddad2772ffb630d8ed8d3bb8c",
+      "old_box": [
+        112,
+        83,
+        279,
+        275
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "34ec669c99cd703a535f090e52fcef34fb71f20cc1b69e65bf5be066a066aa3c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5bj48z8_56dd7ff893",
+      "image_path": "data/raw/images/lcw/lcw_w5bj48z8_56dd7ff893.jpg",
+      "source_sha256": "2b3663a26fa517708d6c1298bc2c55cca01e95a697f07b5f3dbcb9f6a9543e43",
+      "old_box": [
+        108,
+        86,
+        282,
+        288
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e89cc84c0b961c09b429a4d4325cf0001203e87c145fc51570cdaf7b9e363159",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5dc73z8_26b5598b84",
+      "image_path": "data/raw/images/lcw/lcw_w5dc73z8_26b5598b84.jpg",
+      "source_sha256": "6791b5a777f1312f6bbad800234e2b756f475ba8e322b58da13bf43fd5174eb1",
+      "old_box": [
+        100,
+        70,
+        288,
+        301
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "3b22751a0c216d31aa969e87bfda4d10059347a5c632fae0108e68c452376062",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5de84z8_cd48290bc3",
+      "image_path": "data/raw/images/lcw/lcw_w5de84z8_cd48290bc3.jpg",
+      "source_sha256": "1a11a58995e7f88a598c60bb3f183c183e616ba92cc99c3db37e04f4bf3ad6cd",
+      "old_box": [
+        91,
+        83,
+        293,
+        312
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "74c27bcaa5f0dbb9b36b74e0a685eb41262b1d837297752e6629cb6c5247db46",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5di74z8_e8c0a3a17d",
+      "image_path": "data/raw/images/lcw/lcw_w5di74z8_e8c0a3a17d.jpg",
+      "source_sha256": "d949f933c538f7c1318a4ffe2efc84e4343fb8ffb1930102347fdc66962895ce",
+      "old_box": [
+        106,
+        87,
+        270,
+        269
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "fbb2734b64bb740434bae237da2705751cff74c6d5584c6a48d11d20386c8aee",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5dn79z8_4b0d16dffe",
+      "image_path": "data/raw/images/lcw/lcw_w5dn79z8_4b0d16dffe.jpg",
+      "source_sha256": "9db1fa3c8d1b07f5961fc2f99d84d74d0317fe09bad6f005dc2c9c3daff6696f",
+      "old_box": [
+        126,
+        68,
+        280,
+        288
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "83857e3eecc9bfa74624b9637e342d45019f173a7ee18809fd1e9789e2618915",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5dy01z8_467bcf0ef0",
+      "image_path": "data/raw/images/lcw/lcw_w5dy01z8_467bcf0ef0.jpg",
+      "source_sha256": "7a7b94e7e306d24c7bad7d8bc20f0517c7d8dd357b4fdbb3882c1abff33a95e3",
+      "old_box": [
+        119,
+        73,
+        267,
+        311
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "85b84ae869f620913c5d29405b0f26c01363862b65b456841ad30931cb551aae",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5fl98z8_0e42b475fd",
+      "image_path": "data/raw/images/lcw/lcw_w5fl98z8_0e42b475fd.jpg",
+      "source_sha256": "4197bd11ee31494622a14b025cba5907eb101d10bcd77a055a845a516a388ff9",
+      "old_box": [
+        0,
+        220,
+        367,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "192c1d19da8f9d0047c310b025a986bf4b0d5d4fa4ecc91ae8a6577e5700f653",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5g438z8_117f79485a",
+      "image_path": "data/raw/images/lcw/lcw_w5g438z8_117f79485a.jpg",
+      "source_sha256": "c6f8fd223a0c4a9b198b234fc7de1339976cc4c94eee73c7749faf0f62c95a19",
+      "old_box": [
+        139,
+        194,
+        258,
+        493
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1d10d3f6b950589b8232c5d74f91343d4791ba59fa5debcdd051752b8d951f75",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5gp07z8_2d7e99fc68",
+      "image_path": "data/raw/images/lcw/lcw_w5gp07z8_2d7e99fc68.jpg",
+      "source_sha256": "1f81234f198c37459377abf598fb1b2a1292b6be4e3b129c40928a45855a7c94",
+      "old_box": [
+        118,
+        91,
+        303,
+        300
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "2e1a83ddd16378547e82ef0e521ef5025029419088b9192ccd28fe6d01813e27",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5hc48z8_3334fa6ad4",
+      "image_path": "data/raw/images/lcw/lcw_w5hc48z8_3334fa6ad4.jpg",
+      "source_sha256": "2b5a6ac94d1bb9ce4f8bfe64e5a4307b1dc086f9df5e71101208e6928602ed0d",
+      "old_box": [
+        133,
+        239,
+        251,
+        494
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "762bfb82d7632f0f8646ddbd10cc404c4c7ed794770ef692f241a09dfed428ef",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5i219z8_21cb6f9997",
+      "image_path": "data/raw/images/lcw/lcw_w5i219z8_21cb6f9997.jpg",
+      "source_sha256": "6d41d5c6e3f8d8549ddf564ef27f5618a8ed062673a275ccfa17cdca69f5ae1d",
+      "old_box": [
+        96,
+        80,
+        296,
+        305
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "651cc0cf78c93d3ff71368151060a41a78b6a889ac04023047c549b2aaf16a7f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5i561z8_78687b0170",
+      "image_path": "data/raw/images/lcw/lcw_w5i561z8_78687b0170.jpg",
+      "source_sha256": "e95e367c28102dd8803faabaaeff363dc684f8837e372c54d67f2a18a265a9cb",
+      "old_box": [
+        122,
+        225,
+        285,
+        487
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "96ebd9c7a6bdd1070426a841a28b2e635c8a126544d5b23cf0568e05a0f983cf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5i693z8_c085512fa8",
+      "image_path": "data/raw/images/lcw/lcw_w5i693z8_c085512fa8.jpg",
+      "source_sha256": "6b449a699669bfc15c9aefc6119fc6f6ea0f5037377a70f7545589f1c38e24d7",
+      "old_box": [
+        95,
+        95,
+        283,
+        274
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1233a8fac1c80a13720486c1e59742b687d9560b7b088f3ed972e757fc9e0075",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5i941z8_04667dddb4",
+      "image_path": "data/raw/images/lcw/lcw_w5i941z8_04667dddb4.jpg",
+      "source_sha256": "77c2927c9a736684638a9df635abdaeb06eac7f0454be87b20fd03ea65cfaffa",
+      "old_box": [
+        113,
+        92,
+        292,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a273779202815b73c146cb6a3f2cc1e0939f9ed0d1792a31316c8f4fa96916a8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5iu26z8_d9d9efde67",
+      "image_path": "data/raw/images/lcw/lcw_w5iu26z8_d9d9efde67.jpg",
+      "source_sha256": "a3d0f002b67d03aeb64c0ae2a51ce298ae9355e02892b79db803d845d141e995",
+      "old_box": [
+        102,
+        76,
+        287,
+        319
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "66096f931b49116971dfc454f8f24a23dcd52269ea2c59c50651f77c0449bd07",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5j631z8_4e30b41e31",
+      "image_path": "data/raw/images/lcw/lcw_w5j631z8_4e30b41e31.jpg",
+      "source_sha256": "becba2100a13781a6b9f8e8f36ff61ad87636ad110733e34e3738a5c7d404e01",
+      "old_box": [
+        129,
+        233,
+        266,
+        489
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a72bfe3848b06f84b806ebe365efaf67c2a949ae936f2fcb7de8c8d6fca1f6af",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5j997z8_e2787f0a3a",
+      "image_path": "data/raw/images/lcw/lcw_w5j997z8_e2787f0a3a.jpg",
+      "source_sha256": "bff84d82dfc57b22d4c9944a64a9eb96989fe6fca741a55c5694c37772e6e4ac",
+      "old_box": [
+        110,
+        87,
+        269,
+        274
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "0d1e92900a98898aadc4662ea1902f59eb627b94c7825ccd27058f3334d23cc4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5jd01z8_25d56ccd2b",
+      "image_path": "data/raw/images/lcw/lcw_w5jd01z8_25d56ccd2b.jpg",
+      "source_sha256": "5a10a074ed490f11bcc9cc46ca0142765df31ce8c7850d80968ebc2ac07bafb5",
+      "old_box": [
+        120,
+        80,
+        280,
+        281
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "dc4062ff79928d5d9175bdcbfde8f54ff5694fbefe28e660013acefaaf2b46c9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5jv61z8_4728e7b025",
+      "image_path": "data/raw/images/lcw/lcw_w5jv61z8_4728e7b025.jpg",
+      "source_sha256": "34fa22283e12056454f378bff4112969f927005e4aa8f005746095d26ea11144",
+      "old_box": [
+        79,
+        59,
+        313,
+        313
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "04dd9bf17bc7e3437d7e83ce648422dd22508883119e894d55113c8ee74ea574",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5kt83z8_c80068ceff",
+      "image_path": "data/raw/images/lcw/lcw_w5kt83z8_c80068ceff.jpg",
+      "source_sha256": "f5131fd07289cd6652086bb87f29a8e695514067a0945f7aaa11f7b1eaedcf85",
+      "old_box": [
+        117,
+        91,
+        276,
+        261
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "64d3732ac500ad903dd4cae762c9bd39cc4d732a384daf4f94de7af75860e785",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5l803z8_5fd20a7a61",
+      "image_path": "data/raw/images/lcw/lcw_w5l803z8_5fd20a7a61.jpg",
+      "source_sha256": "a3e64ca20ab5fd20a446e40a7e49fff23ffe85fb03fda3eef6dc143590531a3e",
+      "old_box": [
+        121,
+        239,
+        251,
+        480
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "d9f0b3c0067ea5c62f0a207550017bb88c8edd8c90ec8ae934be2da8104e1523",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5ln87z8_90a5d4e653",
+      "image_path": "data/raw/images/lcw/lcw_w5ln87z8_90a5d4e653.jpg",
+      "source_sha256": "1d6e0946fb6469b8085b2a19d44f7876c367484c5caac25699cdcdce94f09615",
+      "old_box": [
+        108,
+        70,
+        272,
+        329
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "13a39aeabc349f6c7be7b0597b1db3c207d277a2729d99110873e7789ec8216a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5lp32z8_a2eaefc526",
+      "image_path": "data/raw/images/lcw/lcw_w5lp32z8_a2eaefc526.jpg",
+      "source_sha256": "c4ea0f11a9870d3fca970852acaa615c2f860863fd9560687e2fa8dc7f12be94",
+      "old_box": [
+        61,
+        74,
+        299,
+        319
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f7c362f1ac8269e954439f6e8bc6a3a2fbd3931e8ada72bb9d2f8a42f476b987",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5lr95z8_2b71598ea3",
+      "image_path": "data/raw/images/lcw/lcw_w5lr95z8_2b71598ea3.jpg",
+      "source_sha256": "b9102198e989b127cc3c30920ca40f3e3f00831eff9d48bb19883be6c129d671",
+      "old_box": [
+        99,
+        78,
+        296,
+        333
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1fdc7439cd2ac513ad1df13a83a005d0883241ec929a2bf44a6a4d9a7dec58bf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5lv10z8_28d1d9b8ec",
+      "image_path": "data/raw/images/lcw/lcw_w5lv10z8_28d1d9b8ec.jpg",
+      "source_sha256": "ac41fba5483cb82f7170a5154587ddb38eba3e7a7ff0bdc6308db262f9877d68",
+      "old_box": [
+        116,
+        247,
+        266,
+        501
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "75f1947e4af6fb97f1d62c1a7e0b81c7b09725750a9eeb69d174752e50a50980",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5m231z8_50e7becf5b",
+      "image_path": "data/raw/images/lcw/lcw_w5m231z8_50e7becf5b.jpg",
+      "source_sha256": "558f492cf1d17fa2f8cd35a6321c33fa491583b8f92cd011cc2e4f94612674cc",
+      "old_box": [
+        90,
+        80,
+        294,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6ce4923e85c5133a8ad3eba2d968c3f36a04bfe3262dbbc2efe035c81ab4dbf8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5mt71z8_1290c1d8e4",
+      "image_path": "data/raw/images/lcw/lcw_w5mt71z8_1290c1d8e4.jpg",
+      "source_sha256": "3da32eefc86f0d90747858ec110d528e42837769115e44cf91602045a723d194",
+      "old_box": [
+        70,
+        78,
+        292,
+        319
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "0c63539a2c0f02b1254be12a6a7f4ab19ce6ce24203f21cf411578934dc88ee2",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5na36z8_0ce1b1c4d1",
+      "image_path": "data/raw/images/lcw/lcw_w5na36z8_0ce1b1c4d1.jpg",
+      "source_sha256": "feb56baaef80911928f367e5511cc8191fe3083f05a1b8355b358c5ceb7f0939",
+      "old_box": [
+        120,
+        88,
+        287,
+        262
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "85a82ec61ca48b46a525d7bac7d1daa58fa61c105ac670e7fc4dedb96d205a01",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5ns08z8_6bf78a9d4f",
+      "image_path": "data/raw/images/lcw/lcw_w5ns08z8_6bf78a9d4f.jpg",
+      "source_sha256": "372a97932804332b12b4a831660f4b2e3d992586fe4386c175b866520c6f1d0f",
+      "old_box": [
+        127,
+        64,
+        270,
+        259
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "2233191d81ca99a5f9ef777dea0bb04db6c362a9807e445d347a95cefee3f7be",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5nt46z8_2b8999d213",
+      "image_path": "data/raw/images/lcw/lcw_w5nt46z8_2b8999d213.jpg",
+      "source_sha256": "962a3cb154b625adb0ad82df02bf58049fb5eb07d60b737f2f00a0771e3f148f",
+      "old_box": [
+        88,
+        93,
+        292,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a0afa8f5311d240ff432373100349f94c23cef39de50a0076dafb8fc458917c1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5o108z8_da97bcb8f5",
+      "image_path": "data/raw/images/lcw/lcw_w5o108z8_da97bcb8f5.jpg",
+      "source_sha256": "e95438fd6bbb4de072bdb873c61b70624fb9ab8b01ac9f0062cb9dbe8d6c39ab",
+      "old_box": [
+        87,
+        84,
+        296,
+        271
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "20366c5d502e1ef7f635b13de8695ff1c545616fadc2f4342fb4372869efa373",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5oc77z8_7fb79a08d5",
+      "image_path": "data/raw/images/lcw/lcw_w5oc77z8_7fb79a08d5.jpg",
+      "source_sha256": "91d4da32e998bd1e5a2506647f861510305c786e7fcdd2cc928947fb8c4c8ec7",
+      "old_box": [
+        68,
+        79,
+        305,
+        324
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "c8922b2574cda119e5825133ec73a106abdd040d253c58cb4a251e30d27e205f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5of77z8_f54b0025d1",
+      "image_path": "data/raw/images/lcw/lcw_w5of77z8_f54b0025d1.jpg",
+      "source_sha256": "69d6c60ef70a82f1763e0ce09b8189fde3436b5874259dc499648d50cea445d9",
+      "old_box": [
+        109,
+        90,
+        277,
+        282
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "49d291ce7d5059bcb535b7d3530a18664212540979f5d34c307bb97f2b086e25",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5oo42z8_1ba0aad1f2",
+      "image_path": "data/raw/images/lcw/lcw_w5oo42z8_1ba0aad1f2.jpg",
+      "source_sha256": "2cae24f0170e3b36a898ce87393b690fb7d11863633cb0ade0d09433a9fe049a",
+      "old_box": [
+        106,
+        233,
+        258,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "d20439727fc419adbdd56f2f394ba02079aad4bc67213835360103caa2f5690d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5op39z8_d8c2d7bf54",
+      "image_path": "data/raw/images/lcw/lcw_w5op39z8_d8c2d7bf54.jpg",
+      "source_sha256": "506a64d5c8864eac82ded7bca1c19b2b4bfef2b8c31751f99d1a305d50ba071b",
+      "old_box": [
+        137,
+        201,
+        270,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "748ca75ad9742e7906ed5653568c72c9a785426e3f4860bff350d23cde420521",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5oq67z8_21ca4eb9d0",
+      "image_path": "data/raw/images/lcw/lcw_w5oq67z8_21ca4eb9d0.jpg",
+      "source_sha256": "1ff767e0973f65010ca89cf94e81a0689a4918448ba5cf7c40cb38f978360790",
+      "old_box": [
+        124,
+        215,
+        255,
+        498
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "92df7727a9b950c61cae52afef9cf62d542cee97e9674d16d0c4887584fedf50",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w5or18z8_3f163dc083",
+      "image_path": "data/raw/images/lcw/lcw_w5or18z8_3f163dc083.jpg",
+      "source_sha256": "0ef8f126102f8f680bbc2ca6693f6003d004cb442de31ad470d1286696c94608",
+      "old_box": [
+        92,
+        85,
+        263,
+        318
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6a6f52d2c21edf0e1bb45e84cdec6974f734abcd6c2f8cbc7fa2fc3847906300",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w66788z8_0896d6589e",
+      "image_path": "data/raw/images/lcw/lcw_w66788z8_0896d6589e.jpg",
+      "source_sha256": "dd883e0f679e9b812423bdf645d14be94dfdbc90f3ed0fb3b3567996e3ab2d1e",
+      "old_box": [
+        116,
+        186,
+        270,
+        503
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "5135cbff2aec497b6612bc0f941c0ff3ad92a8bde62360117e2aa94328fca157",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w66796z8_057c4538a9",
+      "image_path": "data/raw/images/lcw/lcw_w66796z8_057c4538a9.jpg",
+      "source_sha256": "b29941d10f3785ae1235c14ebd8a8f00ef5fc25e8913e88593fd9b13d05e9801",
+      "old_box": [
+        122,
+        185,
+        255,
+        504
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "35931578b0a4ff66346252b59511a7d970a9c2f20773c5da89ff8cc720a8141d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w66797z8_2cdd11ee20",
+      "image_path": "data/raw/images/lcw/lcw_w66797z8_2cdd11ee20.jpg",
+      "source_sha256": "00f5649873b4a4a739e65a29db1ec25991edf0f54f9bbd22beb0f71476947670",
+      "old_box": [
+        106,
+        214,
+        301,
+        511
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b6e352ba08f4edd31885c9eae3f18181b76bdf98f56b852d31526a421d6942d4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w67999z8_05b6b74e97",
+      "image_path": "data/raw/images/lcw/lcw_w67999z8_05b6b74e97.jpg",
+      "source_sha256": "5311399be04b42f1a30d677c3f13f9d855b0dfbe9e7117bd6bdc9cec84f1ead0",
+      "old_box": [
+        93,
+        46,
+        280,
+        302
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "50c1ef50c4208ce317178d36084d7ddc7e201b5d73db6282ef67abb2a53369c4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6a926z8_8b29a4d4c0",
+      "image_path": "data/raw/images/lcw/lcw_w6a926z8_8b29a4d4c0.jpg",
+      "source_sha256": "eec36029bd8f2ea95caafb245bb74278b080af8548859b58221d5072f2253b49",
+      "old_box": [
+        93,
+        53,
+        295,
+        283
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "5efd6115f556b756dedc91451b09e025a4bf1003cb2cf884753ae0311ab0705e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ac29z8_b59c6d56d2",
+      "image_path": "data/raw/images/lcw/lcw_w6ac29z8_b59c6d56d2.jpg",
+      "source_sha256": "f69ddac45df362099b08c20a119a645fe000e8d9c22d12dabd5da9bf836e36d1",
+      "old_box": [
+        113,
+        95,
+        280,
+        251
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "aecfb0e3aca6da522fdbc2e046015af45cca5d0342faed141db6a70b72f61049",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6at82z8_1b0a4753c4",
+      "image_path": "data/raw/images/lcw/lcw_w6at82z8_1b0a4753c4.jpg",
+      "source_sha256": "65342490b0c2f12e2ea90e41862e95cae706982fefd6e3338e28869d0d5cf697",
+      "old_box": [
+        127,
+        224,
+        262,
+        494
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "5df8810043954669bc6c7d5fcce068fc6ef998fcc74b5be09508111fc35d9d3c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6au32z8_09a1f337c5",
+      "image_path": "data/raw/images/lcw/lcw_w6au32z8_09a1f337c5.jpg",
+      "source_sha256": "9126b19051a2ccde0cc94175c9d4bb7e42fabbe3e2a331d38717df264a806895",
+      "old_box": [
+        105,
+        64,
+        293,
+        245
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8fabff6fe26abce13ba3ff9703f5bc813eb8f4ea6ba7480b20a34797bc150e6b",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6b278z8_ff51ba02fd",
+      "image_path": "data/raw/images/lcw/lcw_w6b278z8_ff51ba02fd.jpg",
+      "source_sha256": "44969190fa6d9a9e9d1b1e68f9ceef68cb3a3401654f0a5b90d8eba4dbac5896",
+      "old_box": [
+        114,
+        67,
+        283,
+        246
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "caabb65e699e24fd1f743eaf4822824c3892f88e017849cff78d89a1e8f8c969",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6bf01z8_a0c56fb811",
+      "image_path": "data/raw/images/lcw/lcw_w6bf01z8_a0c56fb811.jpg",
+      "source_sha256": "1b876782b6a90e93b17f7197bedac926224626853a13291404df72e8a62d17b9",
+      "old_box": [
+        0,
+        243,
+        384,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "5ff2af0be93f2dd14ee7de41063febc12f9503e36f2d1492cdea263d1c1a646c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6bm03z8_3eb7b0aee9",
+      "image_path": "data/raw/images/lcw/lcw_w6bm03z8_3eb7b0aee9.jpg",
+      "source_sha256": "d683d8ce931f5031a7a987e869fd7a208a563143d11486afa6e7c39631ff7f11",
+      "old_box": [
+        124,
+        206,
+        264,
+        506
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b6d1634ccdc712ccdd8668eb7eee3d928e49e7377d32bfd7b3684cd7ee6c17b5",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ck38z8_ee51eabcfc",
+      "image_path": "data/raw/images/lcw/lcw_w6ck38z8_ee51eabcfc.jpg",
+      "source_sha256": "c2a12dedf4dde1998ea2928b56e537b901181afccb1c365aa674692039bd8ba9",
+      "old_box": [
+        97,
+        62,
+        292,
+        278
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a02d90f611fa96e2b7053e37a95776de2fd52b8f579781d2a6259e08aa6ffcbd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6cv26z8_05f32c386c",
+      "image_path": "data/raw/images/lcw/lcw_w6cv26z8_05f32c386c.jpg",
+      "source_sha256": "c8109a9130722b3755a877d80121bae49036ccaa1ff39cee11c9f602788e22ed",
+      "old_box": [
+        125,
+        156,
+        275,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "cd66fc94e7de6c061b5685fbf8427569dca9d85d8c380ec80fad69302408f51b",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ds27z8_ee1c3b6882",
+      "image_path": "data/raw/images/lcw/lcw_w6ds27z8_ee1c3b6882.jpg",
+      "source_sha256": "9a674fc3afa385f3429cf686fb6ddb001013558211fc5d245424126472f808bb",
+      "old_box": [
+        83,
+        60,
+        279,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ef0120f65a637114b8e52d921e403ef7918da63e662f4c819b54bdcffc7a01cf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6du28z8_e639920a95",
+      "image_path": "data/raw/images/lcw/lcw_w6du28z8_e639920a95.jpg",
+      "source_sha256": "55adfa799d0fc3123dc2f897a2336abc9bfa0a69b033e8221eae3ef5b57cc608",
+      "old_box": [
+        104,
+        58,
+        295,
+        286
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "abde8fab3fa6b94b6664006d8fd15fbd9c2c81ab4952220c871f22382870893a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6dv80z8_93b1bee150",
+      "image_path": "data/raw/images/lcw/lcw_w6dv80z8_93b1bee150.jpg",
+      "source_sha256": "6c2eaa1709990e7adc876e6f8d93c574480712481edc2ce5ebade8541d29da3c",
+      "old_box": [
+        119,
+        58,
+        263,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "428947e96990480dc09441a45e464a342dc78ad15295aaa7c5f35c318e564cb4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6e278z8_0df5c3515a",
+      "image_path": "data/raw/images/lcw/lcw_w6e278z8_0df5c3515a.jpg",
+      "source_sha256": "9db844890e3d3997bb192e025a9f80f7e13e072e192cd717e6d98413c9571730",
+      "old_box": [
+        105,
+        60,
+        280,
+        294
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6ce2bd13f2f626f6b7987cf6bf7dea245559ebab49c661663ff73edd17dad75b",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6e945z8_43f024888e",
+      "image_path": "data/raw/images/lcw/lcw_w6e945z8_43f024888e.jpg",
+      "source_sha256": "d92013163b1dfb60a104e9a9fe50cdd6f2c62a0ba8d44c105b8af25ee860b4cd",
+      "old_box": [
+        107,
+        64,
+        283,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "d5e35f34cdad0de1b2655601562c25cd363b6e1668c43bd1e8fbdfa8901d3752",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ea21z8_30a90baebe",
+      "image_path": "data/raw/images/lcw/lcw_w6ea21z8_30a90baebe.jpg",
+      "source_sha256": "b81395addd5550a35daf178aaa8c9fa77cad7b87c65a5b104177a9f23aeb462b",
+      "old_box": [
+        90,
+        56,
+        282,
+        292
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "31d95ed9f24d90ffcbda87a8f3ceeb388b103402ad96ad31b73837d202d193e4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6eb34z8_5638f44f2e",
+      "image_path": "data/raw/images/lcw/lcw_w6eb34z8_5638f44f2e.jpg",
+      "source_sha256": "d0d9931084daf7559becdd210e58f2cc769018eb8fa47a61b6a8d58f8210f5ce",
+      "old_box": [
+        107,
+        61,
+        291,
+        305
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "861c87653ca1e770d4b695d658d7e7c39c9418bb744d66fc1ea853000c3e7ece",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ed98z8_42e07f8b30",
+      "image_path": "data/raw/images/lcw/lcw_w6ed98z8_42e07f8b30.jpg",
+      "source_sha256": "75f10f43e3cb1950b2034f953ea640084c1243020eb2927042d9c983431c50c0",
+      "old_box": [
+        91,
+        62,
+        275,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7348bd8b70b8fe986fe2b3cca501f27de275365596a375a7afdb97cafbfbd86e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ef18z8_00a1808de1",
+      "image_path": "data/raw/images/lcw/lcw_w6ef18z8_00a1808de1.jpg",
+      "source_sha256": "03c32c704eeea05af46160d53a29d021699f6b7cb80072721487cd7e722270fc",
+      "old_box": [
+        103,
+        64,
+        282,
+        289
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "0cb8f61690d6af009084886a46a14aed0cdabeefd46c456f414ce48051ad7345",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ef89z8_2e73a562d4",
+      "image_path": "data/raw/images/lcw/lcw_w6ef89z8_2e73a562d4.jpg",
+      "source_sha256": "b97b5f0992a427d8acfccd6ad7622e1469956bea45133212be1209a466a09b62",
+      "old_box": [
+        119,
+        179,
+        269,
+        489
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "57eedb8a937c7044f560529cd10e235f8f7db13d3bdc332257788bf8356e8fc7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ek57z8_5e21d0e866",
+      "image_path": "data/raw/images/lcw/lcw_w6ek57z8_5e21d0e866.jpg",
+      "source_sha256": "2469e6c9a9430e5b50a54b0aa52edb4b215b121220958b4ad9811f345ec8b6bf",
+      "old_box": [
+        100,
+        56,
+        276,
+        290
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b0c109c539e0175129bfcc969ef9ba54e23c50652857df5d60373693f2ce5dc7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fa10z8_579cab96c3",
+      "image_path": "data/raw/images/lcw/lcw_w6fa10z8_579cab96c3.jpg",
+      "source_sha256": "f03f43d387063ced6d5e1a8d3d219d4da052641be705a0334a0e383545e91691",
+      "old_box": [
+        95,
+        58,
+        289,
+        277
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8d2f8375f50548afc77d80cf8be606efde5d452b43cb4e6f01e1f2c0e95cb4b4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fa15z8_858484445d",
+      "image_path": "data/raw/images/lcw/lcw_w6fa15z8_858484445d.jpg",
+      "source_sha256": "34f458b471c5ddaf9b9156ba21bd8452e0326b6cf9172e37807c854d63dd9fb3",
+      "old_box": [
+        96,
+        54,
+        292,
+        282
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "09a1ee03fdbb921520e79e8f6b0c6a55315bc9f3d7787dff7ab8dea15aeaccf8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fd05z8_7f822c1c2f",
+      "image_path": "data/raw/images/lcw/lcw_w6fd05z8_7f822c1c2f.jpg",
+      "source_sha256": "e9f7a70ffd13415781a9887af3350d8897f851cc2067187258da90a2b5b487f7",
+      "old_box": [
+        115,
+        58,
+        267,
+        306
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1e23f2f6c80bf64dc7b44509bcbf54e5851df422021fe1d33845b7525607ef8d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fe21z8_15ec585c8b",
+      "image_path": "data/raw/images/lcw/lcw_w6fe21z8_15ec585c8b.jpg",
+      "source_sha256": "1b149fed5c9bd9663a0918df28862753654768d48898db13102a187a19f0375c",
+      "old_box": [
+        93,
+        53,
+        286,
+        290
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "d7d20e8d19479d67828e169c849e00db82585a69eb6e1c18566e6d40ef463d90",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fg14z8_1bf12a3390",
+      "image_path": "data/raw/images/lcw/lcw_w6fg14z8_1bf12a3390.jpg",
+      "source_sha256": "1abdd3e1dadd35bd5de5d72a19e01c841efda0d2f0bc8ed9e0cdbc7536fc26e3",
+      "old_box": [
+        106,
+        74,
+        274,
+        253
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8467e94b51d7e7e43f62bc9e67a5bcccf79a75b4008f92583314cd21461fd159",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6fy81z8_58a7e56201",
+      "image_path": "data/raw/images/lcw/lcw_w6fy81z8_58a7e56201.jpg",
+      "source_sha256": "7235d199a1862745f0251ef0b39fa2a5233731af18bdcad21f3a2e5d26a4d634",
+      "old_box": [
+        109,
+        65,
+        285,
+        261
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "622e154c48c43223009ae71e616bd404f6d06251b304a5e695a6964e3d033645",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6g743z8_cce0060676",
+      "image_path": "data/raw/images/lcw/lcw_w6g743z8_cce0060676.jpg",
+      "source_sha256": "ec9824615652163b39e599239609ec2a5df3ea9c577f29c8689f6dc85490f3a9",
+      "old_box": [
+        118,
+        70,
+        295,
+        276
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4230badae5614ea73f170311142d8e3ff86ceea649ad8d07df002ea02ff490c7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ga13z8_a5e6f8f21b",
+      "image_path": "data/raw/images/lcw/lcw_w6ga13z8_a5e6f8f21b.jpg",
+      "source_sha256": "ba866bad4027ca38c7e841cb85faa6f2f6956c6122fb70ed875543f6b7de6b2c",
+      "old_box": [
+        112,
+        60,
+        271,
+        288
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6ac1a3d0bb0b1413a38bd280d00df0d7b8a7c6fe72c9a62ea21da8fbca2ba92a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gc91z8_f3138bb2b4",
+      "image_path": "data/raw/images/lcw/lcw_w6gc91z8_f3138bb2b4.jpg",
+      "source_sha256": "67a2a58888b84dfea9ccf65d3a35087ebb3e614c3efd6df2f92c9b44331a20ec",
+      "old_box": [
+        103,
+        52,
+        292,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "09e4b1ca79620e85ed071ba9d47ed1a6afb155d68a50178b5cab72c9b4ad46ee",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gd29z8_254f13d618",
+      "image_path": "data/raw/images/lcw/lcw_w6gd29z8_254f13d618.jpg",
+      "source_sha256": "5ef408d2e9435b1aa69effd7b236df5e4ca0047bfcd105d6abe4d50f0b9255f6",
+      "old_box": [
+        31,
+        110,
+        356,
+        347
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f7aad47ff12cf05c9d1215423aad8c34c1743400c5b7bea505d1bc8f3d6981ad",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ge52z8_2046c2e6d0",
+      "image_path": "data/raw/images/lcw/lcw_w6ge52z8_2046c2e6d0.jpg",
+      "source_sha256": "3fd0aa45a8e81bb809a0734ace224b78cda7b1a8aab6db0d60f901b1a129b83f",
+      "old_box": [
+        103,
+        70,
+        282,
+        275
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b178ab246dbc1cc45d0c1510cbf919f6a7eecc14d6b9e806f797978a2896ccd8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gg25z8_f7b33abc06",
+      "image_path": "data/raw/images/lcw/lcw_w6gg25z8_f7b33abc06.jpg",
+      "source_sha256": "f6a085850022de1b42913ecf4609bb6ab705c8a22413b46d61fbf88b23315c34",
+      "old_box": [
+        102,
+        61,
+        287,
+        297
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e8e565c1303558e53340a85e94265187abdd4d76afc16d79e130cfb75f7ff638",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gi88z8_15dadccfdb",
+      "image_path": "data/raw/images/lcw/lcw_w6gi88z8_15dadccfdb.jpg",
+      "source_sha256": "72f7eac11f06cb15ff11d48b40d37ab78f809f84829d6f776f79b417dcd37887",
+      "old_box": [
+        122,
+        67,
+        254,
+        293
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "fecba51568221258cd249da13e3a95daba95dcf580116d8d9f16f49c291c1ddf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gm03z8_6752494f9c",
+      "image_path": "data/raw/images/lcw/lcw_w6gm03z8_6752494f9c.jpg",
+      "source_sha256": "d27bb3eadd6b16b1caaee7efd9f772c1c3d606b4d07fe01e222525ab51806039",
+      "old_box": [
+        123,
+        213,
+        267,
+        492
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "dd08d4884d5b76854da484e7144b7f5da50b648ea23d156f20a1dfeec056f938",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gq20z8_f756772667",
+      "image_path": "data/raw/images/lcw/lcw_w6gq20z8_f756772667.jpg",
+      "source_sha256": "fae8015ea745bd492502ff978b30a5a623841b8936878f9d702821f3f206f1cb",
+      "old_box": [
+        91,
+        61,
+        293,
+        304
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "9f3ce6f3084a15402ac1e78c145a2a1afea4c10cd8dccab83593a5d8f01f11ea",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gv37z8_31907ab5f9",
+      "image_path": "data/raw/images/lcw/lcw_w6gv37z8_31907ab5f9.jpg",
+      "source_sha256": "09c2ea44968132598810343d19df920a0396a1f4004cabf1fb44d565166a17af",
+      "old_box": [
+        129,
+        178,
+        266,
+        508
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "620573d5ad954397755586d88e9cfb1a7871abe4be2648aa0aab2547f79b849f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6gy67z8_7ee3a6d658",
+      "image_path": "data/raw/images/lcw/lcw_w6gy67z8_7ee3a6d658.jpg",
+      "source_sha256": "b23cdc86bf883e9f933e9d6953c5e15810959546af70e414d89457498014dc81",
+      "old_box": [
+        128,
+        72,
+        258,
+        244
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "69894ee04556105752aedfd9bfcf4b491833b78d142fc02aa5b309f7bb2a2fab",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6h197z8_46c28f863d",
+      "image_path": "data/raw/images/lcw/lcw_w6h197z8_46c28f863d.jpg",
+      "source_sha256": "83b5fa7256c2cd33e782af3b257fdafbab6928a6a40ad327e5d5e3ae40b63bf8",
+      "old_box": [
+        67,
+        63,
+        283,
+        293
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ac2980d57eb4557cc78f0e07c9e9ce05360f6cc1eff6454e42b533d95f20f449",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6h272z8_51ed3deefe",
+      "image_path": "data/raw/images/lcw/lcw_w6h272z8_51ed3deefe.jpg",
+      "source_sha256": "c9013a39a926d1a95712073958633317921051812c5f7a96ad1b11ef68958b6c",
+      "old_box": [
+        95,
+        62,
+        294,
+        276
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "74203469c3221d146ea7f4051faf18a91fb4632af93b4b9185ac0f28ea4dd459",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6hq17z8_2f2a06a8a5",
+      "image_path": "data/raw/images/lcw/lcw_w6hq17z8_2f2a06a8a5.jpg",
+      "source_sha256": "a14b2d8b825637e61b76fa5033fc521eccc0d6f8f37428365a49b3ffc45b23ac",
+      "old_box": [
+        96,
+        57,
+        307,
+        263
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "142f95eda2062ff6bd759547f32eb4f45f93a94d3d31a472b9d0e848321d413f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6hu17z8_700b7422eb",
+      "image_path": "data/raw/images/lcw/lcw_w6hu17z8_700b7422eb.jpg",
+      "source_sha256": "f64e64d57cdb8b4d65eecd4848642a762b18a647765cf711ccdf4fe0e8c9e95c",
+      "old_box": [
+        101,
+        54,
+        298,
+        263
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8ae8a65f767c5813ac5aeb54ad3d8060f13d6b94591bac5739301d5e36afc284",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6i856z8_0c9e09882e",
+      "image_path": "data/raw/images/lcw/lcw_w6i856z8_0c9e09882e.jpg",
+      "source_sha256": "899cc904ca244ff4c0813e339162ea6435c25801e96e2d9a593efd3330b44b4a",
+      "old_box": [
+        115,
+        218,
+        294,
+        483
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7fade31f2d91bdbd22edf48439a9eeebb9adaced4fdac1ff372f87c29b1fa718",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ic26z8_2d5a9ee464",
+      "image_path": "data/raw/images/lcw/lcw_w6ic26z8_2d5a9ee464.jpg",
+      "source_sha256": "a1affea6256f57c16eddf473b574503c8db97cb70a9d0037c3584a9753b79b8a",
+      "old_box": [
+        101,
+        49,
+        288,
+        333
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f755cfdc1819a708663b2ece57117a904b70177118f077fa02dc3375ed6d1e35",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6id83z8_0b690ce3fb",
+      "image_path": "data/raw/images/lcw/lcw_w6id83z8_0b690ce3fb.jpg",
+      "source_sha256": "856344b2fb370a2f1c8b53247e120b84f2f0bdb3569b652bf458b438c0b45c93",
+      "old_box": [
+        101,
+        74,
+        275,
+        251
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e1cbeb04b06ac2b2aa5c5d8f3018407f6d5776330f0cf78b2320f379d10194d0",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ih67z8_0177185ef0",
+      "image_path": "data/raw/images/lcw/lcw_w6ih67z8_0177185ef0.jpg",
+      "source_sha256": "733af307bf6f5c802343ea454266c8d7447b79bf788543ebc1043e57b7d2547a",
+      "old_box": [
+        98,
+        53,
+        287,
+        293
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ab7754b8663beb35c3c5abb899d43ecc71ace60310eb39f674b607e213aeea74",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6il78z8_0829515b7c",
+      "image_path": "data/raw/images/lcw/lcw_w6il78z8_0829515b7c.jpg",
+      "source_sha256": "da610d8a828460583ecfe107e0b332ef938d921354a3ed36882dfda100a20f6b",
+      "old_box": [
+        94,
+        48,
+        277,
+        289
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "c07134ee4cb58bd90c3c5d850bf4be82796cc760dd586ad506aad58e8a73a886",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6is84z8_1d381aca05",
+      "image_path": "data/raw/images/lcw/lcw_w6is84z8_1d381aca05.jpg",
+      "source_sha256": "5c01f2a5441826c74efb66c744d6f3e572b95c66e5c35c008a6d69b6a89d22a4",
+      "old_box": [
+        116,
+        192,
+        252,
+        497
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "63f11f9ae3fadcdbd506c47fde17d977aa864e318a16ea2ceea5639fec8888a7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6it27z8_c9a506cd80",
+      "image_path": "data/raw/images/lcw/lcw_w6it27z8_c9a506cd80.jpg",
+      "source_sha256": "9406175500e15277f56e9bf2795d533e35150411657e2d7481e3d646b1c8e993",
+      "old_box": [
+        110,
+        56,
+        296,
+        280
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "2d7532693b1e80197250b6e8a397283f469d9ee6affb4a5f3a7db31a7bca3dcd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6j018z8_3f040776ba",
+      "image_path": "data/raw/images/lcw/lcw_w6j018z8_3f040776ba.jpg",
+      "source_sha256": "6c3cf35780f67917da852d4e1bcc16db667c435ede74b9c2642966dd6999c630",
+      "old_box": [
+        104,
+        53,
+        292,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "883e7f201a7303a0f02f715e195c543a29e5308e6c0a4b118c51494d1cfa97e3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6j890z8_2b68eb160c",
+      "image_path": "data/raw/images/lcw/lcw_w6j890z8_2b68eb160c.jpg",
+      "source_sha256": "5092e21a3f7eb52eb0596cf9499301293b1ff7de21185ebffb930f172503de22",
+      "old_box": [
+        119,
+        209,
+        299,
+        492
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "400ef3d24de9481b6002bc28a879268cf4a9e7266d8b59e2740d65449a252f36",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6j929z8_1c4551fec4",
+      "image_path": "data/raw/images/lcw/lcw_w6j929z8_1c4551fec4.jpg",
+      "source_sha256": "34a29350580e17bc5674234b322e39b34eed635996ba24dc1f9ea9e8022b6efe",
+      "old_box": [
+        131,
+        180,
+        263,
+        503
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7d082392c3a25b09f63e2730311de9b3396bcea4e2b8b192e86db204310ec13f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jb89z8_1b92ee42c8",
+      "image_path": "data/raw/images/lcw/lcw_w6jb89z8_1b92ee42c8.jpg",
+      "source_sha256": "47d12d30ed09b242d68a48913ad79343a66fa5704c59d15c883316687ba4ec50",
+      "old_box": [
+        110,
+        59,
+        274,
+        256
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "644aafa8c50d3f016c33a393b6fe4c9ce8e9019c2a095dd5ac47cbc7997dff33",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jf75z8_e9229c8c4b",
+      "image_path": "data/raw/images/lcw/lcw_w6jf75z8_e9229c8c4b.jpg",
+      "source_sha256": "db7256e8161d04c2b90284b3480669c2940d512f58234cc231118b2512af778f",
+      "old_box": [
+        99,
+        61,
+        279,
+        287
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "284ad4dfb4d3e355e255cc50c0c901f5d4adb062c5a33a2d02120c0dadda1d1d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jk26z8_6b51121db5",
+      "image_path": "data/raw/images/lcw/lcw_w6jk26z8_6b51121db5.jpg",
+      "source_sha256": "bd061d42c0300af01e239a17d82f986ec1298cc2a38a8e68e2a26f1e33f2d7dc",
+      "old_box": [
+        110,
+        48,
+        285,
+        272
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "05863607ea1e5446d9182c1f971ac474b06ad11fd843a2dd1dc316aa8fe620c3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jk45z8_229675128a",
+      "image_path": "data/raw/images/lcw/lcw_w6jk45z8_229675128a.jpg",
+      "source_sha256": "7b5182a611b562408eef282cb6809eb404192abed2937253cbe1aec4674b9610",
+      "old_box": [
+        79,
+        126,
+        239,
+        401
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "265d766a4533d8d0a50a1a746d7e375f0976661aa25be578e7aed281548995b9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_w6jk80z8_158cc016ad",
+      "image_path": "data/raw/images/lcw/lcw_w6jk80z8_158cc016ad.jpg",
+      "source_sha256": "99306c81b09e432626a9e4bffab739194db626cfbab13972451a83eb40f29ebb",
+      "old_box": [
+        124,
+        157,
+        255,
+        499
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "665db11c6f3b3b3d1bcb0db560d7e1f7dc40650372b6e516b05ec54f02846b4a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jl92z8_4b2fa26e8e",
+      "image_path": "data/raw/images/lcw/lcw_w6jl92z8_4b2fa26e8e.jpg",
+      "source_sha256": "4ab7f58f43ca16487f5b14a19999d4ad57689266f3d523a0ab4798b77db93ad5",
+      "old_box": [
+        123,
+        200,
+        273,
+        510
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b708b6b504959fbfba3900364ced047774578183e8779d87ba36d22eeaa393e9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jo04z8_143b6e405c",
+      "image_path": "data/raw/images/lcw/lcw_w6jo04z8_143b6e405c.jpg",
+      "source_sha256": "b64e041738472954eb2357dfd43df9b9095721f8e8fafd73eb045bfc5bccb1ea",
+      "old_box": [
+        93,
+        58,
+        281,
+        263
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "9cb69f39f1e29385bf83d90123e6bd5a4a2e3318deaa71242551598f46326cb8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6jr95z8_2c8f5af6f1",
+      "image_path": "data/raw/images/lcw/lcw_w6jr95z8_2c8f5af6f1.jpg",
+      "source_sha256": "b5712cfc0810fb4629ee82a17c30682c0817f23d42913e5796fb178cccc0513a",
+      "old_box": [
+        0,
+        61,
+        384,
+        354
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "5e1a11e367da517bf520b2f44edfd8461b0755323eb7f6a6afb560f4967fd459",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_w6jr99z8_bffa646b24",
+      "image_path": "data/raw/images/lcw/lcw_w6jr99z8_bffa646b24.jpg",
+      "source_sha256": "6c9d6aa5a5a9df6e3e885b30da420a2a859ab62c87a0ad14bb57f553c05eef95",
+      "old_box": [
+        111,
+        174,
+        266,
+        505
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "4d049ce50a6cc5a27a42e70173533b76e99c37a17245ea044d0bc13958761f25",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6js40z8_c1a3515d6b",
+      "image_path": "data/raw/images/lcw/lcw_w6js40z8_c1a3515d6b.jpg",
+      "source_sha256": "89c2244e0e6e41e73b5b17c20291f547e2d174c97e4d08423f331ab3d975e2ee",
+      "old_box": [
+        114,
+        57,
+        291,
+        313
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8762cf7ee1ba8bcbb2811298137903a827d861b13be4aa246c38cc200058dfd8",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6k231z8_24b29d2d14",
+      "image_path": "data/raw/images/lcw/lcw_w6k231z8_24b29d2d14.jpg",
+      "source_sha256": "8b72c4b995a6b5a27c23b417ba4fd117d6528d70fcc67abf064a763dd357184d",
+      "old_box": [
+        81,
+        56,
+        291,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "248ba0ddd5534930ad6a32bd1431254530315152d8f05d7106270a1f3063f085",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6k610z8_feeb7c8987",
+      "image_path": "data/raw/images/lcw/lcw_w6k610z8_feeb7c8987.jpg",
+      "source_sha256": "b7b8d07aeae8a5c352aba04a7b3fe0c6f57314d231bc3f1cfb4e4d2f9bac5ed2",
+      "old_box": [
+        115,
+        89,
+        278,
+        271
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "a2a5a971b998d1f955c62074d312c459f67d69471715a5b5faa5ffe7e3d4bc16",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6kb08z8_ad4e7c1526",
+      "image_path": "data/raw/images/lcw/lcw_w6kb08z8_ad4e7c1526.jpg",
+      "source_sha256": "1a0e895426364cc595e382ee0424757aaf5f377dece696b723b04e06063e721b",
+      "old_box": [
+        0,
+        297,
+        384,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6c3efabdf5f021ec285d466022d28efb7a156902d9c79f60b8d60a7ad6a95d73",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ke41z8_8ea324313c",
+      "image_path": "data/raw/images/lcw/lcw_w6ke41z8_8ea324313c.jpg",
+      "source_sha256": "2643e8efd7e341427eaa05f33c061c7e890008344521a4e46f9ddd058c9773e9",
+      "old_box": [
+        70,
+        65,
+        306,
+        242
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f263fd6b8ac6b3b3579538a2e7eaa4504d5b9a088ed9d59c24810b96b8ee3683",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ke76z8_27a0e96caf",
+      "image_path": "data/raw/images/lcw/lcw_w6ke76z8_27a0e96caf.jpg",
+      "source_sha256": "6115f5be476bd91c49e6096f717203a1b040f897074cb36147490518e28ba66b",
+      "old_box": [
+        129,
+        266,
+        261,
+        511
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "3db123473e05539afab26ae72e1bb7c39f5a1e109d7d51cef964ce637cffb1f4",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6ki64z8_10b4cb17fa",
+      "image_path": "data/raw/images/lcw/lcw_w6ki64z8_10b4cb17fa.jpg",
+      "source_sha256": "4f96c82313b56273b1abc06c15710418febbb42968fef5040e3efbda3f0d8184",
+      "old_box": [
+        102,
+        66,
+        282,
+        308
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "f433a6ab0da1769a25cc7c39caa0a7ef0aeadcb60701884ddff12757eed2a183",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6kl30z8_4f059220ce",
+      "image_path": "data/raw/images/lcw/lcw_w6kl30z8_4f059220ce.jpg",
+      "source_sha256": "d2fb44d00d84d4cf13e912fe4ec0916bd843676009dae35a967e87d529d9ba31",
+      "old_box": [
+        0,
+        202,
+        354,
+        436
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "b6ffff577c0c103af3457597d830481e1416529cf5081bdfa3a1dfea0f5c89c9",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_w6kq77z8_f9a853c003",
+      "image_path": "data/raw/images/lcw/lcw_w6kq77z8_f9a853c003.jpg",
+      "source_sha256": "115457ab0656af85ceb980a1a28ea5769c138c6a57ded61a397d1107fe68836d",
+      "old_box": [
+        113,
+        70,
+        271,
+        229
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "ede67d60a45962b02d86e0145fe57d601ccf7d30ca1318e02e1e30880c6abfb3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6kv54z8_bcd6a4d82a",
+      "image_path": "data/raw/images/lcw/lcw_w6kv54z8_bcd6a4d82a.jpg",
+      "source_sha256": "b7da12047e3dda6a7c246b11690345ed77053c4a0c197f870a9cf59c51f7b1cf",
+      "old_box": [
+        130,
+        54,
+        265,
+        301
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "afbcb8210b497ceba99d9ceaae9ee6c738fc5658da2f099e8e132a654df25dde",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6l123z8_33d8016f7d",
+      "image_path": "data/raw/images/lcw/lcw_w6l123z8_33d8016f7d.jpg",
+      "source_sha256": "ceeac40a2a5160b80bd9c8dda04209c53b516199aeed57b3323d548cfcbef1ce",
+      "old_box": [
+        125,
+        208,
+        290,
+        494
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "17e6bca545b5c3f37c17f9acfa9cb26a0f7ea55dcaa982aeb001aa69eb70b316",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6lj16z8_0485637776",
+      "image_path": "data/raw/images/lcw/lcw_w6lj16z8_0485637776.jpg",
+      "source_sha256": "f95cccaa3f595cd87f197788b9bd5eafdcc3a7b83aa0d91a9687e9666a9e6d75",
+      "old_box": [
+        99,
+        62,
+        277,
+        299
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "d8c60c9a87c2a07830d1b158fa431448f066de4164736667bf59ee4d3bc41417",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6lk40z8_d6eab9d8ab",
+      "image_path": "data/raw/images/lcw/lcw_w6lk40z8_d6eab9d8ab.jpg",
+      "source_sha256": "5dd11e444cab7763842d69c15602f43ecc9bd07c18ce25a8acd9e965f4cbf395",
+      "old_box": [
+        113,
+        52,
+        283,
+        260
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "794dcc7f08ce2032a17266c1215c576f3b2a66a1f01b6345279d2f63658e27ae",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6lm55z8_33ec3a434e",
+      "image_path": "data/raw/images/lcw/lcw_w6lm55z8_33ec3a434e.jpg",
+      "source_sha256": "78d28a6038d92e447fcd57b62cf3297038b3b2fb28f3acbb71cd70f8985ee8c5",
+      "old_box": [
+        129,
+        209,
+        269,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "fbb5b12e9423aab427c18b54f5566704462cebcf8c42152654668a0b8ad6842f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6lm60z8_2b7aed87f5",
+      "image_path": "data/raw/images/lcw/lcw_w6lm60z8_2b7aed87f5.jpg",
+      "source_sha256": "95ba9ca3e11dbe419d4020ea7ecf0c377ab57cef93b8d6fc8b05aaeb85418c9e",
+      "old_box": [
+        104,
+        45,
+        315,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "94937b57758eb57f79c757e3d1e05bf8334e1ae57ded2f3e409bc188e1102738",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6lm61z8_17ad569402",
+      "image_path": "data/raw/images/lcw/lcw_w6lm61z8_17ad569402.jpg",
+      "source_sha256": "cb20043794d2a596b4a93c6c84c966d5cbc4c094045cd984a85a9cfb3e33cfad",
+      "old_box": [
+        128,
+        223,
+        268,
+        505
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "7956a4334d467c974c6d0c453f009c9bfb773549f0a4b3db4d5c72501df408d1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6n922z8_2ac6425f7c",
+      "image_path": "data/raw/images/lcw/lcw_w6n922z8_2ac6425f7c.jpg",
+      "source_sha256": "060b96109f9c0b041f0da4689e2ecf692c9029951c9f18268d24caeacc0d6956",
+      "old_box": [
+        101,
+        61,
+        287,
+        281
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "3131d13a96f1612bdf6aa220320787ccaba290b940bf2dbb83d7dc2c0f7a0670",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6p427z8_0cc30a2038",
+      "image_path": "data/raw/images/lcw/lcw_w6p427z8_0cc30a2038.jpg",
+      "source_sha256": "45346fc41b88c51695a71c5a5deced6683cc7efea5d6b06ac10b9a981732cf6f",
+      "old_box": [
+        0,
+        171,
+        208,
+        383
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "0ae0558e9c96db32a53024effaa5f84cbdc6b04797d66bd7fdddc9bb20552651",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_w6p534z8_bc16498b76",
+      "image_path": "data/raw/images/lcw/lcw_w6p534z8_bc16498b76.jpg",
+      "source_sha256": "676108f33fd9fe8c3eff3b9c9c51882b97632362c55dceff889326fe27135679",
+      "old_box": [
+        124,
+        221,
+        262,
+        505
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "05cc92bf16b77a725523049ce0c9641d889ecf51303ac1c235aec1684f7b8d1d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6q658z8_158256b5e4",
+      "image_path": "data/raw/images/lcw/lcw_w6q658z8_158256b5e4.jpg",
+      "source_sha256": "23b7ef615f1f43310aa9d382f972769e8599477ca5ebe7398212acbfacebbc23",
+      "old_box": [
+        97,
+        52,
+        282,
+        316
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "841bc7742ef14cf0e04569bf1620c29db38313aef7f1e347219337e2efe1b79c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6s367z8_3e245a3c71",
+      "image_path": "data/raw/images/lcw/lcw_w6s367z8_3e245a3c71.jpg",
+      "source_sha256": "a9367466b335ab8996ad545b6d8212ef203a3ea65f3632779df972d9fbad1735",
+      "old_box": [
+        128,
+        191,
+        262,
+        496
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "c647417a929cdb9441595745f1a3628a9c233648d32d51c6fb52093d7451dc46",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6s782z8_03eef8ad52",
+      "image_path": "data/raw/images/lcw/lcw_w6s782z8_03eef8ad52.jpg",
+      "source_sha256": "a1330c78cd378eccb23bb4a0fb0185400265c8d4afd34c8fa0a68c6fc59e995b",
+      "old_box": [
+        153,
+        117,
+        240,
+        397
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "28db5494fc0618436fc7fb937182e8479aef0c4da3d63fc227b44d9f866648a1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "lcw_w6y386z8_09917d6a38",
+      "image_path": "data/raw/images/lcw/lcw_w6y386z8_09917d6a38.jpg",
+      "source_sha256": "4b9d885883e31333c8d42157c22467e0025fec6e0a80341d66d76fde39069ca6",
+      "old_box": [
+        94,
+        66,
+        290,
+        298
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "6194490430b6b93ee03c0ab52f5663972df4c48c424d32a95bbcbce6f6db8114",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w6y975z8_6be57e6566",
+      "image_path": "data/raw/images/lcw/lcw_w6y975z8_6be57e6566.jpg",
+      "source_sha256": "ec370ef442292678063ca35e3fcc794f7dab39d7a8a6a5021be76caa0be5acaf",
+      "old_box": [
+        114,
+        212,
+        258,
+        501
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "15bc5db1c3175856232cfcc8171522709b17bdc7ad4b7a62933d82926765af91",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w7i286z8_1727940361",
+      "image_path": "data/raw/images/lcw/lcw_w7i286z8_1727940361.jpg",
+      "source_sha256": "c3ea764f079f1fb7ae2764cb8a8c544d052f652425b2bab29ca4d819773eff07",
+      "old_box": [
+        102,
+        55,
+        278,
+        303
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1c92ae1290b1ca55c354f60c444c93ba1543e8c23ea3dfffb836db7c7fea1a94",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "lcw_w7i859z8_8e834cc9c3",
+      "image_path": "data/raw/images/lcw/lcw_w7i859z8_8e834cc9c3.jpg",
+      "source_sha256": "96d319535930f11a0cc6828bc9c512c39644fc67ca6626f8ca78f380f9db4a33",
+      "old_box": [
+        102,
+        48,
+        271,
+        269
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "fcffa0c54bc344079d92cb0eb085f44123ce934c02a24403c1ac438a2873e4f5",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2036917_5890d4ad09",
+      "image_path": "data/raw/images/loft/loft_lf2036917_5890d4ad09.jpg",
+      "source_sha256": "8c86cd02fd7c2877c6286cac956fa5e4f5a0ea9b51ff5dba2c2640c3f3d9d4ff",
+      "old_box": [
+        95,
+        176,
+        282,
+        492
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "598bf55f0879699aefe99281a82bc2358eff99765ba462517fc6348b1e88f647",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2037803_2289a541ef",
+      "image_path": "data/raw/images/loft/loft_lf2037803_2289a541ef.jpg",
+      "source_sha256": "f5ca9f1639bed1449e51b4816fbfda8c3b0af28d132ba2d52e11c79650943e01",
+      "old_box": [
+        137,
+        218,
+        254,
+        470
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1022da3a31f6b978a7e443a2dd9cf02c8062c1bf9b01115e7bd9d25237b84494",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2038264_d1f38263d3",
+      "image_path": "data/raw/images/loft/loft_lf2038264_d1f38263d3.jpg",
+      "source_sha256": "ddc67a126e412281e8fad49cea5576a4d075458d41c80e65af1278cc5a778c15",
+      "old_box": [
+        102,
+        76,
+        265,
+        315
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "667961c490e364d0b66084124c147f4265005e9af84cd2c3bae23d8cbedf164c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2040740_166388f820",
+      "image_path": "data/raw/images/loft/loft_lf2040740_166388f820.jpg",
+      "source_sha256": "112dc0c7d7b81057132256e90a450ec5f5106194dc7bf3a4df595f028c3427ee",
+      "old_box": [
+        63,
+        130,
+        327,
+        381
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "e387fa948903638ac2232c222c9b037b8b8f7d2a73bc1e9981901d32316b3c64",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2044158_227e93b867",
+      "image_path": "data/raw/images/loft/loft_lf2044158_227e93b867.jpg",
+      "source_sha256": "a467e3f014207c6295097f9b7e4b14e45b1b4a3fc53e8fa22b32092623e1ac2d",
+      "old_box": [
+        93,
+        55,
+        281,
+        291
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "8c77298f75035145aa76636eba923cd2b353072b1ed608cea523b583d9bf6280",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2044289_7f83263aee",
+      "image_path": "data/raw/images/loft/loft_lf2044289_7f83263aee.jpg",
+      "source_sha256": "d92156af267dca6d5403299a47e6b2218db18930edaf3c95fb3205a6e9d46864",
+      "old_box": [
+        123,
+        232,
+        263,
+        483
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "1d18f724aae9659490f6aaef20dce1378189e518655f2ce6b9163f922979a456",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2044431_dc7aa4610a",
+      "image_path": "data/raw/images/loft/loft_lf2044431_dc7aa4610a.jpg",
+      "source_sha256": "1b7e7715c2f893ece4360a26451f74671eed44728a85b74ba0ca588ae5c02978",
+      "old_box": [
+        134,
+        232,
+        254,
+        472
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "9414459ae27261417b950110b083901155b20595e549e98f9ed33047238eda7a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "loft_lf2044845_0b231f82d0",
+      "image_path": "data/raw/images/loft/loft_lf2044845_0b231f82d0.jpg",
+      "source_sha256": "7f335e67a759824b152f120a9b49a96181f68d1224a7a02b1663578e5038f14a",
+      "old_box": [
+        106,
+        172,
+        280,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "new_size": [
+        384,
+        512
+      ],
+      "new_rgb_sha256": "3a61ae2d4a539712f77423ba78e9412075a15a9147b486b46b4f372be9f047bf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37005985_2767c8bcb7",
+      "image_path": "data/raw/images/mango/mango_37005985_2767c8bcb7.jpg",
+      "source_sha256": "0ae53f4ef74fd06f1fdea02852c1f6b360d24d9c14ef3617d722d2656d0a813e",
+      "old_box": [
+        116,
+        193,
+        250,
+        487
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "1a0e490a553ef30804094127cc3a810e283276468ae208d3eba24db7bd18acfd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37009142_27c8ef0d47",
+      "image_path": "data/raw/images/mango/mango_37009142_27c8ef0d47.jpg",
+      "source_sha256": "6018e038698419c271b87f4d0dbed585021615df772cbdbce245280e489d5738",
+      "old_box": [
+        134,
+        148,
+        283,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "4d0c4df104a9c7eaa287ea669ce84c9b8a12a2b23fc5398f9e43910acb7bd854",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37009152_10029072bd",
+      "image_path": "data/raw/images/mango/mango_37009152_10029072bd.jpg",
+      "source_sha256": "b9d80aa3a7ffeaccb965144ddd6c1f21b276dca338bf99cd105e084b1f3b09fa",
+      "old_box": [
+        113,
+        193,
+        256,
+        506
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "acbb92545652c04fb68addc8b5779e67c90a1613b749062939191782a551462a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37012929_8e8d84b3a0",
+      "image_path": "data/raw/images/mango/mango_37012929_8e8d84b3a0.jpg",
+      "source_sha256": "5312bd7ea335ed02b2aa437fa538336f42b8f6af8771d3d96efe9048501aff0f",
+      "old_box": [
+        116,
+        199,
+        262,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "aea8959b5bdb96e49696ab91e2a3b522b6d4d6e841138080e4f9dc7d67a65313",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37016018_37de6f0299",
+      "image_path": "data/raw/images/mango/mango_37016018_37de6f0299.jpg",
+      "source_sha256": "590950797429d740d54dddd1c48ee48bf461469bbbcf3c8bfb330ec23913609f",
+      "old_box": [
+        120,
+        158,
+        248,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "d87e655ec77616ce3ec31a8548ddc449cf3bede2a613c2bd52df2b5d3bf56580",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37024115_0d32c9e024",
+      "image_path": "data/raw/images/mango/mango_37024115_0d32c9e024.jpg",
+      "source_sha256": "377f3708cb6cc47fb1bd84255c20a66292728c9d47d2612db62e35799fc24036",
+      "old_box": [
+        141,
+        172,
+        304,
+        489
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "37c3553cb8863ad87a7af9512ac8f48136c26835b3a13bac7960a8d737db8daf",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37024121_7e2f10cf04",
+      "image_path": "data/raw/images/mango/mango_37024121_7e2f10cf04.jpg",
+      "source_sha256": "6ae4ee784d517a4fc0dcfbab46d69f965bb4b699ddb75addbc9a01fd8ef034be",
+      "old_box": [
+        31,
+        59,
+        292,
+        338
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "942a878a9e462210476e0505aa1302706c3f632e9c04b9d36cdcf2b1dee35242",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37027816_32c0a7df6c",
+      "image_path": "data/raw/images/mango/mango_37027816_32c0a7df6c.jpg",
+      "source_sha256": "a788ee95347e0568ff38e2c79b16e382a70dd260599e3fe8e54c38a809f65318",
+      "old_box": [
+        103,
+        175,
+        246,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "1899dd6c0e5bc3f74dcf931a99847e2525988367940839262dcbd81e8d6e117a",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37031405_693c561d22",
+      "image_path": "data/raw/images/mango/mango_37031405_693c561d22.jpg",
+      "source_sha256": "9779adc9f393ff6ca987239499302fa440a169cd198acbbcc70221f74f9346c1",
+      "old_box": [
+        128,
+        187,
+        239,
+        486
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "4d0e427db30969db108150c150c9127904557fbc357ddc8a1162a581e3ca6dfd",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37034403_08e8f51e54",
+      "image_path": "data/raw/images/mango/mango_37034403_08e8f51e54.jpg",
+      "source_sha256": "88526465c9dbf3282b2781f9efb04bdb204552361043d4abf4fb1a2736c29b60",
+      "old_box": [
+        92,
+        63,
+        270,
+        290
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "da81b780533cddcae9b1d8ad720de3f5af800f6ce527f14fe9fcbf55106d564d",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37035987_1ece71774a",
+      "image_path": "data/raw/images/mango/mango_37035987_1ece71774a.jpg",
+      "source_sha256": "2d9ce7e872d8eef5753057a70f4afb6ba28ea4935872c4ccdd513391ccbf04a6",
+      "old_box": [
+        110,
+        174,
+        252,
+        484
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "c0fc08fc34eb761618dee3277d7bd71cda6c02443994f9b44a0bf387180bb67b",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37037902_2ef24c6416",
+      "image_path": "data/raw/images/mango/mango_37037902_2ef24c6416.jpg",
+      "source_sha256": "1f7040ebb906566b517fa9e4643492f0ad34f815a12ace7e029fd0bd13c85758",
+      "old_box": [
+        125,
+        175,
+        238,
+        496
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "350b586b62444cf68edce6fcd9edc777b0e5abf4588ddc20d6de95c89edc11f6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37041353_57d9329822",
+      "image_path": "data/raw/images/mango/mango_37041353_57d9329822.jpg",
+      "source_sha256": "a8c8bdcbc3d8dedcb84a4d219a2a21d5534b3fcde23bd6f5e18818c26dea3cde",
+      "old_box": [
+        117,
+        137,
+        355,
+        352
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "5b2fa7c34bba1528feb4b3c406c0020e52bdef6bfc81e27604d29144483bd5d3",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37041399_005c0fc594",
+      "image_path": "data/raw/images/mango/mango_37041399_005c0fc594.jpg",
+      "source_sha256": "909f67a9c1bd426e78b33e0edd6c43edd3654d0e1553255366f50e803f10a57d",
+      "old_box": [
+        124,
+        212,
+        237,
+        485
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "79822b6c5973838dede39a36ac33a31f308f378bfc18f73ccd09d68c2bd50404",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37045881_77d45bd2d5",
+      "image_path": "data/raw/images/mango/mango_37045881_77d45bd2d5.jpg",
+      "source_sha256": "d48867c3501bd4b22aee3415614f15b5b783a5ec12d86b7591ec3368b5f7948f",
+      "old_box": [
+        114,
+        63,
+        334,
+        296
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "711db22e688d8b591cc9300cfbff67c98e5cd9fc4c6d7bdaac20e18fa7dad13c",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37045985_9d81a42c60",
+      "image_path": "data/raw/images/mango/mango_37045985_9d81a42c60.jpg",
+      "source_sha256": "ed1d6e30ea71f8b6a9fb1fc27a2271d98037cff0e179e6f4ae897980b93eddec",
+      "old_box": [
+        124,
+        173,
+        247,
+        484
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "81fa7d2a228016acab617d4b855e8643f498627d3699867a1f6ab04eec335db7",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37046323_34a7a2839f",
+      "image_path": "data/raw/images/mango/mango_37046323_34a7a2839f.jpg",
+      "source_sha256": "d632cfa22b0dc0c5f33ac2d4467c0d763d9898bc28a1ba3fc37b6190b3c2d362",
+      "old_box": [
+        132,
+        166,
+        241,
+        496
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "d81483242d19c331d66c8a35c77baf69854999d3f802b7b05bb59a33979b6144",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37047939_ec08e0b4cb",
+      "image_path": "data/raw/images/mango/mango_37047939_ec08e0b4cb.jpg",
+      "source_sha256": "556c4ee6af2487d372d6848b8673c0f61f2a8bd5f42ba3cb153abe67168a8726",
+      "old_box": [
+        123,
+        173,
+        268,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "d51f13ff809ceb4eeda0844341085c7f9beb3b9e90c6868912ab9d763f56b88e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37065976_4d754bb87c",
+      "image_path": "data/raw/images/mango/mango_37065976_4d754bb87c.jpg",
+      "source_sha256": "b5d113aadf2b8c5d5d9e330ccdc7e03abb472a2d3cfb8dd6a359bb4a6e5d9665",
+      "old_box": [
+        101,
+        73,
+        260,
+        282
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "74d4743e35ae116dfcb1e1ed9b622edddd2360355d384fee174c9d622e8ce89e",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37066353_bb685f6fad",
+      "image_path": "data/raw/images/mango/mango_37066353_bb685f6fad.jpg",
+      "source_sha256": "f933238be1ba7c435f56c8c9e43c312cdcf58284e6aeaa0b5f51ab58f071b1ce",
+      "old_box": [
+        115,
+        157,
+        259,
+        508
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "02277b687fce4efba356fccc2684f79f42ca68c2820ad0adc605177e8abf1f7f",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37081422_205dd0937c",
+      "image_path": "data/raw/images/mango/mango_37081422_205dd0937c.jpg",
+      "source_sha256": "34211aefe7fb9b4ddc62de130e962d9d45d377c30812f2d9f2ae6aa431b2a048",
+      "old_box": [
+        128,
+        209,
+        245,
+        480
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "d4bfd981e5d781384a2a5eadfc4e25095dda03daa03218005b3549ae1f885fad",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37081426_52a1b98328",
+      "image_path": "data/raw/images/mango/mango_37081426_52a1b98328.jpg",
+      "source_sha256": "af67187a79b588c90e7e6e24c3cb81a8b8dac3878bd5d4b934224153446ee91b",
+      "old_box": [
+        119,
+        200,
+        244,
+        487
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "20460602e1e6d7bacf3d3c4f82d02060fe362b1d712e752061107627ba9883a1",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37086727_020bab8b98",
+      "image_path": "data/raw/images/mango/mango_37086727_020bab8b98.jpg",
+      "source_sha256": "7232faec41406e24fc875b6cde740c12b3c7ae8f697bee698cea6e319a01aee4",
+      "old_box": [
+        109,
+        194,
+        242,
+        482
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "f87c5d5cf760225d0c4b9fb240c104f7b6185fec3f494a822272b81ce09789dc",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_37089133_2de572f4c3",
+      "image_path": "data/raw/images/mango/mango_37089133_2de572f4c3.jpg",
+      "source_sha256": "8fa29b0871cc5e5bf2c72ca4ce51ee6123aae8c872eb6223a4028a185a57ef5b",
+      "old_box": [
+        109,
+        97,
+        274,
+        496
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "d795a22ec7710b871f64f9d91be88d4290e160df0fbc21f1cf6b1608cd11ed02",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "target_undercoverage"
+    },
+    {
+      "photo_id": "mango_37091443_304b12f4f9",
+      "image_path": "data/raw/images/mango/mango_37091443_304b12f4f9.jpg",
+      "source_sha256": "c3fc9cb8fcdedb9be3275ccb3b003db60c9eca74ee0576f12eb95e5b66f1f80e",
+      "old_box": [
+        98,
+        75,
+        251,
+        231
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "a8338a6321f93f226ab885fbeb727446e97cebba501ef62b238f00b932f29864",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_47001390_6209f14e5c",
+      "image_path": "data/raw/images/mango/mango_47001390_6209f14e5c.jpg",
+      "source_sha256": "5e13334bb06570ea6caab517a7ba8d4fca641d358d217da903eedfd8bd8ef293",
+      "old_box": [
+        122,
+        204,
+        239,
+        485
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "251446b241b30f4e39bc8ca9cc9ad5d24134af1ed279c72d0d19149440c68b47",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_47001475_2e8face1b3",
+      "image_path": "data/raw/images/mango/mango_47001475_2e8face1b3.jpg",
+      "source_sha256": "26de10181443c6b45a9108850f37ce9340a914f93ed84da47bac6ec1965a4447",
+      "old_box": [
+        111,
+        171,
+        244,
+        512
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "07f4786f757d11d1daed6b546423cc6d8560e7643522be5d241d90ebe381a108",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_47021449_4e37cf1be6",
+      "image_path": "data/raw/images/mango/mango_47021449_4e37cf1be6.jpg",
+      "source_sha256": "2f1690725077cd53b82902a9d6e98fe7719b4310c217a257b16adb32f20a4d2b",
+      "old_box": [
+        113,
+        158,
+        298,
+        499
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "4763b47abab0e62891f1e275f24eb3820ba36f681a1b1aefaca8b35653a42c68",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    },
+    {
+      "photo_id": "mango_47081474_654c42ffd3",
+      "image_path": "data/raw/images/mango/mango_47081474_654c42ffd3.jpg",
+      "source_sha256": "ca1692f2e5d7320567a486ed142288dd81b0b618603ca6fe81e34f3c829da4b7",
+      "old_box": [
+        129,
+        184,
+        246,
+        490
+      ],
+      "new_box": [
+        0,
+        0,
+        366,
+        512
+      ],
+      "new_size": [
+        366,
+        512
+      ],
+      "new_rgb_sha256": "35bd5fd149bf73944980644904cc64b22ae24bfe9797f3401413e1759c2287c6",
+      "new_status": "fallback",
+      "reason": "visually_reviewed_target_crop_failure_full_image_training_only",
+      "classification": "wrong_target_crop"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "color": {
+    "sha256": "f8484986210dd428e2e1dcef611ec42649919bb7583796c50a37a80ff939c43a",
+    "corrected_photos": 18
+  },
+  "leg": {
+    "sha256": "31d57a9e9bf434587cfddaccccd047d0dcbb9462f3fcc68ec2d5718395901cae",
+    "corrected_photos": 41
+  },
+  "both": {
+    "sha256": "b98582442723ea80622a50f94e0cfdcd292358e2af51d413c38858f9b9ce884e",
+    "corrected_photos": 59
+  },
+  "reviewed_crops": {
+    "sha256": "285e6785779ea18accc645eaa420ffbb20a7e1852f087735b0f59a08ec3ccd4b",
+    "proof_digest": "c626d42fea08031c3b0166d143029a852d055fd6b5c86f011718e8a8240949f2",
+    "repaired_training_crops": 257
+  }
+}

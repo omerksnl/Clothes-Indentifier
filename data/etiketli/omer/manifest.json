@@ -36,14 +36,15 @@
   ],
   "first_delivery_source_commit": "f040556e",
   "first_ai_labels_sha256": "e1383467216794868ddb538440cf4c2e6878376a61313eaaac1193d007697b1f",
-  "current_labels_sha256": "0521110f7d1ab6679eab2199fd7d5db30458aabf67a6c67d93157bc8b97bd58e",
+  "current_labels_sha256": "126bb83f521481518dc6709f100263b53fb576ad039beaf1f950c5e52a228d9d",
   "task_sha256": "9fa52fee1b5cce39f86d6461692f7492327ced9ef19602293dce92f180739b81",
   "new_rows_start": 3000,
   "new_rows_count": 600,
   "new_selection": "data/etiketli/omer/selection.csv",
   "notes": [
     "Round20261212 full visual AI cross-review completed in fresh contexts; no human verification.",
-    "Initial AI deliveries and earlier review evidence preserved. See data/inceleme/ai_cross_review_20261212."
+    "Initial AI deliveries and earlier review evidence preserved. See data/inceleme/ai_cross_review_20261212.",
+    "Training-only color/leg corrections: data/inceleme/color_leg_20261213; fixed validation/test unchanged."
   ],
   "current_round": "20261212",
   "round_history": [

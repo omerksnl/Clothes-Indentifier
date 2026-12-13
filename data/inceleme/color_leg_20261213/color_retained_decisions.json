@@ -1,0 +1,30 @@
+[
+  {
+    "photo_id": "mango_37009142_27c8ef0d47",
+    "screen": "color",
+    "screen_index": 230,
+    "decision": "retain_valid_color_points",
+    "reason": "Enlarged view confirms points are on the target garment: contrasting knit stripe, pale knit surface, shirt collar, or trouser waistband rather than bare skin."
+  },
+  {
+    "photo_id": "mango_37031405_693c561d22",
+    "screen": "color",
+    "screen_index": 237,
+    "decision": "retain_valid_color_points",
+    "reason": "Enlarged view confirms points are on the target garment: contrasting knit stripe, pale knit surface, shirt collar, or trouser waistband rather than bare skin."
+  },
+  {
+    "photo_id": "mango_37089133_2de572f4c3",
+    "screen": "color",
+    "screen_index": 252,
+    "decision": "retain_valid_color_points",
+    "reason": "Enlarged view confirms points are on the target garment: contrasting knit stripe, pale knit surface, shirt collar, or trouser waistband rather than bare skin."
+  },
+  {
+    "photo_id": "defacto_g7685ax_04ece3868b",
+    "screen": "warm",
+    "screen_index": 61,
+    "decision": "retain_valid_color_points",
+    "reason": "Enlarged view confirms points are on the target garment: contrasting knit stripe, pale knit surface, shirt collar, or trouser waistband rather than bare skin."
+  }
+]
