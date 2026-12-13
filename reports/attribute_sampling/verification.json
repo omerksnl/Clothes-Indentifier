@@ -1,0 +1,30 @@
+{
+  "validation_predictions_recomputed": true,
+  "photos": 300,
+  "selection_macro_f1": 0.6821086935425217,
+  "all_feature_f1_recomputed": true,
+  "type_accuracy": 0.7866666666666666,
+  "rgb_mae": 35.29089304952572,
+  "exact": 0.3566666666666667,
+  "train_only_weights_recomputed": true,
+  "source_signature_matches": true,
+  "frozen_membership_and_targets_match": true,
+  "baseline_input_proofs_unchanged": true,
+  "inventory_entries_verified": 62,
+  "checkpoint_sha256": "ec74214da28a5c7a071e8d87eb0eb47490b607c49d4e5cfd76874110c016335c",
+  "weight_verification": "Google Drive SHA-256 metadata; no local model inference",
+  "test_evaluated": false,
+  "paid_api_calls": 0,
+  "epochs": 21,
+  "best_epoch": 16,
+  "amp_skipped_steps": 4,
+  "unique_photos_per_epoch": {
+    "min": 6020,
+    "max": 6159,
+    "mean": 6114.619047619048
+  },
+  "limitations": [
+    "Single seed; reused development validation",
+    "T4/FP16/micro-batch 1 differs from Final B L4/BF16/micro-batch 4"
+  ]
+}

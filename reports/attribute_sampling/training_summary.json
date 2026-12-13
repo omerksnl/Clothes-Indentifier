@@ -1,0 +1,16 @@
+{
+  "epochs_completed": 21,
+  "best_validation_macro_f1": 0.6821086935425216,
+  "total_seconds_including_feature_extraction": 9827.481338459,
+  "peak_vram_gib": 0.5515618324279785,
+  "hardware": {
+    "device": "cuda",
+    "gpu": "TESLA T4",
+    "memory_gib": 14.56317138671875,
+    "micro_batch": 1,
+    "precision": "float16"
+  },
+  "sampling_protocol_sha256": "b95397591966dc8d5bf63bcde4dd3b2d8a531812164752ad1ebed9416115b2c4",
+  "objective": "effective-batch masked means",
+  "effective_batch": 32
+}

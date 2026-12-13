@@ -1,0 +1,19 @@
+{
+  "variant": "attribute_sampling",
+  "dataset_commit": "85317e74487cf5c55961223a07f2b39b1c80110d",
+  "micro_batch": 1,
+  "gpu_name": "Tesla T4",
+  "manifest_sha256": "b632f62abec0ac4cee8ad4e9b135e6b69dfadba1475c6423a5999fbcaa825bbd",
+  "boxes_sha256": "c425319914964ac705229018b71be1e32524f595d21bcfa8847a77bfb42b3a6c",
+  "baseline_files": {
+    "best.pt": "84fc92301c58d1dbdf711f173c262852e9f91942c479aee2ae174b296b95b260",
+    "run.json": "0cfc354143c9e25731f57e0684922b202cf5fcdbb4bf1ddd3d6e0967fad806be",
+    "input_manifest.json": "d29ec7f80d6eab82269522e77c2c0168bafe834a689863e9a7365bf07558c919",
+    "photo_ids.json": "ca97e02cbeb1bf0a0c93e85b3de27994ba8f85ce47b7a7e6f2526e2d36d9b1ef",
+    "validation_metrics.json": "dc1d3abcdfaccdc8ae1dc9282dc4ed3bf77fbeb06df8cfb972b7b4eff62fd7db",
+    "validation_predictions.json": "6ba736875c0a1e31189b07b5040af063265b8da6f16a37d68084fe95ba0350c2",
+    "training_summary.json": "db2ae1e63c0e31322330b0bdee9516b997ef18d5d96696cff8c4a9e283c2fdf5"
+  },
+  "baseline_best_sha256": "84fc92301c58d1dbdf711f173c262852e9f91942c479aee2ae174b296b95b260",
+  "code_commit": "a503fa3629b2eb4e193f6cdf9acc6b7788b4674f"
+}

@@ -35,4 +35,6 @@ CLI output streams into the notebook and a sibling `<output-name>_<command>.log`
 
 Select the checkpoint by total validation macro-F1. `comparison.csv`, `feature_comparison.csv`, `target_class_comparison.csv` and the visual analysis compare all attributes with Final B, including rare-class support/precision/recall and possible regressions in common classes. A one-photo class improvement is weak evidence. Validation is reused development data, not a new independent test.
 
-Export `attribute_sampling_small_results.zip`, `handoff_inventory.csv`, and a separately accessible full handoff or weights link. Keep `last.pt` on Drive; do not commit checkpoints/caches/large ZIPs. Results remain pending until the Colab training and validation finish.
+Export `attribute_sampling_small_results.zip`, `handoff_inventory.csv`, and a separately accessible full handoff or weights link. Keep `last.pt` on Drive; do not commit checkpoints/caches/large ZIPs.
+
+The completed [T4/FP16 run and verification](../reports/attribute_sampling/README.md) reached macro-F1 0.682109 versus Final B 0.686401. Its actual micro-batch was 1; the report separates these numerical/hardware differences from the intended sampling change.

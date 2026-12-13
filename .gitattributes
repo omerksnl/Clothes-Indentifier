@@ -3,6 +3,7 @@
 *.json text eol=lf
 *.jsonl text eol=lf
 *.csv text eol=lf
+/reports/attribute_sampling/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 *.tsv text eol=lf
 *.py text eol=lf
 *.ipynb text eol=lf

@@ -49,7 +49,7 @@ Use Colab GPU runtimes and persistent Drive output directories. Notebook setup l
 | Adaptive task weighting | [GradNorm](notebooks/Training_Colab_GradNorm.ipynb) | [Independent ablations](docs/improvement_tasks.md) |
 | Attribute-aware sampling | [Sampling](notebooks/Training_Colab_Attribute_Sampling.ipynb) | [Sampling protocol](docs/attribute_sampling.md) |
 
-The encoder, attention and GradNorm comparisons are complete; none exceeded Final B's total validation F1. Their reports are under `reports/improvement_*/`. Attribute-aware sampling is a separate experiment with results pending. Historical 3K/5K/8K notebooks remain available for reproduction. [Training issues](docs/training_issues.md) documents cache, grouping, and resume limitations affecting comparisons.
+The encoder, attention and GradNorm comparisons are complete; none exceeded Final B's total validation F1. Their reports are under `reports/improvement_*/`. [Attribute-aware sampling](reports/attribute_sampling/README.md) reached 0.6821: collar and trouser-length scores improved, while fabric appearance regressed. Final B retains the higher overall validation score; the sampling run also used a different GPU/precision/micro-batch. Historical 3K/5K/8K notebooks remain available for reproduction. [Training issues](docs/training_issues.md) documents cache, grouping, and resume limitations affecting comparisons.
 
 ## Repository layout
 

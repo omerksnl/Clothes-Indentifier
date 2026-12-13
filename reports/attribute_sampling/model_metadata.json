@@ -1,0 +1,7 @@
+{
+  "architecture": "ResNet50_IMAGENET1K_V2",
+  "pooling": "global",
+  "image_size": 384,
+  "parameter_count": 23694491,
+  "sampling_protocol_sha256": "b95397591966dc8d5bf63bcde4dd3b2d8a531812164752ad1ebed9416115b2c4"
+}

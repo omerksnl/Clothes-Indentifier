@@ -1,0 +1,1722 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9709783798083297,
+    "validation_macro_f1": 0.43374789232238525,
+    "head_lr": 0.001,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 3e-05,
+    "epoch_seconds": 305.54340635200015,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 1,
+      "seed": 423,
+      "draws": 10169,
+      "unique_photos": 6138,
+      "duplicate_draws": 4031,
+      "order_sha256": "a34875d9884a51b22bd17684cd96532748744ef27e82f6e54c9cb21971d1cd38",
+      "sampler_rng_sha256": "6bcd527a5c0592ad406b37ca41c7b2821b54643db5d4ce8fe24062703e41adc1",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5893,
+          "denim": 1106,
+          "ribbed": 643,
+          "knitted": 1887,
+          "fleece_fuzzy": 130,
+          "corduroy": 55,
+          "other": 230,
+          "velvet_like": 73,
+          "leather_like": 18,
+          "shiny_satin_like": 58,
+          "terry": 3
+        },
+        "decoration": {
+          "text": 1067,
+          "graphic_other": 583,
+          "floral": 288,
+          "geometric": 286,
+          "logo": 291
+        },
+        "leg_shape": {
+          "tapered": 610,
+          "wide": 645,
+          "flared": 257,
+          "straight": 775,
+          "cuffed": 274,
+          "barrel": 102
+        },
+        "trouser_length": {
+          "cropped": 544,
+          "full_length": 1978
+        },
+        "collar_shape": {
+          "polo_collar": 891,
+          "collarless": 3104,
+          "stand_collar": 833,
+          "shirt_collar": 1447,
+          "button_down": 185,
+          "turtleneck": 171,
+          "mock_neck": 242,
+          "shawl_collar": 22,
+          "other": 87
+        }
+      },
+      "garment_type_draws": {
+        "0": 1604,
+        "5": 1544,
+        "2": 2105,
+        "4": 2242,
+        "1": 1884,
+        "3": 777,
+        "null": 13
+      },
+      "source_draws": {
+        "lcw": 6005,
+        "loft": 388,
+        "koton": 1216,
+        "mango": 1559,
+        "defacto": 1001
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.7700734597397991,
+    "validation_macro_f1": 0.5128353835825462,
+    "head_lr": 0.000996451615591515,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.9893548467745453e-05,
+    "epoch_seconds": 303.00625088000015,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 2,
+      "seed": 424,
+      "draws": 10169,
+      "unique_photos": 6094,
+      "duplicate_draws": 4075,
+      "order_sha256": "45ce6bab5295a8653abda98bddec3e2224ab1f34f864fefa87b3ce9db701357d",
+      "sampler_rng_sha256": "e92f3bb208285b9f9a3861061d0ddc05def2c74287d9d4adf0ca08fcb47fd85f",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5856,
+          "knitted": 1902,
+          "denim": 1145,
+          "corduroy": 63,
+          "ribbed": 619,
+          "other": 227,
+          "fleece_fuzzy": 113,
+          "shiny_satin_like": 63,
+          "velvet_like": 75,
+          "leather_like": 19,
+          "terry": 1
+        },
+        "decoration": {
+          "graphic_other": 579,
+          "text": 1135,
+          "logo": 324,
+          "geometric": 293,
+          "floral": 326
+        },
+        "leg_shape": {
+          "wide": 645,
+          "tapered": 587,
+          "flared": 264,
+          "barrel": 94,
+          "straight": 790,
+          "cuffed": 299
+        },
+        "trouser_length": {
+          "cropped": 506,
+          "full_length": 2029
+        },
+        "collar_shape": {
+          "collarless": 3077,
+          "shirt_collar": 1512,
+          "stand_collar": 765,
+          "turtleneck": 169,
+          "polo_collar": 878,
+          "button_down": 201,
+          "mock_neck": 232,
+          "other": 108,
+          "shawl_collar": 15
+        }
+      },
+      "garment_type_draws": {
+        "2": 2102,
+        "4": 2206,
+        "3": 792,
+        "1": 1937,
+        "5": 1473,
+        "0": 1638,
+        "null": 21
+      },
+      "source_draws": {
+        "lcw": 6026,
+        "koton": 1204,
+        "defacto": 925,
+        "loft": 443,
+        "mango": 1571
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5469383881195524,
+    "validation_macro_f1": 0.620405963185059,
+    "head_lr": 0.000985862422507884,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.957587267523652e-05,
+    "epoch_seconds": 351.042317981,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 3,
+      "seed": 425,
+      "draws": 10169,
+      "unique_photos": 6121,
+      "duplicate_draws": 4048,
+      "order_sha256": "cab39c7da6801cddcded475aa4365ef3e31539df065753c5fd14ac699453bf72",
+      "sampler_rng_sha256": "db930f149af5e7d78d9baee27e64b3ea518d163f9c0c8f33caa0a1e668cce5bd",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5799,
+          "knitted": 1920,
+          "ribbed": 626,
+          "denim": 1177,
+          "other": 201,
+          "velvet_like": 81,
+          "fleece_fuzzy": 123,
+          "shiny_satin_like": 73,
+          "corduroy": 53,
+          "leather_like": 22,
+          "terry": 5
+        },
+        "decoration": {
+          "text": 1072,
+          "geometric": 311,
+          "logo": 293,
+          "graphic_other": 560,
+          "floral": 307
+        },
+        "leg_shape": {
+          "cuffed": 304,
+          "straight": 812,
+          "tapered": 567,
+          "wide": 650,
+          "flared": 257,
+          "barrel": 88
+        },
+        "trouser_length": {
+          "full_length": 2042,
+          "cropped": 508
+        },
+        "collar_shape": {
+          "polo_collar": 886,
+          "shirt_collar": 1481,
+          "collarless": 3118,
+          "turtleneck": 202,
+          "button_down": 185,
+          "stand_collar": 698,
+          "other": 103,
+          "mock_neck": 218,
+          "shawl_collar": 14
+        }
+      },
+      "garment_type_draws": {
+        "3": 842,
+        "4": 2275,
+        "1": 1907,
+        "5": 1447,
+        "0": 1600,
+        "2": 2076,
+        "null": 22
+      },
+      "source_draws": {
+        "lcw": 5988,
+        "koton": 1203,
+        "defacto": 931,
+        "mango": 1595,
+        "loft": 452
+      }
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.40889604606213864,
+    "validation_macro_f1": 0.6329292218555679,
+    "head_lr": 0.0009683994186497132,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.9051982559491394e-05,
+    "epoch_seconds": 363.30662529400024,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 4,
+      "seed": 426,
+      "draws": 10169,
+      "unique_photos": 6150,
+      "duplicate_draws": 4019,
+      "order_sha256": "072a50a4a628fe545c8886a65fc36367311e83602d4d21469167be61949ec0ef",
+      "sampler_rng_sha256": "93b9d61f891396a44d1f559931e48072fc2b92b253848b37c4e97871246fd86c",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5930,
+          "knitted": 1849,
+          "ribbed": 669,
+          "denim": 1069,
+          "shiny_satin_like": 83,
+          "other": 214,
+          "velvet_like": 71,
+          "fleece_fuzzy": 123,
+          "leather_like": 19,
+          "corduroy": 57,
+          "terry": 2
+        },
+        "decoration": {
+          "logo": 314,
+          "text": 1081,
+          "graphic_other": 554,
+          "floral": 311,
+          "geometric": 293
+        },
+        "leg_shape": {
+          "straight": 746,
+          "wide": 627,
+          "flared": 260,
+          "tapered": 602,
+          "cuffed": 292,
+          "barrel": 102
+        },
+        "trouser_length": {
+          "full_length": 1966,
+          "cropped": 524
+        },
+        "collar_shape": {
+          "shirt_collar": 1541,
+          "collarless": 3058,
+          "stand_collar": 785,
+          "turtleneck": 159,
+          "polo_collar": 924,
+          "button_down": 197,
+          "other": 102,
+          "mock_neck": 227,
+          "shawl_collar": 15
+        }
+      },
+      "garment_type_draws": {
+        "1": 1973,
+        "0": 1614,
+        "4": 2190,
+        "5": 1552,
+        "2": 2076,
+        "3": 746,
+        "null": 18
+      },
+      "source_draws": {
+        "lcw": 5939,
+        "loft": 442,
+        "koton": 1213,
+        "mango": 1557,
+        "defacto": 1018
+      }
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3133734054498489,
+    "validation_macro_f1": 0.6506403666858751,
+    "head_lr": 0.0009443380060197386,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.833014018059216e-05,
+    "epoch_seconds": 363.7810524700003,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 5,
+      "seed": 427,
+      "draws": 10169,
+      "unique_photos": 6077,
+      "duplicate_draws": 4092,
+      "order_sha256": "2288dee9167f2a14e03233b68222effd7de345d331531383a63bb1a80384039d",
+      "sampler_rng_sha256": "d9a495238427d6f8388e42b5e79214b2c75d58cab5a4472c667f85bafde8d282",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5868,
+          "velvet_like": 58,
+          "knitted": 1876,
+          "ribbed": 634,
+          "denim": 1149,
+          "other": 218,
+          "shiny_satin_like": 71,
+          "corduroy": 69,
+          "fleece_fuzzy": 117,
+          "leather_like": 29,
+          "terry": 2
+        },
+        "decoration": {
+          "text": 1034,
+          "logo": 316,
+          "geometric": 281,
+          "graphic_other": 561,
+          "floral": 302
+        },
+        "leg_shape": {
+          "tapered": 581,
+          "straight": 812,
+          "cuffed": 296,
+          "flared": 287,
+          "wide": 624,
+          "barrel": 113
+        },
+        "trouser_length": {
+          "cropped": 518,
+          "full_length": 2065
+        },
+        "collar_shape": {
+          "stand_collar": 728,
+          "shirt_collar": 1503,
+          "mock_neck": 231,
+          "collarless": 3057,
+          "turtleneck": 160,
+          "other": 111,
+          "polo_collar": 923,
+          "button_down": 193,
+          "shawl_collar": 14
+        }
+      },
+      "garment_type_draws": {
+        "2": 2133,
+        "5": 1513,
+        "1": 1909,
+        "0": 1598,
+        "3": 802,
+        "4": 2200,
+        "null": 14
+      },
+      "source_draws": {
+        "mango": 1575,
+        "defacto": 994,
+        "lcw": 6007,
+        "koton": 1140,
+        "loft": 453
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.27616396209899624,
+    "validation_macro_f1": 0.643544950687513,
+    "head_lr": 0.0009140576474687263,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.742172942406179e-05,
+    "epoch_seconds": 501.22685304900006,
+    "amp_skipped_steps": 2,
+    "sampling": {
+      "epoch": 6,
+      "seed": 428,
+      "draws": 10169,
+      "unique_photos": 6109,
+      "duplicate_draws": 4060,
+      "order_sha256": "1cb0dbe94eb93decde1649fd74edfb3cb7b98a55f4527170363025f5c50db806",
+      "sampler_rng_sha256": "d1c93ec24ce5aa5939981f8e9445e7f1b38ef8d725c44eb9e09601230216e390",
+      "class_draws": {
+        "fabric_appearance": {
+          "other": 237,
+          "knitted": 1854,
+          "smooth": 5888,
+          "denim": 1155,
+          "fleece_fuzzy": 114,
+          "ribbed": 603,
+          "leather_like": 23,
+          "velvet_like": 65,
+          "shiny_satin_like": 79,
+          "corduroy": 53,
+          "terry": 1
+        },
+        "decoration": {
+          "text": 1053,
+          "graphic_other": 524,
+          "geometric": 315,
+          "logo": 347,
+          "floral": 311
+        },
+        "leg_shape": {
+          "wide": 657,
+          "tapered": 584,
+          "cuffed": 276,
+          "straight": 810,
+          "flared": 279,
+          "barrel": 107
+        },
+        "trouser_length": {
+          "full_length": 2036,
+          "cropped": 535
+        },
+        "collar_shape": {
+          "stand_collar": 790,
+          "collarless": 3097,
+          "polo_collar": 848,
+          "shirt_collar": 1468,
+          "button_down": 195,
+          "turtleneck": 161,
+          "other": 110,
+          "mock_neck": 219,
+          "shawl_collar": 19
+        }
+      },
+      "garment_type_draws": {
+        "3": 760,
+        "4": 2192,
+        "5": 1560,
+        "0": 1564,
+        "1": 1909,
+        "2": 2169,
+        "null": 15
+      },
+      "source_draws": {
+        "koton": 1267,
+        "lcw": 5914,
+        "defacto": 945,
+        "loft": 425,
+        "mango": 1618
+      }
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.22271868024995994,
+    "validation_macro_f1": 0.6582988576933598,
+    "head_lr": 0.0008780358823396352,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.6341076470189055e-05,
+    "epoch_seconds": 502.7133388729999,
+    "amp_skipped_steps": 1,
+    "sampling": {
+      "epoch": 7,
+      "seed": 429,
+      "draws": 10169,
+      "unique_photos": 6108,
+      "duplicate_draws": 4061,
+      "order_sha256": "58fffe651987d78353a3ab2f25340d52689a2015b45c35087dd0ce800654e9c5",
+      "sampler_rng_sha256": "70937b87e816c248a91688d839079f93f25df8b3573f76e723173226528fe3cf",
+      "class_draws": {
+        "fabric_appearance": {
+          "ribbed": 621,
+          "smooth": 5855,
+          "velvet_like": 62,
+          "knitted": 1887,
+          "denim": 1152,
+          "other": 233,
+          "fleece_fuzzy": 126,
+          "corduroy": 52,
+          "shiny_satin_like": 77,
+          "leather_like": 28,
+          "terry": 2
+        },
+        "decoration": {
+          "text": 1114,
+          "graphic_other": 572,
+          "logo": 324,
+          "floral": 300,
+          "geometric": 289
+        },
+        "leg_shape": {
+          "straight": 795,
+          "wide": 648,
+          "flared": 259,
+          "tapered": 584,
+          "barrel": 105,
+          "cuffed": 313
+        },
+        "trouser_length": {
+          "cropped": 526,
+          "full_length": 2059
+        },
+        "collar_shape": {
+          "collarless": 3126,
+          "shirt_collar": 1517,
+          "turtleneck": 161,
+          "other": 114,
+          "mock_neck": 218,
+          "stand_collar": 735,
+          "polo_collar": 904,
+          "button_down": 184,
+          "shawl_collar": 17
+        }
+      },
+      "garment_type_draws": {
+        "4": 2225,
+        "1": 1956,
+        "0": 1592,
+        "5": 1465,
+        "2": 2117,
+        "3": 790,
+        "null": 24
+      },
+      "source_draws": {
+        "lcw": 6002,
+        "koton": 1234,
+        "defacto": 944,
+        "mango": 1593,
+        "loft": 396
+      }
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.1851955068015478,
+    "validation_macro_f1": 0.6506410508792547,
+    "head_lr": 0.0008368407953869104,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.5105223861607312e-05,
+    "epoch_seconds": 493.45533946700016,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 8,
+      "seed": 430,
+      "draws": 10169,
+      "unique_photos": 6102,
+      "duplicate_draws": 4067,
+      "order_sha256": "870e756f522122514c43ee160b0e43a0055d4a91c8a28b16154757d1e453ebb2",
+      "sampler_rng_sha256": "2a9e176cb7fdecb1f2c21d8789375de4716c8c16d95db78015ef4570b0aeea9a",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5931,
+          "ribbed": 614,
+          "knitted": 1852,
+          "denim": 1130,
+          "fleece_fuzzy": 96,
+          "other": 212,
+          "corduroy": 84,
+          "velvet_like": 65,
+          "leather_like": 34,
+          "shiny_satin_like": 68,
+          "terry": 5
+        },
+        "decoration": {
+          "text": 1094,
+          "logo": 312,
+          "floral": 296,
+          "geometric": 312,
+          "graphic_other": 580
+        },
+        "leg_shape": {
+          "cuffed": 326,
+          "barrel": 99,
+          "wide": 678,
+          "tapered": 616,
+          "flared": 293,
+          "straight": 765
+        },
+        "trouser_length": {
+          "full_length": 2106,
+          "cropped": 546
+        },
+        "collar_shape": {
+          "stand_collar": 774,
+          "collarless": 3058,
+          "shirt_collar": 1485,
+          "polo_collar": 829,
+          "turtleneck": 176,
+          "mock_neck": 214,
+          "button_down": 173,
+          "other": 120,
+          "shawl_collar": 14
+        }
+      },
+      "garment_type_draws": {
+        "5": 1556,
+        "4": 2140,
+        "3": 837,
+        "1": 1896,
+        "2": 2162,
+        "0": 1571,
+        "null": 7
+      },
+      "source_draws": {
+        "lcw": 6034,
+        "loft": 410,
+        "mango": 1520,
+        "koton": 1179,
+        "defacto": 1026
+      }
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.15645850672186426,
+    "validation_macro_f1": 0.6598712271355365,
+    "head_lr": 0.0007911220577405485,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.3733661732216455e-05,
+    "epoch_seconds": 502.50358331200005,
+    "amp_skipped_steps": 1,
+    "sampling": {
+      "epoch": 9,
+      "seed": 431,
+      "draws": 10169,
+      "unique_photos": 6124,
+      "duplicate_draws": 4045,
+      "order_sha256": "3a1ad35c5879929ddf206421dcd809dd12bcf5719b37f3e8b7f31df8b3e1b036",
+      "sampler_rng_sha256": "52f50a26b4108ddfb521e68dfb9725e33e20d8ced6259343e25122358c4420c4",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5891,
+          "knitted": 1893,
+          "velvet_like": 62,
+          "denim": 1125,
+          "other": 210,
+          "shiny_satin_like": 81,
+          "ribbed": 641,
+          "leather_like": 22,
+          "corduroy": 55,
+          "fleece_fuzzy": 111,
+          "terry": 2
+        },
+        "decoration": {
+          "floral": 324,
+          "text": 1035,
+          "graphic_other": 536,
+          "logo": 329,
+          "geometric": 251
+        },
+        "leg_shape": {
+          "tapered": 582,
+          "wide": 705,
+          "straight": 787,
+          "cuffed": 310,
+          "barrel": 110,
+          "flared": 251
+        },
+        "trouser_length": {
+          "cropped": 550,
+          "full_length": 2042
+        },
+        "collar_shape": {
+          "button_down": 199,
+          "shirt_collar": 1473,
+          "polo_collar": 912,
+          "collarless": 3083,
+          "stand_collar": 689,
+          "other": 102,
+          "turtleneck": 168,
+          "mock_neck": 241,
+          "shawl_collar": 19
+        }
+      },
+      "garment_type_draws": {
+        "2": 2117,
+        "1": 1897,
+        "5": 1496,
+        "4": 2217,
+        "0": 1592,
+        "3": 834,
+        "null": 16
+      },
+      "source_draws": {
+        "lcw": 6027,
+        "koton": 1230,
+        "mango": 1508,
+        "defacto": 994,
+        "loft": 410
+      }
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.12735676903207704,
+    "validation_macro_f1": 0.6678908764734829,
+    "head_lr": 0.0007416006812042827,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.224802043612848e-05,
+    "epoch_seconds": 504.89490729000045,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 10,
+      "seed": 432,
+      "draws": 10169,
+      "unique_photos": 6128,
+      "duplicate_draws": 4041,
+      "order_sha256": "947646e919a90fa5d1ff62ff2b0353b39415934f3e14b6553fb846b3ed57e1b5",
+      "sampler_rng_sha256": "e252101ee4ad31d5451e328ec7b9c7c652650fb84d1e7e270eb593567de51b16",
+      "class_draws": {
+        "fabric_appearance": {
+          "knitted": 1873,
+          "smooth": 5856,
+          "ribbed": 633,
+          "denim": 1183,
+          "other": 201,
+          "velvet_like": 67,
+          "fleece_fuzzy": 108,
+          "corduroy": 53,
+          "shiny_satin_like": 76,
+          "leather_like": 22,
+          "terry": 2
+        },
+        "decoration": {
+          "text": 1086,
+          "graphic_other": 577,
+          "logo": 316,
+          "geometric": 302,
+          "floral": 283
+        },
+        "leg_shape": {
+          "tapered": 630,
+          "barrel": 92,
+          "flared": 285,
+          "wide": 656,
+          "straight": 808,
+          "cuffed": 283
+        },
+        "trouser_length": {
+          "cropped": 544,
+          "full_length": 2074
+        },
+        "collar_shape": {
+          "collarless": 3141,
+          "shirt_collar": 1469,
+          "turtleneck": 152,
+          "button_down": 188,
+          "stand_collar": 775,
+          "mock_neck": 227,
+          "polo_collar": 842,
+          "other": 98,
+          "shawl_collar": 15
+        }
+      },
+      "garment_type_draws": {
+        "4": 2219,
+        "1": 1887,
+        "2": 2204,
+        "3": 749,
+        "5": 1486,
+        "0": 1608,
+        "null": 16
+      },
+      "source_draws": {
+        "lcw": 6033,
+        "defacto": 918,
+        "mango": 1584,
+        "koton": 1187,
+        "loft": 447
+      }
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.10811707462715223,
+    "validation_macro_f1": 0.6708065075342975,
+    "head_lr": 0.0006890576474687264,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 2.067172942406179e-05,
+    "epoch_seconds": 502.01517377099935,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 11,
+      "seed": 433,
+      "draws": 10169,
+      "unique_photos": 6105,
+      "duplicate_draws": 4064,
+      "order_sha256": "2d4f9fc991d33a6910a9d56d484b196ccef0175e86d17bebb6343bcc447a827b",
+      "sampler_rng_sha256": "6e69ee692e2f0c325b8cc82dcfb4689ad4a68d19010bae3bde4ff956fdf43b5f",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5869,
+          "denim": 1120,
+          "ribbed": 667,
+          "knitted": 1840,
+          "corduroy": 55,
+          "fleece_fuzzy": 118,
+          "shiny_satin_like": 84,
+          "other": 235,
+          "velvet_like": 65,
+          "leather_like": 26,
+          "terry": 4
+        },
+        "decoration": {
+          "floral": 336,
+          "text": 1051,
+          "logo": 319,
+          "geometric": 305,
+          "graphic_other": 539
+        },
+        "leg_shape": {
+          "tapered": 631,
+          "cuffed": 257,
+          "wide": 640,
+          "straight": 785,
+          "barrel": 95,
+          "flared": 240
+        },
+        "trouser_length": {
+          "full_length": 1993,
+          "cropped": 528
+        },
+        "collar_shape": {
+          "polo_collar": 960,
+          "stand_collar": 730,
+          "collarless": 3065,
+          "mock_neck": 225,
+          "shirt_collar": 1547,
+          "button_down": 176,
+          "other": 106,
+          "turtleneck": 148,
+          "shawl_collar": 13
+        }
+      },
+      "garment_type_draws": {
+        "0": 1598,
+        "2": 2099,
+        "3": 751,
+        "4": 2226,
+        "5": 1533,
+        "1": 1943,
+        "null": 19
+      },
+      "source_draws": {
+        "lcw": 5977,
+        "defacto": 1048,
+        "koton": 1210,
+        "loft": 395,
+        "mango": 1539
+      }
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.08810378981050317,
+    "validation_macro_f1": 0.6817564912000162,
+    "head_lr": 0.0006343215915635762,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.9029647746907283e-05,
+    "epoch_seconds": 510.4606330610004,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 12,
+      "seed": 434,
+      "draws": 10169,
+      "unique_photos": 6128,
+      "duplicate_draws": 4041,
+      "order_sha256": "784c5235a51a3aa360eb2e58819c07cddbd469cb83b3dab6669830c573db94da",
+      "sampler_rng_sha256": "1c973c1f99f3dce3324f8c23c035cc37e1223d71be540de01dc2f917d28eb480",
+      "class_draws": {
+        "fabric_appearance": {
+          "denim": 1123,
+          "knitted": 1904,
+          "smooth": 5846,
+          "ribbed": 673,
+          "other": 244,
+          "fleece_fuzzy": 103,
+          "shiny_satin_like": 81,
+          "corduroy": 56,
+          "velvet_like": 41,
+          "terry": 2,
+          "leather_like": 26
+        },
+        "decoration": {
+          "graphic_other": 566,
+          "text": 1025,
+          "geometric": 291,
+          "logo": 284,
+          "floral": 294
+        },
+        "leg_shape": {
+          "wide": 652,
+          "flared": 240,
+          "tapered": 650,
+          "straight": 765,
+          "barrel": 92,
+          "cuffed": 311
+        },
+        "trouser_length": {
+          "full_length": 2046,
+          "cropped": 545
+        },
+        "collar_shape": {
+          "mock_neck": 235,
+          "turtleneck": 157,
+          "collarless": 3144,
+          "stand_collar": 706,
+          "polo_collar": 874,
+          "button_down": 207,
+          "shirt_collar": 1476,
+          "other": 91,
+          "shawl_collar": 15
+        }
+      },
+      "garment_type_draws": {
+        "2": 2137,
+        "4": 2273,
+        "5": 1454,
+        "3": 787,
+        "1": 1895,
+        "0": 1607,
+        "null": 16
+      },
+      "source_draws": {
+        "mango": 1601,
+        "lcw": 5946,
+        "koton": 1201,
+        "defacto": 979,
+        "loft": 442
+      }
+    }
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.07666993570926939,
+    "validation_macro_f1": 0.6691863667692951,
+    "head_lr": 0.0005782557337881911,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.734767201364573e-05,
+    "epoch_seconds": 504.2414481329997,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 13,
+      "seed": 435,
+      "draws": 10169,
+      "unique_photos": 6159,
+      "duplicate_draws": 4010,
+      "order_sha256": "7e54fd8975965ca245fad307ccf32b5be54ceef353d61850c7157cf5c892f862",
+      "sampler_rng_sha256": "82360e8837e808c2c07cfa591b91e0112f32abc26f0b4146d87935faa1683175",
+      "class_draws": {
+        "fabric_appearance": {
+          "corduroy": 48,
+          "smooth": 5910,
+          "knitted": 1885,
+          "fleece_fuzzy": 99,
+          "ribbed": 610,
+          "denim": 1140,
+          "velvet_like": 76,
+          "other": 220,
+          "shiny_satin_like": 70,
+          "terry": 2,
+          "leather_like": 20
+        },
+        "decoration": {
+          "geometric": 298,
+          "text": 1092,
+          "floral": 324,
+          "graphic_other": 587,
+          "logo": 303
+        },
+        "leg_shape": {
+          "tapered": 568,
+          "cuffed": 292,
+          "flared": 264,
+          "straight": 811,
+          "wide": 609,
+          "barrel": 109
+        },
+        "trouser_length": {
+          "full_length": 1988,
+          "cropped": 534
+        },
+        "collar_shape": {
+          "shirt_collar": 1468,
+          "collarless": 3111,
+          "mock_neck": 218,
+          "turtleneck": 170,
+          "stand_collar": 800,
+          "other": 99,
+          "polo_collar": 886,
+          "shawl_collar": 15,
+          "button_down": 225
+        }
+      },
+      "garment_type_draws": {
+        "1": 1908,
+        "0": 1620,
+        "4": 2212,
+        "5": 1528,
+        "2": 2126,
+        "3": 764,
+        "null": 11
+      },
+      "source_draws": {
+        "lcw": 6096,
+        "koton": 1202,
+        "mango": 1534,
+        "defacto": 934,
+        "loft": 403
+      }
+    }
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.06366715083489448,
+    "validation_macro_f1": 0.6588859240991919,
+    "head_lr": 0.0005217442662118091,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.565232798635427e-05,
+    "epoch_seconds": 496.941614073,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 14,
+      "seed": 436,
+      "draws": 10169,
+      "unique_photos": 6095,
+      "duplicate_draws": 4074,
+      "order_sha256": "d8acf871b892c4317a5c80f628a46ccb57fbeab537f954ef3743896b1a61355b",
+      "sampler_rng_sha256": "8f599ec546b607fc3ed382b2b774b25525bc6fc0611e4378950448a008a8968b",
+      "class_draws": {
+        "fabric_appearance": {
+          "knitted": 1924,
+          "denim": 1161,
+          "smooth": 5849,
+          "ribbed": 655,
+          "fleece_fuzzy": 101,
+          "velvet_like": 51,
+          "shiny_satin_like": 80,
+          "corduroy": 59,
+          "other": 205,
+          "terry": 4,
+          "leather_like": 16
+        },
+        "decoration": {
+          "text": 1050,
+          "floral": 308,
+          "graphic_other": 557,
+          "logo": 333,
+          "geometric": 296
+        },
+        "leg_shape": {
+          "straight": 785,
+          "wide": 657,
+          "tapered": 589,
+          "flared": 257,
+          "cuffed": 281,
+          "barrel": 100
+        },
+        "trouser_length": {
+          "full_length": 1990,
+          "cropped": 540
+        },
+        "collar_shape": {
+          "stand_collar": 752,
+          "shirt_collar": 1431,
+          "polo_collar": 941,
+          "collarless": 3124,
+          "mock_neck": 230,
+          "turtleneck": 193,
+          "button_down": 189,
+          "other": 112,
+          "shawl_collar": 6
+        }
+      },
+      "garment_type_draws": {
+        "4": 2270,
+        "2": 2117,
+        "1": 1839,
+        "0": 1614,
+        "3": 748,
+        "5": 1557,
+        "null": 24
+      },
+      "source_draws": {
+        "lcw": 5940,
+        "mango": 1564,
+        "defacto": 1027,
+        "koton": 1248,
+        "loft": 390
+      }
+    }
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.052538658137741105,
+    "validation_macro_f1": 0.659547697921223,
+    "head_lr": 0.000465678408436424,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.397035225309272e-05,
+    "epoch_seconds": 499.7697363319994,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 15,
+      "seed": 437,
+      "draws": 10169,
+      "unique_photos": 6140,
+      "duplicate_draws": 4029,
+      "order_sha256": "fcbf19594f0cb025cea51931c9a504b0a53d5b271a972105411dc4c1f181c387",
+      "sampler_rng_sha256": "68d5e2ca2fcdb14d2ef192b44ac5a630897bcfb775e21ae905f6c1e198ed57a6",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5830,
+          "knitted": 1869,
+          "denim": 1183,
+          "ribbed": 649,
+          "shiny_satin_like": 76,
+          "other": 227,
+          "fleece_fuzzy": 114,
+          "corduroy": 53,
+          "velvet_like": 55,
+          "terry": 3,
+          "leather_like": 22
+        },
+        "decoration": {
+          "floral": 315,
+          "logo": 326,
+          "geometric": 298,
+          "text": 1045,
+          "graphic_other": 589
+        },
+        "leg_shape": {
+          "tapered": 602,
+          "straight": 781,
+          "wide": 650,
+          "flared": 273,
+          "cuffed": 253,
+          "barrel": 99
+        },
+        "trouser_length": {
+          "full_length": 2001,
+          "cropped": 537
+        },
+        "collar_shape": {
+          "polo_collar": 953,
+          "collarless": 3135,
+          "stand_collar": 745,
+          "shirt_collar": 1465,
+          "button_down": 190,
+          "turtleneck": 135,
+          "other": 98,
+          "mock_neck": 202,
+          "shawl_collar": 14
+        }
+      },
+      "garment_type_draws": {
+        "0": 1582,
+        "2": 2166,
+        "4": 2234,
+        "5": 1561,
+        "3": 724,
+        "1": 1887,
+        "null": 15
+      },
+      "source_draws": {
+        "lcw": 5989,
+        "mango": 1568,
+        "koton": 1180,
+        "defacto": 1021,
+        "loft": 411
+      }
+    }
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.045740956704924784,
+    "validation_macro_f1": 0.6821086935425216,
+    "head_lr": 0.0004109423525312738,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.2328270575938213e-05,
+    "epoch_seconds": 496.6370898310006,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 16,
+      "seed": 438,
+      "draws": 10169,
+      "unique_photos": 6020,
+      "duplicate_draws": 4149,
+      "order_sha256": "6a93c18f710ace8cdbf2f3dce730488eedfe524ba6ba8bdcf26d05643bc78daa",
+      "sampler_rng_sha256": "fa44ec18989dd543b457697464b118e9e90daf6092b34c0fcf40c06c730ae98b",
+      "class_draws": {
+        "fabric_appearance": {
+          "knitted": 1909,
+          "smooth": 5753,
+          "denim": 1144,
+          "ribbed": 687,
+          "other": 217,
+          "velvet_like": 69,
+          "shiny_satin_like": 98,
+          "fleece_fuzzy": 122,
+          "corduroy": 58,
+          "leather_like": 23,
+          "terry": 2
+        },
+        "decoration": {
+          "text": 1050,
+          "graphic_other": 558,
+          "floral": 320,
+          "geometric": 289,
+          "logo": 309
+        },
+        "leg_shape": {
+          "flared": 257,
+          "straight": 814,
+          "barrel": 110,
+          "tapered": 556,
+          "cuffed": 299,
+          "wide": 664
+        },
+        "trouser_length": {
+          "full_length": 2047,
+          "cropped": 515
+        },
+        "collar_shape": {
+          "turtleneck": 170,
+          "shirt_collar": 1482,
+          "stand_collar": 714,
+          "collarless": 3111,
+          "polo_collar": 869,
+          "mock_neck": 252,
+          "button_down": 191,
+          "other": 109,
+          "shawl_collar": 21
+        }
+      },
+      "garment_type_draws": {
+        "4": 2307,
+        "1": 1868,
+        "2": 2137,
+        "5": 1493,
+        "0": 1558,
+        "3": 786,
+        "null": 20
+      },
+      "source_draws": {
+        "koton": 1245,
+        "lcw": 5983,
+        "defacto": 985,
+        "mango": 1559,
+        "loft": 397
+      }
+    }
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.03780215468242308,
+    "validation_macro_f1": 0.6716368638960146,
+    "head_lr": 0.0003583993187957173,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 1.075197956387152e-05,
+    "epoch_seconds": 512.7162437179995,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 17,
+      "seed": 439,
+      "draws": 10169,
+      "unique_photos": 6136,
+      "duplicate_draws": 4033,
+      "order_sha256": "dc3ff60a404d651994f906797a1854e8a8f95f160521eecbbc2059591507eb11",
+      "sampler_rng_sha256": "6424a52d3e2950e46a62235de6c2d8e964bec776459c49eda955a5e61d9fc91d",
+      "class_draws": {
+        "fabric_appearance": {
+          "knitted": 1933,
+          "smooth": 5848,
+          "leather_like": 23,
+          "terry": 2,
+          "ribbed": 626,
+          "denim": 1164,
+          "other": 200,
+          "corduroy": 49,
+          "fleece_fuzzy": 96,
+          "velvet_like": 70,
+          "shiny_satin_like": 65
+        },
+        "decoration": {
+          "geometric": 273,
+          "graphic_other": 536,
+          "text": 1101,
+          "logo": 319,
+          "floral": 311
+        },
+        "leg_shape": {
+          "tapered": 562,
+          "cuffed": 290,
+          "wide": 664,
+          "straight": 788,
+          "barrel": 97,
+          "flared": 287
+        },
+        "trouser_length": {
+          "full_length": 2038,
+          "cropped": 523
+        },
+        "collar_shape": {
+          "collarless": 3124,
+          "shirt_collar": 1499,
+          "stand_collar": 720,
+          "mock_neck": 257,
+          "polo_collar": 901,
+          "button_down": 198,
+          "other": 96,
+          "turtleneck": 152,
+          "shawl_collar": 12
+        }
+      },
+      "garment_type_draws": {
+        "4": 2246,
+        "1": 1920,
+        "2": 2126,
+        "5": 1491,
+        "0": 1574,
+        "3": 801,
+        "null": 11
+      },
+      "source_draws": {
+        "defacto": 919,
+        "mango": 1561,
+        "lcw": 6071,
+        "loft": 420,
+        "koton": 1198
+      }
+    }
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.029438171970439495,
+    "validation_macro_f1": 0.6665323407133155,
+    "head_lr": 0.00030887794225945144,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 9.266338267783542e-06,
+    "epoch_seconds": 510.54067245400074,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 18,
+      "seed": 440,
+      "draws": 10169,
+      "unique_photos": 6112,
+      "duplicate_draws": 4057,
+      "order_sha256": "8f95ad60be0348a44118c38cf0ce4e72d1a479447f6281641970cfceaed79dd4",
+      "sampler_rng_sha256": "bc8ad4bc021ff8850552584f9a5b3a9e5de862d83f7e91b89d1248129ecced16",
+      "class_draws": {
+        "fabric_appearance": {
+          "ribbed": 650,
+          "knitted": 1831,
+          "smooth": 5887,
+          "denim": 1106,
+          "other": 210,
+          "velvet_like": 83,
+          "corduroy": 59,
+          "shiny_satin_like": 83,
+          "leather_like": 29,
+          "fleece_fuzzy": 122
+        },
+        "decoration": {
+          "text": 1088,
+          "floral": 324,
+          "logo": 301,
+          "graphic_other": 537,
+          "geometric": 289
+        },
+        "leg_shape": {
+          "tapered": 629,
+          "wide": 649,
+          "straight": 789,
+          "flared": 266,
+          "barrel": 105,
+          "cuffed": 279
+        },
+        "trouser_length": {
+          "full_length": 1993,
+          "cropped": 584
+        },
+        "collar_shape": {
+          "collarless": 3079,
+          "polo_collar": 873,
+          "shirt_collar": 1504,
+          "stand_collar": 783,
+          "button_down": 186,
+          "turtleneck": 152,
+          "mock_neck": 235,
+          "other": 115,
+          "shawl_collar": 17
+        }
+      },
+      "garment_type_draws": {
+        "4": 2180,
+        "0": 1626,
+        "2": 2121,
+        "3": 798,
+        "1": 1919,
+        "5": 1510,
+        "null": 15
+      },
+      "source_draws": {
+        "mango": 1550,
+        "lcw": 6065,
+        "defacto": 940,
+        "koton": 1196,
+        "loft": 418
+      }
+    }
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.02715139408363903,
+    "validation_macro_f1": 0.6513028059501619,
+    "head_lr": 0.0002631592046130896,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 7.894776138392689e-06,
+    "epoch_seconds": 506.02631279399975,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 19,
+      "seed": 441,
+      "draws": 10169,
+      "unique_photos": 6094,
+      "duplicate_draws": 4075,
+      "order_sha256": "b3b786bdc595a638ac239407b4f11bb5123ebb57421a491696387ee4bf3f0a37",
+      "sampler_rng_sha256": "a5fd724ffb0ec31272a6aa808d877f076bc1347a99aaaa04b9a4ea09ad34a4ea",
+      "class_draws": {
+        "fabric_appearance": {
+          "knitted": 1838,
+          "denim": 1096,
+          "smooth": 5902,
+          "other": 229,
+          "ribbed": 651,
+          "velvet_like": 82,
+          "shiny_satin_like": 81,
+          "fleece_fuzzy": 118,
+          "corduroy": 67,
+          "leather_like": 16
+        },
+        "decoration": {
+          "text": 1052,
+          "floral": 320,
+          "logo": 323,
+          "geometric": 297,
+          "graphic_other": 511
+        },
+        "leg_shape": {
+          "tapered": 575,
+          "cuffed": 280,
+          "barrel": 107,
+          "flared": 259,
+          "straight": 787,
+          "wide": 656
+        },
+        "trouser_length": {
+          "full_length": 1994,
+          "cropped": 527
+        },
+        "collar_shape": {
+          "collarless": 3087,
+          "shirt_collar": 1539,
+          "button_down": 193,
+          "stand_collar": 759,
+          "polo_collar": 870,
+          "mock_neck": 241,
+          "turtleneck": 149,
+          "other": 104,
+          "shawl_collar": 14
+        }
+      },
+      "garment_type_draws": {
+        "4": 2178,
+        "2": 2113,
+        "3": 798,
+        "1": 1979,
+        "5": 1494,
+        "0": 1588,
+        "null": 19
+      },
+      "source_draws": {
+        "mango": 1546,
+        "lcw": 6002,
+        "defacto": 952,
+        "koton": 1256,
+        "loft": 413
+      }
+    }
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.02341577126326607,
+    "validation_macro_f1": 0.6589050653498391,
+    "head_lr": 0.00022196411766036488,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 6.658923529810947e-06,
+    "epoch_seconds": 502.4663601100001,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 20,
+      "seed": 442,
+      "draws": 10169,
+      "unique_photos": 6142,
+      "duplicate_draws": 4027,
+      "order_sha256": "777092f88dad0ea19cbd326cfc6cd65d067fcb586213c39f97963caf86a664d1",
+      "sampler_rng_sha256": "f235efd07b83fef4d1611dff641844a28ab2646a89e5c86306123ba77d0ec43a",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5853,
+          "corduroy": 52,
+          "knitted": 1926,
+          "denim": 1106,
+          "ribbed": 652,
+          "other": 219,
+          "velvet_like": 73,
+          "fleece_fuzzy": 116,
+          "leather_like": 16,
+          "shiny_satin_like": 79,
+          "terry": 1
+        },
+        "decoration": {
+          "geometric": 287,
+          "text": 993,
+          "floral": 274,
+          "graphic_other": 517,
+          "logo": 296
+        },
+        "leg_shape": {
+          "barrel": 116,
+          "straight": 781,
+          "cuffed": 301,
+          "wide": 683,
+          "tapered": 577,
+          "flared": 279
+        },
+        "trouser_length": {
+          "full_length": 2086,
+          "cropped": 511
+        },
+        "collar_shape": {
+          "collarless": 3090,
+          "shirt_collar": 1473,
+          "polo_collar": 891,
+          "button_down": 185,
+          "stand_collar": 773,
+          "mock_neck": 241,
+          "other": 100,
+          "turtleneck": 153,
+          "shawl_collar": 13
+        }
+      },
+      "garment_type_draws": {
+        "0": 1563,
+        "2": 2112,
+        "4": 2260,
+        "1": 1903,
+        "5": 1486,
+        "3": 824,
+        "null": 21
+      },
+      "source_draws": {
+        "lcw": 6047,
+        "mango": 1573,
+        "koton": 1235,
+        "loft": 431,
+        "defacto": 883
+      }
+    }
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.0199675412226297,
+    "validation_macro_f1": 0.65923223909553,
+    "head_lr": 0.00018594235253127373,
+    "precision": "float16",
+    "micro_batch": 1,
+    "gpu": "TESLA T4",
+    "encoder_lr": 5.578270575938212e-06,
+    "epoch_seconds": 504.52291450899975,
+    "amp_skipped_steps": 0,
+    "sampling": {
+      "epoch": 21,
+      "seed": 443,
+      "draws": 10169,
+      "unique_photos": 6125,
+      "duplicate_draws": 4044,
+      "order_sha256": "b7dc3df31895278581e412a8b652aab268db877f1ef10f1b5656d92a619e5a44",
+      "sampler_rng_sha256": "0d11da77ecd96f2953966705842a0887e91bbf7d1572c0371bc1c0cbeda89ba6",
+      "class_draws": {
+        "fabric_appearance": {
+          "smooth": 5912,
+          "knitted": 1901,
+          "ribbed": 624,
+          "denim": 1112,
+          "leather_like": 22,
+          "other": 223,
+          "fleece_fuzzy": 109,
+          "shiny_satin_like": 68,
+          "velvet_like": 62,
+          "corduroy": 45,
+          "terry": 5
+        },
+        "decoration": {
+          "text": 1158,
+          "graphic_other": 550,
+          "geometric": 300,
+          "floral": 351,
+          "logo": 319
+        },
+        "leg_shape": {
+          "wide": 644,
+          "tapered": 542,
+          "flared": 259,
+          "straight": 776,
+          "barrel": 101,
+          "cuffed": 316
+        },
+        "trouser_length": {
+          "full_length": 2056,
+          "cropped": 448
+        },
+        "collar_shape": {
+          "stand_collar": 744,
+          "mock_neck": 221,
+          "shirt_collar": 1485,
+          "polo_collar": 910,
+          "collarless": 3137,
+          "turtleneck": 166,
+          "other": 96,
+          "button_down": 187,
+          "shawl_collar": 19
+        }
+      },
+      "garment_type_draws": {
+        "5": 1527,
+        "2": 2066,
+        "4": 2216,
+        "1": 1883,
+        "0": 1653,
+        "3": 815,
+        "null": 9
+      },
+      "source_draws": {
+        "lcw": 6088,
+        "mango": 1514,
+        "koton": 1192,
+        "loft": 403,
+        "defacto": 972
+      }
+    }
+  }
+]

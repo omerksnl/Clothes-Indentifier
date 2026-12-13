@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "gpu": "TESLA T4",
+  "memory_gib": 14.56317138671875,
+  "micro_batch": 1,
+  "precision": "float16"
+}
