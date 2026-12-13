@@ -31,6 +31,8 @@ photo_weight = max(1, rarity of each eligible label on that photo)
 
 Run setup → sampling plan/train → validation → export. Setup freezes the code commit and dataset. Output defaults to `CS423/improvements/attribute_sampling_seed423_v1`; it is separate from baseline and resolution experiments. Do not use two runtimes for the same output.
 
+CLI output streams into the notebook and a sibling `<output-name>_<command>.log` on Drive. Interrupting the cell terminates and waits for its child process before releasing the runtime marker. Earlier notebook copies may only show the parent-cell messages; checkpoints and `history.json` still record progress.
+
 Select the checkpoint by total validation macro-F1. `comparison.csv`, `feature_comparison.csv`, `target_class_comparison.csv` and the visual analysis compare all attributes with Final B, including rare-class support/precision/recall and possible regressions in common classes. A one-photo class improvement is weak evidence. Validation is reused development data, not a new independent test.
 
 Export `attribute_sampling_small_results.zip`, `handoff_inventory.csv`, and a separately accessible full handoff or weights link. Keep `last.pt` on Drive; do not commit checkpoints/caches/large ZIPs. Results remain pending until the Colab training and validation finish.
