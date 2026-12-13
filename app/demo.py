@@ -7,6 +7,31 @@ import logging
 import os
 import uuid
 from pathlib import Path
+from importlib.metadata import PackageNotFoundError, requires, version
+
+from packaging.requirements import Requirement
+
+
+def check_web_dependencies():
+    coupled = {'fastapi', 'starlette', 'pydantic', 'gradio-client', 'python-multipart'}
+    problems = []
+    for package in ('gradio', 'fastapi'):
+        for declaration in requires(package) or []:
+            requirement = Requirement(declaration)
+            if requirement.name not in coupled or (requirement.marker and not requirement.marker.evaluate()):
+                continue
+            try:
+                installed = version(requirement.name)
+            except PackageNotFoundError:
+                installed = None
+            if installed is None or installed not in requirement.specifier:
+                problems.append(f'{package}: {requirement}, installed={installed or "missing"}')
+    if problems:
+        raise RuntimeError('Incompatible demo dependencies. Run python -m pip install -r requirements-app.txt\n'
+                           + '\n'.join(problems))
+
+
+check_web_dependencies()
 
 os.environ.setdefault('GRADIO_ANALYTICS_ENABLED', 'False')
 import gradio as gr
