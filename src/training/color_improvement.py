@@ -296,6 +296,7 @@ def prepare_revised_inputs(args, repo_root: Path):
                 'reason': 'reviewed_training_crop_repair_20261213',
                 'box': ov['new_box'],
                 'raw_box': None,
+                'image_sha256': ov['source_sha256'],
             }
         revision_meta['reviewed_crop_proof_sha256'] = reviewed_proof_sha
         revision_meta['reviewed_crop_proof_digest'] = export_hashes['reviewed_crops']['proof_digest']
