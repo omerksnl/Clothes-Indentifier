@@ -1,6 +1,6 @@
 # Clothing Attribute Recognition
 
-CS423 Computer Vision course project: classify garments and predict their visible attributes from retail photographs. The Gradio demo supports automatic target selection, a garment-type hint, and a manually selected box.
+Classify garments and predict their visible attributes from retail photographs. The guided Gradio demo proposes a garment, asks for confirmation, and offers a second detection or manual selection before attribute analysis.
 
 The six categories are `tshirt` (including polo shirts), `shirt`, `trousers` (including jeans), `sweatpants`, `sweater`, and `sweatshirt` (including hoodies). Predictions include neckline, collar, sleeve and trouser shape, pattern, decoration, hood, fabric appearance, and representative RGB colors. Fit and fiber percentages are source metadata rather than visual predictions.
 
@@ -61,6 +61,6 @@ The encoder, attention and GradNorm comparisons are complete; none exceeded Fina
 | `data/` | Source records, photos, labels, review evidence, and dataset manifests |
 | `reports/` | Experiment metrics, predictions, comparisons, and error analysis |
 | `docs/` | Data definitions and reproducible experiment protocols |
-| `deliverables/` | English report and presentation drafts |
+| `deliverables/` | Course-neutral presentation and outline; current course reports stay local |
 
 The final independent test should follow model selection. Validation reuse, uncertain reference labels, minority classes, and target selection remain limitations.

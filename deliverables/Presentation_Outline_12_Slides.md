@@ -1,136 +1,201 @@
-# Clothes-Identifier — 12-slide presentation outline
+# Multi-Attribute Clothing Recognition: 12-slide outline
 
-English working draft. Target speaking time: 11 minutes. The content below is an outline, not a finished slide deck.
+English working presentation, updated 13 December 2026. No course identifier appears in the slides. Target duration: 11 minutes 20 seconds.
 
-## Slide 1. Multi-Attribute Clothing Recognition
+Final color/leg experiment results and actual screenshots of the revised demo remain pending. The current overall reference is Final B.
+
+## Slide 1. Multi-attribute clothing recognition
+
 Target time: 30 seconds
 
-- Predict one target garment’s category, visual attributes, and colors.
-- Compare classical features, frozen features, fine-tuning, and a GPT vision model.
-- Ömer Kaan Şanal, Emir Öztop, Metin Bora Baysal.
+One target garment, visible attributes and color
 
-**Speaker cue:** Introduce the task and the central comparison. Do not read the full attribute list.
-**Suggested visual:** One product photo with a short sample attribute table; use a real model prediction in the final deck.
-**Evidence:** Project proposal; report sections 1 and 3.
+Presenter notes:
 
-## Slide 2. What does the system predict?
-Target time: 50 seconds
+- Introduce the task and team.
 
-- Six garment categories; one main target per image.
-- Separate heads for visible attributes, applicability, color presence, and RGB.
-- Unknown and not applicable are different; fiber composition is outside the visual task.
+## Slide 2. Recognize the garment and its visible details
 
-**Speaker cue:** Use a shirt and trousers to explain why different attributes apply to different items.
-**Suggested visual:** Simple image → shared encoder → attribute heads diagram.
-**Evidence:** Training vocabulary and report sections 2–4.
-
-## Slide 3. Data collection and annotation
-Target time: 60 seconds
-
-- Current shared set: 9,000 selected, 8,975 labeled, 25 excluded.
-- Reported 8K snapshot: 8,983 labeled; later corrections remain separate.
-- AI-assisted labeling and team cross-review; person-worn photos are included.
-
-**Speaker cue:** Explain the source/review workflow and say explicitly that AI review is not exhaustive human verification.
-**Suggested visual:** Three representative images: single product, person-worn, and multi-image presentation.
-**Evidence:** Annotation index; frozen experiment snapshot.
-
-## Slide 4. Fixed evaluation and interpretable metrics
-Target time: 55 seconds
-
-- 300 validation + 300 test photos, 50 per category in each set.
-- Product grouping and duplicate checks reduce leakage.
-- Attribute macro-F1, type accuracy, exact fields, and RGB error answer different questions.
-
-**Speaker cue:** Explain why a score from 100 photos cannot be compared directly with one from 300. State that inspected test results are historical development evidence.
-**Suggested visual:** Split diagram and short metric definitions.
-**Evidence:** Report sections 2 and 4.
-
-## Slide 5. The four proposal approaches
-Target time: 55 seconds
-
-- Classical: HSV/HOG/LBP descriptors with linear heads and RGB regression.
-- Frozen and fine-tuned ResNet-50 share the same encoder family and heads.
-- GPT-5.4 mini v2 is zero-shot; existing answers are reused.
-
-**Speaker cue:** Emphasize what is learned in each approach. Frozen means the encoder stays fixed.
-**Suggested visual:** Four-row comparison table with representation and learned components.
-**Evidence:** Report section 3; archived 3K protocol.
-
-## Slide 6. Training design
-Target time: 60 seconds
-
-- 384-pixel letterbox inputs; ImageNet normalization; horizontal flips.
-- Heads first, then layer4, then full encoder; no color jitter.
-- AdamW, effective batch 32, up to 25 epochs, patience 5; select checkpoints on validation.
-
-**Speaker cue:** Explain masked labels and why colors are not distorted by augmentation. Keep optimizer details brief.
-**Suggested visual:** Three-stage unfreezing timeline plus a compact settings box.
-**Evidence:** Training code and report section 4.
-
-## Slide 7. More data did not improve every model
-Target time: 60 seconds
-
-- 3K → 5K → 8K fine-tune test F1: 0.6123 → 0.6396 → 0.6311.
-- Fine-tuning is the strongest local approach at each scale.
-- Historical reference and environment changes prevent a crop- or size-only causal claim.
-
-**Speaker cue:** Show all three local methods. Do not say that the 8K run universally outperformed 5K.
-**Suggested visual:** Use the three-scale results table from report section 5; label it historical 300-photo test.
-**Evidence:** 3K archive and executed 5K/8K notebooks.
-
-## Slide 8. GPT and fine-tuning are close on the same 100 photos
-Target time: 80 seconds
-
-- 3K fine-tune macro-F1: 0.6275; GPT v2: 0.6317.
-- Type accuracy: fine-tune 77%, GPT 61%; frozen has the lowest RGB error.
-- This is a small diagnostic comparison, not evidence of a decisive overall winner.
-
-**Speaker cue:** Show all four methods in a table. Explain the excluded first API batch and why the corrected rerun is not an untouched confirmatory test.
-**Suggested visual:** Common-100 table: F1, type accuracy, RGB MAE. No 300-photo scores in this table.
-**Evidence:** reports/experiments_3k_20261207/comparison.csv.
-
-## Slide 9. Finding the garment before predicting attributes
-Target time: 60 seconds
-
-- Source type model → Grounding DINO box → new ResNet-50 attribute model.
-- V2 adds separate queries and crop checks; uncertain cases keep the full image.
-- V3 A corrects effective-batch loss: validation F1 0.6611 → 0.6694.
-
-**Speaker cue:** Explain why V2 crop tightening alone did not improve F1, then introduce the loss correction. The verifier is not independent ground truth. A is locally checked; B/C/D in the next slide are peer-reported and still need raw-artifact verification.
-**Suggested visual:** Pipeline diagram, two real image/crop examples, and three validation scores.
-**Evidence:** Local v2 report and validation CSVs.
-
-## Slide 10. V3: learning rate, context and thresholds
-Target time: 70 seconds
-
-- Validation F1: A 0.6694; B 0.6819; C 0.6797; D 0.6683. B is the current candidate.
-- B/C/D share the reported L4 setup; A used RTX 4050. One seed, raw audit pending.
-- Cross-fitted thresholds: B 0.681852 → 0.681622; keep default 0.5 thresholds.
-
-**Speaker cue:** A/B changes LR but also GPU, so do not call it a fully controlled LR effect. The historical same-setup full-image encoder-LR study was 0.644045 → 0.676854. C/D are input-policy controls at 3e-5. Extra seeds and raw B/C/D records remain pending; no significance claim.
-**Suggested visual:** A/B/C/D table with GPU labels and a small default-vs-crossfit comparison.
-**Evidence:** reports/v3_20261211/; reports/v3_20261212/; docs/training.md.
-
-## Slide 11. Demo and limitations
 Target time: 45 seconds
 
-- Gradio implementation and Colab launcher are committed; real B-model integration is pending.
-- Current limits: AI-reviewed labels, one seed, rare classes, and target ambiguity.
-- B/C/D raw-artifact checks and seeds 466/2026 are not yet complete.
+Six categories share an attribute vocabulary with explicit applicability
 
-**Speaker cue:** The current adapter checks crop protocol version 2; V3 uses version 3. Emir must add and verify B support without changing the run metadata to bypass checks. Show a real B screenshot only after that test; keep the technical guard detail in notes.
-**Suggested visual:** Reserved space for the final real-model demo screenshot; no fabricated outputs.
-**Evidence:** Demo teammate’s verified delivery; report sections 7–8.
+Presenter notes:
 
-## Slide 12. Contributions and takeaways
-Target time: 35 seconds
+- Use a shirt and trousers to explain why collar and leg shape apply to different items.
+- Unknown and not applicable have different meanings. Fiber percentages and subjective fit are outside the learned visual task.
 
-- Ömer: training workflow, V3 loss/RNG corrections, local A, and report integration.
-- Bora: initial error analysis, gallery tool, Gradio implementation and Colab launcher.
-- Emir: reported B/C/D Colab runs and threshold analysis; B-demo integration is pending.
-- Takeaway: B is the current candidate; repeated-seed and raw-artifact verification are still required.
+## Slide 3. The current training pool contains 10,169 images
 
-**Speaker cue:** Base completed contributions on recorded commits. Bora’s new extra-seed assignment and Emir’s new B-demo assignment are not completed work. Acknowledge AI assistance and end with the current result plus its evidence limits.
-**Suggested visual:** Three concise contribution rows and a one-sentence conclusion.
-**Evidence:** Recorded commits, review files, and final task deliveries.
+Target time: 60 seconds
+
+Fixed validation and test sets contain 300 photographs each
+
+| Source | Training photographs |
+| --- | --- |
+| LC Waikiki | 6,060 |
+| Mango | 1,441 |
+| Koton | 1,250 |
+| DeFacto | 941 |
+| Loft | 477 |
+
+Presenter notes:
+
+- There are 10,800 selections, 10,769 accepted and 31 excluded.
+- 76.53% of training photographs show people wearing garments. Flat-lay and product-only are separate labels.
+- Validation includes only LC Waikiki and Mango. No retailer-heldout generalization result is established.
+
+## Slide 4. Fine-tuning improves the common local baseline
+
+Target time: 65 seconds
+
+All four approaches use the same historical 100-photo subset
+
+| Approach | Macro-F1 | Type accuracy | RGB MAE |
+| --- | --- | --- | --- |
+| Classical descriptors | 0.4926 | 52% | 44.83 |
+| Frozen ResNet-50 | 0.5840 | 71% | 30.16 |
+| Fine-tuned ResNet-50 | 0.6275 | 77% | 31.28 |
+| GPT v2 cache | 0.6317 | 61% | 48.45 |
+
+Presenter notes:
+
+- The cached GPT rerun follows inspection of earlier prompt failures. Treat this as diagnostic evidence.
+- The small GPT versus fine-tuning F1 gap does not establish an overall winner. Accuracy and RGB error tell different stories.
+
+## Slide 5. Training adapts the encoder in stages
+
+Target time: 60 seconds
+
+Masked objectives account for valid targets across the effective batch
+
+| Training component | Configuration |
+| --- | --- |
+| Initialization | ImageNet ResNet-50 |
+| Unfreezing | Heads, then layer4, then full encoder |
+| Encoder / head learning rate | 3e-5 / 1e-3 |
+| Optimizer / weight decay | AdamW / 1e-4 |
+| Effective batch / epoch cap | 32 / 25 |
+| Early stopping / threshold | Patience 5 / multilabel 0.5 |
+
+Presenter notes:
+
+- Explain the micro-batch denominator problem with one visible label versus many labels.
+- Batch-normalization statistics stay fixed. Horizontal flips preserve colors; strong color jitter is excluded.
+
+## Slide 6. A correct label can accompany the wrong crop
+
+Target time: 60 seconds
+
+Localization and attribute prediction have different failure modes
+
+Presenter notes:
+
+- The left photograph targets the sweatshirt, but its saved crop contains trousers.
+- Do not move a valid color point into a crop of another garment.
+- This is one inspected example, not an estimate of detector accuracy.
+
+## Slide 7. More data did not improve every recorded model
+
+Target time: 50 seconds
+
+Historical 300-photo test scores retain their original snapshots
+
+| Training images | Classical F1 | Frozen F1 | Fine-tuned F1 |
+| --- | --- | --- | --- |
+| 2,995 | 0.4608 | 0.5460 | 0.6123 |
+| 4,789 | 0.4300 | 0.5502 | 0.6396 |
+| 8,383 | 0.4210 | 0.5628 | 0.6311 |
+
+Presenter notes:
+
+- These results include reference and environment changes, so they are not a clean data-size ablation.
+- Do not present inspected historical tests as a new untouched final evaluation.
+
+## Slide 8. Earlier B is stable across three training seeds
+
+Target time: 65 seconds
+
+Learning-rate and input-policy controls use the fixed validation images
+
+| Run / input | Encoder LR | Validation F1 |
+| --- | --- | --- |
+| A / V2 crops | 1e-5 | 0.669418 |
+| B / V2 crops | 3e-5 | 0.681852 |
+| C / upper crops | 3e-5 | 0.679671 |
+| D / full image | 3e-5 | 0.668343 |
+
+Presenter notes:
+
+- A uses RTX 4050; B/C/D use L4. A versus B does not isolate a pure LR effect.
+- The seed mean and standard deviation apply to B on 8,383 training images, not Final B.
+- Default thresholds slightly outperform the recorded cross-fitted aggregate.
+
+## Slide 9. Final B remains the overall validation reference
+
+Target time: 70 seconds
+
+Macro-F1 and garment-type accuracy measure different outcomes
+
+| Variant | Macro-F1 | Type accuracy | RGB MAE |
+| --- | --- | --- | --- |
+| Final B | 0.686401 | 78.00% | 32.77 |
+| ConvNeXt V2 Tiny | 0.672538 | 77.00% | 34.49 |
+| Spatial attention | 0.675085 | 76.33% | 30.21 |
+| GradNorm | 0.669136 | 78.33% | 32.98 |
+| Rarity sampling | 0.682109 | 78.67% | 35.29 |
+
+Presenter notes:
+
+- Final B has 0.6864 macro-F1 and 78% type accuracy. Do not describe the F1 as accuracy.
+- Attention lowers RGB error while total F1 falls. These are feature tradeoffs.
+- Sampling changes hardware, precision and micro-batch as well as the data draws.
+
+## Slide 10. Concrete garment details still need attention
+
+Target time: 65 seconds
+
+Sampling improves length and collar F1, but barely changes leg shape
+
+| Feature | Final B F1 | Sampling F1 |
+| --- | --- | --- |
+| Leg shape | 0.5519 | 0.5536 |
+| Trouser length | 0.6481 | 0.7199 |
+| Collar shape | 0.6539 | 0.7052 |
+| Fabric appearance | 0.4229 | 0.3095 |
+
+Presenter notes:
+
+- Tapered recall improves but straight-leg recall falls. Aggregate leg improvement is small.
+- Denim false positives increase from 2 to 12; texture ambiguity is not the whole explanation.
+- The new label/crop corrections are prepared data changes, not measured model improvements.
+
+## Slide 11. The demo confirms the garment before analysis
+
+Target time: 65 seconds
+
+User-assisted selection stays separate from automatic evaluation
+
+Presenter notes:
+
+- Upload begins detection. Confirm the first crop, reject to the second, or select a box manually.
+- The result places the crop on the left and colors plus known applicable features on the right.
+- Color dots indicate hue/saturation space, not locations on the garment. The revised UI awaits user review.
+
+## Slide 12. Contributions and final delivery
+
+Target time: 45 seconds
+
+Complete the color and leg experiments, then freeze model selection
+
+| Team member | Recorded contribution |
+| --- | --- |
+| Ömer Kaan Şanal | Training, loss/RNG corrections, local A, integration |
+| Metin Bora Baysal | Error analysis, visualization, demo foundation, review |
+| Emir Öztop | Colab B/C/D, thresholds, seed repeats, handoffs |
+
+Presenter notes:
+
+- Explain individual contributions rather than treating Git authorship as hours worked.
+- Keep the final two experiments separate from already completed results.
+- AI tools supported coding, labeling/review and drafting. The team remains responsible for the final submission.

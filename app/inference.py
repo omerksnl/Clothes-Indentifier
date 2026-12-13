@@ -381,6 +381,27 @@ class PipelineV2Predictor:
             c['crop_probabilities'] = crop_pred['garment_probabilities']
         return pipeline_v2.select_box(candidates, probabilities, image.size, self.padding, self.margin)
 
+    def propose_targets(self, image: Image.Image) -> list[dict[str, Any]]:
+        probabilities = self.router.predict_pil(image)['garment_probabilities']
+        kinds = [max((k for k, family in pipeline_v2.FAMILIES.items() if family == family_name),
+                     key=lambda k: probabilities.get(k, 0.0)) for family_name in ('upper', 'lower')]
+        proposals = []
+        for kind in kinds:
+            for candidate in self._detect_query(image, kind):
+                box = pipeline_v2.candidate_box(candidate, image.size, pipeline_v2.FAMILIES[kind])
+                if box is None:
+                    continue
+                box = pipeline_v2.expanded_box(box, image.size, self.padding)
+                proposals.append(dict(box=box, kind=kind,
+                                      score=candidate['score'] * (0.4 + 0.6 * probabilities.get(kind, 0.0))))
+        selected = []
+        for candidate in sorted(proposals, key=lambda item: -item['score']):
+            if all(legacy_pipeline.overlap(candidate['box'], p['box']) < 0.55 for p in selected):
+                selected.append(candidate)
+            if len(selected) == 2:
+                break
+        return selected
+
     def predict_pil(self, image: Image.Image, target_kind: str | None = None,
                     target_box: list | None = None) -> dict[str, Any]:
         started = time.perf_counter()
@@ -490,6 +511,22 @@ class ModelManager:
         if target_kind is not None or target_box is not None:
             raise ValueError('Hedef seçimi için kırpma modunu kullanın.')
         return self.get_full_predictor().predict_pil(image)
+
+    def propose_targets(self, image_or_path) -> list[dict[str, Any]]:
+        image = load_rgb_image(image_or_path)
+        if self.crop_run_dir and self.source_run_dir:
+            return self.get_v2_predictor().propose_targets(image)
+        return []
+
+    def predict_selection(self, image_or_path, box) -> dict[str, Any]:
+        image = load_rgb_image(image_or_path)
+        checked = manual_box([[box[0], box[1]], [box[2], box[3]]], image.size)
+        if self.crop_run_dir and self.source_run_dir:
+            return self.get_v2_predictor().predict_pil(
+                image, target_box=[[checked[0], checked[1]], [checked[2], checked[3]]])
+        result = self.get_full_predictor().predict_pil(image.crop(checked))
+        result['routing'] = dict(target_origin='user_box', evaluation_protocol='user_assisted', box=checked)
+        return result
 
     def status_summary(self) -> str:
         lines = []

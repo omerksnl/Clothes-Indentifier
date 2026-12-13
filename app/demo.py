@@ -1,344 +1,233 @@
-"""Single-screen Turkish Gradio demo for Clothes-Identifier."""
+"""Guided garment selection and attribute analysis."""
 from __future__ import annotations
 
 import argparse
 import html
+import logging
 import os
-from typing import Any
+import uuid
+from pathlib import Path
 
-from PIL import Image, ImageDraw
+os.environ.setdefault('GRADIO_ANALYTICS_ENABLED', 'False')
+import gradio as gr
+from PIL import ImageDraw
 
 from app.inference import ModelManager, load_rgb_image
+from app.presentation import loader_html, render_attributes_html, render_colors_html, render_error_html
 from app.targeting import add_corner, manual_box
-from src.annotation.schema import VALUES_TR
-from src.training.experiment_data import CATEGORIES
 
-MODE_FULL = 'Tam görüntü (8K model)'
-MODE_V2 = 'Kırpma Pipeline (V2 yönlendirme)'
-TARGET_AUTO = 'Otomatik'
-TARGET_KIND = 'Tür seç'
-TARGET_BOX = 'Elle seç'
-
-EMPTY_COLORS_HTML = ''
-
-APP_CSS = """
-html, body { overflow-x: hidden; }
-.gradio-container { max-width: 1080px !important; margin: 0 auto !important; font-family: 'Segoe UI', Arial, sans-serif !important; }
-.ci-header { padding: 18px 0 22px; border-bottom: 1px solid var(--border-color-primary); margin-bottom: 20px; }
-.ci-header h1 { font-size: 29px; font-weight: 650; letter-spacing: -.8px; margin: 0 0 6px; }
-.ci-header p { margin: 0; color: var(--body-text-color-subdued); }
-.ci-result { padding: 8px 0 14px; }
-.ci-result h2 { font-size: 30px; letter-spacing: -.6px; margin: 0 0 4px; }
-.ci-result p { color: var(--body-text-color-subdued); margin: 0; }
-.ci-empty { padding: 30px 0; color: var(--body-text-color-subdued); }
-.ci-properties { margin: 12px 0; }
-.ci-properties dl { margin: 0; }
-.ci-property { display: flex; justify-content: space-between; gap: 20px; padding: 11px 0; border-bottom: 1px solid var(--border-color-primary); }
-.ci-property dt { color: var(--body-text-color-subdued); }
-.ci-property dd { margin: 0; text-align: right; font-weight: 550; }
-.ci-palette { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 18px; }
-.ci-color { display: flex; align-items: center; gap: 8px; font-size: 13px; }
-.ci-swatch { width: 32px; height: 32px; border-radius: 50%; border: 1px solid #8888; }
-.ci-technical { margin-top: 18px; font-size: 12px; color: var(--body-text-color-subdued); }
-.ci-technical summary { cursor: pointer; padding: 10px 0; }
-.ci-technical table { width: 100%; border-collapse: collapse; }
-.ci-technical td { padding: 6px 0; overflow-wrap: anywhere; }
-.ci-alert {
-  border: 1px solid #d97706; background: #fffbeb; color: #92400e;
-  border-radius: 8px; padding: 10px 12px; font-size: 14px; line-height: 1.4;
-}
-.ci-error {
-  border: 1px solid #dc2626; background: #fef2f2; color: #991b1b;
-  border-radius: 8px; padding: 10px 12px; font-size: 14px; line-height: 1.4;
-}
-.ci-table { max-width: 100%; overflow-x: auto; }
-.ci-table td, .ci-table th { word-break: normal !important; overflow-wrap: break-word !important; }
-.ci-table td:last-child { white-space: nowrap !important; }
-@media (max-width: 640px) {
-  .ci-table td, .ci-table th { font-size: 12.5px !important; padding: 6px 5px !important; }
-}
-"""
+APP_CSS = Path(__file__).with_name('ui.css').read_text(encoding='utf-8')
+APP_JS = Path(__file__).with_name('ui.js').read_text(encoding='utf-8')
 
 
-def render_error_html(message: str) -> str:
-    if not message:
-        return ''
-    return f'<div class="ci-error"><b>Hata:</b> {html.escape(message)}</div>'
-
-
-def render_colors_html(colors: list[dict[str, Any]], preview: bool = False) -> str:
-    if not colors:
-        return ''
-    blocks = []
-    for item in colors:
-        rgb = item['rgb']
-        hex_code = item['hex']
-        blocks.append(
-            f'<div class="ci-color" title="Model tahmini · RGB({rgb[0]}, {rgb[1]}, {rgb[2]})">'
-            f'<span class="ci-swatch" style="background:{html.escape(hex_code)}" aria-hidden="true"></span>'
-            f'<span>{html.escape(hex_code)}</span></div>'
-        )
-    label = 'Örnek renkler' if preview else 'Renkler'
-    return f'<h3>{label}</h3><div class="ci-palette">{"".join(blocks)}</div>'
-
-
-def render_attributes_html(rows):
-    fields = []
-    for title, status, value, _ in rows:
-        if status == 'Bu kıyafete uygulanmaz':
-            continue
-        value = 'Belirlenemedi' if value == '—' else value
-        fields.append(f'<div class="ci-property"><dt>{html.escape(str(title))}</dt>'
-                      f'<dd>{html.escape(str(value))}</dd></div>')
-    return '<div class="ci-properties"><dl>' + ''.join(fields) + '</dl></div>' if fields else ''
-
-
-def format_attribute_rows(attributes: list[dict[str, Any]]) -> list[list[Any]]:
-    return [
-        [row['title_tr'], row['status_tr'], row['value_tr'], f"{row['raw_score']:.3f}"]
-        for row in attributes
-    ]
-
-
-def clear_outputs():
-    return '', None, None, [], EMPTY_COLORS_HTML, ''
-
-
-def _sample_preview_result(image_path: str | None) -> tuple[str, Any, Any, list[list[Any]], str, str]:
-    """Local UI-only layout preview when launched explicitly with --ui-preview (never a real prediction)."""
-    if image_path:
-        try:
-            image = load_rgb_image(image_path)
-        except Exception as exc:
-            return '', None, None, [], EMPTY_COLORS_HTML, render_error_html(str(exc))
-    else:
-        image = Image.new('RGB', (360, 480), (235, 238, 242))
-        draw = ImageDraw.Draw(image)
-        draw.rectangle([70, 50, 290, 420], fill=(42, 68, 98), outline=(25, 40, 60), width=3)
-    summary = (
-        '<div class="ci-alert"><b>Yerel arayüz önizlemesi:</b> Gerçek model ağırlığı yüklü değildir; '
-        'aşağıdaki tablo ve renkler yalnızca düzen kontrolü için örnek veridir.</div>\n\n'
-        '### Örnek kıyafet türü: **Gömlek** (`shirt`)\n'
-        '- **Ham tür skoru:** `0.812` *(kalibre edilmiş doğruluk yüzdesi değildir)*\n'
-        '- **Tahmin süresi:** `0.000 sn` · **Cihaz:** `ui-preview`\n'
-        '- **Modele verilen girdi:** Tam görüntü *(önizleme)*'
-    )
-    rows = [
-        ['Yaka açıklığı', 'Uygulanır', 'Diğer', '0.640'],
-        ['Yaka tipi', 'Uygulanır', 'Gömlek yakası', '0.880'],
-        ['Kol boyu', 'Uygulanır', 'Uzun kol', '0.910'],
-        ['Desen', 'Uygulanır', 'Düz', '0.840'],
-        ['Baskı ve süsleme', 'Uygulanır', 'Yok', '0.920'],
-        ['Kapüşon', 'Uygulanır', 'Yok', '0.960'],
-        ['Kumaş görünümü', 'Uygulanır', 'Düz yüzeyli', '0.790'],
-        ['Paça tipi', 'Bu kıyafete uygulanmaz', '—', '0.970'],
-        ['Pantolon boyu', 'Bu kıyafete uygulanmaz', '—', '0.970'],
-        ['Ön pile (bel altındaki kumaş katı)', 'Bu kıyafete uygulanmaz', '—', '0.980'],
-        ['Bel tipi', 'Bu kıyafete uygulanmaz', '—', '0.980'],
-    ]
-    colors = [
-        {'rank': 1, 'rgb': [42, 68, 98], 'hex': '#2A4462'},
-        {'rank': 2, 'rgb': [232, 234, 238], 'hex': '#E8EAEE'},
-    ]
-    return summary, image, image, rows, render_colors_html(colors, preview=True), ''
-
-
-def analyze_photo(manager: ModelManager, image_path: str | None, mode_label: str,
-                  progress=None, ui_preview: bool = False, target_mode=TARGET_AUTO,
-                  target_kind=None, points=None):
-    if ui_preview:
-        return _sample_preview_result(image_path)
-    if not image_path:
-        return '', None, None, [], EMPTY_COLORS_HTML, render_error_html('Lütfen önce bir kıyafet fotoğrafı yükleyin.')
-    if progress is not None:
-        progress(0.2, desc='Görsel hazırlanıyor ve model çalıştırılıyor...')
-    mode = 'pipeline_v2' if mode_label == MODE_V2 else 'full'
-    try:
-        options = {}
-        if mode == 'pipeline_v2':
-            if target_mode == TARGET_KIND:
-                if not target_kind:
-                    raise ValueError('Lütfen kıyafet türünü seçin.')
-                options['target_kind'] = target_kind
-            elif target_mode == TARGET_BOX:
-                manual_box(points, load_rgb_image(image_path).size)
-                options['target_box'] = points
-        result = manager.predict(image_path, mode=mode, **options)
-    except Exception as exc:
-        return '', None, None, [], EMPTY_COLORS_HTML, render_error_html(str(exc))
-    if progress is not None:
-        progress(1.0, desc='Tamamlandı.')
-
-    info = result['model_info']
-    epoch_txt = f"epoch {info['epoch']}" if info['epoch'] is not None else 'epoch bilinmiyor'
-    policy_txt = ''
-    if info.get('pipeline_version') == 3:
-        policy_txt = f" · v3/{info.get('v3_policy')}"
-    elif info.get('pipeline_version') == 2:
-        policy_txt = ' · v2'
-    subtitle = 'Özellikler ve renkler'
-    technical = [
-        ('Ham tür skoru', f"{result['garment_raw_score']:.3f} (doğruluk yüzdesi değildir)"),
-        ('Süre / cihaz', f"{result['elapsed_seconds']:.3f} sn / {result['device']}"),
-        ('Girdi', result['input_used']),
-        ('Model', f"{info['method']}{policy_txt} / {epoch_txt} / eşik 0.5 / {info['checkpoint_sha256']}"),
-    ]
-    if result.get('routing'):
-        r = result['routing']
-        technical.extend([('Hedef seçimi', r.get('target_origin', 'automatic')),
-                          ('Kırpma', r['reason_tr']), ('Kaba tür', r['coarse_garment_type'])])
-        if r['status'] == 'fallback':
-            subtitle = 'Tam fotoğraf kullanıldı. Yanlış kıyafet seçildiyse hedefi değiştirin.'
-    summary = (f'<div class="ci-result"><h2 aria-label="Tahmin edilen kıyafet türü">'
-               f'{html.escape(result["garment_type_tr"])}</h2><p>{subtitle}</p></div>')
-    detail_rows = ''.join(f'<tr><td>{html.escape(key)}</td><td>{html.escape(str(value))}</td></tr>'
-                          for key, value in technical)
-    summary += ('<details class="ci-technical"><summary>Teknik ayrıntılar</summary>'
-                '<table>' + detail_rows + '</table></details>')
-
-    rows = format_attribute_rows(result['attributes'])
-    colors_html = render_colors_html(result['colors'])
-    return summary, result['overlay_image'], result['input_image'], rows, colors_html, ''
-
-
-def build_demo(manager: ModelManager, ui_preview: bool = False, examples: list[str] | None = None):
-    import gradio as gr
-
-    has_full = bool(manager.full_run_dir)
-    has_v2 = bool(manager.crop_run_dir and manager.source_run_dir)
-    if has_v2 and has_full:
-        mode_choices, default_mode = [MODE_V2, MODE_FULL], MODE_V2
-    elif has_v2:
-        mode_choices, default_mode = [MODE_V2], MODE_V2
-    else:
-        mode_choices, default_mode = [MODE_FULL], MODE_FULL
-
-    empty_result = '<div class="ci-empty">Analiz sonucu burada görünecek.</div>'
+def build_demo(manager, ui_preview=False, examples=None):
+    sessions = {}
     with gr.Blocks(title='Kıyafet analizi') as demo:
-        gr.HTML('<header class="ci-header"><h1>Kıyafet analizi</h1>'
-                '<p>Bir fotoğraf yükleyin; kıyafetin özelliklerini ve renklerini görün.</p></header>')
+        flow = gr.State({})
+        with gr.Row(elem_id='ci-header'):
+            gr.HTML('<div class="ci-brand"><svg viewBox="0 0 48 48" aria-hidden="true">'
+                    '<path d="M14 10 20 7Q24 13 28 7L34 10 42 19 35 25 32 21V41H16V21L13 25 6 19Z"/>'
+                    '</svg><div><h1>Kıyafet analizi</h1></div></div>')
+            close = gr.Button('Kapat ×', visible=False, elem_id='ci-close', scale=0)
         if ui_preview:
-            gr.HTML('<div class="ci-alert">Önizleme: sonuçlar örnektir, model çalışmıyor.</div>')
+            gr.HTML('<p class="ci-preview-warning">Arayüz önizlemesi. Model tahmini üretilmez.</p>')
+        error = gr.HTML('')
+        with gr.Group(elem_id='ci-upload-panel') as upload_panel:
+            upload = gr.Image(type='filepath', sources=['upload'], show_label=False, height=350,
+                              buttons=[], elem_id='ci-upload', placeholder='Fotoğraf ekle',
+                              alt_text='Kıyafet fotoğrafı yükleme alanı')
+        with gr.Group(visible=False, elem_id='ci-busy') as busy_panel:
+            busy = gr.HTML('')
+        with gr.Group(visible=False, elem_id='ci-confirm') as confirm_panel:
+            confirm_title = gr.HTML('')
+            candidate_image = gr.Image(interactive=False, show_label=False, height=430,
+                                      buttons=['fullscreen'], elem_id='ci-candidate', format='png')
+            with gr.Row(elem_id='ci-answers'):
+                reject = gr.Button('Hayır, diğer kıyafet', variant='secondary')
+                accept = gr.Button('Evet, analiz et', variant='primary')
+        with gr.Group(visible=False, elem_id='ci-manual') as manual_panel:
+            gr.HTML('<div class="confirm-heading"><h2>Kıyafeti siz seçin.</h2>'
+                    '<p>Kıyafetin iki karşı köşesine tıklayın.</p></div>')
+            with gr.Row():
+                manual_source = gr.Image(type='pil', interactive=False, show_label=False, height=450,
+                                         buttons=[], elem_id='ci-manual-source', format='png')
+                manual_preview = gr.Image(interactive=False, label='Seçilen alan', height=450,
+                                          buttons=['fullscreen'], elem_id='ci-manual-preview', format='png')
+            manual_note = gr.HTML('')
+            with gr.Row():
+                manual_clear = gr.Button('Seçimi sıfırla', variant='secondary')
+                manual_accept = gr.Button('Seçilen kıyafeti analiz et', variant='primary', interactive=False)
+        with gr.Row(visible=False, elem_id='ci-result') as result_panel:
+            with gr.Column(scale=5, min_width=290, elem_id='ci-result-photo-column'):
+                garment_title = gr.HTML('')
+                result_photo = gr.Image(interactive=False, show_label=False, height=560,
+                                        buttons=['fullscreen','download'], elem_id='ci-result-photo', format='png')
+                with gr.Row(elem_id='ci-result-actions'):
+                    change_selection = gr.Button('Seçimi değiştir', variant='secondary')
+                    new_photo = gr.Button('Yeni fotoğraf', variant='primary')
+            with gr.Column(scale=6, min_width=300):
+                colors = gr.HTML('')
+                attributes = gr.HTML('')
 
-        with gr.Row():
-            with gr.Column(scale=5, min_width=260):
-                image_input = gr.Image(type='filepath', label='Fotoğraf', height=380,
-                                       sources=['upload'], buttons=['fullscreen'],
-                                       placeholder='Fotoğrafı sürükleyin veya yükleyin')
-                corners = gr.State([])
-                with gr.Accordion('Hedefi değiştir', open=False, visible=has_v2):
-                    target_select = gr.Radio([TARGET_AUTO, TARGET_KIND, TARGET_BOX], value=TARGET_AUTO,
-                                             label='Kıyafet seçimi')
-                    kind_select = gr.Dropdown(
-                        choices=[(VALUES_TR.get(k, k), k) for k in CATEGORIES['garment_type']],
-                        label='Kıyafet türü', interactive=False)
-                    selection_note = gr.Markdown('')
-                analyze_btn = gr.Button('Analiz et', variant='primary')
-                error_box = gr.HTML('')
-                if examples:
-                    with gr.Accordion('Örnek fotoğraflar', open=False):
-                        example_select = gr.Dropdown(
-                            choices=[(f'Örnek {i + 1}', path) for i, path in enumerate(examples)],
-                            label='Fotoğraf seç', value=None)
-                        example_select.change(fn=lambda path: path, inputs=example_select, outputs=image_input)
-                with gr.Accordion('Model ayarları', open=False, visible=len(mode_choices) > 1):
-                    mode_select = gr.Radio(choices=mode_choices, value=default_mode, label='Model')
+        panels = {'upload':upload_panel, 'busy':busy_panel, 'confirm':confirm_panel,
+                  'manual':manual_panel, 'result':result_panel}
+        outputs = [flow, close, error, upload, busy, confirm_title, candidate_image,
+                   reject, manual_source, manual_preview, manual_note, manual_accept,
+                   garment_title, result_photo, colors, attributes, *panels.values()]
 
-            with gr.Column(scale=6, min_width=260):
-                summary_md = gr.Markdown(empty_result)
-                model_input_img = gr.Image(label='İncelenen alan', height=210, interactive=False,
-                                           buttons=['fullscreen'])
-                colors_out = gr.HTML('')
-                attr_table = gr.HTML('')
-                with gr.Accordion('Kırpma ayrıntıları', open=False):
-                    overlay_img = gr.Image(label='Seçilen kutu', height=260, interactive=False,
-                                           buttons=['fullscreen'])
+        def stage(name):
+            return {**{panel:gr.update(visible=key==name) for key,panel in panels.items()},
+                    close:gr.update(visible=name!='upload'), error:''}
 
-        outputs = [summary_md, overlay_img, model_input_img, attr_table, colors_out, error_box]
+        def reset(request: gr.Request):
+            sessions[request.session_hash] = None
+            return {**stage('upload'), flow:{}, upload:None, candidate_image:None,
+                    manual_source:None, manual_preview:None, result_photo:None,
+                    colors:'', attributes:'', garment_title:'', busy:''}
 
-        def ui_result(result):
-            summary, overlay, model_input, rows, colors, error = result
-            return summary or empty_result, overlay, model_input, render_attributes_html(rows), colors, error
+        def manual_view(state):
+            state = dict(state, phase='manual', points=[], box=None)
+            return {**stage('manual'), flow:state, manual_source:load_rgb_image(state['path']),
+                    manual_preview:None, manual_accept:gr.update(interactive=False),
+                    manual_note:'<p class="selection-help">Önce bir köşeye, ardından karşı köşeye tıklayın.</p>'}
 
-        def reset_selection(path, selection, mode):
-            manual = mode == MODE_V2 and selection == TARGET_BOX
-            note = 'Fotoğrafta kıyafetin iki karşı köşesine tıklayın.' if manual else ''
-            return ([], note, gr.update(interactive=mode == MODE_V2 and selection == TARGET_KIND),
-                    *ui_result(clear_outputs()))
+        def candidate_view(state):
+            proposal = state['candidates'][state['index']]
+            state = dict(state, phase='confirm', box=proposal['box'])
+            alternate = state['index'] > 0
+            subtitle = 'Diğer bulunan kıyafet' if alternate else ''
+            title = '<div class="confirm-heading"><h2>Seçtiğiniz kıyafet bu mu?</h2>'
+            if subtitle:
+                title += '<p>' + subtitle + '</p>'
+            title += '</div>'
+            last = state['index'] + 1 >= len(state['candidates'])
+            return {**stage('confirm'), flow:state, confirm_title:title,
+                    candidate_image:load_rgb_image(state['path']).crop(proposal['box']),
+                    reject:gr.update(value='Hayır, elle seçeceğim' if last else 'Hayır, diğer kıyafet')}
 
-        reset_outputs = [corners, selection_note, kind_select, *outputs]
-        for control in (image_input, mode_select, target_select):
-            control.change(fn=reset_selection, inputs=[image_input, target_select, mode_select],
-                           outputs=reset_outputs)
-        kind_select.change(fn=lambda: ui_result(clear_outputs()), inputs=[], outputs=outputs)
+        def detect(path, request: gr.Request):
+            if not path:
+                yield reset(request)
+                return
+            ticket = uuid.uuid4().hex
+            sessions[request.session_hash] = ticket
+            state = dict(path=path, ticket=ticket, candidates=[], index=0, phase='busy')
+            yield {**stage('busy'), flow:state, busy:loader_html('Kıyafet algılanıyor')}
+            try:
+                load_rgb_image(path)
+            except Exception:
+                logging.exception('Photo loading failed')
+                if sessions.get(request.session_hash) == ticket:
+                    yield {**stage('upload'), flow:{}, upload:None,
+                           error:render_error_html('Fotoğraf işlenemedi. JPG veya PNG biçiminde başka bir fotoğraf deneyin.')}
+                return
+            try:
+                candidates = [] if ui_preview else manager.propose_targets(path)
+                if sessions.get(request.session_hash) != ticket:
+                    return
+                state['candidates'] = candidates[:2]
+                yield candidate_view(state) if candidates else manual_view(state)
+            except Exception:
+                logging.exception('Garment proposal failed')
+                if sessions.get(request.session_hash) == ticket:
+                    yield {**manual_view(state),
+                           error:render_error_html('Otomatik seçim tamamlanamadı. Kıyafeti elle seçin.')}
 
-        def select_corner(path, points, target, mode, evt):
-            if not path or target != TARGET_BOX or mode != MODE_V2:
-                return (points, gr.skip(), *[gr.skip() for _ in outputs])
-            points = add_corner(points, evt.index)
-            image = load_rgb_image(path)
+        def next_candidate(state):
+            if state.get('phase') != 'confirm':
+                return {}
+            state = dict(state, index=state['index'] + 1)
+            return candidate_view(state) if state['index'] < len(state['candidates']) else manual_view(state)
+
+        def select_corner(state, evt: gr.SelectData):
+            if state.get('phase') != 'manual':
+                return {}
+            image = load_rgb_image(state['path'])
+            points = add_corner(state.get('points', []), evt.index)
             marked = image.copy()
             draw = ImageDraw.Draw(marked)
+            box, preview = None, None
             if len(points) == 2:
                 try:
                     box = manual_box(points, image.size)
-                    draw.rectangle(box, outline='#16a6a1', width=3)
+                    draw.rectangle(box, outline='#2f6551', width=max(3,image.width//200))
                     preview = image.crop(box)
-                    note = 'Alan seçildi. Analiz edebilirsiniz.'
+                    note = 'Seçilen alan hazır.'
                 except ValueError as exc:
-                    points, preview, note = [], None, str(exc)
+                    points = []
+                    note = str(exc)
             else:
                 x, y = points[0]
-                draw.ellipse((x-5, y-5, x+5, y+5), fill='#16a6a1')
-                preview, note = marked, 'Şimdi karşı köşeye tıklayın.'
-            return points, note, empty_result, marked, preview, '', '', ''
+                radius = max(4, image.width//150)
+                draw.ellipse((x-radius,y-radius,x+radius,y+radius), fill='#2f6551')
+                note = 'Şimdi karşı köşeye tıklayın.'
+            state = dict(state, points=points, box=box)
+            return {flow:state, manual_source:marked, manual_preview:preview,
+                    manual_accept:gr.update(interactive=box is not None),
+                    manual_note:'<p class="selection-help">'+html.escape(note)+'</p>',error:''}
 
-        select_corner.__annotations__['evt'] = gr.SelectData
-        image_input.select(fn=select_corner, inputs=[image_input, corners, target_select, mode_select],
-                           outputs=[corners, selection_note, *outputs])
+        def analyze(state, request: gr.Request):
+            if state.get('phase') not in ('confirm','manual') or not state.get('box'):
+                return
+            if ui_preview:
+                yield {error:render_error_html('Önizleme modunda model çalışmaz. Gerçek analiz için modelle başlatın.')}
+                return
+            ticket = state['ticket']
+            if sessions.get(request.session_hash) != ticket:
+                return
+            previous = state['phase']
+            yield {**stage('busy'), flow:dict(state,phase='busy'), busy:loader_html('Kıyafet analiz ediliyor')}
+            try:
+                result = manager.predict_selection(state['path'],state['box'])
+                if sessions.get(request.session_hash) != ticket:
+                    return
+                title = html.escape(result['garment_type_tr'])
+                yield {**stage('result'), flow:dict(state,phase='result'),
+                       garment_title:f'<div class="garment-heading"><h2>{title}</h2></div>',
+                       result_photo:result['input_image'], colors:render_colors_html(result['colors']),
+                       attributes:render_attributes_html(result['attributes']),busy:''}
+            except Exception:
+                logging.exception('Attribute analysis failed')
+                if sessions.get(request.session_hash) == ticket:
+                    view = candidate_view(state) if previous == 'confirm' else manual_view(state)
+                    yield {**view,error:render_error_html('Analiz tamamlanamadı. Yeniden deneyin veya kıyafeti elle seçin.')}
 
-        def _run(path, mode_label, target, kind, points, progress=gr.Progress()):
-            return ui_result(analyze_photo(manager, path, mode_label, progress=progress,
-                                          ui_preview=ui_preview, target_mode=target,
-                                          target_kind=kind, points=points))
-
-        analyze_btn.click(fn=_run, inputs=[image_input, mode_select, target_select, kind_select, corners],
-                          outputs=outputs)
-
+        upload.upload(detect, inputs=[upload], outputs=outputs, show_progress='hidden',
+                      concurrency_id='model', concurrency_limit=1)
+        reject.click(next_candidate, inputs=[flow], outputs=outputs, queue=False)
+        accept.click(analyze, inputs=[flow], outputs=outputs, show_progress='hidden',
+                     concurrency_id='model', concurrency_limit=1)
+        manual_accept.click(analyze, inputs=[flow], outputs=outputs, show_progress='hidden',
+                            concurrency_id='model', concurrency_limit=1)
+        manual_source.select(select_corner, inputs=[flow], outputs=outputs, queue=False)
+        manual_clear.click(manual_view, inputs=[flow], outputs=outputs, queue=False)
+        change_selection.click(manual_view, inputs=[flow], outputs=outputs, queue=False)
+        close.click(reset, inputs=[], outputs=outputs, queue=False)
+        new_photo.click(reset, inputs=[], outputs=outputs, queue=False)
     return demo
 
 
 def parse_args(argv=None):
-    parser = argparse.ArgumentParser(description='CS423/CS466 Clothes-Identifier Gradio Demosu')
-    parser.add_argument('--model-dir', default=os.environ.get('CLOTHES_MODEL_DIR'),
-                        help='Tam görüntü 8K model klasörü (run.json ve best.pt içermeli)')
-    parser.add_argument('--crop-model-dir', default=os.environ.get('CLOTHES_PIPELINE_V2_DIR'),
-                        help='İsteğe bağlı pipeline v2 kırpım modeli klasörü (run.json ve best.pt)')
-    parser.add_argument('--source-model-dir', default=os.environ.get('CLOTHES_SOURCE_MODEL_DIR'),
-                        help='Pipeline v2 için kaynak 8K yönlendirici klasörü (boşsa --model-dir kullanılır)')
-    parser.add_argument('--device', default=os.environ.get('CLOTHES_DEVICE', 'auto'),
-                        choices=['auto', 'cpu', 'cuda'])
+    parser = argparse.ArgumentParser(description='Clothes-Identifier demo')
+    parser.add_argument('--model-dir', default=os.environ.get('CLOTHES_MODEL_DIR'))
+    parser.add_argument('--crop-model-dir', default=os.environ.get('CLOTHES_PIPELINE_V2_DIR'))
+    parser.add_argument('--source-model-dir', default=os.environ.get('CLOTHES_SOURCE_MODEL_DIR'))
+    parser.add_argument('--device', default=os.environ.get('CLOTHES_DEVICE','auto'), choices=['auto','cpu','cuda'])
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--port', type=int, default=7860)
-    parser.add_argument('--examples', nargs='*', default=[], help='İsteğe bağlı yerel örnek fotoğraflar')
-    parser.add_argument('--ui-preview', action='store_true',
-                        help='Yalnız yerel arayüz önizlemesi için örnek çıktı modu (gerçek model tahmini değildir)')
+    parser.add_argument('--examples', nargs='*', default=[])
+    parser.add_argument('--ui-preview', action='store_true')
     return parser.parse_args(argv)
 
 
 def main(argv=None):
     args = parse_args(argv)
-    manager = ModelManager(
-        full_run_dir=args.model_dir,
-        crop_run_dir=args.crop_model_dir,
-        source_run_dir=args.source_model_dir,
-        device=args.device,
-    )
+    manager = ModelManager(full_run_dir=args.model_dir, crop_run_dir=args.crop_model_dir,
+                           source_run_dir=args.source_model_dir, device=args.device)
     demo = build_demo(manager, ui_preview=args.ui_preview, examples=args.examples)
-    import gradio as gr
-    demo.launch(server_name=args.host, server_port=args.port, share=False, css=APP_CSS,
-                theme=gr.themes.Soft(primary_hue='teal', neutral_hue='slate',
-                                     font=['Segoe UI', 'Arial', 'sans-serif']))
+    demo.queue(default_concurrency_limit=1).launch(
+        server_name=args.host, server_port=args.port, share=False, css=APP_CSS, js=APP_JS,
+        theme=gr.themes.Base(primary_hue='green',neutral_hue='gray',font=['Segoe UI','Arial','sans-serif']))
 
 
 if __name__ == '__main__':
