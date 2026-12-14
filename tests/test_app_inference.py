@@ -133,6 +133,9 @@ class AppInferenceTests(unittest.TestCase):
             self.assertEqual(color_name([173, 158, 144]), 'Bej')
             self.assertEqual(color_name([80, 88, 96]), 'Koyu gri')
             self.assertEqual(color_name([64, 24, 40]), 'Bordo')
+            self.assertEqual(color_name([100, 120, 145]), 'Mavi')
+            self.assertEqual(color_name([80, 96, 118]), 'Mavi')
+            self.assertEqual(color_name([145, 162, 180]), 'Açık mavi')
             formatted = format_colors([
                 {'rank': 1, 'rgb': [18, 18, 20], 'hex': '#121214'},
                 {'rank': 3, 'rgb': [173, 158, 144], 'hex': '#AD9E90'},
