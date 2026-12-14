@@ -1,235 +1,299 @@
-"""Guided garment selection and attribute analysis."""
+"""FastAPI backend and single-port React SPA server for Clothes-Identifier demo."""
 from __future__ import annotations
 
 import argparse
-import html
+import asyncio
+import atexit
+import io
 import logging
 import os
+import shutil
+import tempfile
 import uuid
+from collections import OrderedDict
 from pathlib import Path
-from importlib.metadata import PackageNotFoundError, requires, version
+from typing import Any
 
-from packaging.requirements import Requirement
+from fastapi import FastAPI, File, HTTPException, Query, UploadFile
+from fastapi.responses import FileResponse, JSONResponse, Response
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel
 
+from app.inference import ALLOWED_EXTENSIONS, MAX_FILE_BYTES, ModelManager, load_rgb_image
+from app.presentation import filter_attributes, format_colors
+from app.targeting import manual_box
 
-def check_web_dependencies():
-    coupled = {'fastapi', 'starlette', 'pydantic', 'gradio-client', 'python-multipart'}
-    problems = []
-    for package in ('gradio', 'fastapi'):
-        for declaration in requires(package) or []:
-            requirement = Requirement(declaration)
-            if requirement.name not in coupled or (requirement.marker and not requirement.marker.evaluate()):
-                continue
-            try:
-                installed = version(requirement.name)
-            except PackageNotFoundError:
-                installed = None
-            if installed is None or installed not in requirement.specifier:
-                problems.append(f'{package}: {requirement}, installed={installed or "missing"}')
-    if problems:
-        raise RuntimeError('Incompatible demo dependencies. Run python -m pip install -r requirements-app.txt\n'
-                           + '\n'.join(problems))
+FRONTEND_DIST = Path(__file__).resolve().parent / 'frontend' / 'dist'
+MAX_ACTIVE_SESSIONS = 24
 
 
-check_web_dependencies()
-
-os.environ.setdefault('GRADIO_ANALYTICS_ENABLED', 'False')
-import gradio as gr
-from PIL import ImageDraw
-
-from app.inference import ModelManager, load_rgb_image
-from app.presentation import loader_html, render_attributes_html, render_colors_html, render_error_html
-from app.targeting import add_corner, manual_box
-
-APP_CSS = Path(__file__).with_name('ui.css').read_text(encoding='utf-8')
-APP_JS = Path(__file__).with_name('ui.js').read_text(encoding='utf-8')
+class AnalyzeRequest(BaseModel):
+    ticket: str
+    box: list[float]
 
 
-def build_demo(manager, ui_preview=False, examples=None):
-    sessions = {}
-    with gr.Blocks(title='Kıyafet analizi') as demo:
-        flow = gr.State({})
-        with gr.Row(elem_id='ci-header'):
-            gr.HTML('<div class="ci-brand"><svg viewBox="0 0 48 48" aria-hidden="true">'
-                    '<path d="M14 10 20 7Q24 13 28 7L34 10 42 19 35 25 32 21V41H16V21L13 25 6 19Z"/>'
-                    '</svg><div><h1>Kıyafet analizi</h1></div></div>')
-            close = gr.Button('Kapat ×', visible=False, elem_id='ci-close', scale=0)
+class SessionStore:
+    """Bounded temporary store for uploaded photos with explicit ticket cancellation."""
+
+    def __init__(self, max_items: int = MAX_ACTIVE_SESSIONS):
+        self._dir = Path(tempfile.mkdtemp(prefix='clothes_demo_'))
+        self._items: OrderedDict[str, dict[str, Any]] = OrderedDict()
+        self._max_items = max_items
+        atexit.register(self.cleanup)
+
+    def cleanup(self) -> None:
+        shutil.rmtree(self._dir, ignore_errors=True)
+        self._items.clear()
+
+    def create(self, raw_bytes: bytes, suffix: str) -> tuple[str, dict[str, Any]]:
+        ticket = uuid.uuid4().hex
+        raw_path = self._dir / f'{ticket}_raw{suffix}'
+        raw_path.write_bytes(raw_bytes)
+        try:
+            image = load_rgb_image(raw_path)
+            rgb_path = self._dir / f'{ticket}.png'
+            image.save(rgb_path, format='PNG')
+        finally:
+            raw_path.unlink(missing_ok=True)
+
+        entry = {
+            'ticket': ticket,
+            'path': rgb_path,
+            'width': image.width,
+            'height': image.height,
+            'active': True,
+        }
+        self._items[ticket] = entry
+        while len(self._items) > self._max_items:
+            _, evicted = self._items.popitem(last=False)
+            evicted['active'] = False
+            evicted['path'].unlink(missing_ok=True)
+        return ticket, entry
+
+    def get(self, ticket: str) -> dict[str, Any] | None:
+        entry = self._items.get(ticket)
+        if not entry or not entry.get('active') or not entry['path'].is_file():
+            return None
+        return entry
+
+    def is_active(self, ticket: str) -> bool:
+        entry = self._items.get(ticket)
+        return bool(entry and entry.get('active'))
+
+    def cancel(self, ticket: str) -> None:
+        entry = self._items.pop(ticket, None)
+        if entry:
+            entry['active'] = False
+            entry['path'].unlink(missing_ok=True)
+
+
+def _crop_url(ticket: str, box: list[int]) -> str:
+    coords = ','.join(str(int(v)) for v in box)
+    return f'/api/session/{ticket}/crop?box={coords}'
+
+
+def _parse_box_param(box_str: str, size: tuple[int, int]) -> list[int]:
+    try:
+        parts = [float(p) for p in box_str.split(',')]
+    except ValueError as exc:
+        raise ValueError('Kutu koordinatları geçersiz.') from exc
+    if len(parts) != 4:
+        raise ValueError('Kutu koordinatları geçersiz.')
+    return manual_box([[parts[0], parts[1]], [parts[2], parts[3]]], size)
+
+
+def create_app(
+    manager: ModelManager,
+    ui_preview: bool = False,
+    examples: list[str] | None = None,
+    frontend_dist: Path | None = None,
+) -> FastAPI:
+    app = FastAPI(title='Kıyafet analizi')
+    store = SessionStore()
+    inference_lock = asyncio.Lock()
+    dist_dir = Path(frontend_dist) if frontend_dist else FRONTEND_DIST
+
+    example_paths: list[Path] = []
+    for raw in examples or []:
+        p = Path(raw).expanduser().resolve()
+        if p.is_file() and p.suffix.lower() in ALLOWED_EXTENSIONS:
+            example_paths.append(p)
+
+    @app.get('/api/health')
+    async def health() -> dict[str, str]:
+        return {'status': 'ok'}
+
+    @app.get('/api/config')
+    async def config() -> dict[str, Any]:
+        return {
+            'ui_preview': ui_preview,
+            'examples': [{'id': idx, 'name': p.name} for idx, p in enumerate(example_paths)],
+        }
+
+    @app.get('/api/examples/{example_id}')
+    async def get_example(example_id: int):
+        if example_id < 0 or example_id >= len(example_paths):
+            raise HTTPException(status_code=404, detail='Örnek görsel bulunamadı.')
+        return FileResponse(example_paths[example_id])
+
+    async def _run_detect_for_bytes(raw_bytes: bytes, suffix: str) -> dict[str, Any]:
+        if len(raw_bytes) > MAX_FILE_BYTES:
+            raise HTTPException(status_code=400, detail='Görsel dosyası 25 MB sınırını aşıyor. Daha küçük bir dosya yükleyin.')
+        if suffix and suffix.lower() not in ALLOWED_EXTENSIONS:
+            raise HTTPException(
+                status_code=400,
+                detail=f'Desteklenmeyen dosya uzantısı ({suffix}). JPG, PNG, WEBP veya BMP yükleyin.',
+            )
+        try:
+            ticket, entry = store.create(raw_bytes, suffix.lower() or '.jpg')
+        except Exception:
+            logging.exception('Photo loading failed')
+            raise HTTPException(
+                status_code=400,
+                detail='Fotoğraf işlenemedi. JPG, PNG veya WEBP biçiminde başka bir fotoğraf deneyin.',
+            )
+
+        warning = None
+        candidates_out: list[dict[str, Any]] = []
+        try:
+            if not ui_preview:
+                async with inference_lock:
+                    if not store.is_active(ticket):
+                        return {'ticket': ticket, 'cancelled': True}
+                    raw_candidates = await asyncio.to_thread(manager.propose_targets, entry['path'])
+                if not store.is_active(ticket):
+                    return {'ticket': ticket, 'cancelled': True}
+                for idx, item in enumerate(raw_candidates[:2]):
+                    box = [int(round(v)) for v in item['box']]
+                    candidates_out.append({
+                        'index': idx,
+                        'box': box,
+                        'crop_url': _crop_url(ticket, box),
+                    })
+        except Exception:
+            logging.exception('Garment proposal failed')
+            if not store.is_active(ticket):
+                return {'ticket': ticket, 'cancelled': True}
+            warning = 'Otomatik seçim tamamlanamadı. Kıyafeti elle seçin.'
+
+        return {
+            'ticket': ticket,
+            'cancelled': False,
+            'width': entry['width'],
+            'height': entry['height'],
+            'source_url': f'/api/session/{ticket}/source',
+            'candidates': candidates_out,
+            'warning': warning,
+        }
+
+    @app.post('/api/detect')
+    async def detect(file: UploadFile | None = File(default=None), example_id: int | None = Query(default=None)):
+        if file is not None:
+            raw_bytes = await file.read()
+            suffix = Path(file.filename or 'upload.jpg').suffix
+            return await _run_detect_for_bytes(raw_bytes, suffix)
+        if example_id is not None:
+            if example_id < 0 or example_id >= len(example_paths):
+                raise HTTPException(status_code=404, detail='Örnek görsel bulunamadı.')
+            path = example_paths[example_id]
+            return await _run_detect_for_bytes(path.read_bytes(), path.suffix)
+        raise HTTPException(status_code=400, detail='Fotoğraf yüklenmedi.')
+
+    @app.get('/api/session/{ticket}/source')
+    async def get_source(ticket: str):
+        entry = store.get(ticket)
+        if not entry:
+            raise HTTPException(status_code=404, detail='Oturum bulunamadı veya kapatıldı.')
+        return FileResponse(entry['path'], media_type='image/png', headers={'Cache-Control': 'no-store'})
+
+    @app.get('/api/session/{ticket}/crop')
+    async def get_crop(ticket: str, box: str = Query(...)):
+        entry = store.get(ticket)
+        if not entry:
+            raise HTTPException(status_code=404, detail='Oturum bulunamadı veya kapatıldı.')
+        try:
+            checked = _parse_box_param(box, (entry['width'], entry['height']))
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+        image = load_rgb_image(entry['path']).crop(checked)
+        buf = io.BytesIO()
+        image.save(buf, format='PNG')
+        return Response(content=buf.getvalue(), media_type='image/png', headers={'Cache-Control': 'no-store'})
+
+    @app.post('/api/analyze')
+    async def analyze(payload: AnalyzeRequest):
         if ui_preview:
-            gr.HTML('<p class="ci-preview-warning">Arayüz önizlemesi. Model tahmini üretilmez.</p>')
-        error = gr.HTML('')
-        with gr.Group(elem_id='ci-upload-panel') as upload_panel:
-            upload = gr.Image(type='filepath', sources=['upload'], show_label=False, height=350,
-                              buttons=[], elem_id='ci-upload', placeholder='Fotoğraf ekle',
-                              alt_text='Kıyafet fotoğrafı yükleme alanı')
-        with gr.Group(visible=False, elem_id='ci-busy') as busy_panel:
-            busy = gr.HTML('')
-        with gr.Group(visible=False, elem_id='ci-confirm') as confirm_panel:
-            confirm_title = gr.HTML('')
-            candidate_image = gr.Image(interactive=False, show_label=False, height=430,
-                                      buttons=['fullscreen'], elem_id='ci-candidate', format='png')
-            with gr.Row(elem_id='ci-answers'):
-                reject = gr.Button('Hayır, diğer kıyafet', variant='secondary')
-                accept = gr.Button('Evet, analiz et', variant='primary')
-        with gr.Group(visible=False, elem_id='ci-manual') as manual_panel:
-            gr.HTML('<div class="confirm-heading"><h2>Kıyafeti siz seçin.</h2>'
-                    '<p>Kıyafetin iki karşı köşesine tıklayın.</p></div>')
-            with gr.Row():
-                manual_source = gr.Image(type='pil', interactive=False, show_label=False, height=450,
-                                         buttons=[], elem_id='ci-manual-source', format='png')
-                manual_preview = gr.Image(interactive=False, label='Seçilen alan', height=450,
-                                          buttons=['fullscreen'], elem_id='ci-manual-preview', format='png')
-            manual_note = gr.HTML('')
-            with gr.Row():
-                manual_clear = gr.Button('Seçimi sıfırla', variant='secondary')
-                manual_accept = gr.Button('Seçilen kıyafeti analiz et', variant='primary', interactive=False)
-        with gr.Row(visible=False, elem_id='ci-result') as result_panel:
-            with gr.Column(scale=5, min_width=290, elem_id='ci-result-photo-column'):
-                garment_title = gr.HTML('')
-                result_photo = gr.Image(interactive=False, show_label=False, height=560,
-                                        buttons=['fullscreen','download'], elem_id='ci-result-photo', format='png')
-                with gr.Row(elem_id='ci-result-actions'):
-                    change_selection = gr.Button('Seçimi değiştir', variant='secondary')
-                    new_photo = gr.Button('Yeni fotoğraf', variant='primary')
-            with gr.Column(scale=6, min_width=300):
-                colors = gr.HTML('')
-                attributes = gr.HTML('')
+            raise HTTPException(
+                status_code=400,
+                detail='Önizleme modunda model çalışmaz. Gerçek analiz için modelle başlatın.',
+            )
+        entry = store.get(payload.ticket)
+        if not entry:
+            return JSONResponse({'cancelled': True}, status_code=200)
+        if len(payload.box) != 4:
+            raise HTTPException(status_code=400, detail='Kutu koordinatları geçersiz.')
+        try:
+            checked = manual_box(
+                [[payload.box[0], payload.box[1]], [payload.box[2], payload.box[3]]],
+                (entry['width'], entry['height']),
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
-        panels = {'upload':upload_panel, 'busy':busy_panel, 'confirm':confirm_panel,
-                  'manual':manual_panel, 'result':result_panel}
-        outputs = [flow, close, error, upload, busy, confirm_title, candidate_image,
-                   reject, manual_source, manual_preview, manual_note, manual_accept,
-                   garment_title, result_photo, colors, attributes, *panels.values()]
+        try:
+            async with inference_lock:
+                if not store.is_active(payload.ticket):
+                    return {'ticket': payload.ticket, 'cancelled': True}
+                result = await asyncio.to_thread(manager.predict_selection, entry['path'], checked)
+        except Exception:
+            logging.exception('Attribute analysis failed')
+            if not store.is_active(payload.ticket):
+                return {'ticket': payload.ticket, 'cancelled': True}
+            raise HTTPException(
+                status_code=500,
+                detail='Analiz tamamlanamadı. Yeniden deneyin veya kıyafeti elle seçin.',
+            )
 
-        def stage(name):
-            return {**{panel:gr.update(visible=key==name) for key,panel in panels.items()},
-                    close:gr.update(visible=name!='upload'), error:''}
+        if not store.is_active(payload.ticket):
+            return {'ticket': payload.ticket, 'cancelled': True}
 
-        def reset(request: gr.Request):
-            sessions[request.session_hash] = None
-            return {**stage('upload'), flow:{}, upload:None, candidate_image:None,
-                    manual_source:None, manual_preview:None, result_photo:None,
-                    colors:'', attributes:'', garment_title:'', busy:''}
+        return {
+            'ticket': payload.ticket,
+            'cancelled': False,
+            'garment_type_code': result['garment_type_code'],
+            'garment_type_tr': result['garment_type_tr'],
+            'box': checked,
+            'crop_url': _crop_url(payload.ticket, checked),
+            'colors': format_colors(result['colors']),
+            'attributes': filter_attributes(result['attributes']),
+        }
 
-        def manual_view(state):
-            state = dict(state, phase='manual', points=[], box=None)
-            return {**stage('manual'), flow:state, manual_source:load_rgb_image(state['path']),
-                    manual_preview:None, manual_accept:gr.update(interactive=False),
-                    manual_note:'<p class="selection-help">Önce bir köşeye, ardından karşı köşeye tıklayın.</p>'}
+    @app.post('/api/session/{ticket}/cancel')
+    async def cancel_session(ticket: str) -> dict[str, bool]:
+        store.cancel(ticket)
+        return {'ok': True}
 
-        def candidate_view(state):
-            proposal = state['candidates'][state['index']]
-            state = dict(state, phase='confirm', box=proposal['box'])
-            alternate = state['index'] > 0
-            subtitle = 'Diğer bulunan kıyafet' if alternate else ''
-            title = '<div class="confirm-heading"><h2>Seçtiğiniz kıyafet bu mu?</h2>'
-            if subtitle:
-                title += '<p>' + subtitle + '</p>'
-            title += '</div>'
-            last = state['index'] + 1 >= len(state['candidates'])
-            return {**stage('confirm'), flow:state, confirm_title:title,
-                    candidate_image:load_rgb_image(state['path']).crop(proposal['box']),
-                    reject:gr.update(value='Hayır, elle seçeceğim' if last else 'Hayır, diğer kıyafet')}
+    # Serve compiled React SPA assets (must be registered AFTER all /api routes)
+    assets_dir = dist_dir / 'assets'
+    if assets_dir.is_dir():
+        app.mount('/assets', StaticFiles(directory=str(assets_dir)), name='assets')
 
-        def detect(path, request: gr.Request):
-            if not path:
-                yield reset(request)
-                return
-            ticket = uuid.uuid4().hex
-            sessions[request.session_hash] = ticket
-            state = dict(path=path, ticket=ticket, candidates=[], index=0, phase='busy')
-            yield {**stage('busy'), flow:state, busy:loader_html('Kıyafet algılanıyor')}
-            try:
-                load_rgb_image(path)
-            except Exception:
-                logging.exception('Photo loading failed')
-                if sessions.get(request.session_hash) == ticket:
-                    yield {**stage('upload'), flow:{}, upload:None,
-                           error:render_error_html('Fotoğraf işlenemedi. JPG veya PNG biçiminde başka bir fotoğraf deneyin.')}
-                return
-            try:
-                candidates = [] if ui_preview else manager.propose_targets(path)
-                if sessions.get(request.session_hash) != ticket:
-                    return
-                state['candidates'] = candidates[:2]
-                yield candidate_view(state) if candidates else manual_view(state)
-            except Exception:
-                logging.exception('Garment proposal failed')
-                if sessions.get(request.session_hash) == ticket:
-                    yield {**manual_view(state),
-                           error:render_error_html('Otomatik seçim tamamlanamadı. Kıyafeti elle seçin.')}
+    @app.get('/{full_path:path}')
+    async def serve_spa(full_path: str):
+        if full_path.startswith('api/'):
+            raise HTTPException(status_code=404, detail='Bulunamadı.')
+        candidate = (dist_dir / full_path).resolve()
+        if full_path and candidate.is_file() and dist_dir.resolve() in candidate.parents:
+            return FileResponse(candidate)
+        index_file = dist_dir / 'index.html'
+        if index_file.is_file():
+            return FileResponse(index_file, headers={'Cache-Control': 'no-store'})
+        return JSONResponse(
+            {'detail': 'React arayüzü henüz derlenmemiş. app/frontend içinde npm run build çalıştırın.'},
+            status_code=503,
+        )
 
-        def next_candidate(state):
-            if state.get('phase') != 'confirm':
-                return {}
-            state = dict(state, index=state['index'] + 1)
-            return candidate_view(state) if state['index'] < len(state['candidates']) else manual_view(state)
-
-        def select_corner(state, evt: gr.SelectData):
-            if state.get('phase') != 'manual':
-                return {}
-            image = load_rgb_image(state['path'])
-            points = add_corner(state.get('points', []), evt.index)
-            marked = image.copy()
-            draw = ImageDraw.Draw(marked)
-            box, preview = None, None
-            if len(points) == 2:
-                try:
-                    box = manual_box(points, image.size)
-                    draw.rectangle(box, outline='#2f6551', width=max(3,image.width//200))
-                    preview = image.crop(box)
-                    note = 'Seçilen alan hazır.'
-                except ValueError as exc:
-                    points = []
-                    note = str(exc)
-            else:
-                x, y = points[0]
-                radius = max(4, image.width//150)
-                draw.ellipse((x-radius,y-radius,x+radius,y+radius), fill='#2f6551')
-                note = 'Şimdi karşı köşeye tıklayın.'
-            state = dict(state, points=points, box=box)
-            return {flow:state, manual_source:marked, manual_preview:preview,
-                    manual_accept:gr.update(interactive=box is not None),
-                    manual_note:'<p class="selection-help">'+html.escape(note)+'</p>',error:''}
-
-        def analyze(state, request: gr.Request):
-            if state.get('phase') not in ('confirm','manual') or not state.get('box'):
-                return
-            if ui_preview:
-                yield {error:render_error_html('Önizleme modunda model çalışmaz. Gerçek analiz için modelle başlatın.')}
-                return
-            ticket = state['ticket']
-            if sessions.get(request.session_hash) != ticket:
-                return
-            previous = state['phase']
-            yield {**stage('busy'), flow:dict(state,phase='busy'), busy:loader_html('Kıyafet analiz ediliyor')}
-            try:
-                result = manager.predict_selection(state['path'],state['box'])
-                if sessions.get(request.session_hash) != ticket:
-                    return
-                title = html.escape(result['garment_type_tr'])
-                yield {**stage('result'), flow:dict(state,phase='result'),
-                       garment_title:f'<div class="garment-heading"><h2>{title}</h2></div>',
-                       result_photo:result['input_image'], colors:render_colors_html(result['colors']),
-                       attributes:render_attributes_html(result['attributes']),busy:''}
-            except Exception:
-                logging.exception('Attribute analysis failed')
-                if sessions.get(request.session_hash) == ticket:
-                    view = candidate_view(state) if previous == 'confirm' else manual_view(state)
-                    yield {**view,error:render_error_html('Analiz tamamlanamadı. Yeniden deneyin veya kıyafeti elle seçin.')}
-
-        upload.upload(detect, inputs=[upload], outputs=outputs, show_progress='hidden',
-                      concurrency_id='model', concurrency_limit=1)
-        reject.click(next_candidate, inputs=[flow], outputs=outputs, queue=False)
-        accept.click(analyze, inputs=[flow], outputs=outputs, show_progress='hidden',
-                     concurrency_id='model', concurrency_limit=1)
-        manual_accept.click(analyze, inputs=[flow], outputs=outputs, show_progress='hidden',
-                            concurrency_id='model', concurrency_limit=1)
-        manual_source.select(select_corner, inputs=[flow], outputs=outputs, queue=False)
-        manual_clear.click(manual_view, inputs=[flow], outputs=outputs, queue=False)
-        change_selection.click(manual_view, inputs=[flow], outputs=outputs, queue=False)
-        close.click(reset, inputs=[], outputs=outputs, queue=False)
-        new_photo.click(reset, inputs=[], outputs=outputs, queue=False)
-    return demo
+    return app
 
 
 def parse_args(argv=None):
@@ -237,7 +301,7 @@ def parse_args(argv=None):
     parser.add_argument('--model-dir', default=os.environ.get('CLOTHES_MODEL_DIR'))
     parser.add_argument('--crop-model-dir', default=os.environ.get('CLOTHES_PIPELINE_V2_DIR'))
     parser.add_argument('--source-model-dir', default=os.environ.get('CLOTHES_SOURCE_MODEL_DIR'))
-    parser.add_argument('--device', default=os.environ.get('CLOTHES_DEVICE','auto'), choices=['auto','cpu','cuda'])
+    parser.add_argument('--device', default=os.environ.get('CLOTHES_DEVICE', 'auto'), choices=['auto', 'cpu', 'cuda'])
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--port', type=int, default=7860)
     parser.add_argument('--examples', nargs='*', default=[])
@@ -246,13 +310,17 @@ def parse_args(argv=None):
 
 
 def main(argv=None):
+    import uvicorn
+
     args = parse_args(argv)
-    manager = ModelManager(full_run_dir=args.model_dir, crop_run_dir=args.crop_model_dir,
-                           source_run_dir=args.source_model_dir, device=args.device)
-    demo = build_demo(manager, ui_preview=args.ui_preview, examples=args.examples)
-    demo.queue(default_concurrency_limit=1).launch(
-        server_name=args.host, server_port=args.port, share=False, css=APP_CSS, js=APP_JS,
-        theme=gr.themes.Base(primary_hue='green',neutral_hue='gray',font=['Segoe UI','Arial','sans-serif']))
+    manager = ModelManager(
+        full_run_dir=args.model_dir,
+        crop_run_dir=args.crop_model_dir,
+        source_run_dir=args.source_model_dir,
+        device=args.device,
+    )
+    app = create_app(manager, ui_preview=args.ui_preview, examples=args.examples)
+    uvicorn.run(app, host=args.host, port=args.port)
 
 
 if __name__ == '__main__':

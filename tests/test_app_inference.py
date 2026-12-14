@@ -126,18 +126,40 @@ class AppInferenceTests(unittest.TestCase):
             p3 = manager.get_full_predictor()
             self.assertIsNot(p1, p3)
 
-            # Demo helper outputs & clear_outputs
-            summary, overlay, model_in, rows, colors_html, err = demo.analyze_photo(manager, str(im_path), demo.MODE_FULL)
-            self.assertEqual(err, '')
-            self.assertIn('Tahmin edilen kıyafet türü', summary)
-            self.assertIsNotNone(overlay)
-            self.assertIsNotNone(model_in)
-            self.assertEqual(len(rows), len(FEATURES) - 1)
-            self.assertTrue(bool(colors_html))
-            swatch_html = demo.render_colors_html([{'rank': 1, 'rgb': [10, 20, 30], 'hex': '#0A141E'}])
-            self.assertIn('model tahmini', swatch_html.lower())
-            self.assertIn('RGB(10, 20, 30)', swatch_html)
-            self.assertEqual(demo.clear_outputs(), ('', None, None, [], demo.EMPTY_COLORS_HTML, ''))
+            # Presentation & FastAPI endpoint checks
+            from fastapi.testclient import TestClient
+            from app.presentation import color_name, filter_attributes, format_colors
+
+            self.assertEqual(color_name([173, 158, 144]), 'Bej')
+            self.assertEqual(color_name([80, 88, 96]), 'Koyu gri')
+            self.assertEqual(color_name([64, 24, 40]), 'Bordo')
+            formatted = format_colors([
+                {'rank': 1, 'rgb': [18, 18, 20], 'hex': '#121214'},
+                {'rank': 3, 'rgb': [173, 158, 144], 'hex': '#AD9E90'},
+            ])
+            self.assertEqual([c['rank'] for c in formatted], [1, 2])
+            self.assertEqual(formatted[1]['name'], 'Bej')
+            visible_attrs = filter_attributes([
+                {'feature': 'hood', 'title_tr': 'Kapüşon', 'status': 'applicable', 'value_codes': ['absent'], 'value_tr': 'Yok'},
+                {'feature': 'pleats', 'title_tr': 'Pile', 'status': 'not_applicable', 'value_codes': [], 'value_tr': '—'},
+                {'feature': 'decoration', 'title_tr': 'Süsleme', 'status': 'applicable', 'value_codes': [], 'value_tr': 'Belirlenemedi (eşik altı)'},
+            ])
+            self.assertEqual(len(visible_attrs), 1)
+            self.assertEqual(visible_attrs[0]['value_tr'], 'Yok')
+
+            client = TestClient(demo.create_app(manager))
+            self.assertEqual(client.get('/api/health').status_code, 200)
+            with open(im_path, 'rb') as fh:
+                det = client.post('/api/detect', files={'file': ('photo.png', fh, 'image/png')})
+            self.assertEqual(det.status_code, 200)
+            det_body = det.json()
+            self.assertTrue(det_body['ticket'])
+            ana = client.post('/api/analyze', json={'ticket': det_body['ticket'], 'box': [0, 0, 120, 180]})
+            self.assertEqual(ana.status_code, 200)
+            ana_body = ana.json()
+            self.assertIn(ana_body['garment_type_code'], CATEGORIES['garment_type'])
+            self.assertEqual(client.post(f"/api/session/{det_body['ticket']}/cancel").status_code, 200)
+            self.assertEqual(client.get(f"/api/session/{det_body['ticket']}/source").status_code, 404)
 
             # GPU path check when CUDA is available
             if torch.cuda.is_available():

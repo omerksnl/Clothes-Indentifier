@@ -1,6 +1,6 @@
 # Clothing attribute demo
 
-Turkish Gradio interface with a reusable inference adapter in `app/inference.py`.
+Turkish React + FastAPI interface with a reusable inference adapter in `app/inference.py`.
 
 ## Guided interaction
 
@@ -14,6 +14,7 @@ Detection proposals are for this assisted interface. They do not modify the froz
 
 ```sh
 pip install -r requirements-app.txt -r requirements-pipeline.txt
+cd app/frontend && npm install && npm run build && cd ../..
 python -m app.demo --source-model-dir /path/to/source_8k --crop-model-dir /path/to/B_run
 ```
 
@@ -35,7 +36,7 @@ Open [Demo_Colab.ipynb](../notebooks/Demo_Colab.ipynb), set source and crop-mode
 
 The guided interface uses the highest-ranked upper and lower category queries to propose up to two distinct detected regions. The user confirms the analyzed region instead of selecting a category hint. Manual selection bypasses detection and uses the selected extent without additional padding. In full-image-model-only mode, the user selects the region manually because no detector/router pair is configured.
 
-Changing the selection clears previous outputs. Fit, fiber percentages and presentation are not inferred. Hidden/unknown outputs are omitted rather than shown as established facts. Model scores are not calibrated accuracy percentages. Uploaded images use Gradio's temporary local storage and are not copied into the dataset or Drive. The default launcher is local-only with telemetry disabled.
+Changing the selection clears previous outputs. Fit, fiber percentages and presentation are not inferred. Hidden/unknown outputs are omitted rather than shown as established facts. Model scores are not calibrated accuracy percentages. Uploaded images use temporary local storage cleaned up on session close/reset and are not copied into the dataset or Drive. The default launcher is local-only (`127.0.0.1:7860`).
 
 ## Evaluation
 

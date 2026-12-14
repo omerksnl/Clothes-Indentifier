@@ -1,6 +1,7 @@
 -r requirements-training.txt
-gradio==6.33.0
 fastapi==0.168.0
 starlette==1.10.0
+uvicorn>=0.30
+python-multipart>=0.0.9
 # Kırpma Pipeline v2 etkinleştirilecekse ayrıca kurun:
 # pip install -r requirements-pipeline.txt
