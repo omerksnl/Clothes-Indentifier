@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA L4",
+  "memory_gib": 22.0343017578125,
+  "micro_batch": 8,
+  "precision": "bfloat16"
+}

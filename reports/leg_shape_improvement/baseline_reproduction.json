@@ -1,0 +1,1 @@
+{"saved_leg_macro_f1":0.5518970189701896,"reproduced_leg_macro_f1":0.5518970189701896,"leg_f1_diff":0.0,"saved_leg_accuracy":0.6375,"reproduced_leg_accuracy":0.6375,"saved_macro_f1":0.6864005380926276,"reproduced_macro_f1":0.6864005380926276,"macro_f1_diff":0.0,"hardware":{"device":"cuda","gpu":"NVIDIA L4","memory_gib":22.0343017578125,"micro_batch":8,"precision":"bfloat16"}}

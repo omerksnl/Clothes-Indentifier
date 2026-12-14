@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Leg-Shape Improvement Visual Error Gallery</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 1400px; margin: 24px auto; padding: 0 16px; color: #1f2328; }
+  img { max-width: 100%; border: 1px solid #d0d7de; border-radius: 6px; margin-bottom: 24px; }
+  h1, h2 { border-bottom: 1px solid #d8dee4; padding-bottom: 6px; }
+</style>
+</head>
+<body>
+<h1>Paça Biçimi (<code>leg_shape</code>) Önce / Sonra Görsel Hata Galerisi</h1>
+<p>Karşılaştırma: <strong>Final B</strong> (<code>leg_shape</code> F1 <code>0.5519</code>) vs <strong><code>ctrl_linear_leg41_crop257</code></strong> (<code>leg_shape</code> F1 <code>0.5800</code>, 4 düzelen / 1 bozulan, 0 paça dışı ayrık fark).</p>
+
+<h2>1. Önce / Sonra Değişen Örnekler (4 İyileşen [Yeşil], 1 Bozulan [Kırmızı])</h2>
+<img src="before_after_changes.jpg" alt="Before/After Changed Examples">
+
+<h2>2. Final B Paça Hataları — Kırpım Geçerli / Non-Abstain (19 Örnek)</h2>
+<img src="baseline_errors_non_abstain.jpg" alt="Baseline Non-Abstain Leg Errors">
+
+<h2>3. Final B Paça Hataları — Üst Beden Yönlendirme / Abstain (10 Dondurulmuş Örnek)</h2>
+<img src="baseline_errors_abstain.jpg" alt="Baseline Abstain Leg Errors">
+</body>
+</html>

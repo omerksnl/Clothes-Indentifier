@@ -1,0 +1,9 @@
+true_label,abstain_or_not_applicable,straight,tapered,wide,flared,barrel,cuffed,other
+abstain_or_not_applicable,0,0,0,0,0,0,0,0
+straight,5,20,2,3,0,0,1,0
+tapered,1,4,8,0,0,0,1,0
+wide,1,1,0,19,0,0,0,0
+flared,1,0,0,0,1,0,0,0
+barrel,0,0,0,0,0,0,1,0
+cuffed,2,2,1,0,0,0,6,0
+other,0,0,0,0,0,0,0,0

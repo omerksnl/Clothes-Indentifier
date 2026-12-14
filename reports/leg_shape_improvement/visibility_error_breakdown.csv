@@ -1,0 +1,5 @@
+visibility_audit_group,photos,baseline_correct,new_correct,baseline_acc,new_acc,delta_acc,fixed,broken
+product_or_flatlay_clear,31,26,26,0.8387,0.8387,0.0,1,1
+model_full_leg_clear,30,25,26,0.8333,0.8667,0.0333,1,0
+shoe_pose_or_silhouette_borderline,9,0,2,0.0,0.2222,0.2222,2,0
+upper_body_routing_abstain,10,0,0,0.0,0.0,0.0,0,0

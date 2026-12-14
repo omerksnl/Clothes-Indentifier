@@ -1,0 +1,7 @@
+{
+  "encoder": "frozen_final_B_resnet50",
+  "non_leg_heads": "frozen_final_B_exact",
+  "leg_arch": "linear_baseline",
+  "trainable_parameters": 14343,
+  "total_parameters": 23694491
+}

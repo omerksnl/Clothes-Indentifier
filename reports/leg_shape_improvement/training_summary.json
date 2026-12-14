@@ -1,0 +1,21 @@
+{
+  "tag": "ctrl_linear_leg41_crop257",
+  "leg_arch": "linear_baseline",
+  "loss_mode": "v3_ce",
+  "label_revision": "leg_41",
+  "crop_revision": "reviewed_257",
+  "epochs_completed": 9,
+  "best_val_leg_macro_f1": 0.5800071282188363,
+  "best_val_leg_accuracy": 0.675,
+  "total_seconds": 211.72511509800006,
+  "peak_vram_gib": 0.34868526458740234,
+  "hardware": {
+    "device": "cuda",
+    "gpu": "NVIDIA L4",
+    "memory_gib": 22.0343017578125,
+    "micro_batch": 8,
+    "precision": "bfloat16"
+  },
+  "effective_batch": 32,
+  "micro_batch": 8
+}
