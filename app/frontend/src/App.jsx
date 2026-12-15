@@ -72,6 +72,8 @@ export default function App() {
   const [hoveredRank, setHoveredRank] = useState(null)
   const [copiedHex, setCopiedHex] = useState('')
   const [copyMessage, setCopyMessage] = useState('')
+  const [copiedSummary, setCopiedSummary] = useState(false)
+  const [busyElapsed, setBusyElapsed] = useState(0)
   const [lightboxUrl, setLightboxUrl] = useState(null)
 
   const fileInputRef = useRef(null)
@@ -90,14 +92,57 @@ export default function App() {
   }, [])
 
   useEffect(() => {
+    if (stage !== 'busy') {
+      setBusyElapsed(0)
+      return
+    }
+    const started = performance.now()
+    const timer = window.setInterval(() => {
+      setBusyElapsed((performance.now() - started) / 1000)
+    }, 200)
+    return () => window.clearInterval(timer)
+  }, [stage])
+
+  useEffect(() => {
+    const onPaste = (event) => {
+      if (stage !== 'upload' && stage !== 'result') return
+      const items = event.clipboardData?.items
+      if (!items) return
+      for (const item of items) {
+        if (item.type && item.type.startsWith('image/')) {
+          const file = item.getAsFile()
+          if (file) {
+            event.preventDefault()
+            handleFileSelected(file)
+            return
+          }
+        }
+      }
+    }
+    window.addEventListener('paste', onPaste)
+    return () => window.removeEventListener('paste', onPaste)
+  }, [stage])
+
+  useEffect(() => {
     const onKeyDown = (event) => {
       if (event.key === 'Escape' && lightboxUrl) {
         setLightboxUrl(null)
+        return
+      }
+      if (lightboxUrl) return
+      if (stage === 'confirm' && session?.candidates?.[candidateIndex]) {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          runAnalysis(session.candidates[candidateIndex].box, 'confirm')
+        }
+      } else if (stage === 'manual' && manualBox && event.key === 'Enter') {
+        event.preventDefault()
+        runAnalysis(manualBox, 'manual')
       }
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [lightboxUrl])
+  }, [lightboxUrl, stage, session, candidateIndex, manualBox])
 
   function cancelServerTicket(ticket) {
     if (!ticket) return
@@ -395,7 +440,7 @@ export default function App() {
                 <UploadIcon />
               </div>
               <span className="ci-upload-title">Fotoğraf ekle</span>
-              <span className="ci-upload-hint">Sürükleyip bırakın veya bilgisayarınızdan seçin (JPG, PNG, WEBP)</span>
+              <span className="ci-upload-hint">Sürükleyip bırakın, seçin veya yapıştırın (Ctrl/Cmd+V · JPG, PNG, WEBP)</span>
             </div>
 
             {config.examples?.length > 0 && (
@@ -426,6 +471,9 @@ export default function App() {
               <span className="ci-scan-line" />
             </div>
             <h2>{busyText}</h2>
+            {busyElapsed >= 0.4 && (
+              <p className="ci-upload-hint" style={{ marginTop: '-4px' }}>{busyElapsed.toFixed(1)} sn</p>
+            )}
             <span className="ci-loading-dots" aria-hidden="true">
               <i />
               <i />
@@ -664,7 +712,27 @@ export default function App() {
 
               {result.attributes?.length > 0 && (
                 <section className="ci-panel ci-attribute-section">
-                  <h3>Özellikler</h3>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px' }}>
+                    <h3>Özellikler</h3>
+                    <button
+                      type="button"
+                      className="ci-btn ci-btn-secondary"
+                      style={{ padding: '4px 10px', fontSize: '12px' }}
+                      onClick={() => {
+                        const lines = [
+                          `Tür: ${result.garment_type_tr}`,
+                          ...(result.colors || []).map((c) => `Renk ${c.rank}: ${c.name} (${c.hex})`),
+                          ...(result.attributes || []).map((a) => `${a.title_tr}: ${a.value_tr}`),
+                        ]
+                        navigator.clipboard?.writeText(lines.join('\n')).then(() => {
+                          setCopiedSummary(true)
+                          window.setTimeout(() => setCopiedSummary(false), 1800)
+                        }).catch(() => {})
+                      }}
+                    >
+                      {copiedSummary ? 'Kopyalandı ✓' : 'Özeti kopyala'}
+                    </button>
+                  </div>
                   <dl className="ci-attribute-list">
                     {result.attributes.map((attr) => (
                       <div key={attr.feature} className="ci-attribute-row">
