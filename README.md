@@ -1,6 +1,6 @@
 # Clothing Attribute Recognition
 
-Classify garments and predict their visible attributes from retail photographs. The guided Gradio demo proposes a garment, asks for confirmation, and offers a second detection or manual selection before attribute analysis.
+Classify garments and predict their visible attributes from retail photographs. The React/FastAPI demo proposes a garment, asks for confirmation, and offers a second detection or manual selection before attribute analysis.
 
 The six categories are `tshirt` (including polo shirts), `shirt`, `trousers` (including jeans), `sweatpants`, `sweater`, and `sweatshirt` (including hoodies). Predictions include neckline, collar, sleeve and trouser shape, pattern, decoration, hood, fabric appearance, and representative RGB colors. Fit and fiber percentages are source metadata rather than visual predictions.
 
@@ -32,6 +32,10 @@ See the [final B comparison](reports/final_B_20261212/README.md), [A–D experim
 
 ```sh
 pip install -r requirements-app.txt -r requirements-pipeline.txt
+cd app/frontend
+npm ci
+npm run build
+cd ../..
 python -m app.demo --source-model-dir /path/to/source_8k --crop-model-dir /path/to/B_run
 ```
 
@@ -49,7 +53,11 @@ Use Colab GPU runtimes and persistent Drive output directories. Notebook setup l
 | Adaptive task weighting | [GradNorm](notebooks/Training_Colab_GradNorm.ipynb) | [Independent ablations](docs/improvement_tasks.md) |
 | Attribute-aware sampling | [Sampling](notebooks/Training_Colab_Attribute_Sampling.ipynb) | [Sampling protocol](docs/attribute_sampling.md) |
 
-The encoder, attention and GradNorm comparisons are complete; none exceeded Final B's total validation F1. Their reports are under `reports/improvement_*/`. [Attribute-aware sampling](reports/attribute_sampling/README.md) reached 0.6821: collar and trouser-length scores improved, while fabric appearance regressed. Final B retains the higher overall validation score; the sampling run also used a different GPU/precision/micro-batch. Historical 3K/5K/8K notebooks remain available for reproduction. [Training issues](docs/training_issues.md) documents cache, grouping, and resume limitations affecting comparisons.
+The encoder, attention and GradNorm comparisons are complete; none exceeded Final B's total validation F1. Their reports are under `reports/improvement_*/`. [Attribute-aware sampling](reports/attribute_sampling/README.md) reached 0.6821 with mixed feature trade-offs. [Detail 576](reports/detail_resolution_576/README.md) subsequently reached 0.6911 while reducing type accuracy. Separate [color](reports/color_improvement/README.md) and [leg-shape](reports/leg_shape_improvement/README.md) branches reached RGB MAE 20.10 and leg F1 0.5800 respectively; these are not a measured combined checkpoint. Historical 3K/5K/8K notebooks remain available for reproduction. [Training issues](docs/training_issues.md) documents cache, grouping, and resume limitations affecting comparisons.
+
+## Submission archive
+
+The [code and supplementaries package](deliverables/code%20and%20supplementaries/README.md) contains source, notebooks, small result records, documentation and the shared slide deck. Submission reports remain local and are uploaded separately; datasets and model weights are linked rather than embedded in the archive.
 
 ## Repository layout
 

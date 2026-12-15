@@ -22,6 +22,11 @@ __pycache__/
 htmlcov/
 *.egg-info/
 build/
+
+# Course submission reports remain local; presentation and experiment evidence are versioned.
+/deliverables/*Report*.docx
+/deliverables/*Report*.pdf
+/deliverables/*Report*.md
 dist/
 
 # Notebooks and local editors
