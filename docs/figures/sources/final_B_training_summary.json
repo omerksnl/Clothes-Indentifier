@@ -1,0 +1,8 @@
+{
+  "epochs_completed": 13,
+  "best_validation_macro_f1": 0.6864005380926276,
+  "total_seconds_including_feature_extraction": 2140.082114258,
+  "peak_vram_gib": 0.9251995086669922,
+  "objective": "effective-batch masked means",
+  "effective_batch": 32
+}

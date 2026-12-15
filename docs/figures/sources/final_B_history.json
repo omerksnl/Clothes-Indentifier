@@ -1,0 +1,119 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9610676968275873,
+    "validation_macro_f1": 0.4567073731698394,
+    "head_lr": 0.001,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.762812855331179,
+    "validation_macro_f1": 0.5372743405682182,
+    "head_lr": 0.000996451615591515,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5834977522581063,
+    "validation_macro_f1": 0.6192873998265865,
+    "head_lr": 0.000985862422507884,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.4547924034103124,
+    "validation_macro_f1": 0.6464194988147033,
+    "head_lr": 0.0009683994186497132,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.36424738981853816,
+    "validation_macro_f1": 0.6584711063209797,
+    "head_lr": 0.0009443380060197386,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.30664881930715565,
+    "validation_macro_f1": 0.6617451535665897,
+    "head_lr": 0.0009140576474687263,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.25985292082827194,
+    "validation_macro_f1": 0.6650629429485606,
+    "head_lr": 0.0008780358823396352,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.21562459080471613,
+    "validation_macro_f1": 0.6864005380926276,
+    "head_lr": 0.0008368407953869104,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.1775860186305041,
+    "validation_macro_f1": 0.6687632548184214,
+    "head_lr": 0.0007911220577405485,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.14232071299406485,
+    "validation_macro_f1": 0.6695252951298509,
+    "head_lr": 0.0007416006812042827,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.11922079224321659,
+    "validation_macro_f1": 0.6489957016744409,
+    "head_lr": 0.0006890576474687264,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.09529884209492251,
+    "validation_macro_f1": 0.6539048285612482,
+    "head_lr": 0.0006343215915635762,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.07523049046723224,
+    "validation_macro_f1": 0.6671814475416121,
+    "head_lr": 0.0005782557337881911,
+    "precision": "bfloat16",
+    "micro_batch": 4,
+    "gpu": "NVIDIA L4"
+  }
+]

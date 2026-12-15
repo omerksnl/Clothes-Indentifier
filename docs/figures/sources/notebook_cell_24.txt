@@ -1,0 +1,23 @@
+if RUN_TEST:
+    subgroups = pd.read_csv(REPORT / 'subgroups.csv')
+    display(subgroups.query("known_count >= 10").sort_values('macro_f1').head(30))
+    print('Düşük örnekli gruplar:')
+    display(subgroups[subgroups.small_sample].drop_duplicates(['group','value'])[['group','value','photos']])
+    SELECTED_METHOD = 'finetune'
+    SELECTED_FEATURE = 'garment_type'
+    SELECTED_LABEL = 'text'
+    confusion = pd.read_csv(REPORT / 'confusions.csv')
+    confusion = confusion[(confusion.method == SELECTED_METHOD) & (confusion.feature == SELECTED_FEATURE)]
+    if confusion.label.notna().any():
+        confusion = confusion[confusion.label == SELECTED_LABEL]
+        if confusion.empty: raise ValueError('Bu çok etiketli özellik için geçerli SELECTED_LABEL seçin.')
+    cm = confusion.pivot(index='truth', columns='prediction', values='count').fillna(0)
+    normalized = cm.div(cm.sum(axis=1).replace(0, 1), axis=0)
+    fig, ax = plt.subplots(figsize=(9, 7))
+    image = ax.imshow(normalized.to_numpy(), vmin=0, vmax=1, cmap='Blues')
+    ax.set_xticks(range(len(cm.columns)), cm.columns, rotation=70, ha='right')
+    ax.set_yticks(range(len(cm.index)), cm.index)
+    for i in range(len(cm.index)):
+        for j in range(len(cm.columns)): ax.text(j, i, int(cm.iloc[i,j]), ha='center', va='center', color='black')
+    ax.set(xlabel='Tahmin', ylabel='Referans', title=f'{SELECTED_METHOD}: {SELECTED_FEATURE} (sayı + satır oranı)')
+    fig.colorbar(image, ax=ax); fig.tight_layout(); fig.savefig(REPORT / 'garment_confusion.png', dpi=150); plt.show()

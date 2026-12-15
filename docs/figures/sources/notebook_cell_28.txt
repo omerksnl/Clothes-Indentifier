@@ -1,0 +1,19 @@
+if RUN_TEST and GPT_READY:
+    common = [r for r in records['test'] if r['photo_id'] in GPT_PREDICTIONS]
+    assert len(common) == len(GPT_PREDICTIONS)
+    common_ids = {r['photo_id'] for r in common}
+    for seed in SEEDS:
+        compared = {m: {p: pred for p, pred in values.items() if p in common_ids} for m, values in ALL_RESULTS[seed].items()}
+        compared['gpt-5.4-mini-v2-cached'] = GPT_PREDICTIONS
+        folder = ANALYSIS / f'common_gpt{len(common)}_seed{seed}'
+        analyze(common, compared, folder)
+        table = pd.read_csv(folder / 'summary.csv')
+        display(table)
+        baseline = table.loc[table.method == 'gpt-5.4-mini-v2-cached', 'macro_f1'].iloc[0]
+        table['macro_f1_minus_gpt_mini'] = table.macro_f1 - baseline
+        table.to_csv(folder / 'comparison_to_gpt.csv', index=False)
+        display(table[['method','photos','macro_f1_minus_gpt_mini']])
+        table.plot.bar(x='method', y='macro_f1', ylim=(0,1), title=f'Aynı {len(common)} test fotoğrafı; seed={seed}', legend=False)
+        plt.tight_layout(); plt.savefig(folder / 'four_methods.png', dpi=150); plt.show()
+else:
+    print('Ortak GPT karşılaştırması için final test ve mevcut v2 cache gerekir; API çağrısı yapılmadı.')

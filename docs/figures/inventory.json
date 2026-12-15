@@ -1,0 +1,212 @@
+{
+  "prepared_on": "2026-12-15",
+  "items": [
+    {
+      "file": "annotation/annotation_guide.png",
+      "source": "docs/etiketleme_rehberi.png",
+      "caption_en": "Photo-specific attribute regions and ranked garment-color points across six garment categories.",
+      "recommended_use": "Report appendix",
+      "caveat": "Original Turkish working guide; dense at slide scale. It is not a model prediction or final annotation export.",
+      "bytes": 2278805,
+      "sha256": "9471579dbcfd271d1c97e7941b8c99e00014390b2a14aea1196dd9b2713b3649"
+    },
+    {
+      "file": "annotation/label_studio_interface.png",
+      "source": ".cache/annotation-final.png",
+      "caption_en": "Label Studio interface used to assign garment attributes and spatial evidence.",
+      "recommended_use": "Report / slides",
+      "caveat": "Historical interface capture with incomplete fields; demonstrates tooling, not a fully reviewed annotation.",
+      "bytes": 222299,
+      "sha256": "b8dfc2a5b3b8d4bcd3b30b53a4b0259afed0a4c9824915ae67a8bc753c74c4b0"
+    },
+    {
+      "file": "current/wrong_target_crop.jpg",
+      "source": "deliverables/assets/target_crop_failure.jpg",
+      "caption_en": "An automatic crop selects the trousers although the annotated target is the sweatshirt.",
+      "recommended_use": "Report / slides",
+      "caveat": "Selected historical failure case, not a failure-rate estimate or current demo screenshot.",
+      "bytes": 32037,
+      "sha256": "065b9e4ea8e212a8abd1a5cb83ec0f3609b7aa0afb6ce031d1b0354da4e79f77"
+    },
+    {
+      "file": "current/final_B_crop_mango_37061356_401bc8808e.png",
+      "source": "Final B handoff.zip::model/validation_analysis/gallery/mango_37061356_401bc8808e.png",
+      "caption_en": "Frozen Final B validation input: original photograph and crop (mango_37061356_401bc8808e).",
+      "recommended_use": "Report / slides",
+      "caveat": "Unmodified saved validation gallery; red/blue box conventions should be checked against the source gallery before adding a legend. No new inference.",
+      "bytes": 57654,
+      "sha256": "1b6c7ef7c620e03ddbdb010a284252a6203a75c14338de2504effa977b274126"
+    },
+    {
+      "file": "current/final_B_crop_lcw_w6ea97z8_54b396e176.png",
+      "source": "Final B handoff.zip::model/validation_analysis/gallery/lcw_w6ea97z8_54b396e176.png",
+      "caption_en": "Frozen Final B validation input: original photograph and crop (lcw_w6ea97z8_54b396e176).",
+      "recommended_use": "Report / slides",
+      "caveat": "Unmodified saved validation gallery; red/blue box conventions should be checked against the source gallery before adding a legend. No new inference.",
+      "bytes": 85107,
+      "sha256": "5d004ad62da54f0e3222716761136d7d4dcc483b6f4ff94f9238834993c76b53"
+    },
+    {
+      "file": "current/final_B_crop_lcw_w6y366z8_17e08a008a.png",
+      "source": "Final B handoff.zip::model/validation_analysis/gallery/lcw_w6y366z8_17e08a008a.png",
+      "caption_en": "Frozen Final B validation input: original photograph and crop (lcw_w6y366z8_17e08a008a).",
+      "recommended_use": "Report / slides",
+      "caveat": "Unmodified saved validation gallery; red/blue box conventions should be checked against the source gallery before adding a legend. No new inference.",
+      "bytes": 77718,
+      "sha256": "02c76c90d8d95e433a43a3399ca753d84f99ae27035a51f57654fdebcde3387f"
+    },
+    {
+      "file": "current/final_B_learning_curves.png",
+      "source": "sources/final_B_history.json",
+      "caption_en": "Final B training over 13 epochs; the best validation macro-F1 was 0.6864 at epoch 8.",
+      "recommended_use": "Report / slides",
+      "caveat": "Training loss and validation F1 are different quantities; this is not test performance.",
+      "bytes": 111390,
+      "sha256": "d488a5924f97084d36afb49e071d666c62b0347e0af5bce9b3eec337eba8654c"
+    },
+    {
+      "file": "current/final_B_feature_f1.png",
+      "source": "sources/final_B_validation_metrics.json",
+      "caption_en": "Per-attribute Final B validation macro-F1, with the number of known reference labels for each attribute.",
+      "recommended_use": "Report / slides",
+      "caveat": "Known-label support differs by feature; unsupported classes are excluded from supported-class F1. Hood has only 66 known labels.",
+      "bytes": 132548,
+      "sha256": "e5fb7e726e0527530426ceead68541e569b8fbb3aecce84dd77eba7628ef34d9"
+    },
+    {
+      "file": "current/final_B_garment_confusion.png",
+      "source": "sources/final_B_validation_metrics.json",
+      "caption_en": "Garment type confusion counts for the saved Final B validation predictions.",
+      "recommended_use": "Report / slides",
+      "caveat": "Rows are reference labels; columns are predictions. Zero-support reference rows and unused columns are omitted; this is not the test set.",
+      "bytes": 122351,
+      "sha256": "8d7e8acc50e642d8a5ec6e1f163455d87fff5bc884783eb523d5c92cba1a9544"
+    },
+    {
+      "file": "current/final_B_leg_confusion.png",
+      "source": "sources/final_B_validation_metrics.json",
+      "caption_en": "Leg shape confusion counts for the saved Final B validation predictions.",
+      "recommended_use": "Report / slides",
+      "caveat": "Rows are reference labels; columns are predictions. Zero-support reference rows and unused columns are omitted; this is not the test set.",
+      "bytes": 117889,
+      "sha256": "e1b01fde6e6f7f25609eb8443e77d7d6aaee90e6e1a6f9edd5424a4af7240bb2"
+    },
+    {
+      "file": "current/final_B_data_distribution.png",
+      "source": "../../reports/final_training_prep_20261212/training_manifest.csv",
+      "caption_en": "Final B training distribution by garment category, presentation and retailer.",
+      "recommended_use": "Report / slides",
+      "caveat": "Frozen Final B training snapshot, not the complete scraped pool or a later data revision. Presentation labels remain separate: product-only is not automatically flat lay.",
+      "bytes": 129220,
+      "sha256": "1db6c92c308a516e0c1846d04c669a8b9246df200d6afb2b5a0a4e10b33ab941"
+    },
+    {
+      "file": "current/v3_ablation.png",
+      "source": "../../reports/v3_20261212/summary.csv",
+      "caption_en": "V3 variants compare encoder learning rates and crop policies on the fixed validation set.",
+      "recommended_use": "Report / slides",
+      "caveat": "Earlier 8,383-photo training snapshot; A ran on RTX 4050, B/C/D on L4. These are not Final B runs.",
+      "bytes": 72519,
+      "sha256": "e936bb8303bc9874fd6432d9135773b87bbd0ed296f70dc36577c2568b86a666"
+    },
+    {
+      "file": "current/completed_model_experiments.png",
+      "source": "../../reports/{improvement_encoder,improvement_attention,improvement_gradnorm,attribute_sampling}/comparison.csv",
+      "caption_en": "Completed follow-up experiments did not exceed Final B on aggregate validation macro-F1.",
+      "recommended_use": "Report / slides",
+      "caveat": "Attribute sampling used T4/FP16/micro-batch 1 versus Final B L4/BF16/micro-batch 4. Later color/leg experiments are not included; do not call these the latest results without rechecking.",
+      "bytes": 70829,
+      "sha256": "e374fbe649eba5694ec806be87f665d96e7beda8916b34ecd96b1428f4a06610"
+    },
+    {
+      "file": "current/earlier_B_seed_stability.png",
+      "source": "../../reports/v3_multiseed_20261212/summary.csv",
+      "caption_en": "Earlier B validation macro-F1 across three independent attribute-training seeds, with fixed source router seed 423.",
+      "recommended_use": "Report / slides",
+      "caveat": "This is the earlier 8,383-photo B, not a three-seed evaluation of Final B. Band is sample standard deviation, not a confidence interval.",
+      "bytes": 59990,
+      "sha256": "19598a67ba9c33e981adeae554bb267941ad13b933e80f0137c0cf28cc773941"
+    },
+    {
+      "file": "historical_8k/cell_14_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[14]::PNG[1]",
+      "caption_en": "Historical 8K frozen-encoder training loss and validation macro-F1 (seed 423).",
+      "recommended_use": "Report appendix",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 30816,
+      "sha256": "146da54011bd9339b284b8cfcb0b7df8f613a743cdc94660b6de1d8b84c8f7a5"
+    },
+    {
+      "file": "historical_8k/cell_14_02.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[14]::PNG[2]",
+      "caption_en": "Historical 8K fine-tuning loss and validation macro-F1 (seed 423).",
+      "recommended_use": "Report appendix",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 30878,
+      "sha256": "20296f6aa2e03dd6530268a75a3e015faa7593498a24d26092b12a42f077d10e"
+    },
+    {
+      "file": "historical_8k/cell_16_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[16]::PNG[1]",
+      "caption_en": "Historical 8K one-parameter trials: encoder learning rate, frozen-head weight decay and frozen-head learning rate (validation, seed 423).",
+      "recommended_use": "Report / slides: hyperparameter discussion",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 23438,
+      "sha256": "bc183d15c394fe9624baa8fa68e9dd8467b7c0f27b7a3837ab4739cb7127a4b2"
+    },
+    {
+      "file": "historical_8k/cell_22_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[22]::PNG[1]",
+      "caption_en": "Historical 8K per-feature test macro-F1 for classical, frozen and fine-tuned models.",
+      "recommended_use": "Report appendix",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 35355,
+      "sha256": "a04ed667e06f2feb36c5cfb75c3abae2d585e90eb2c08f6c24d8de01f78cfaad"
+    },
+    {
+      "file": "historical_8k/cell_24_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[24]::PNG[1]",
+      "caption_en": "Historical 8K fine-tuned model garment-type confusion on the test set; cell colors are row-normalized and labels show counts.",
+      "recommended_use": "Report appendix",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 53477,
+      "sha256": "37e30c14c2df72d16224e0709d299eb800f52c277fe70939ee4ebda19cdec9f1"
+    },
+    {
+      "file": "historical_8k/cell_26_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[26]::PNG[1]",
+      "caption_en": "Historical 8K fine-tuned model: eight selected photographs with discrete-attribute errors (reference -> prediction).",
+      "recommended_use": "Report / slides: qualitative failures",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 700359,
+      "sha256": "ff60f7e71eaf331d75a9d87e35119fece37ddfe0b6237a269e12247c4ea968bf"
+    },
+    {
+      "file": "historical_8k/cell_26_02.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[26]::PNG[2]",
+      "caption_en": "Historical 8K fine-tuned model: eight selected photographs with ranked RGB errors (reference -> prediction).",
+      "recommended_use": "Report / slides: qualitative failures",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 1107330,
+      "sha256": "da32cc95b38d0c5e4e8f86abfbd146120ebe993e03e471d2a6262b69f0cb37f4"
+    },
+    {
+      "file": "historical_8k/cell_26_03.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[26]::PNG[3]",
+      "caption_en": "Historical 8K ranked RGB MAE histogram for classical, frozen and fine-tuned models; counts are color samples, not photographs.",
+      "recommended_use": "Report / slides: qualitative failures",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 18864,
+      "sha256": "ede7f6e4bbdbd2794d18b8eb4c62d9675e6d1d0d7372fe255a1333e71bfe276d"
+    },
+    {
+      "file": "historical_8k/cell_28_01.png",
+      "source": "Downloads/Training_Colab_8K.ipynb::cell[28]::PNG[1]",
+      "caption_en": "Historical 8K classical, frozen, fine-tuned and cached GPT comparison on the same 100 test photographs (seed 423).",
+      "recommended_use": "Report appendix",
+      "caveat": "Unmodified embedded historical 8K notebook output; not Final B. Check its displayed split, method, seed and sample size before reuse. No notebook cells were executed.",
+      "bytes": 19390,
+      "sha256": "13a1bd513713fdf9b6ff57c4046a9efeb0f6636e59f6705510b7e1332c929eca"
+    }
+  ]
+}

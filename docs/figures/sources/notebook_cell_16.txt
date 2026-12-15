@@ -1,0 +1,65 @@
+HP_TRIALS = [
+    {'name': 'frozen_headlr', 'method': 'frozen', 'parameter': 'head_lr', 'value': 3e-4},
+    {'name': 'frozen_decay', 'method': 'frozen', 'parameter': 'weight_decay', 'value': 1e-3},
+    {'name': 'finetune_encoderlr', 'method': 'finetune', 'parameter': 'encoder_lr', 'value': 3e-5},
+]
+HP_SEED = 423
+HP_OUTPUT = OUTPUT / 'hyperparameters'
+HP_OUTPUT.mkdir(exist_ok=True)
+def controlled_hardware(folder, expected):
+    hardware = json.loads((folder / 'hardware.json').read_text())
+    for key in ('gpu', 'precision', 'micro_batch'):
+        if hardware.get(key) != expected.get(key):
+            raise ValueError(f'Aynı donanım gerekli: {folder.name}, {key}. Eski dosyalar korundu; HP için yeni tag ile aynı donanımda çalışın.')
+    history_path = folder / 'history.json'
+    if history_path.exists():
+        for epoch in json.loads(history_path.read_text()):
+            if any(epoch.get(k) != expected.get(k) for k in ('gpu', 'precision', 'micro_batch')):
+                raise ValueError(f'{folder.name}: geçmiş epoch donanımları farklı; bu koşu kontrollü HP referansı olamaz.')
+    return hardware
+if RUN_HP_STUDY:
+    if HP_SEED not in SEEDS:
+        raise ValueError('Kontrollü HP referansı için ana SEEDS listesi 423 içermeli.')
+    actual_hardware = gpu_profile(MICRO_BATCH)
+    rows = []
+    for trial in HP_TRIALS:
+        method, parameter = trial['method'], trial['parameter']
+        baseline_folder = OUTPUT / f'{method}_train{TRAIN_SIZE}_seed{HP_SEED}_{TAG}'
+        baseline_config = json.loads((baseline_folder / 'run.json').read_text())
+        hardware = controlled_hardware(baseline_folder, actual_hardware)
+        trial_tag = TAG + '_hp_' + trial['name']
+        trial_folder = OUTPUT / f'{method}_train{TRAIN_SIZE}_seed{HP_SEED}_{trial_tag}'
+        if (trial_folder / 'hardware.json').exists():
+            controlled_hardware(trial_folder, actual_hardware)
+        extra = ['--micro-batch', str(MICRO_BATCH)] if MICRO_BATCH else []
+        cli('train', '--method', method, '--seed', str(HP_SEED), '--tag', trial_tag,
+            '--epochs', str(EPOCHS), '--patience', str(PATIENCE),
+            '--' + parameter.replace('_', '-'), str(trial['value']), *extra)
+        controlled_hardware(trial_folder, actual_hardware)
+        trial_config = json.loads((trial_folder / 'run.json').read_text())
+        changed = {k for k in baseline_config if baseline_config[k] != trial_config[k]}
+        if changed != {parameter}:
+            raise ValueError(f'Tek parametre koşulu bozuldu: {changed}')
+        for role, folder, config in [('baseline', baseline_folder, baseline_config), ('trial', trial_folder, trial_config)]:
+            summary = json.loads((folder / 'training_summary.json').read_text())
+            rows.append({'comparison': trial['name'], 'role': role, 'method': method, 'seed': HP_SEED,
+                'parameter': parameter, 'value': config[parameter], 'head_lr': config['head_lr'],
+                'encoder_lr': config['encoder_lr'], 'weight_decay': config['weight_decay'],
+                'validation_macro_f1': summary['best_validation_macro_f1'],
+                'seconds': summary['total_seconds_including_feature_extraction'],
+                'epochs_completed': summary['epochs_completed'], 'peak_vram_gib': summary.get('peak_vram_gib'),
+                'dataset_sha256': config['dataset_sha256'], 'code_sha256': config['code_sha256'],
+                'gpu': hardware['gpu'], 'precision': hardware['precision'], 'test_used': False,
+                'timing_context': ('baseline_may_include_feature_cache_fill' if role == 'baseline' else 'warm_shared_feature_cache') if method == 'frozen' else 'end_to_end_finetune'})
+    hp_table = pd.DataFrame(rows)
+    hp_table.to_csv(HP_OUTPUT / 'controlled_trials.csv', index=False)
+    effects = hp_table.pivot(index='comparison', columns='role', values='validation_macro_f1')
+    effects['delta_trial_minus_baseline'] = effects['trial'] - effects['baseline']
+    effects.to_csv(HP_OUTPUT / 'validation_effects.csv')
+    display(hp_table)
+    display(effects)
+    effects[['baseline','trial']].plot.bar(ylim=(0,1), ylabel='Validation macro-F1', title='Tek parametre etkisi; seed=423')
+    plt.tight_layout(); plt.savefig(HP_OUTPUT / 'validation_effects.png', dpi=150); plt.show()
+    print('HP sonuçları yalnız doğrulama; ek fine-tune maliyeti tabloda kayıtlı. Frozen feature cache ortaktır.')
+else:
+    print('HP ek eğitimleri kapalı; hocanın hiperparametre analizi henüz tamamlanmadı.')

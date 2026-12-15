@@ -1,0 +1,33 @@
+from src.training.experiment_analysis import analyze
+def prediction_map(path):
+    rows = json.loads(path.read_text())
+    result = {r['photo_id']: r['prediction'] for r in rows}
+    if len(result) != len(rows): raise ValueError(f'Tekrarlı prediction photo_id: {path}')
+    return result
+
+ALL_RESULTS = {}
+ANALYSIS = OUTPUT / f'analysis_{TAG}'
+if RUN_TEST:
+    for seed in SEEDS:
+        predictions = {m: prediction_map(run_folder(m, seed) / 'test_predictions.json') for m in METHODS}
+        ALL_RESULTS[seed] = predictions
+        analyze(records['test'], predictions, ANALYSIS / f'full300_seed{seed}')
+    REPORT = ANALYSIS / f'full300_seed{SEEDS[0]}'
+    repeated = pd.concat([pd.read_csv(ANALYSIS / f'full300_seed{seed}' / 'summary.csv').assign(seed=seed) for seed in SEEDS], ignore_index=True)
+    repeated.to_csv(ANALYSIS / 'all_seeds_summary.csv', index=False)
+    display(repeated.groupby('method').agg(seeds=('seed','nunique'), macro_f1_mean=('macro_f1','mean'), macro_f1_std=('macro_f1','std'), color_mae_mean=('color_mae_rgb','mean')))
+    display(pd.read_csv(REPORT / 'summary.csv'))
+    feature_scores = pd.read_csv(REPORT / 'features.csv')
+    display(feature_scores.sort_values(['feature','method']))
+    matrix = feature_scores.pivot(index='feature', columns='method', values='macro_f1')
+    fig, ax = plt.subplots(figsize=(8, 7))
+    heat = ax.imshow(matrix.to_numpy(), vmin=0, vmax=1, cmap='viridis', aspect='auto')
+    ax.set_xticks(range(len(matrix.columns)), matrix.columns)
+    ax.set_yticks(range(len(matrix)), matrix.index); fig.colorbar(heat, ax=ax, label='Supported macro-F1')
+    fig.tight_layout(); fig.savefig(REPORT / 'feature_f1.png', dpi=150); plt.show()
+    print('Zayıf sınıflar (support>=5; düşük destekli sınıflar classes.csv içinde korunur):')
+    display(pd.read_csv(REPORT / 'classes.csv').query('support >= 5').sort_values('f1').head(25))
+    print('Maskelenen / uygulanamaz / bilinen referans özellik kapsamı:')
+    display(pd.read_csv(REPORT / 'coverage.csv').pivot(index='feature', columns='state', values='count').fillna(0))
+else:
+    print('Hata analizi final test açıldıktan sonra çalışır.')

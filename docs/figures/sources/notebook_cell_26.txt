@@ -1,0 +1,31 @@
+from PIL import Image
+import textwrap
+def error_gallery(kind='discrete', method='finetune', count=8):
+    errors = pd.read_csv(REPORT / 'errors.csv')
+    chosen = errors[(errors.method == method) & (errors.kind == kind)]
+    if kind == 'discrete':
+        order = chosen.groupby('photo_id').size().sort_values(ascending=False).index[:count]
+    else:
+        order = chosen.sort_values('error', ascending=False).drop_duplicates('photo_id').photo_id.head(count)
+    order = list(order)
+    if not order:
+        print('Bu filtrede hata yok.'); return
+    fig, axes = plt.subplots((len(order)+3)//4, 4, figsize=(16, 5*((len(order)+3)//4)), squeeze=False)
+    for ax in axes.flat: ax.axis('off')
+    for ax, photo in zip(axes.flat, order):
+        rows = chosen[chosen.photo_id == photo]
+        with Image.open(REPO / rows.iloc[0].image_path) as im: ax.imshow(im.convert('RGB'))
+        detail = '; '.join(f'{r.feature}: {r.truth} -> {r.prediction}' for r in rows.head(3).itertuples())
+        ax.set_title(str(photo) + '\n' + textwrap.fill(detail, width=38), fontsize=8)
+    fig.tight_layout(); fig.savefig(REPORT / f'{method}_{kind}_examples.png', dpi=140); plt.show()
+
+if RUN_TEST:
+    error_gallery('discrete')
+    error_gallery('color_rgb')
+    errors = pd.read_csv(REPORT / 'errors.csv')
+    rgb_errors = errors[errors.kind == 'color_rgb']
+    display(rgb_errors.groupby(['method','feature']).error.agg(['count','mean','median','max']))
+    fig, ax = plt.subplots(figsize=(8, 4))
+    for method, frame in rgb_errors.groupby('method'): ax.hist(frame.error, bins=20, alpha=.4, label=method)
+    ax.set(xlabel='Sıralı RGB MAE (0–255)', ylabel='Renk örneği sayısı'); ax.legend()
+    fig.tight_layout(); fig.savefig(REPORT / 'color_error_histogram.png', dpi=150); plt.show()
